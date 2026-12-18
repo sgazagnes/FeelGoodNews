@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 import csv
+import hashlib
 import json
 import os
 import re
@@ -46,11 +47,47 @@ def _sanitize_flux_prompt(prompt: str) -> str:
 
 DEFAULT_CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
 
-HOUSE_ART_STYLE = (
-    "Warm human hand-drawn editorial illustration in colored pencil and soft watercolor wash "
-    "on textured cream paper, gentle expressive pencil linework, cozy sunlit warmth, "
-    "natural harmonious colors, clean balanced composition, purely pictorial artwork"
-)
+ART_STYLES: Dict[str, str] = {
+    "cosmic_futurist": (
+        "Contemporary retro-futuristic space and science concept art inspired by NASA JPL Visions of the Future posters, "
+        "deep midnight indigo and cosmic depth, crisp cyan and warm amber-gold lighting accents, "
+        "intricate sleek geometric and scientific detail, dramatic sense of scale and discovery, richly textured editorial illustration"
+    ),
+    "storybook_painterly": (
+        "Richly detailed warm painterly editorial illustration inspired by hand-painted animated film backgrounds, "
+        "lush layered brushwork, dappled golden sunlight, intricate architectural and natural textures, "
+        "deep atmospheric perspective, rich harmonious natural colors"
+    ),
+    "rich_gouache": (
+        "Richly detailed editorial gouache and fine ink illustration, layered opaque brushwork with intricate "
+        "natural and botanical textures, warm directional daylight, crisp foreground and background depth, "
+        "rich harmonious natural color palette"
+    ),
+    "detailed_screenprint": (
+        "Intricately detailed modern woodblock and silkscreen editorial illustration, fine expressive linework "
+        "layered over rich atmospheric color gradients, subtle textured paper grain, dramatic light and shadow depth, "
+        "striking balanced composition"
+    ),
+}
+
+CATEGORY_STYLE_POOLS: Dict[str, List[str]] = {
+    "Space": ["cosmic_futurist"],
+    "Technology": ["cosmic_futurist", "detailed_screenprint"],
+    "Health": ["cosmic_futurist", "rich_gouache", "detailed_screenprint"],
+    "Environment": ["storybook_painterly", "rich_gouache", "detailed_screenprint"],
+    "Culture & Arts": ["storybook_painterly", "detailed_screenprint", "rich_gouache"],
+    "Everyday Heroes": ["storybook_painterly", "rich_gouache"],
+    "Human Rights": ["storybook_painterly", "detailed_screenprint", "rich_gouache"],
+}
+
+
+def pick_art_style(category: str, title: str) -> tuple[str, str]:
+    """Deterministically picks a fitting editorial style from the category's curated pool."""
+    pool = CATEGORY_STYLE_POOLS.get(category) or list(ART_STYLES.keys())
+    digest = int(hashlib.sha256((title or category or "story").encode("utf-8")).hexdigest(), 16)
+    style_key = pool[digest % len(pool)]
+    return style_key, ART_STYLES[style_key]
+
 
 DEFAULT_NEGATIVE_PROMPT = (
     "text, words, letters, typography, captions, numbers, labels, watermark, signature, "
@@ -321,39 +358,48 @@ class LLMAnalyzer:
 
     def generate_image_prompt(self, article: NewsArticle) -> str:
         """
-        Builds a cohesive warm human hand-drawn editorial illustration prompt
-        for FLUX.2 / Cloudflare Workers AI:
-        - Extracts 1-3 concrete visual subjects/metaphors from the story
-        - Strictly avoids all text-bearing real-world objects (signs, banners, books, screens, etc.)
-        - Avoids detailed human figures, faces, portraits, and close-up hands
-        - Appends a fixed warm hand-drawn house style so the feed looks cohesive
+        Uses structured 2-step editorial art direction (main_subject -> good_news_action -> scene)
+        to keep every illustration tightly anchored to the real story, uplifting without cheesy
+        cliches, and styled in matte print/editorial techniques that avoid glossy AI slop.
         """
+        _style_key, style_desc = pick_art_style(article.category, article.title)
         if not self.client:
-            return f"A peaceful sunlit meadow with blooming wildflowers and gentle hills. {HOUSE_ART_STYLE}."
+            return f"A quiet sunlit coastal valley with a clear winding river and clean open sky. {style_desc}."
         excerpt = (article.content or article.summary or "")[:1500]
         prompt = (
-            "Write ONE concise visual scene description (1-2 sentences) to illustrate this good news story.\n\n"
-            "Internal reasoning (do this silently, output ONLY the final scene description):\n"
-            "1. Extract 1-3 concrete subjects, objects, animals, places, or scientific/natural phenomena central to the story.\n"
-            "2. Turn them into a clear, heartfelt, imaginative scene or visual metaphor directly tied to the story "
-            "(avoid generic clichés like random butterflies or sunshine unless part of the story).\n\n"
-            "ABSOLUTE ZERO-TEXT RULE (MOST IMPORTANT):\n"
-            "- NEVER depict ANY object that carries written language in real life: NO signs, street signs, "
-            "subway/station boards, banners, protest placards, storefronts, billboards, plaques, medals, "
-            "books, newspapers, letters, posters, screens, chalkboards, documents, labels, maps, or packaging.\n"
-            "- If the story involves a law, study, university, protest, subway, shelter, or museum, translate it "
-            "into a purely visual natural, architectural, animal, or symbolic object scene with ZERO signage or paper.\n\n"
-            "HUMAN & COMPOSITION RULES:\n"
-            "- Keep the scene clean, warm, and focused — not overcrowded.\n"
-            "- Depict objects, animals, nature, architecture, landscapes, or symbolic elements; NEVER depict "
-            "detailed human faces, portraits, or close-up hands (tiny distant warm silhouettes only if needed).\n"
-            "- Do NOT specify an art medium or style (the warm hand-drawn style will be appended automatically).\n"
-            "- Pure positive phrasing: describe ONLY what IS visible in the scene. Never write words like "
-            "'text', 'words', 'letters', 'sign', 'signature', 'humans', or 'hands' even in negation.\n\n"
+            "You are the art director of an acclaimed print magazine (like The New Yorker, Quanta, or Monocle) "
+            "commissioning ONE single editorial illustration for this good news story.\n\n"
+            "STEP 1 — ANCHOR DIRECTLY TO THE STORY:\n"
+            "- Identify the EXACT concrete central subject of the headline/article (e.g., a spiked flu virus, "
+            "leaping river salmon, a jaguar crossing a forest corridor, a deep-space telescope, a solar rooftop, "
+            "a ceramic subway mosaic, a healthy golden retriever).\n"
+            "- Identify ONE clear visual action or contrast that makes the positive news feel uplifting "
+            "(e.g., the flu virus dissolving into clear open air; salmon leaping upstream through open rapids; "
+            "a cracked cell repairing into crisp healthy structure; two forest canopies reconnecting).\n\n"
+            "ANTI-AI-SLOP RULES (CRITICAL):\n"
+            "- NEVER substitute generic Hallmark clichés (butterflies, glowing orbs, magic sparkles, floating hearts, "
+            "lightbulbs, generic sunrises, seedlings in hands, empty spiderwebs) unless they are literally in the story!\n"
+            "- NEVER use cheesy AI-slop buzzwords ('vibrant', 'shimmering', 'ethereal', 'magical', 'stunning', 'dreamy', 'infusing warmth'). "
+            "Use vivid, concrete visual details of texture, shape, foreground/background depth, and natural light.\n"
+            "- Write ONE rich, concrete visual sentence (20–35 words) featuring the main subject, specific textures or setting details, and atmospheric lighting.\n\n"
+            "ZERO-TEXT & HUMAN RULES:\n"
+            "- NEVER include ANY object that carries written language in real life (no signs, subway boards, banners, "
+            "protest placards, storefronts, plaques, medals, books, newspapers, posters, screens, chalkboards, documents, "
+            "labels, maps, or packaging).\n"
+            "- NEVER describe close-up human faces, portraits, or hands (tiny distant figures/silhouettes only if needed).\n"
+            "- Do NOT mention any art medium or style in 'scene' (the editorial print style is appended automatically).\n"
+            "- Pure positive phrasing: NEVER write words like 'text', 'words', 'letters', 'sign', 'signature', 'humans', "
+            "or 'hands' even in negation.\n\n"
+            f"CATEGORY: {article.category}\n"
             f"TITLE: {article.title}\n"
             f"SUMMARY: {article.summary}\n"
             f"CONTENT: {excerpt}\n\n"
-            "Output ONLY the 1-2 sentence positive visual scene description."
+            "Return ONLY valid JSON (no markdown):\n"
+            "{\n"
+            '  "main_subject": "Exact concrete subject from the story",\n'
+            '  "good_news_action": "Visual action showing the positive outcome",\n'
+            '  "scene": "One rich 20-35 word concrete visual sentence depicting main_subject + good_news_action with tangible setting and lighting details"\n'
+            "}"
         )
         try:
             response = self.client.chat.completions.create(
@@ -362,25 +408,32 @@ class LLMAnalyzer:
                     {
                         "role": "system",
                         "content": (
-                            "You are an editorial illustrator who translates news stories into clean, "
-                            "heartfelt, purely visual scenes containing zero signage, paper, screens, "
-                            "books, banners, faces, or close-up hands."
+                            "You are a disciplined print magazine art director. You anchor illustrations strictly "
+                            "to the real concrete subject of the story, ban generic cliches and glossy AI buzzwords, "
+                            "and never include signage, paper, screens, or close-up faces/hands."
                         ),
                     },
                     {"role": "user", "content": prompt},
                 ],
-                temperature=0.45,
-                max_tokens=180,
+                temperature=0.4,
+                max_tokens=220,
             )
             self._log_usage("image_prompt", response)
-            scene = _sanitize_flux_prompt((response.choices[0].message.content or "").strip())
+            raw = _strip_code_fences(response.choices[0].message.content or "")
+            scene = ""
+            try:
+                parsed = json5.loads(raw)
+                scene = (parsed.get("scene") or "").strip()
+            except Exception:
+                scene = raw.strip()
+            scene = _sanitize_flux_prompt(scene)
             if not scene:
-                scene = "A peaceful sunlit landscape with warm natural details"
+                scene = "A clear sunlit valley with a winding river and open sky"
             scene = scene.rstrip(".")
-            return f"{scene}. {HOUSE_ART_STYLE}."
+            return f"{scene}. {style_desc}."
         except Exception as exc:
             print(f"⚠️ Image prompt error: {exc}")
-            return f"A peaceful sunlit landscape with warm natural details. {HOUSE_ART_STYLE}."
+            return f"A clear sunlit valley with a winding river and open sky. {style_desc}."
 
     def generate_image_cf(
         self,
