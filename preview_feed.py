@@ -9,28 +9,35 @@ Usage:
 
 from __future__ import annotations
 
+import argparse
 import html
 import json
 import os
 import sys
 
 
-def build_feed_preview_html(root_dir: str = "staging_public") -> str:
-    latest_path = os.path.join(root_dir, "data", "v2", "latest.json")
+def build_feed_preview_html(
+    root_dir: str = "staging_public",
+    input_path: str | None = None,
+    output_path: str | None = None,
+) -> str:
+    latest_path = input_path or os.path.join(root_dir, "data", "v2", "latest.json")
     if not os.path.exists(latest_path):
         raise FileNotFoundError(f"No v2 feed found at {latest_path}")
 
     with open(latest_path, "r", encoding="utf-8") as f:
         feed = json.load(f)
 
-    out_path = os.path.join(root_dir, "feed_preview.html")
+    out_path = output_path or os.path.join(root_dir, "feed_preview.html")
     story_cards = []
     for st in feed.get("stories", []):
         photo = st.get("photo") or {}
         raw_url = photo.get("url") or ""
         if raw_url and not raw_url.startswith("http"):
             # Resolve staging_public/images/... or public/images/... relative to out_path
-            img_src = os.path.relpath(raw_url, os.path.dirname(out_path))
+            rel = os.path.relpath(raw_url, os.path.dirname(out_path))
+            mtime = int(os.path.getmtime(raw_url)) if os.path.exists(raw_url) else 0
+            img_src = f"{rel}?v={mtime}" if mtime else rel
         else:
             img_src = raw_url
 
@@ -40,6 +47,12 @@ def build_feed_preview_html(root_dir: str = "staging_public") -> str:
             else '<div class="placeholder">Editorial Card (no image)</div>'
         )
         pres_en = html.escape(st.get("presentation", "")).replace("\n", "<br/>")
+        prompt_text = st.get("image_prompt") or ""
+        prompt_block = (
+            f'<p class="prompt"><strong>Prompt:</strong> {html.escape(prompt_text)}</p>'
+            if prompt_text
+            else ""
+        )
         story_cards.append(
             f"""
             <article class="card">
@@ -53,6 +66,7 @@ def build_feed_preview_html(root_dir: str = "staging_public") -> str:
                 <p class="fr-title">🇫🇷 {html.escape(st.get('title_fr', ''))}</p>
                 <p class="hook"><strong>Hook:</strong> {html.escape(st.get('hook', ''))}</p>
                 <p class="hook-fr"><strong>FR Hook:</strong> {html.escape(st.get('hook_fr', ''))}</p>
+                {prompt_block}
                 <details>
                   <summary>Full structured story</summary>
                   <div class="full-text">{pres_en}</div>
@@ -104,6 +118,7 @@ def build_feed_preview_html(root_dir: str = "staging_public") -> str:
     h2 {{ margin: 4px 0 0; font-size: 17px; line-height: 1.35; }}
     .fr-title {{ margin: 0; color: #93c5fd; font-size: 13.5px; }}
     .hook, .hook-fr {{ margin: 0; font-size: 13.5px; color: #cbd5e1; line-height: 1.45; }}
+    .prompt {{ margin: 4px 0 0; font-size: 12.5px; color: #fcd34d; background: #1e293b; padding: 8px 10px; border-radius: 8px; line-height: 1.4; }}
     details {{ margin-top: 6px; font-size: 13px; color: #94a3b8; }}
     summary {{ cursor: pointer; color: #38bdf8; font-weight: 600; }}
     .full-text {{ margin-top: 8px; color: #cbd5e1; line-height: 1.5; }}
@@ -132,6 +147,10 @@ def build_feed_preview_html(root_dir: str = "staging_public") -> str:
 
 
 if __name__ == "__main__":
-    root = sys.argv[1] if len(sys.argv) > 1 else "staging_public"
-    path = build_feed_preview_html(root)
+    parser = argparse.ArgumentParser(description="Build HTML preview for a FeelGoodNews v2 feed.")
+    parser.add_argument("root_dir", nargs="?", default="staging_public", help="Output directory (default: staging_public)")
+    parser.add_argument("--input", default=None, help="Explicit path to a v2 feed JSON")
+    parser.add_argument("--output", default=None, help="Explicit path to output HTML file")
+    args = parser.parse_args()
+    path = build_feed_preview_html(args.root_dir, input_path=args.input, output_path=args.output)
     print(f"✅ Visual feed preview generated: {os.path.abspath(path)}")

@@ -304,35 +304,34 @@ class LLMAnalyzer:
 
     def generate_image_prompt(self, article: NewsArticle) -> str:
         """
-        Builds a rich, detailed symbolic editorial painting prompt for FLUX.1 schnell:
-        captures concrete scientific, cosmic, natural, or cultural metaphors from the
-        story while avoiding detailed human figures/faces/hands and text-bearing objects.
+        Builds a balanced, symbolic editorial drawing/painting prompt for FLUX.1 schnell:
+        captures 1-3 concrete story subjects with warm, natural colors and clear
+        artistic detail, while avoiding detailed human figures/faces/hands and
+        text-bearing objects.
         """
         if not self.client:
             return (
-                "Detailed warm editorial painting of a glowing sunlit valley with intricate "
-                "botanical details, atmospheric depth, and harmonious natural colors"
+                "Warm detailed painting of a peaceful sunlit natural landscape with "
+                "harmonious natural colors and calm atmospheric light"
             )
         excerpt = (article.content or article.summary or "")[:1500]
         prompt = (
-            "Based on this good news article, create ONE vivid, richly detailed image-generation "
-            "prompt (1-2 sentences) for FLUX.1 schnell.\n\n"
+            "Based on the following good news article, create ONE clear, uplifting image prompt "
+            "(1-2 sentences) for FLUX.1 schnell that represents the story.\n\n"
             "Internal reasoning (do this silently, output ONLY the final prompt):\n"
-            "1. Extract 1-3 specific subjects, phenomena, objects, or themes central to the story "
-            "(e.g., cosmic web filaments and spiral galaxies, luminous DNA double helix, coral reefs, "
-            "solar arrays, restored wetlands, endangered wildlife, intricate craft or architecture).\n"
-            "2. Design an imaginative, symbolic or metaphorical composition uniting those specific "
-            "elements — avoid generic clichés (like random trees, butterflies, or sunshine) unless "
-            "explicitly central to the story.\n\n"
-            "VISUAL STYLE & GUARDRAILS:\n"
-            "- Style: detailed, richly textured editorial painting or fine-art illustration "
-            "(painterly brushwork, atmospheric lighting, rich depth, warm natural colors; NOT photorealistic and NOT flat/clip-art)\n"
-            "- Subjects: concrete scientific, cosmic, natural, animal, architectural, or symbolic objects; "
-            "NEVER depict detailed human figures, faces, portraits, or close-up hands "
-            "(if people are central to the story, use symbolic objects, glowing architecture, or tiny distant silhouettes)\n"
-            "- Zero text-bearing objects: NEVER depict signs, banners, books, newspapers, posters, "
-            "screens, chalkboards, documents, labels, maps, street signs, or storefronts\n"
-            "- Pure positive FLUX phrasing: describe ONLY what IS visible in the painting. Never write "
+            "1. Extract 1-3 key subjects, objects, or themes directly central to what happened in the story.\n"
+            "2. Decide how to depict them clearly — either literally or through an evocative visual metaphor "
+            "directly tied to the story (never use generic clichés like random trees, butterflies, or sunshine "
+            "unless they are actually part of the story).\n\n"
+            "STYLE & GUARDRAILS:\n"
+            "- Style: warm, positive, detailed drawing or painting (not photorealistic, not flat clip-art), "
+            "using natural and simple harmonious colors\n"
+            "- Keep the composition clean and focused on the story's core subject without overcrowding\n"
+            "- Depict objects, animals, landscapes, scientific/symbolic elements, architecture, or distant silhouettes — "
+            "NEVER depict detailed human figures, faces, portraits, or close-up hands\n"
+            "- Zero text-bearing objects: NEVER depict signs, banners, posters, books, newspapers, screens, "
+            "chalkboards, documents, labels, maps, street signs, or storefronts\n"
+            "- Pure positive FLUX phrasing: describe ONLY what SHOULD appear in the painting. Never write "
             "negated phrases or words like 'text', 'words', 'letters', 'signature', 'humans', or 'hands' "
             "in the output (diffusion models render negated words literally).\n\n"
             f"TITLE: {article.title}\n"
@@ -347,14 +346,14 @@ class LLMAnalyzer:
                     {
                         "role": "system",
                         "content": (
-                            "You are an editorial art director writing richly detailed, symbolic, "
-                            "pure-positive painting prompts with rich atmosphere and zero text-bearing "
+                            "You write clean, positive, symbolic drawing and painting prompts that "
+                            "faithfully reflect a news story with natural colors and zero text-bearing "
                             "objects or detailed human figures/hands."
                         ),
                     },
                     {"role": "user", "content": prompt},
                 ],
-                temperature=0.55,
+                temperature=0.5,
                 max_tokens=220,
             )
             self._log_usage("image_prompt", response)
@@ -363,14 +362,18 @@ class LLMAnalyzer:
         except Exception as exc:
             print(f"⚠️ Image prompt error: {exc}")
             return (
-                "Detailed warm editorial painting of a luminous natural landscape with rich "
-                "painterly textures, atmospheric light, and harmonious natural colors"
+                "Warm detailed painting of a peaceful sunlit natural landscape with "
+                "harmonious natural colors and calm atmospheric light"
             )
 
     def generate_image_cf(
-        self, prompt: str, article_title: str, output_dir: str = "public"
+        self,
+        prompt: str,
+        article_title: str,
+        output_dir: str = "public",
+        overwrite: bool = False,
     ) -> Optional[str]:
-        """Generates minimalist artwork via Cloudflare Workers AI REST endpoint (FLUX.1 schnell)."""
+        """Generates artwork via Cloudflare Workers AI REST endpoint (FLUX.1 schnell)."""
         if not self.cf_api_token or not self.cf_account_id:
             return None
         safe_title = re.sub(r"[^\w\s-]", "", article_title).strip()
@@ -378,7 +381,7 @@ class LLMAnalyzer:
         images_dir = os.path.join(output_dir, "images")
         os.makedirs(images_dir, exist_ok=True)
         filename = os.path.join(images_dir, f"news_image_{safe_title}.png")
-        if os.path.exists(filename):
+        if os.path.exists(filename) and not overwrite:
             return filename
         try:
             url = (
@@ -388,7 +391,7 @@ class LLMAnalyzer:
             response = requests.post(
                 url,
                 headers={"Authorization": f"Bearer {self.cf_api_token.strip()}"},
-                json={"prompt": prompt, "num_steps": 6},
+                json={"prompt": prompt},
                 timeout=45,
             )
             data = response.json()

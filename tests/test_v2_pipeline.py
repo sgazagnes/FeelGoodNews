@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from src.config import Settings, canonicalize_category, load_dotenv_file
 from src.feed_writer import build_v2_feed_document, write_dual_outputs
-from src.llm_analyzer import _sanitize_flux_prompt
+from src.llm_analyzer import LLMAnalyzer, _sanitize_flux_prompt
 from src.photo_fetcher import (
     SustainablePhotoFetcher,
     UsedPhotoRegistry,
@@ -404,4 +404,33 @@ def test_sanitize_flux_prompt_removes_negated_nouns():
     assert "text" not in cleaned.lower()
     assert "signature" not in cleaned.lower()
     assert "hands" not in cleaned.lower()
+
+
+def test_generate_image_cf_sends_valid_payload_without_num_steps(tmp_path, monkeypatch):
+    import base64
+    from io import BytesIO
+    from PIL import Image
+
+    buf = BytesIO()
+    Image.new("RGB", (16, 16), (120, 180, 140)).save(buf, format="PNG")
+    encoded = base64.b64encode(buf.getvalue()).decode("ascii")
+
+    captured = {}
+
+    def fake_post(url, headers=None, json=None, timeout=None):
+        captured["url"] = url
+        captured["json"] = json
+        resp = MagicMock()
+        resp.ok = True
+        resp.status_code = 200
+        resp.json.return_value = {"success": True, "result": {"image": encoded}}
+        return resp
+
+    monkeypatch.setattr("src.llm_analyzer.requests.post", fake_post)
+    analyzer = LLMAnalyzer(cf_api_token="tok", cf_account_id="acc123")
+    out = analyzer.generate_image_cf("Warm painting of coral reef", "Coral Recovery", output_dir=str(tmp_path))
+
+    assert out is not None and os.path.exists(out)
+    assert captured["json"] == {"prompt": "Warm painting of coral reef"}
+    assert "num_steps" not in captured["json"]
 
