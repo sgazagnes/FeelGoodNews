@@ -44,8 +44,23 @@ def _sanitize_flux_prompt(prompt: str) -> str:
     return cleaned.strip(" ,;\"'")
 
 
+DEFAULT_CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
+
+HOUSE_ART_STYLE = (
+    "Warm human hand-drawn editorial illustration in colored pencil and soft watercolor wash "
+    "on textured cream paper, gentle expressive pencil linework, cozy sunlit warmth, "
+    "natural harmonious colors, clean balanced composition, purely pictorial artwork"
+)
+
+DEFAULT_NEGATIVE_PROMPT = (
+    "text, words, letters, typography, captions, numbers, labels, watermark, signature, "
+    "signage, street signs, banners, posters, books, newspapers, screens, logos, "
+    "photorealistic, 3d render, human faces, portraits, close-up hands, fingers, distorted anatomy"
+)
+
+
 class LLMAnalyzer:
-    """Handles LLM interactions for curation, digests, and optional legacy AI images."""
+    """Handles LLM interactions for curation, digests, and AI artwork generation."""
 
     def __init__(
         self,
@@ -54,9 +69,11 @@ class LLMAnalyzer:
         use_dall_e: bool = False,
         cf_api_token: Optional[str] = None,
         cf_account_id: Optional[str] = None,
+        cf_image_model: str = DEFAULT_CF_IMAGE_MODEL,
     ):
         self.model = model
         self.use_dall_e = use_dall_e
+        self.cf_image_model = cf_image_model or DEFAULT_CF_IMAGE_MODEL
         self.client = None
         if openai_api_key:
             from openai import OpenAI
@@ -304,40 +321,39 @@ class LLMAnalyzer:
 
     def generate_image_prompt(self, article: NewsArticle) -> str:
         """
-        Builds a balanced, symbolic editorial drawing/painting prompt for FLUX.1 schnell:
-        captures 1-3 concrete story subjects with warm, natural colors and clear
-        artistic detail, while avoiding detailed human figures/faces/hands and
-        text-bearing objects.
+        Builds a cohesive warm human hand-drawn editorial illustration prompt
+        for FLUX.2 / Cloudflare Workers AI:
+        - Extracts 1-3 concrete visual subjects/metaphors from the story
+        - Strictly avoids all text-bearing real-world objects (signs, banners, books, screens, etc.)
+        - Avoids detailed human figures, faces, portraits, and close-up hands
+        - Appends a fixed warm hand-drawn house style so the feed looks cohesive
         """
         if not self.client:
-            return (
-                "Warm detailed painting of a peaceful sunlit natural landscape with "
-                "harmonious natural colors and calm atmospheric light"
-            )
+            return f"A peaceful sunlit meadow with blooming wildflowers and gentle hills. {HOUSE_ART_STYLE}."
         excerpt = (article.content or article.summary or "")[:1500]
         prompt = (
-            "Based on the following good news article, create ONE clear, uplifting image prompt "
-            "(1-2 sentences) for FLUX.1 schnell that represents the story.\n\n"
-            "Internal reasoning (do this silently, output ONLY the final prompt):\n"
-            "1. Extract 1-3 key subjects, objects, or themes directly central to what happened in the story.\n"
-            "2. Decide how to depict them clearly — either literally or through an evocative visual metaphor "
-            "directly tied to the story (never use generic clichés like random trees, butterflies, or sunshine "
-            "unless they are actually part of the story).\n\n"
-            "STYLE & GUARDRAILS:\n"
-            "- Style: warm, positive, detailed drawing or painting (not photorealistic, not flat clip-art), "
-            "using natural and simple harmonious colors\n"
-            "- Keep the composition clean and focused on the story's core subject without overcrowding\n"
-            "- Depict objects, animals, landscapes, scientific/symbolic elements, architecture, or distant silhouettes — "
-            "NEVER depict detailed human figures, faces, portraits, or close-up hands\n"
-            "- Zero text-bearing objects: NEVER depict signs, banners, posters, books, newspapers, screens, "
-            "chalkboards, documents, labels, maps, street signs, or storefronts\n"
-            "- Pure positive FLUX phrasing: describe ONLY what SHOULD appear in the painting. Never write "
-            "negated phrases or words like 'text', 'words', 'letters', 'signature', 'humans', or 'hands' "
-            "in the output (diffusion models render negated words literally).\n\n"
+            "Write ONE concise visual scene description (1-2 sentences) to illustrate this good news story.\n\n"
+            "Internal reasoning (do this silently, output ONLY the final scene description):\n"
+            "1. Extract 1-3 concrete subjects, objects, animals, places, or scientific/natural phenomena central to the story.\n"
+            "2. Turn them into a clear, heartfelt, imaginative scene or visual metaphor directly tied to the story "
+            "(avoid generic clichés like random butterflies or sunshine unless part of the story).\n\n"
+            "ABSOLUTE ZERO-TEXT RULE (MOST IMPORTANT):\n"
+            "- NEVER depict ANY object that carries written language in real life: NO signs, street signs, "
+            "subway/station boards, banners, protest placards, storefronts, billboards, plaques, medals, "
+            "books, newspapers, letters, posters, screens, chalkboards, documents, labels, maps, or packaging.\n"
+            "- If the story involves a law, study, university, protest, subway, shelter, or museum, translate it "
+            "into a purely visual natural, architectural, animal, or symbolic object scene with ZERO signage or paper.\n\n"
+            "HUMAN & COMPOSITION RULES:\n"
+            "- Keep the scene clean, warm, and focused — not overcrowded.\n"
+            "- Depict objects, animals, nature, architecture, landscapes, or symbolic elements; NEVER depict "
+            "detailed human faces, portraits, or close-up hands (tiny distant warm silhouettes only if needed).\n"
+            "- Do NOT specify an art medium or style (the warm hand-drawn style will be appended automatically).\n"
+            "- Pure positive phrasing: describe ONLY what IS visible in the scene. Never write words like "
+            "'text', 'words', 'letters', 'sign', 'signature', 'humans', or 'hands' even in negation.\n\n"
             f"TITLE: {article.title}\n"
             f"SUMMARY: {article.summary}\n"
             f"CONTENT: {excerpt}\n\n"
-            "Output ONLY the final 1-2 sentence positive visual prompt."
+            "Output ONLY the 1-2 sentence positive visual scene description."
         )
         try:
             response = self.client.chat.completions.create(
@@ -346,25 +362,25 @@ class LLMAnalyzer:
                     {
                         "role": "system",
                         "content": (
-                            "You write clean, positive, symbolic drawing and painting prompts that "
-                            "faithfully reflect a news story with natural colors and zero text-bearing "
-                            "objects or detailed human figures/hands."
+                            "You are an editorial illustrator who translates news stories into clean, "
+                            "heartfelt, purely visual scenes containing zero signage, paper, screens, "
+                            "books, banners, faces, or close-up hands."
                         ),
                     },
                     {"role": "user", "content": prompt},
                 ],
-                temperature=0.5,
-                max_tokens=220,
+                temperature=0.45,
+                max_tokens=180,
             )
             self._log_usage("image_prompt", response)
-            raw = (response.choices[0].message.content or "").strip()
-            return _sanitize_flux_prompt(raw)
+            scene = _sanitize_flux_prompt((response.choices[0].message.content or "").strip())
+            if not scene:
+                scene = "A peaceful sunlit landscape with warm natural details"
+            scene = scene.rstrip(".")
+            return f"{scene}. {HOUSE_ART_STYLE}."
         except Exception as exc:
             print(f"⚠️ Image prompt error: {exc}")
-            return (
-                "Warm detailed painting of a peaceful sunlit natural landscape with "
-                "harmonious natural colors and calm atmospheric light"
-            )
+            return f"A peaceful sunlit landscape with warm natural details. {HOUSE_ART_STYLE}."
 
     def generate_image_cf(
         self,
@@ -372,10 +388,16 @@ class LLMAnalyzer:
         article_title: str,
         output_dir: str = "public",
         overwrite: bool = False,
+        model: Optional[str] = None,
     ) -> Optional[str]:
-        """Generates artwork via Cloudflare Workers AI REST endpoint (FLUX.1 schnell)."""
+        """
+        Generates artwork via Cloudflare Workers AI REST endpoint.
+        Supports FLUX.2 (multipart/form-data), Leonardo Phoenix (JSON + negative_prompt),
+        and legacy FLUX.1 schnell (JSON).
+        """
         if not self.cf_api_token or not self.cf_account_id:
             return None
+        target_model = (model or self.cf_image_model or DEFAULT_CF_IMAGE_MODEL).strip()
         safe_title = re.sub(r"[^\w\s-]", "", article_title).strip()
         safe_title = re.sub(r"[-\s]+", "-", safe_title)[:50]
         images_dir = os.path.join(output_dir, "images")
@@ -386,30 +408,76 @@ class LLMAnalyzer:
         try:
             url = (
                 f"https://api.cloudflare.com/client/v4/accounts/"
-                f"{self.cf_account_id.strip()}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+                f"{self.cf_account_id.strip()}/ai/run/{target_model}"
             )
-            response = requests.post(
-                url,
-                headers={"Authorization": f"Bearer {self.cf_api_token.strip()}"},
-                json={"prompt": prompt},
-                timeout=45,
-            )
-            data = response.json()
-            if not response.ok or not data.get("success"):
-                print(f"⚠️ CF Workers AI error ({response.status_code}): {data}")
+            headers = {"Authorization": f"Bearer {self.cf_api_token.strip()}"}
+
+            if "flux-2-" in target_model:
+                # FLUX.2 models on Workers AI expect multipart/form-data
+                files = {
+                    "prompt": (None, prompt),
+                    "width": (None, "512"),
+                    "height": (None, "512"),
+                }
+                response = requests.post(url, headers=headers, files=files, timeout=60)
+            elif "phoenix" in target_model:
+                response = requests.post(
+                    url,
+                    headers=headers,
+                    json={
+                        "prompt": prompt,
+                        "negative_prompt": DEFAULT_NEGATIVE_PROMPT,
+                        "width": 512,
+                        "height": 512,
+                        "num_steps": 15,
+                    },
+                    timeout=60,
+                )
+            elif "lucid-origin" in target_model:
+                response = requests.post(
+                    url,
+                    headers=headers,
+                    json={
+                        "prompt": prompt,
+                        "width": 512,
+                        "height": 512,
+                        "num_steps": 15,
+                    },
+                    timeout=60,
+                )
+            else:
+                response = requests.post(
+                    url,
+                    headers=headers,
+                    json={"prompt": prompt},
+                    timeout=60,
+                )
+
+            content_type = (response.headers.get("content-type") or "").lower()
+            if not response.ok:
+                print(f"⚠️ CF Workers AI error ({response.status_code}) [{target_model}]: {response.text[:300]}")
                 return None
 
-            result = data.get("result") or {}
-            image_base64 = result.get("image") or data.get("image")
-            if not image_base64:
-                print(f"⚠️ CF Workers AI missing image payload: {data}")
-                return None
+            if content_type.startswith("image/"):
+                image_bytes = response.content
+            else:
+                data = response.json()
+                if not data.get("success", True):
+                    print(f"⚠️ CF Workers AI error [{target_model}]: {data}")
+                    return None
+                result = data.get("result") or {}
+                image_base64 = result.get("image") or data.get("image")
+                if not image_base64:
+                    print(f"⚠️ CF Workers AI missing image payload [{target_model}]: {data}")
+                    return None
+                image_bytes = base64.b64decode(image_base64)
 
-            image_bytes = base64.b64decode(image_base64)
-            image = Image.open(BytesIO(image_bytes)).resize((512, 512), Image.LANCZOS)
+            image = Image.open(BytesIO(image_bytes))
+            if image.size != (512, 512):
+                image = image.resize((512, 512), Image.LANCZOS)
             image.save(filename, format="PNG", optimize=True)
-            print(f"✅ Saved artwork: {filename}")
+            print(f"✅ Saved artwork [{target_model.split('/')[-1]}]: {filename}")
             return filename
         except Exception as exc:
-            print(f"⚠️ CF image error: {exc}")
+            print(f"⚠️ CF image error [{target_model}]: {exc}")
             return None

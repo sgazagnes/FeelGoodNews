@@ -80,6 +80,7 @@ def regenerate_images(
     feed_path: str | None = None,
     from_public: bool = False,
     limit: int | None = None,
+    model: str | None = None,
 ) -> str:
     settings = Settings.from_env(output_dir=output_dir)
     if not settings.cf_api_token or not settings.cf_account_id:
@@ -87,11 +88,13 @@ def regenerate_images(
             "CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID must be set (in .env or shell) to generate AI images."
         )
 
+    target_model = model or settings.cf_image_model
     analyzer = LLMAnalyzer(
         openai_api_key=settings.openai_api_key,
         model=settings.openai_model,
         cf_api_token=settings.cf_api_token,
         cf_account_id=settings.cf_account_id,
+        cf_image_model=target_model,
     )
     photo_fetcher = SustainablePhotoFetcher(
         unsplash_access_key=settings.unsplash_access_key,
@@ -122,7 +125,7 @@ def regenerate_images(
 
     print(
         f"🎨 Regenerating artwork for {len(stories)} stories "
-        f"(openai={bool(settings.openai_api_key)} | cf=True | unsplash={bool(settings.unsplash_access_key)})"
+        f"(model={target_model} | openai={bool(settings.openai_api_key)} | unsplash={bool(settings.unsplash_access_key)})"
     )
 
     for idx, st in enumerate(stories, start=1):
@@ -163,7 +166,7 @@ def regenerate_images(
                 source_name=st.get("source", ""),
                 image_mode="photo",
             )
-            st["photo"] = fallback.to_dict()
+            st["photo"] = fallback.to_public_dict()
 
     out_v2_dir = os.path.join(output_dir, "data", "v2")
     os.makedirs(out_v2_dir, exist_ok=True)
@@ -189,12 +192,18 @@ def main() -> None:
         help="Read latest stories from public/data/ (v1 or v2) without touching public/",
     )
     parser.add_argument("--limit", type=int, default=None, help="Only regenerate the first N stories")
+    parser.add_argument(
+        "--model",
+        default=None,
+        help="Cloudflare Workers AI model ID (default: @cf/black-forest-labs/flux-2-klein-4b)",
+    )
     args = parser.parse_args()
     regenerate_images(
         output_dir=args.output_dir,
         feed_path=args.feed,
         from_public=args.from_public,
         limit=args.limit,
+        model=args.model,
     )
 
 

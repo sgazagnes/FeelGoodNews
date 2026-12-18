@@ -406,7 +406,7 @@ def test_sanitize_flux_prompt_removes_negated_nouns():
     assert "hands" not in cleaned.lower()
 
 
-def test_generate_image_cf_sends_valid_payload_without_num_steps(tmp_path, monkeypatch):
+def test_generate_image_cf_sends_valid_payloads_per_model(tmp_path, monkeypatch):
     import base64
     from io import BytesIO
     from PIL import Image
@@ -415,22 +415,46 @@ def test_generate_image_cf_sends_valid_payload_without_num_steps(tmp_path, monke
     Image.new("RGB", (16, 16), (120, 180, 140)).save(buf, format="PNG")
     encoded = base64.b64encode(buf.getvalue()).decode("ascii")
 
-    captured = {}
+    calls = []
 
-    def fake_post(url, headers=None, json=None, timeout=None):
-        captured["url"] = url
-        captured["json"] = json
+    def fake_post(url, headers=None, json=None, files=None, timeout=None):
+        calls.append({"url": url, "json": json, "files": files})
         resp = MagicMock()
         resp.ok = True
         resp.status_code = 200
+        resp.headers = {"content-type": "application/json"}
         resp.json.return_value = {"success": True, "result": {"image": encoded}}
         return resp
 
     monkeypatch.setattr("src.llm_analyzer.requests.post", fake_post)
     analyzer = LLMAnalyzer(cf_api_token="tok", cf_account_id="acc123")
-    out = analyzer.generate_image_cf("Warm painting of coral reef", "Coral Recovery", output_dir=str(tmp_path))
 
-    assert out is not None and os.path.exists(out)
-    assert captured["json"] == {"prompt": "Warm painting of coral reef"}
-    assert "num_steps" not in captured["json"]
+    # 1. Default FLUX.2 klein 4b uses multipart/form-data with 512x512
+    out1 = analyzer.generate_image_cf("Warm drawing of coral reef", "Coral Recovery", output_dir=str(tmp_path))
+    assert out1 is not None and os.path.exists(out1)
+    assert calls[0]["url"].endswith("@cf/black-forest-labs/flux-2-klein-4b")
+    assert calls[0]["json"] is None
+    assert calls[0]["files"]["prompt"] == (None, "Warm drawing of coral reef")
+    assert calls[0]["files"]["width"] == (None, "512")
+
+    # 2. Leonardo Phoenix sends native negative_prompt
+    out2 = analyzer.generate_image_cf(
+        "Warm drawing of coral reef",
+        "Coral Recovery Phoenix",
+        output_dir=str(tmp_path),
+        model="@cf/leonardo/phoenix-1.0",
+    )
+    assert out2 is not None and os.path.exists(out2)
+    assert calls[1]["json"]["prompt"] == "Warm drawing of coral reef"
+    assert "text" in calls[1]["json"]["negative_prompt"]
+
+    # 3. Legacy flux-1-schnell sends JSON without num_steps
+    out3 = analyzer.generate_image_cf(
+        "Warm drawing of coral reef",
+        "Coral Recovery Schnell",
+        output_dir=str(tmp_path),
+        model="@cf/black-forest-labs/flux-1-schnell",
+    )
+    assert out3 is not None and os.path.exists(out3)
+    assert calls[2]["json"] == {"prompt": "Warm drawing of coral reef"}
 

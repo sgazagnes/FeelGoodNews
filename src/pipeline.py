@@ -109,6 +109,7 @@ def run_daily_pipeline(
         use_dall_e=use_dall_e,
         cf_api_token=settings.cf_api_token,
         cf_account_id=settings.cf_account_id,
+        cf_image_model=settings.cf_image_model,
     )
     photo_fetcher = SustainablePhotoFetcher(
         registry_path=os.path.join(settings.output_dir, "data", "used_photo_ids.json"),
