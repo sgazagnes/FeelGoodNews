@@ -27,6 +27,23 @@ def _strip_code_fences(text: str) -> str:
     return content.strip()
 
 
+_FLUX_NEGATION_PATTERN = re.compile(
+    r",?\s*\b(?:no|without|free of|devoid of|avoiding)\s+"
+    r"(?:any\s+)?(?:text|words?|letters?|typography|signage|signs?|captions?|labels?|"
+    r"signatures?|watermarks?|humans?|people|faces?|hands?|portraits?)\b[^.,;]*",
+    re.IGNORECASE,
+)
+
+
+def _sanitize_flux_prompt(prompt: str) -> str:
+    """Strips negated visual phrases that diffusion models tend to render literally."""
+    cleaned = _FLUX_NEGATION_PATTERN.sub("", prompt or "")
+    cleaned = re.sub(r"\s{2,}", " ", cleaned)
+    cleaned = re.sub(r"\s+([.,;])", r"\1", cleaned)
+    cleaned = re.sub(r"([.,;])\s*[.,;]+", r"\1", cleaned)
+    return cleaned.strip(" ,;\"'")
+
+
 class LLMAnalyzer:
     """Handles LLM interactions for curation, digests, and optional legacy AI images."""
 
@@ -287,28 +304,41 @@ class LLMAnalyzer:
 
     def generate_image_prompt(self, article: NewsArticle) -> str:
         """
-        Builds a minimalist editorial gouache/illustration prompt optimized for
-        FLUX.1 schnell: pure visual objects/nature, zero text-bearing objects
-        (signs/screens/books/banners), zero hands/faces, and no negative phrasing
-        that diffusion models misinterpret.
+        Builds a rich, detailed symbolic editorial painting prompt for FLUX.1 schnell:
+        captures concrete scientific, cosmic, natural, or cultural metaphors from the
+        story while avoiding detailed human figures/faces/hands and text-bearing objects.
         """
         if not self.client:
             return (
-                "Minimalist warm gouache editorial painting of a peaceful sunlit landscape "
-                "with soft natural colors, simple organic shapes, calm atmosphere"
+                "Detailed warm editorial painting of a glowing sunlit valley with intricate "
+                "botanical details, atmospheric depth, and harmonious natural colors"
             )
+        excerpt = (article.content or article.summary or "")[:1500]
         prompt = (
-            "Write ONE concise image-generation prompt (1-2 sentences) for FLUX.1 schnell "
-            "to illustrate this good news story.\n\n"
-            "STRICT VISUAL RULES:\n"
-            "- Style: minimalist warm editorial gouache painting or flat modern illustration, soft natural colors, generous calm background\n"
-            "- Subject: ONE single concrete visual element from the story — an animal, plant, landscape, celestial body, architecture, or simple everyday object\n"
-            "- CRITICAL FOR ZERO TEXT IN IMAGE: NEVER depict signs, banners, books, newspapers, posters, screens, chalkboards, documents, labels, maps, or storefronts — pick a pure visual/nature/object scene instead\n"
-            "- CRITICAL FOR SIMPLE ART: NEVER describe human hands, faces, portraits, or crowds (pure objects/nature/animals/landscapes only, or tiny distant silhouettes at most)\n"
-            "- CRITICAL FOR FLUX PROMPTING: Describe ONLY what SHOULD appear in the painting. Do NOT write words like 'text', 'words', 'letters', 'humans', or 'hands' even in negation (diffusion models render negated words!)\n\n"
+            "Based on this good news article, create ONE vivid, richly detailed image-generation "
+            "prompt (1-2 sentences) for FLUX.1 schnell.\n\n"
+            "Internal reasoning (do this silently, output ONLY the final prompt):\n"
+            "1. Extract 1-3 specific subjects, phenomena, objects, or themes central to the story "
+            "(e.g., cosmic web filaments and spiral galaxies, luminous DNA double helix, coral reefs, "
+            "solar arrays, restored wetlands, endangered wildlife, intricate craft or architecture).\n"
+            "2. Design an imaginative, symbolic or metaphorical composition uniting those specific "
+            "elements — avoid generic clichés (like random trees, butterflies, or sunshine) unless "
+            "explicitly central to the story.\n\n"
+            "VISUAL STYLE & GUARDRAILS:\n"
+            "- Style: detailed, richly textured editorial painting or fine-art illustration "
+            "(painterly brushwork, atmospheric lighting, rich depth, warm natural colors; NOT photorealistic and NOT flat/clip-art)\n"
+            "- Subjects: concrete scientific, cosmic, natural, animal, architectural, or symbolic objects; "
+            "NEVER depict detailed human figures, faces, portraits, or close-up hands "
+            "(if people are central to the story, use symbolic objects, glowing architecture, or tiny distant silhouettes)\n"
+            "- Zero text-bearing objects: NEVER depict signs, banners, books, newspapers, posters, "
+            "screens, chalkboards, documents, labels, maps, street signs, or storefronts\n"
+            "- Pure positive FLUX phrasing: describe ONLY what IS visible in the painting. Never write "
+            "negated phrases or words like 'text', 'words', 'letters', 'signature', 'humans', or 'hands' "
+            "in the output (diffusion models render negated words literally).\n\n"
             f"TITLE: {article.title}\n"
-            f"SUMMARY: {article.summary}\n\n"
-            "Output ONLY the positive visual description."
+            f"SUMMARY: {article.summary}\n"
+            f"CONTENT: {excerpt}\n\n"
+            "Output ONLY the final 1-2 sentence positive visual prompt."
         )
         try:
             response = self.client.chat.completions.create(
@@ -316,20 +346,25 @@ class LLMAnalyzer:
                 messages=[
                     {
                         "role": "system",
-                        "content": "You write pure positive visual descriptions for minimalist gouache paintings containing zero signage, paper, screens, or portraits.",
+                        "content": (
+                            "You are an editorial art director writing richly detailed, symbolic, "
+                            "pure-positive painting prompts with rich atmosphere and zero text-bearing "
+                            "objects or detailed human figures/hands."
+                        ),
                     },
                     {"role": "user", "content": prompt},
                 ],
-                temperature=0.4,
-                max_tokens=150,
+                temperature=0.55,
+                max_tokens=220,
             )
             self._log_usage("image_prompt", response)
-            return (response.choices[0].message.content or "").strip()
+            raw = (response.choices[0].message.content or "").strip()
+            return _sanitize_flux_prompt(raw)
         except Exception as exc:
             print(f"⚠️ Image prompt error: {exc}")
             return (
-                "Minimalist warm gouache editorial painting of a sunlit natural scene, "
-                "calm organic shapes, soft earthy palette, peaceful light"
+                "Detailed warm editorial painting of a luminous natural landscape with rich "
+                "painterly textures, atmospheric light, and harmonious natural colors"
             )
 
     def generate_image_cf(

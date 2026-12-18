@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from src.config import Settings, canonicalize_category, load_dotenv_file
 from src.feed_writer import build_v2_feed_document, write_dual_outputs
+from src.llm_analyzer import _sanitize_flux_prompt
 from src.photo_fetcher import (
     SustainablePhotoFetcher,
     UsedPhotoRegistry,
@@ -390,4 +391,17 @@ def test_factfulness_quiz_never_repeats_until_bank_exhausted(tmp_path):
     # 25th call cleanly starts a fresh cycle
     next_q = pick_next_factfulness_quiz(reg, date_str="2027-01-01")
     assert next_q is not None
+
+
+def test_sanitize_flux_prompt_removes_negated_nouns():
+    raw = (
+        "Detailed editorial painting of a luminous cosmic web weaving through a spiral galaxy, "
+        "no text or artist signature, without human hands, warm atmospheric glow."
+    )
+    cleaned = _sanitize_flux_prompt(raw)
+    assert "cosmic web" in cleaned
+    assert "warm atmospheric glow" in cleaned
+    assert "text" not in cleaned.lower()
+    assert "signature" not in cleaned.lower()
+    assert "hands" not in cleaned.lower()
 
