@@ -1,53 +1,53 @@
-from good_news_pipeline import generate_daily_good_news
-import shutil
-import os
-from datetime import datetime, timezone
-import random 
-import json 
+#!/usr/bin/env python3
+"""Thin CLI entry point for daily FeelGoodNews v1 + v2 feed generation."""
 
-with open("public/data/personalities.json", "r", encoding="utf-8") as f:
-    personality_data = json.load(f)
-PERSONALITIES = list(personality_data.keys())
+import argparse
+from src.config import Settings
+from src.pipeline import run_daily_pipeline
 
-def random_personality_for_today():
-    return random.choice(PERSONALITIES)
 
-openai_api_key = os.getenv("OPENAI_API_KEY")
-cf_api_token = os.getenv("CLOUDFLARE_API_TOKEN")
-cf_account_id = os.getenv("CLOUDFLARE_ACCOUNT_ID")
-deepl_api_key = os.getenv("DEEPL_API_KEY")
-print("OPENAI_API_KEY present?", bool(os.getenv("OPENAI_API_KEY")), len(openai_api_key))
-print("CLOUDFLARE_API_TOKEN present?", bool(os.getenv("CLOUDFLARE_API_TOKEN")), len(cf_api_token))
-print("CLOUDFLARE_ACCOUNT_ID present?", bool(os.getenv("CLOUDFLARE_ACCOUNT_ID")), len(cf_account_id))
-# print("DEEPL_API_KEY present?", bool(os.getenv("DEEPL_API_KEY")), len(deepl_api_key))
-# personality = "gollum"#random_personality_for_today()
-# print(f"✨ Today's personality: {personality}")
+def parse_args():
+    parser = argparse.ArgumentParser(description="Generate FeelGoodNews daily v1 + v2 feeds.")
+    parser.add_argument(
+        "--image-mode",
+        choices=["photo", "hybrid", "ai"],
+        default=None,
+        help="photo (default, Unsplash/NASA/Wikimedia), hybrid (photo -> legacy AI fallback), or ai (legacy FLUX.1)",
+    )
+    parser.add_argument(
+        "--output-dir",
+        default=None,
+        help="Output root directory (default: public; use staging_public for safe local tests)",
+    )
+    parser.add_argument("--max-articles", type=int, default=4, help="Max articles per category")
+    parser.add_argument("--max-sources", type=int, default=None, help="Limit RSS sources for fast staging runs")
+    parser.add_argument("--dry-run", action="store_true", help="Run without writing output files")
+    parser.add_argument("--env-file", default=".env", help="Path to local .env file")
+    return parser.parse_args()
 
-results = generate_daily_good_news(
-    openai_api_key=openai_api_key,
-    use_dall_e=False,
-    cf_api_token=cf_api_token,
-    cf_account_id=cf_account_id,
-    deepl_api_key=deepl_api_key,
-    personality=None,
-    max_articles=4,
-    generate_images=True
-)
 
-# Save JSON with date and category
-# today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-# json_filename = f"public/data/{today_str}_{results['country']}.json"
-# os.makedirs("public", exist_ok=True)
-# with open(json_filename, "w", encoding="utf-8") as f:
-#     json.dump(results, f, ensure_ascii=False, indent=2)
+def main():
+    args = parse_args()
+    settings = Settings.from_env(
+        dotenv_path=args.env_file,
+        image_mode=args.image_mode,
+        output_dir=args.output_dir,
+    )
 
-# # Copy images
-# os.makedirs("public/images", exist_ok=True)
-# for article in results["articles"]:
-#     if article["image_url"]:
-#         src = article["image_url"]
-#         filename = os.path.basename(src)
-#         dst = os.path.join("public/images", filename)
-#         shutil.copyfile(src, dst)
+    print(
+        f"FeelGoodNews Backend | mode={settings.image_mode} | output={settings.output_dir} | "
+        f"openai={bool(settings.openai_api_key)} | unsplash={bool(settings.unsplash_access_key)} | "
+        f"pexels={bool(settings.pexels_api_key)} | cf={bool(settings.cf_api_token)} | dry_run={args.dry_run}"
+    )
 
-# print("✅ Daily news generated and ready for Netlify.")
+    run_daily_pipeline(
+        settings=settings,
+        max_articles=args.max_articles,
+        generate_images=True,
+        dry_run=args.dry_run,
+        max_sources=args.max_sources,
+    )
+
+
+if __name__ == "__main__":
+    main()

@@ -7,3 +7,6 @@ translate_test.py
 test_duplicates.py
 test.py
 testcf.py
+.env
+staging_public/
+.pytest_cache/

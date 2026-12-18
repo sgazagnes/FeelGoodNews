@@ -1,111 +1,58 @@
-# FeelGoodNews
+# FeelGoodNews Backend (v2)
 
-FeelGoodNews is a Python application that automatically fetches science and technology news, analyzes each article with an LLM to detect *uplifting, positive stories*, generates AI-based summaries in different personalities, and optionally creates cheerful images to illustrate the news.
+Automated daily curation pipeline for [FeelGoodNews](https://play.google.com/store/apps/details?id=com.simongazagnes.feelgoodnews): fetches 34 verified positive/science/culture RSS sources in parallel, filters and writes concise EN/FR/ES stories via `gpt-4.1-mini`, generates minimalist editorial gouache artwork via FLUX.1 schnell (or open-licensed Unsplash/NASA photography), builds 2 non-repeating verified daily quizzes, and writes backward-compatible v1 + slim v2 static JSON feeds for Netlify.
 
-**The goal: bring more good news to people's daily feeds.**
+## Project Structure
 
-This is now available as a mobile app for Android users! https://play.google.com/store/apps/details?id=com.simongazagnes.feelgoodnews&hl=en_US
+```text
+├── generate_daily.py          # Main daily CLI entry point (used by GitHub Actions)
+├── preview_photos.py          # Zero-OpenAI Unsplash/NASA photo preview tool
+├── data/
+│   └── factfulness_bank.json  # 24 verified, source-cited global progress quizzes (EN/FR/ES)
+├── src/
+│   ├── config.py              # .env loader, Settings, 34 RSS sources, 7 v2 categories
+│   ├── models.py              # NewsArticle & PhotoResult dataclasses
+│   ├── rss_scraper.py         # RSS parsing, article extraction, deduplication
+│   ├── llm_analyzer.py        # OpenAI curation, digests, minimalist FLUX.1 prompts, token CSV
+│   ├── photo_fetcher.py       # Optional NASA / Unsplash / Pexels / Wikimedia matcher
+│   ├── quiz_generator.py      # Verified story quiz + non-repeating Factfulness quiz selector
+│   ├── translators.py         # DeepL / Google translation helpers
+│   ├── feed_writer.py         # Dual v1 (Play Store safe) + slim v2 unified feed writer
+│   └── pipeline.py            # Parallelized orchestrator
+├── scripts/
+│   ├── audit_rss_sources.py   # Live reachability audit for RSS feeds
+│   └── cleanup.py             # Prunes v1/v2 dated feeds older than 7 days
+└── tests/
+    └── test_v2_pipeline.py    # Offline pytest suite
+```
 
----
+## Local Usage & Safe Staging
 
-##  Features
+Put local API keys in `.env` (never committed):
 
-- 📰 **RSS Scraper**
-  - Fetches articles from selected science and environment feeds (e.g., ScienceDaily)
-- 🤖 **LLM Analysis**
-  - Detects whether a story is "good news"
-  - Assigns a positivity sentiment score (0–1)
-  - Categorizes the article
-  - Provides reasoning and key positive elements
-- 🎨 **Image Generation**
-  - Creates custom prompts for AI image generators
-
----
-
-##  Installation for local use
-
-1. Clone this repository:
 ```bash
-git clone https://github.com/sgazagnes/feelgoodnews.git
-cd feelgoodnews
+OPENAI_API_KEY=...
+CLOUDFLARE_API_TOKEN=...
+CLOUDFLARE_ACCOUNT_ID=...
+DEEPL_API_KEY=...
+# Optional for --image-mode photo|hybrid:
+UNSPLASH_ACCESS_KEY=...
 ```
 
-2. Install the dependencies:
+Run safely into `staging_public/` without touching live `public/`:
+
 ```bash
-pip install -r requirements.txt
+python3 generate_daily.py --output-dir staging_public --image-mode ai --max-sources 6 --max-articles 2
 ```
 
-Dependencies include:
-- `openai`
-- `feedparser`
-- `requests`
-- `Pillow`
-- `cloudflare`
-- `json5`
-- etc.
+Run offline tests:
 
----
-
-##  Configuration
-
-The app requires API keys for:
-- OpenAI API (text analysis and optional DALL·E images)
-- Cloudflare Workers AI (optional image generation)
-
-You can set them as environment variables:
 ```bash
-export OPENAI_API_KEY="your_openai_key"
-export CF_API_TOKEN="your_cloudflare_token"
-export CF_ACCOUNT_ID="your_cloudflare_account_id"
+pytest tests/test_v2_pipeline.py -v
 ```
 
-Or pass them directly in code:
-```python
-from feelgoodnews import generate_daily_good_news
+Audit RSS feeds anytime:
 
-generate_daily_good_news(
-    openai_api_key="your_openai_key",
-    use_dall_e=True,
-    cf_api_token="your_cloudflare_token",
-    cf_account_id="your_cloudflare_account_id",
-    personality="shakespeare",
-    max_articles=10,
-    generate_images=True
-)
+```bash
+python3 scripts/audit_rss_sources.py
 ```
-
----
-
-##  Usage
-
-The main entry point is the `generate_daily_good_news()` function.
-
-**Example script:**
-```python
-from feelgoodnews import generate_daily_good_news
-
-generate_daily_good_news(
-    openai_api_key="YOUR_API_KEY",
-    use_dall_e=True,
-    cf_api_token="YOUR_CF_TOKEN",
-    cf_account_id="YOUR_CF_ACCOUNT_ID",
-    personality="gordon_ramsay",
-    max_articles=5,
-    generate_images=True
-)
-```
-
-**Outputs:**
-- JSON files in `public/data/`
-- Images in `public/images/`
-
-Each JSON file includes:
-- Article metadata
-- Sentiment analysis
-- Generated summaries
-- Image prompt & saved image path
-
-
-##  License
-
-MIT License. See LICENSE.
