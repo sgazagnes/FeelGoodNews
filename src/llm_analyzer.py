@@ -45,39 +45,36 @@ def _sanitize_flux_prompt(prompt: str) -> str:
     return cleaned.strip(" ,;\"'")
 
 
-DEFAULT_CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
+DEFAULT_CF_IMAGE_MODEL = "@cf/leonardo/phoenix-1.0"
+FALLBACK_CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
 
 ART_STYLES: Dict[str, str] = {
-    "cosmic_futurist": (
-        "Contemporary retro-futuristic space and science concept art inspired by NASA JPL Visions of the Future posters, "
-        "deep midnight indigo and cosmic depth, crisp cyan and warm amber-gold lighting accents, "
-        "intricate sleek geometric and scientific detail, dramatic sense of scale and discovery, richly textured editorial illustration"
+    "painterly_gouache": (
+        "Warm editorial gouache painting inspired by hand-painted animated film backgrounds, "
+        "rich opaque matte brushwork, dappled natural lighting, atmospheric depth, harmonious earthy colors"
     ),
-    "storybook_painterly": (
-        "Richly detailed warm painterly editorial illustration inspired by hand-painted animated film backgrounds, "
-        "lush layered brushwork, dappled golden sunlight, intricate architectural and natural textures, "
-        "deep atmospheric perspective, rich harmonious natural colors"
+    "woodblock_riso": (
+        "Modern Japanese woodblock and three-color risograph editorial print on warm off-white paper, "
+        "crisp carved linework, limited harmonious spot colors, authentic ink grain and print texture"
     ),
-    "rich_gouache": (
-        "Richly detailed editorial gouache and fine ink illustration, layered opaque brushwork with intricate "
-        "natural and botanical textures, warm directional daylight, crisp foreground and background depth, "
-        "rich harmonious natural color palette"
+    "vintage_poster": (
+        "Vintage mid-century travel and NASA poster art, simplified bold iconic silhouettes, "
+        "smooth retro screenprint color gradients, crisp clean edges, subtle warm paper texture"
     ),
-    "detailed_screenprint": (
-        "Intricately detailed modern woodblock and silkscreen editorial illustration, fine expressive linework "
-        "layered over rich atmospheric color gradients, subtle textured paper grain, dramatic light and shadow depth, "
-        "striking balanced composition"
+    "ink_watercolor": (
+        "Editorial magazine illustration in delicate black fountain-pen ink linework and transparent "
+        "watercolor washes on cold-press cotton paper, airy white space, organic human brushstrokes"
     ),
 }
 
 CATEGORY_STYLE_POOLS: Dict[str, List[str]] = {
-    "Space": ["cosmic_futurist"],
-    "Technology": ["cosmic_futurist", "detailed_screenprint"],
-    "Health": ["cosmic_futurist", "rich_gouache", "detailed_screenprint"],
-    "Environment": ["storybook_painterly", "rich_gouache", "detailed_screenprint"],
-    "Culture & Arts": ["storybook_painterly", "detailed_screenprint", "rich_gouache"],
-    "Everyday Heroes": ["storybook_painterly", "rich_gouache"],
-    "Human Rights": ["storybook_painterly", "detailed_screenprint", "rich_gouache"],
+    "Space": ["painterly_gouache"],
+    "Technology": ["woodblock_riso"],
+    "Health": ["woodblock_riso"],
+    "Environment": ["vintage_poster"],
+    "Everyday Heroes": ["ink_watercolor"],
+    "Culture & Arts": ["ink_watercolor", "woodblock_riso"],
+    "Human Rights": ["ink_watercolor", "vintage_poster"],
 }
 
 
@@ -92,7 +89,8 @@ def pick_art_style(category: str, title: str) -> tuple[str, str]:
 DEFAULT_NEGATIVE_PROMPT = (
     "text, words, letters, typography, captions, numbers, labels, watermark, signature, "
     "signage, street signs, banners, posters, books, newspapers, screens, logos, "
-    "photorealistic, 3d render, human faces, portraits, close-up hands, fingers, distorted anatomy"
+    "photorealistic, 3d render, human faces, portraits, close-up hands, fingers, "
+    "distorted anatomy, extra wings, extra rotors, deformed aircraft, mangled machinery"
 )
 
 
@@ -107,10 +105,16 @@ class LLMAnalyzer:
         cf_api_token: Optional[str] = None,
         cf_account_id: Optional[str] = None,
         cf_image_model: str = DEFAULT_CF_IMAGE_MODEL,
+        cf_fallback_image_model: str = FALLBACK_CF_IMAGE_MODEL,
+        max_phoenix_per_run: int = 8,
     ):
         self.model = model
         self.use_dall_e = use_dall_e
         self.cf_image_model = cf_image_model or DEFAULT_CF_IMAGE_MODEL
+        self.cf_fallback_image_model = cf_fallback_image_model or FALLBACK_CF_IMAGE_MODEL
+        self.max_phoenix_per_run = max_phoenix_per_run
+        self._phoenix_used = 0
+        self._cf_quota_exhausted = False
         self.client = None
         if openai_api_key:
             from openai import OpenAI
@@ -171,10 +175,13 @@ class LLMAnalyzer:
         prompt_system = (
             "You are a strict news filter trained to detect genuinely inspiring, substantive good news "
             "using just the headline and short summary. Return 1 ONLY if it reports a real event, "
-            "scientific/medical/environmental breakthrough, cultural milestone, or meaningful grassroots initiative. "
+            "major scientific/medical/environmental breakthrough, cultural milestone, or meaningful grassroots initiative "
+            "that an ordinary reader would actually find moving or remarkable. "
             "Return 0 if it is negative news, politics, celebrity quotes/advice, viral clickbait "
             "('what happened next', 'the part after...'), 'On This Day / Good News in History' roundups, "
-            "generic health/lifestyle guides ('X vs Y'), or corporate PR. "
+            "generic health/lifestyle guides ('X vs Y'), routine FDA/regulatory drug approvals of branded medications "
+            "(unless it is a landmark first-ever cure or major global vaccine), university PR / student scholarships / "
+            "faculty awards or fellowships (e.g. Marshall/Rhodes/Fulbright winners), or corporate PR / funding notices. "
             "Output ONLY 0 or 1."
         )
         prompt_user = f"TITLE: {title}\nSUMMARY: {summary[:120]}"
@@ -205,7 +212,9 @@ class LLMAnalyzer:
         - Celebrity quotes, personal advice, entertainment, or grief stories
         - Generic health/lifestyle explainers or guides (e.g. "X vs Y", "How to...")
         - Viral social-media clickbait headlines ("what happened next", "you won't believe")
-        - Corporate PR stunts, feel-good marketing, or trivial personal anecdotes without wider impact
+        - Routine regulatory or pharma drug approvals (e.g. "FDA approves <BrandName>" or standard label expansions) — allow ONLY landmark first-in-class cures, major global vaccines, or breakthroughs with clear broad human impact
+        - University PR, academic awards, scholarships, fellowships, or faculty prizes (e.g. students winning Marshall/Rhodes/Fulbright scholarships, internal campus programs, or researcher honors)
+        - Corporate PR stunts, routine startup funding rounds, earnings, or dry institutional announcements without broad emotional or real-world resonance
 
         Assign exactly ONE **category** from this list:
         - Health (medicine, public health, mental wellbeing, medical breakthroughs)
@@ -259,7 +268,10 @@ class LLMAnalyzer:
             for i, a in enumerate(articles)
         ]
         prompt = (
-            f'Select the {max_selected} best, non-duplicate, diverse inspiring stories for "{category}". '
+            f'Select the {max_selected} most inspiring, non-duplicate, diverse stories for "{category}". '
+            "Apply the Dinner-Table Test: strongly prefer stories an ordinary reader would feel moved by or excited "
+            "to share with a friend (tangible human/community impact, remarkable discoveries, ecological wins) over "
+            "dry institutional, regulatory, or academic press releases. "
             f"Return strictly a JSON array of integer indices.\nCANDIDATES:\n{json.dumps(candidates, indent=2)}"
         )
         try:
@@ -380,8 +392,8 @@ class LLMAnalyzer:
             "- NEVER substitute generic Hallmark clichés (butterflies, glowing orbs, magic sparkles, floating hearts, "
             "lightbulbs, generic sunrises, seedlings in hands, empty spiderwebs) unless they are literally in the story!\n"
             "- NEVER use cheesy AI-slop buzzwords ('vibrant', 'shimmering', 'ethereal', 'magical', 'stunning', 'dreamy', 'infusing warmth'). "
-            "Use vivid, concrete visual details of texture, shape, foreground/background depth, and natural light.\n"
-            "- Write ONE rich, concrete visual sentence (20–35 words) featuring the main subject, specific textures or setting details, and atmospheric lighting.\n\n"
+            "Use vivid, concrete visual details of texture, shape, clean symmetrical geometry (especially for vehicles, aircraft, or spacecraft), foreground/background depth, and natural light.\n"
+            "- Write ONE rich, extended concrete visual sentence (35–45 words) featuring the main subject, tangible foreground and background setting details, and directional lighting with calm open space.\n\n"
             "ZERO-TEXT & HUMAN RULES:\n"
             "- NEVER include ANY object that carries written language in real life (no signs, subway boards, banners, "
             "protest placards, storefronts, plaques, medals, books, newspapers, posters, screens, chalkboards, documents, "
@@ -398,7 +410,7 @@ class LLMAnalyzer:
             "{\n"
             '  "main_subject": "Exact concrete subject from the story",\n'
             '  "good_news_action": "Visual action showing the positive outcome",\n'
-            '  "scene": "One rich 20-35 word concrete visual sentence depicting main_subject + good_news_action with tangible setting and lighting details"\n'
+            '  "scene": "One rich extended 35-45 word concrete visual sentence depicting main_subject + good_news_action with clean geometry, foreground/background depth, and directional lighting"\n'
             "}"
         )
         try:
@@ -435,6 +447,73 @@ class LLMAnalyzer:
             print(f"⚠️ Image prompt error: {exc}")
             return f"A clear sunlit valley with a winding river and open sky. {style_desc}."
 
+    def _call_cf_image_model(self, target_model: str, prompt: str) -> tuple[Optional[bytes], bool]:
+        """Calls a single Cloudflare Workers AI image model. Returns (image_bytes, quota_exhausted)."""
+        url = (
+            f"https://api.cloudflare.com/client/v4/accounts/"
+            f"{self.cf_account_id.strip()}/ai/run/{target_model}"
+        )
+        headers = {"Authorization": f"Bearer {self.cf_api_token.strip()}"}
+
+        if "flux-2-" in target_model:
+            files = {
+                "prompt": (None, prompt),
+                "width": (None, "512"),
+                "height": (None, "512"),
+            }
+            response = requests.post(url, headers=headers, files=files, timeout=60)
+        elif "phoenix" in target_model:
+            response = requests.post(
+                url,
+                headers=headers,
+                json={
+                    "prompt": prompt,
+                    "negative_prompt": DEFAULT_NEGATIVE_PROMPT,
+                    "width": 512,
+                    "height": 512,
+                    "num_steps": 15,
+                },
+                timeout=60,
+            )
+        elif "lucid-origin" in target_model:
+            response = requests.post(
+                url,
+                headers=headers,
+                json={
+                    "prompt": prompt,
+                    "width": 512,
+                    "height": 512,
+                    "num_steps": 15,
+                },
+                timeout=60,
+            )
+        else:
+            response = requests.post(
+                url,
+                headers=headers,
+                json={"prompt": prompt},
+                timeout=60,
+            )
+
+        content_type = (response.headers.get("content-type") or "").lower()
+        if not response.ok:
+            print(f"⚠️ CF Workers AI error ({response.status_code}) [{target_model}]: {response.text[:300]}")
+            return None, response.status_code == 429
+
+        if content_type.startswith("image/"):
+            return response.content, False
+
+        data = response.json()
+        if not data.get("success", True):
+            print(f"⚠️ CF Workers AI error [{target_model}]: {data}")
+            return None, False
+        result = data.get("result") or {}
+        image_base64 = result.get("image") or data.get("image")
+        if not image_base64:
+            print(f"⚠️ CF Workers AI missing image payload [{target_model}]: {data}")
+            return None, False
+        return base64.b64decode(image_base64), False
+
     def generate_image_cf(
         self,
         prompt: str,
@@ -444,13 +523,19 @@ class LLMAnalyzer:
         model: Optional[str] = None,
     ) -> Optional[str]:
         """
-        Generates artwork via Cloudflare Workers AI REST endpoint.
-        Supports FLUX.2 (multipart/form-data), Leonardo Phoenix (JSON + negative_prompt),
-        and legacy FLUX.1 schnell (JSON).
+        Generates artwork via Cloudflare Workers AI with free-tier budget awareness:
+        - Uses Leonardo Phoenix 1.0 (with native negative_prompt) for up to `max_phoenix_per_run`
+          images per run (~5,440 Neurons for 8 images).
+        - Automatically switches to FLUX.2 klein 4B (~190 Neurons/img) for remaining stories so the
+          full daily edition stays inside Cloudflare's 10,000 free Neurons/day pool.
+        - Also falls back from Phoenix to FLUX.2 klein 4B on transient errors, and short-circuits
+          to Unsplash/NASA if Cloudflare's daily 429 limit is reached.
         """
         if not self.cf_api_token or not self.cf_account_id:
             return None
-        target_model = (model or self.cf_image_model or DEFAULT_CF_IMAGE_MODEL).strip()
+        if self._cf_quota_exhausted and not model:
+            return None
+
         safe_title = re.sub(r"[^\w\s-]", "", article_title).strip()
         safe_title = re.sub(r"[-\s]+", "-", safe_title)[:50]
         images_dir = os.path.join(output_dir, "images")
@@ -458,79 +543,36 @@ class LLMAnalyzer:
         filename = os.path.join(images_dir, f"news_image_{safe_title}.png")
         if os.path.exists(filename) and not overwrite:
             return filename
-        try:
-            url = (
-                f"https://api.cloudflare.com/client/v4/accounts/"
-                f"{self.cf_account_id.strip()}/ai/run/{target_model}"
-            )
-            headers = {"Authorization": f"Bearer {self.cf_api_token.strip()}"}
 
-            if "flux-2-" in target_model:
-                # FLUX.2 models on Workers AI expect multipart/form-data
-                files = {
-                    "prompt": (None, prompt),
-                    "width": (None, "512"),
-                    "height": (None, "512"),
-                }
-                response = requests.post(url, headers=headers, files=files, timeout=60)
-            elif "phoenix" in target_model:
-                response = requests.post(
-                    url,
-                    headers=headers,
-                    json={
-                        "prompt": prompt,
-                        "negative_prompt": DEFAULT_NEGATIVE_PROMPT,
-                        "width": 512,
-                        "height": 512,
-                        "num_steps": 15,
-                    },
-                    timeout=60,
-                )
-            elif "lucid-origin" in target_model:
-                response = requests.post(
-                    url,
-                    headers=headers,
-                    json={
-                        "prompt": prompt,
-                        "width": 512,
-                        "height": 512,
-                        "num_steps": 15,
-                    },
-                    timeout=60,
-                )
+        # Pick primary model (respecting explicit override or daily Phoenix cap)
+        if model:
+            candidate_models = [model.strip()]
+        else:
+            primary = (self.cf_image_model or DEFAULT_CF_IMAGE_MODEL).strip()
+            fallback = (self.cf_fallback_image_model or FALLBACK_CF_IMAGE_MODEL).strip()
+            if "phoenix" in primary and self._phoenix_used >= self.max_phoenix_per_run:
+                candidate_models = [fallback]
+            elif primary != fallback:
+                candidate_models = [primary, fallback]
             else:
-                response = requests.post(
-                    url,
-                    headers=headers,
-                    json={"prompt": prompt},
-                    timeout=60,
-                )
+                candidate_models = [primary]
 
-            content_type = (response.headers.get("content-type") or "").lower()
-            if not response.ok:
-                print(f"⚠️ CF Workers AI error ({response.status_code}) [{target_model}]: {response.text[:300]}")
-                return None
-
-            if content_type.startswith("image/"):
-                image_bytes = response.content
-            else:
-                data = response.json()
-                if not data.get("success", True):
-                    print(f"⚠️ CF Workers AI error [{target_model}]: {data}")
+        for target_model in candidate_models:
+            try:
+                image_bytes, quota_hit = self._call_cf_image_model(target_model, prompt)
+                if quota_hit:
+                    self._cf_quota_exhausted = True
                     return None
-                result = data.get("result") or {}
-                image_base64 = result.get("image") or data.get("image")
-                if not image_base64:
-                    print(f"⚠️ CF Workers AI missing image payload [{target_model}]: {data}")
-                    return None
-                image_bytes = base64.b64decode(image_base64)
+                if image_bytes:
+                    image = Image.open(BytesIO(image_bytes))
+                    if image.size != (512, 512):
+                        image = image.resize((512, 512), Image.LANCZOS)
+                    image.save(filename, format="PNG", optimize=True)
+                    if "phoenix" in target_model:
+                        self._phoenix_used += 1
+                    print(f"✅ Saved artwork [{target_model.split('/')[-1]}]: {filename}")
+                    return filename
+            except Exception as exc:
+                print(f"⚠️ CF image error [{target_model}]: {exc}")
 
-            image = Image.open(BytesIO(image_bytes))
-            if image.size != (512, 512):
-                image = image.resize((512, 512), Image.LANCZOS)
-            image.save(filename, format="PNG", optimize=True)
-            print(f"✅ Saved artwork [{target_model.split('/')[-1]}]: {filename}")
-            return filename
-        except Exception as exc:
-            print(f"⚠️ CF image error [{target_model}]: {exc}")
-            return None
+        return None

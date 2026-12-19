@@ -427,26 +427,23 @@ def test_generate_image_cf_sends_valid_payloads_per_model(tmp_path, monkeypatch)
         return resp
 
     monkeypatch.setattr("src.llm_analyzer.requests.post", fake_post)
-    analyzer = LLMAnalyzer(cf_api_token="tok", cf_account_id="acc123")
+    analyzer = LLMAnalyzer(cf_api_token="tok", cf_account_id="acc123", max_phoenix_per_run=1)
 
-    # 1. Default FLUX.2 klein 4b uses multipart/form-data with 512x512
-    out1 = analyzer.generate_image_cf("Warm drawing of coral reef", "Coral Recovery", output_dir=str(tmp_path))
+    # 1. First default call uses Leonardo Phoenix 1.0 (with native negative_prompt)
+    out1 = analyzer.generate_image_cf("Warm drawing of coral reef", "Coral Recovery 1", output_dir=str(tmp_path))
     assert out1 is not None and os.path.exists(out1)
-    assert calls[0]["url"].endswith("@cf/black-forest-labs/flux-2-klein-4b")
-    assert calls[0]["json"] is None
-    assert calls[0]["files"]["prompt"] == (None, "Warm drawing of coral reef")
-    assert calls[0]["files"]["width"] == (None, "512")
+    assert calls[0]["url"].endswith("@cf/leonardo/phoenix-1.0")
+    assert calls[0]["json"]["prompt"] == "Warm drawing of coral reef"
+    assert "text" in calls[0]["json"]["negative_prompt"]
+    assert "extra wings" in calls[0]["json"]["negative_prompt"]
 
-    # 2. Leonardo Phoenix sends native negative_prompt
-    out2 = analyzer.generate_image_cf(
-        "Warm drawing of coral reef",
-        "Coral Recovery Phoenix",
-        output_dir=str(tmp_path),
-        model="@cf/leonardo/phoenix-1.0",
-    )
+    # 2. Once Phoenix cap is reached (1/1), next call automatically switches to FLUX.2 klein 4B (multipart)
+    out2 = analyzer.generate_image_cf("Warm drawing of coral reef", "Coral Recovery 2", output_dir=str(tmp_path))
     assert out2 is not None and os.path.exists(out2)
-    assert calls[1]["json"]["prompt"] == "Warm drawing of coral reef"
-    assert "text" in calls[1]["json"]["negative_prompt"]
+    assert calls[1]["url"].endswith("@cf/black-forest-labs/flux-2-klein-4b")
+    assert calls[1]["json"] is None
+    assert calls[1]["files"]["prompt"] == (None, "Warm drawing of coral reef")
+    assert calls[1]["files"]["width"] == (None, "512")
 
     # 3. Legacy flux-1-schnell sends JSON without num_steps
     out3 = analyzer.generate_image_cf(

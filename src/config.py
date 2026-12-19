@@ -109,7 +109,8 @@ def load_dotenv_file(path: str = ".env") -> bool:
     return True
 
 
-DEFAULT_CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
+DEFAULT_CF_IMAGE_MODEL = "@cf/leonardo/phoenix-1.0"
+FALLBACK_CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
 
 
 @dataclass
@@ -120,6 +121,8 @@ class Settings:
     cf_api_token: Optional[str] = None
     cf_account_id: Optional[str] = None
     cf_image_model: str = DEFAULT_CF_IMAGE_MODEL
+    cf_fallback_image_model: str = FALLBACK_CF_IMAGE_MODEL
+    cf_max_phoenix_per_run: int = 8
     deepl_api_key: Optional[str] = None
     openai_model: str = "gpt-4.1-mini"
     image_mode: str = "ai"
@@ -140,6 +143,8 @@ class Settings:
             cf_api_token=os.getenv("CLOUDFLARE_API_TOKEN"),
             cf_account_id=os.getenv("CLOUDFLARE_ACCOUNT_ID"),
             cf_image_model=os.getenv("CF_IMAGE_MODEL", DEFAULT_CF_IMAGE_MODEL),
+            cf_fallback_image_model=os.getenv("CF_FALLBACK_IMAGE_MODEL", FALLBACK_CF_IMAGE_MODEL),
+            cf_max_phoenix_per_run=int(os.getenv("CF_MAX_PHOENIX_PER_RUN", "8")),
             deepl_api_key=os.getenv("DEEPL_API_KEY"),
             openai_model=os.getenv("OPENAI_MODEL", "gpt-4.1-mini"),
             image_mode=image_mode or os.getenv("IMAGE_MODE", "ai"),

@@ -110,6 +110,8 @@ def run_daily_pipeline(
         cf_api_token=settings.cf_api_token,
         cf_account_id=settings.cf_account_id,
         cf_image_model=settings.cf_image_model,
+        cf_fallback_image_model=settings.cf_fallback_image_model,
+        max_phoenix_per_run=settings.cf_max_phoenix_per_run,
     )
     photo_fetcher = SustainablePhotoFetcher(
         registry_path=os.path.join(settings.output_dir, "data", "used_photo_ids.json"),
@@ -136,8 +138,22 @@ def run_daily_pipeline(
         by_category[display_cat].append(art)
 
     selected: List[NewsArticle] = []
-    for cat, cat_articles in by_category.items():
-        chosen = llm.select_top_articles_with_llm(cat, cat_articles, max_selected=max_articles)
+    # Prioritize categories with complex mechanical/scientific subjects first so they
+    # get Leonardo Phoenix 1.0's native negative_prompt before budget routes to FLUX.2 klein 4B
+    priority_order = [
+        "Technology",
+        "Health",
+        "Space",
+        "Environment",
+        "Culture & Arts",
+        "Everyday Heroes",
+        "Human Rights",
+    ]
+    ordered_cats = [c for c in priority_order if c in by_category] + [
+        c for c in by_category if c not in priority_order
+    ]
+    for cat in ordered_cats:
+        chosen = llm.select_top_articles_with_llm(cat, by_category[cat], max_selected=max_articles)
         selected.extend(chosen)
 
     print(f"🎯 Selected {len(selected)} stories from {len(articles)} candidates.")
