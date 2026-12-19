@@ -285,6 +285,14 @@ def test_dual_output_is_slim_and_v1_backward_compatible(tmp_path):
     assert os.path.exists(written["v1_other"])
     assert os.path.exists(written["v2_dated"])
     assert os.path.exists(written["v2_latest"])
+    assert os.path.exists(written["index"])
+    assert os.path.exists(written["robots"])
+    assert os.path.exists(written["sitemap"])
+
+    index_html = (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert "com.simongazagnes.feelgoodnews" in index_html
+    assert "Needle-free patch works" in index_html
+    assert "Neighbors build free library" in index_html
 
     with open(written["v2_dated"], "r", encoding="utf-8") as f:
         v2_data = json.load(f)

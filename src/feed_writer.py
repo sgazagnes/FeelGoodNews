@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from typing import Dict, List, Optional
 
 from src.config import canonicalize_category
+from src.landing_writer import write_landing_page
 
 
 def estimate_read_time_sec(text: str) -> int:
@@ -168,5 +169,8 @@ def write_dual_outputs(
             json.dump(v2_doc, f, ensure_ascii=False, indent=2)
         written[key] = path
         print(f"✅ Saved v2 feed: {path}")
+
+    landing = write_landing_page(output_dir, v2_doc)
+    written.update(landing)
 
     return written
