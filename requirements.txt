@@ -1,0 +1,12 @@
+requests
+feedparser
+json5
+openai
+pillow
+cloudflare==4.3.1
+deepl
+beautifulsoup4
+newspaper3k
+numpy
+deep-translator
+lxml_html_clean

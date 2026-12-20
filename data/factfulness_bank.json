@@ -1,0 +1,506 @@
+[
+  {
+    "id": "fact-renewables-capacity",
+    "kind": "factfulness",
+    "question": {
+      "en": "Roughly what share of newly added global electricity capacity in recent years came from renewables?",
+      "fr": "Quelle part des nouvelles capacités électriques installées dans le monde récemment provient des énergies renouvelables ?",
+      "es": "¿Qué proporción de la nueva capacidad eléctrica instalada en el mundo recientemente proviene de energías renovables?"
+    },
+    "options": {
+      "en": ["Around 30%", "Around 55%", "Over 80%"],
+      "fr": ["Environ 30 %", "Environ 55 %", "Plus de 80 %"],
+      "es": ["Alrededor del 30 %", "Alrededor del 55 %", "Más del 80 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Over 80% of all new power capacity added worldwide is now solar, wind, or other renewables — driven by rapidly falling clean-tech costs.",
+      "fr": "Plus de 80 % des nouvelles capacités électriques mondiales sont désormais solaires, éoliennes ou renouvelables grâce à la chute des coûts.",
+      "es": "Más del 80 % de la nueva capacidad eléctrica mundial ya es solar, eólica u otra renovable gracias a la caída de costes."
+    },
+    "source": "IRENA / IEA"
+  },
+  {
+    "id": "fact-global-literacy",
+    "kind": "factfulness",
+    "question": {
+      "en": "What percentage of adults worldwide can read and write today?",
+      "fr": "Quel pourcentage d'adultes dans le monde sait lire et écrire aujourd'hui ?",
+      "es": "¿Qué porcentaje de adultos en el mundo sabe leer y escribir hoy?"
+    },
+    "options": {
+      "en": ["About 54%", "About 69%", "About 87%"],
+      "fr": ["Environ 54 %", "Environ 69 %", "Environ 87 %"],
+      "es": ["Un 54 %", "Un 69 %", "Un 87 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Global adult literacy climbed from ~42% in 1960 to around 87% today — and youth literacy is above 91%.",
+      "fr": "L'alphabétisation mondiale des adultes est passée d'environ 42 % en 1960 à près de 87 % aujourd'hui (et plus de 91 % chez les jeunes).",
+      "es": "La alfabetización adulta mundial subió del ~42 % en 1960 a casi el 87 % hoy, y supera el 91 % entre jóvenes."
+    },
+    "source": "UNESCO / Our World in Data"
+  },
+  {
+    "id": "fact-child-mortality",
+    "kind": "factfulness",
+    "question": {
+      "en": "Since 1990, global under-5 child mortality has fallen by roughly how much?",
+      "fr": "Depuis 1990, la mortalité infantile mondiale (moins de 5 ans) a reculé d'environ combien ?",
+      "es": "Desde 1990, ¿cuánto se ha reducido aproximadamente la mortalidad infantil mundial (menores de 5 años)?"
+    },
+    "options": {
+      "en": ["About 15%", "About 35%", "Around 60%"],
+      "fr": ["Environ 15 %", "Environ 35 %", "Environ 60 %"],
+      "es": ["Un 15 %", "Un 35 %", "Cerca del 60 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Vaccines, clean water, and maternal care have cut global child mortality by roughly 60% since 1990 — saving millions of young lives every year.",
+      "fr": "Les vaccins, l'eau potable et les soins maternels ont réduit la mortalité infantile d'environ 60 % depuis 1990.",
+      "es": "Las vacunas, el agua limpia y la atención materna han reducido la mortalidad infantil alrededor de un 60 % desde 1990."
+    },
+    "source": "UNICEF / WHO"
+  },
+  {
+    "id": "fact-solar-cost",
+    "kind": "factfulness",
+    "question": {
+      "en": "Between 2010 and today, the cost of generating utility-scale solar electricity dropped by about how much?",
+      "fr": "Depuis 2010, le coût de production de l'électricité solaire a baissé d'environ combien ?",
+      "es": "Desde 2010, ¿cuánto ha caído aproximadamente el coste de producir electricidad solar?"
+    },
+    "options": {
+      "en": ["About 30%", "About 60%", "Nearly 90%"],
+      "fr": ["Environ 30 %", "Environ 60 %", "Près de 90 %"],
+      "es": ["Un 30 %", "Un 60 %", "Casi un 90 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Utility-scale solar costs plunged nearly 90% in just over a decade, making sunshine the cheapest new electricity in most of the world.",
+      "fr": "Le coût du solaire a chuté de près de 90 % en une décennie, devenant l'électricité nouvelle la moins chère dans la majeure partie du monde.",
+      "es": "El coste solar cayó casi un 90 % en una década, convirtiéndose en la electricidad nueva más barata en casi todo el mundo."
+    },
+    "source": "IRENA / Our World in Data"
+  },
+  {
+    "id": "fact-ozone-recovery",
+    "kind": "factfulness",
+    "question": {
+      "en": "Following the 1987 Montreal Protocol, what is happening to Earth's protective ozone layer?",
+      "fr": "Suite au protocole de Montréal de 1987, qu'advient-il de la couche d'ozone ?",
+      "es": "Tras el Protocolo de Montreal de 1987, ¿qué está ocurriendo con la capa de ozono?"
+    },
+    "options": {
+      "en": ["Still shrinking steadily", "Frozen at 1990 levels", "On track for full recovery"],
+      "fr": ["Elle diminue toujours", "Figée au niveau de 1990", "En voie de guérison complète"],
+      "es": ["Sigue reduciéndose", "Estancada desde 1990", "En camino a recuperarse por completo"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "UN scientists confirmed the ozone layer is steadily healing and on track to recover to 1980 levels across most of the globe between 2040 and 2066.",
+      "fr": "L'ONU confirme que la couche d'ozone se reconstitue régulièrement et devrait retrouver son niveau de 1980 entre 2040 et 2066.",
+      "es": "La ONU confirma que la capa de ozono se está recuperando de forma constante y volverá a niveles de 1980 entre 2040 y 2066."
+    },
+    "source": "UNEP / WMO"
+  },
+  {
+    "id": "fact-girls-school",
+    "kind": "factfulness",
+    "question": {
+      "en": "Roughly what percentage of primary-school-age girls worldwide are enrolled in school?",
+      "fr": "Quel pourcentage de filles en âge d'aller à l'école primaire dans le monde sont scolarisées ?",
+      "es": "¿Qué porcentaje de niñas en edad de escuela primaria en el mundo están escolarizadas?"
+    },
+    "options": {
+      "en": ["About 55%", "About 72%", "Nearly 90%"],
+      "fr": ["Environ 55 %", "Environ 72 %", "Près de 90 %"],
+      "es": ["Un 55 %", "Un 72 %", "Casi el 90 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Nearly 9 in 10 primary-age girls worldwide attend school today, closing historic gender gaps in education across dozens of countries.",
+      "fr": "Près de 9 filles sur 10 dans le monde vont aujourd'hui à l'école primaire, réduisant fortement les écarts historiques.",
+      "es": "Casi 9 de cada 10 niñas en edad escolar primaria asisten hoy a la escuela en todo el mundo."
+    },
+    "source": "UNESCO / World Bank"
+  },
+  {
+    "id": "fact-humpback-whales",
+    "kind": "factfulness",
+    "question": {
+      "en": "Since commercial whaling was banned in 1986, how have South Atlantic humpback whales fared?",
+      "fr": "Depuis l'interdiction de la chasse commerciale en 1986, comment ont évolué les baleines à bosse de l'Atlantique Sud ?",
+      "es": "Desde la prohibición de la caza comercial en 1986, ¿cómo han evolucionado las ballenas jorobadas del Atlántico Sur?"
+    },
+    "options": {
+      "en": ["Remained near extinction", "Slight uptick", "Rebounded to >90% of historic numbers"],
+      "fr": ["Restées proches de l'extinction", "Légère hausse", "Revenues à >90 % de leur niveau historique"],
+      "es": ["Cerca de la extinción", "Leve aumento", "Recuperadas a >90 % de su población histórica"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "From fewer than 500 individuals in the 1950s, South Atlantic humpback whales rebounded to over 25,000 — proving nature recovers when given protection.",
+      "fr": "Passées de moins de 500 individus dans les années 1950 à plus de 25 000 aujourd'hui : protégée, la nature sait renaître.",
+      "es": "De menos de 500 ejemplares en los años 50 a más de 25.000 hoy, demostrando que la naturaleza se recupera cuando se la protege."
+    },
+    "source": "Royal Society Open Science"
+  },
+  {
+    "id": "fact-clean-water",
+    "kind": "factfulness",
+    "question": {
+      "en": "Roughly what share of the world's population now has access to at least basic clean drinking water?",
+      "fr": "Quelle part de la population mondiale a désormais accès à une source d'eau potable de base ?",
+      "es": "¿Qué proporción de la población mundial tiene ya acceso al menos a agua potable básica?"
+    },
+    "options": {
+      "en": ["About 60%", "About 75%", "Over 90%"],
+      "fr": ["Environ 60 %", "Environ 75 %", "Plus de 90 %"],
+      "es": ["Un 60 %", "Un 75 %", "Más del 90 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Over 90% of people worldwide now have access to at least basic drinking water — over two billion more people than in 2000.",
+      "fr": "Plus de 90 % de l'humanité a désormais accès à une eau potable de base — soit plus de deux milliards de personnes supplémentaires depuis 2000.",
+      "es": "Más del 90 % de la humanidad accede hoy a agua potable básica, más de dos mil millones más que en el año 2000."
+    },
+    "source": "WHO / UNICEF JMP"
+  },
+  {
+    "id": "fact-life-expectancy",
+    "kind": "factfulness",
+    "question": {
+      "en": "Global average life expectancy was around 46 years in 1950. Roughly where is it today?",
+      "fr": "L'espérance de vie mondiale était d'environ 46 ans en 1950. Où se situe-t-elle aujourd'hui ?",
+      "es": "La esperanza de vida mundial rondaba los 46 años en 1950. ¿Dónde está hoy aproximadamente?"
+    },
+    "options": {
+      "en": ["Around 58 years", "Around 65 years", "Over 72 years"],
+      "fr": ["Environ 58 ans", "Environ 65 ans", "Plus de 72 ans"],
+      "es": ["Unos 58 años", "Unos 65 años", "Más de 72 años"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Average global life expectancy rose by more than 26 years in a single human lifetime, reaching over 72 years worldwide.",
+      "fr": "L'espérance de vie mondiale a gagné plus de 26 ans en une seule génération, dépassant aujourd'hui 72 ans.",
+      "es": "La esperanza de vida global aumentó más de 26 años en una sola vida humana, superando los 72 años."
+    },
+    "source": "UN Population Division / Our World in Data"
+  },
+  {
+    "id": "fact-guinea-worm",
+    "kind": "factfulness",
+    "question": {
+      "en": "In 1986 there were 3.5 million annual cases of Guinea worm disease. Roughly how many human cases occur per year now?",
+      "fr": "En 1986, on comptait 3,5 millions de cas par an de ver de Guinée. Combien de cas humains recense-t-on environ par an aujourd'hui ?",
+      "es": "En 1986 había 3,5 millones de casos anuales de dracunculosis. ¿Cuántos casos humanos se registran hoy al año?"
+    },
+    "options": {
+      "en": ["Around 500,000", "Around 50,000", "Fewer than 20"],
+      "fr": ["Environ 500 000", "Environ 50 000", "Moins de 20"],
+      "es": ["Unos 500.000", "Unos 50.000", "Menos de 20"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Without even a vaccine — purely through water filters and community health workers — Guinea worm is down 99.99% to fewer than 20 cases a year.",
+      "fr": "Sans même de vaccin — uniquement grâce aux filtres à eau et aux soignants locaux — la maladie a chuté de 99,99 % à moins de 20 cas par an.",
+      "es": "Sin vacuna, solo con filtros de agua y agentes comunitarios, los casos bajaron un 99,99 % a menos de 20 al año."
+    },
+    "source": "WHO / Carter Center"
+  },
+  {
+    "id": "fact-electricity-access",
+    "kind": "factfulness",
+    "question": {
+      "en": "Roughly what percentage of the world's population has access to electricity today?",
+      "fr": "Quel pourcentage de la population mondiale a aujourd'hui accès à l'électricité ?",
+      "es": "¿Qué porcentaje de la población mundial tiene hoy acceso a la electricidad?"
+    },
+    "options": {
+      "en": ["Around 62%", "Around 76%", "Over 91%"],
+      "fr": ["Environ 62 %", "Environ 76 %", "Plus de 91 %"],
+      "es": ["Un 62 %", "Un 76 %", "Más del 91 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "More than 91% of people worldwide now have electricity, up from ~78% in 2000 — transforming clinics, schools, and small businesses.",
+      "fr": "Plus de 91 % de la population mondiale a accès à l'électricité (contre ~78 % en 2000), transformant écoles et dispensaires.",
+      "es": "Más del 91 % de la población mundial cuenta con electricidad, frente al ~78 % en el año 2000."
+    },
+    "source": "World Bank / IEA"
+  },
+  {
+    "id": "fact-polio-drop",
+    "kind": "factfulness",
+    "question": {
+      "en": "Since the global polio eradication effort began in 1988, wild polio cases have declined by how much?",
+      "fr": "Depuis le lancement de l'éradication mondiale de la polio en 1988, de combien les cas de polio sauvage ont-ils diminué ?",
+      "es": "Desde que comenzó la campaña mundial contra la polio en 1988, ¿cuánto han disminuido los casos salvajes?"
+    },
+    "options": {
+      "en": ["About 50%", "About 80%", "Over 99.9%"],
+      "fr": ["Environ 50 %", "Environ 80 %", "Plus de 99,9 %"],
+      "es": ["Un 50 %", "Un 80 %", "Más del 99,9 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Wild polio fell from ~350,000 paralyzed children per year in 1988 to fewer than 100 cases annually — preventing more than 20 million cases of paralysis.",
+      "fr": "La polio sauvage est passée de ~350 000 enfants touchés par an en 1988 à moins de 100 cas, évitant plus de 20 millions de paralysies.",
+      "es": "La polio bajó de ~350.000 casos anuales en 1988 a menos de 100, evitando más de 20 millones de parálisis."
+    },
+    "source": "WHO / Global Polio Eradication Initiative"
+  },
+  {
+    "id": "fact-battery-cost",
+    "kind": "factfulness",
+    "question": {
+      "en": "Between 2010 and today, lithium-ion battery pack prices fell by roughly how much?",
+      "fr": "Depuis 2010, le prix des batteries lithium-ion a baissé d'environ combien ?",
+      "es": "Desde 2010, ¿cuánto ha caído aproximadamente el precio de las baterías de iones de litio?"
+    },
+    "options": {
+      "en": ["About 25%", "About 55%", "Around 90%"],
+      "fr": ["Environ 25 %", "Environ 55 %", "Environ 90 %"],
+      "es": ["Un 25 %", "Un 55 %", "Alrededor del 90 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Battery pack prices fell ~90% from over $1,100/kWh in 2010 to near $115/kWh, unlocking affordable electric buses, cars, and grid storage.",
+      "fr": "Le prix des batteries a chuté d'environ 90 % depuis 2010, rendant accessibles les bus électriques et le stockage solaire.",
+      "es": "El precio de las baterías cayó cerca de un 90 % desde 2010, impulsando el transporte eléctrico y el almacenamiento renovable."
+    },
+    "source": "BloombergNEF / IEA"
+  },
+  {
+    "id": "fact-leaded-fuel",
+    "kind": "factfulness",
+    "question": {
+      "en": "How many countries in the world still sell leaded gasoline for road vehicles today?",
+      "fr": "Combien de pays dans le monde vendent encore de l'essence au plomb pour les voitures aujourd'hui ?",
+      "es": "¿Cuántos países del mundo siguen vendiendo gasolina con plomo para vehículos de carretera hoy?"
+    },
+    "options": {
+      "en": ["Around 40 countries", "Around 12 countries", "Zero — phased out globally"],
+      "fr": ["Environ 40 pays", "Environ 12 pays", "Zéro — éliminée dans le monde entier"],
+      "es": ["Unos 40 países", "Unos 12 países", "Cero — eliminada a nivel mundial"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "In 2021, the UN announced the complete global phase-out of leaded petrol — estimated to prevent over 1.2 million premature deaths every year.",
+      "fr": "En 2021, l'ONU a annoncé la fin totale de l'essence au plomb dans le monde, évitant plus d'1,2 million de décès prématurés chaque année.",
+      "es": "En 2021 la ONU anunció el fin mundial de la gasolina con plomo, evitando más de 1,2 millones de muertes prematuras al año."
+    },
+    "source": "UNEP"
+  },
+  {
+    "id": "fact-hiv-deaths",
+    "kind": "factfulness",
+    "question": {
+      "en": "Since peaking in 2004, annual global deaths from AIDS-related illnesses have dropped by roughly how much?",
+      "fr": "Depuis le pic de 2004, de combien les décès annuels liés au sida ont-ils reculé dans le monde ?",
+      "es": "Desde su pico en 2004, ¿cuánto han caído aproximadamente las muertes anuales relacionadas con el sida?"
+    },
+    "options": {
+      "en": ["About 20%", "About 40%", "Nearly 70%"],
+      "fr": ["Environ 20 %", "Environ 40 %", "Près de 70 %"],
+      "es": ["Un 20 %", "Un 40 %", "Casi un 70 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Widespread access to antiretroviral therapy cut annual AIDS-related deaths by nearly 70% since 2004, saving tens of millions of lives.",
+      "fr": "L'accès mondial aux trithérapies a réduit de près de 70 % les décès annuels liés au sida depuis 2004, sauvant des dizaines de millions de vies.",
+      "es": "El acceso a terapias antirretrovirales redujo casi un 70 % las muertes anuales desde 2004, salvando decenas de millones de vidas."
+    },
+    "source": "UNAIDS / WHO"
+  },
+  {
+    "id": "fact-extreme-poverty",
+    "kind": "factfulness",
+    "question": {
+      "en": "In 1990, ~38% of humanity lived in extreme poverty. Roughly what share lives in extreme poverty today?",
+      "fr": "En 1990, ~38 % de l'humanité vivait dans l'extrême pauvreté. Quelle part environ aujourd'hui ?",
+      "es": "En 1990, el ~38 % de la humanidad vivía en pobreza extrema. ¿Qué proporción aproximada es hoy?"
+    },
+    "options": {
+      "en": ["Around 32%", "Around 21%", "Under 9%"],
+      "fr": ["Environ 32 %", "Environ 21 %", "Moins de 9 %"],
+      "es": ["Un 32 %", "Un 21 %", "Menos del 9 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "The share of people living in extreme poverty fell from nearly 38% in 1990 to under 9% — lifting over one billion people out of extreme hardship.",
+      "fr": "La part de l'extrême pauvreté a chuté de près de 38 % en 1990 à moins de 9 %, sortant plus d'un milliard de personnes de la grande précarité.",
+      "es": "La pobreza extrema pasó de casi el 38 % en 1990 a menos del 9 %, sacando a más de mil millones de personas de la miseria."
+    },
+    "source": "World Bank / Our World in Data"
+  },
+  {
+    "id": "fact-marine-protected",
+    "kind": "factfulness",
+    "question": {
+      "en": "In 2000, less than 1% of the world's oceans were protected areas. Roughly how much is protected today?",
+      "fr": "En 2000, moins de 1 % des océans mondiaux étaient protégés. Quelle part environ l'est aujourd'hui ?",
+      "es": "En el año 2000, menos del 1 % de los océanos estaban protegidos. ¿Qué proporción aproximada lo está hoy?"
+    },
+    "options": {
+      "en": ["About 2%", "About 4%", "Over 8%"],
+      "fr": ["Environ 2 %", "Environ 4 %", "Plus de 8 %"],
+      "es": ["Un 2 %", "Un 4 %", "Más del 8 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Marine protected areas expanded more than tenfold since 2000 to over 8% of global oceans, with nations now working toward 30% under the UN High Seas Treaty.",
+      "fr": "Les aires marines protégées ont été multipliées par plus de dix depuis 2000 pour dépasser 8 % des océans, avec un objectif mondial de 30 %.",
+      "es": "Las áreas marinas protegidas crecieron más de diez veces desde 2000 hasta superar el 8 % de los océanos."
+    },
+    "source": "UNEP-WCMC / Protected Planet"
+  },
+  {
+    "id": "fact-ev-share",
+    "kind": "factfulness",
+    "question": {
+      "en": "In 2019, electric cars were ~2.5% of global new car sales. Roughly what share did they pass recently?",
+      "fr": "En 2019, les voitures électriques représentaient ~2,5 % des ventes mondiales. Quel seuil ont-elles dépassé récemment ?",
+      "es": "En 2019 los coches eléctricos eran el ~2,5 % de las ventas mundiales. ¿Qué umbral superaron recientemente?"
+    },
+    "options": {
+      "en": ["Around 6%", "Around 11%", "Over 20%"],
+      "fr": ["Environ 6 %", "Environ 11 %", "Plus de 20 %"],
+      "es": ["Un 6 %", "Un 11 %", "Más del 20 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "More than 1 in 5 new cars sold globally is now electric — an eightfold jump in just five years.",
+      "fr": "Plus d'1 voiture neuve sur 5 vendue dans le monde est désormais électrique — soit 8 fois plus qu'en 2019.",
+      "es": "Más de 1 de cada 5 coches nuevos vendidos en el mundo ya es eléctrico, multiplicándose por ocho en cinco años."
+    },
+    "source": "IEA Global EV Outlook"
+  },
+  {
+    "id": "fact-maternal-mortality",
+    "kind": "factfulness",
+    "question": {
+      "en": "Since the year 2000, global maternal mortality rates have declined by roughly how much?",
+      "fr": "Depuis l'an 2000, de combien le taux mondial de mortalité maternelle a-t-il reculé ?",
+      "es": "Desde el año 2000, ¿cuánto se ha reducido aproximadamente la mortalidad materna mundial?"
+    },
+    "options": {
+      "en": ["About 8%", "About 18%", "Around 40%"],
+      "fr": ["Environ 8 %", "Environ 18 %", "Environ 40 %"],
+      "es": ["Un 8 %", "Un 18 %", "Alrededor del 40 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Better skilled birth attendance and prenatal care cut global maternal mortality by roughly 40% since 2000.",
+      "fr": "Un meilleur suivi prénatal et l'accompagnement par des soignants formés ont réduit la mortalité maternelle d'environ 40 % depuis 2000.",
+      "es": "La atención obstétrica cualificada redujo la mortalidad materna mundial alrededor de un 40 % desde el año 2000."
+    },
+    "source": "WHO / UNICEF"
+  },
+  {
+    "id": "fact-disaster-deaths",
+    "kind": "factfulness",
+    "question": {
+      "en": "Over the past 100 years, how has the global death rate per capita from natural disasters changed?",
+      "fr": "Au cours des 100 dernières années, comment le taux mondial de décès par habitant liés aux catastrophes naturelles a-t-il évolué ?",
+      "es": "En los últimos 100 años, ¿cómo cambió la tasa mundial de muertes per cápita por desastres naturales?"
+    },
+    "options": {
+      "en": ["Increased sharply", "Stayed about the same", "Fell by over 90%"],
+      "fr": ["Forte hausse", "Quasi stable", "Chute de plus de 90 %"],
+      "es": ["Aumentó mucho", "Se mantuvo igual", "Cayó más de un 90 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Early warning systems, safer buildings, weather satellites, and emergency preparedness cut per-capita disaster deaths by over 90% in a century.",
+      "fr": "Les systèmes d'alerte précoce, satellites météo et normes parasismiques ont réduit de plus de 90 % les décès par habitant en un siècle.",
+      "es": "Las alertas tempranas, satélites meteorológicos y mejores infraestructuras redujeron las muertes per cápita más de un 90 %."
+    },
+    "source": "EM-DAT / Our World in Data"
+  },
+  {
+    "id": "fact-giant-panda",
+    "kind": "factfulness",
+    "question": {
+      "en": "Thanks to decades of bamboo habitat restoration, what happened to the giant panda's IUCN conservation status?",
+      "fr": "Grâce à des décennies de restauration des forêts de bambous, comment le statut du panda géant a-t-il évolué ?",
+      "es": "Gracias a décadas de restauración de hábitats de bambú, ¿cómo cambió el estado de conservación del panda gigante?"
+    },
+    "options": {
+      "en": ["Moved to Critically Endangered", "Unchanged since 1980", "Upgraded from Endangered to Vulnerable"],
+      "fr": ["Passé en danger critique", "Inchangé depuis 1980", "Amélioré de En danger à Vulnérable"],
+      "es": ["Pasó a Peligro Crítico", "Sin cambios desde 1980", "Mejoró de En Peligro a Vulnerable"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Wild giant panda numbers grew by ~17% in a decade after creating 67 reserves, prompting the IUCN to downgrade them from Endangered to Vulnerable.",
+      "fr": "La population sauvage a augmenté grâce à 67 réserves protégées, permettant à l'UICN de retirer le panda géant de la catégorie « En danger ».",
+      "es": "Las reservas protegidas impulsaron la población salvaje y la UICN mejoró su estado de En Peligro a Vulnerable."
+    },
+    "source": "IUCN Red List / WWF"
+  },
+  {
+    "id": "fact-infant-vaccines",
+    "kind": "factfulness",
+    "question": {
+      "en": "Roughly what percentage of 1-year-old infants worldwide receive basic childhood vaccines (such as DTP3) today?",
+      "fr": "Quel pourcentage de nourrissons d'un an dans le monde reçoit aujourd'hui les vaccins essentiels de l'enfance (DTP3) ?",
+      "es": "¿Qué porcentaje de bebés de 1 año en el mundo recibe hoy las vacunas infantiles básicas (DTP3)?"
+    },
+    "options": {
+      "en": ["About 45%", "About 62%", "Over 83%"],
+      "fr": ["Environ 45 %", "Environ 62 %", "Plus de 83 %"],
+      "es": ["Un 45 %", "Un 62 %", "Más del 83 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Over 83% of infants globally receive routine vaccines — up from ~20% in 1980, saving an estimated 3.5 to 5 million lives every single year.",
+      "fr": "Plus de 83 % des bébés dans le monde sont vaccinés (contre ~20 % en 1980), sauvant entre 3,5 et 5 millions de vies chaque année.",
+      "es": "Más del 83 % de los bebés reciben vacunas básicas (frente al ~20 % en 1980), salvando millones de vidas cada año."
+    },
+    "source": "WHO / UNICEF"
+  },
+  {
+    "id": "fact-wind-cost",
+    "kind": "factfulness",
+    "question": {
+      "en": "Between 2010 and today, onshore wind electricity generation costs fell by roughly how much?",
+      "fr": "Depuis 2010, de combien le coût de l'électricité éolienne terrestre a-t-il diminué ?",
+      "es": "Desde 2010, ¿cuánto bajó aproximadamente el coste de la electricidad eólica terrestre?"
+    },
+    "options": {
+      "en": ["About 15%", "About 35%", "Around 70%"],
+      "fr": ["Environ 15 %", "Environ 35 %", "Environ 70 %"],
+      "es": ["Un 15 %", "Un 35 %", "Alrededor del 70 %"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Taller turbines and better engineering cut onshore wind costs by ~70% since 2010, making wind cheaper than new coal or gas plants worldwide.",
+      "fr": "Des éoliennes plus efficaces ont réduit le coût de l'éolien terrestre d'environ 70 % depuis 2010, le rendant moins cher que le charbon ou le gaz.",
+      "es": "Mejores turbinas redujeron el coste eólico terrestre alrededor de un 70 % desde 2010, por debajo del carbón o el gas."
+    },
+    "source": "IRENA"
+  },
+  {
+    "id": "fact-malaria-drop",
+    "kind": "factfulness",
+    "question": {
+      "en": "Between 2000 and today, global malaria death rates fell by roughly how much — and what new tool recently rolled out?",
+      "fr": "Depuis 2000, de combien le taux de mortalité du paludisme a-t-il baissé — et quel nouvel outil est en cours de déploiement ?",
+      "es": "Desde el año 2000, ¿cuánto bajó la tasa de mortalidad por malaria y qué nueva herramienta se desplegó recientemente?"
+    },
+    "options": {
+      "en": ["Down ~10%, no vaccine", "Down ~25%, new pills only", "Down ~50%, plus first childhood vaccines"],
+      "fr": ["Baisse ~10 %, aucun vaccin", "Baisse ~25 %, comprimés seuls", "Baisse ~50 %, plus les premiers vaccins"],
+      "es": ["Bajó ~10 %, sin vacuna", "Bajó ~25 %, solo pastillas", "Bajó ~50 %, más las primeras vacunas"]
+    },
+    "correctIndex": 2,
+    "explanation": {
+      "en": "Bed nets and treatments cut malaria mortality rates roughly in half since 2000, and two WHO-approved childhood malaria vaccines are now rolling out across Africa.",
+      "fr": "Moustiquaires et traitements ont réduit la mortalité de moitié depuis 2000, et deux vaccins approuvés par l'OMS sont désormais déployés en Afrique.",
+      "es": "Los mosquiteros y tratamientos redujeron a la mitad la mortalidad desde 2000, y ya se despliegan dos vacunas infantiles aprobadas por la OMS."
+    },
+    "source": "WHO World Malaria Report"
+  }
+]

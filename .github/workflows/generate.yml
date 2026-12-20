@@ -1,0 +1,66 @@
+name: Generate Daily Good News
+
+on:
+  schedule:
+    - cron: '0 4 * * *'  # Runs every day at 4am UTC
+  workflow_dispatch:     # Allows manual trigger anytime
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code (main)
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Hydrate previous 7-day public/ from deploy branch
+        run: |
+          if git ls-remote --exit-code --heads origin deploy >/dev/null 2>&1; then
+            echo "Hydrating public/ from origin/deploy..."
+            git fetch --depth=1 origin deploy
+            rm -rf public
+            git checkout origin/deploy -- public
+          else
+            echo "No deploy branch yet — seeding from main's public/."
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate daily good news (v1 + v2)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+        run: python generate_daily.py --image-mode ai
+
+      - name: Cleanup files older than 7 days
+        run: python scripts/cleanup.py
+
+      - name: Publish single-commit deploy branch for Netlify (zero git bloat)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          rm -rf /tmp/deploy-repo
+          mkdir -p /tmp/deploy-repo
+          cp -r public /tmp/deploy-repo/public
+          cd /tmp/deploy-repo
+          git init -b deploy
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/
+          git commit -m "Daily Good News deploy: $(date -u +'%Y-%m-%d')"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" deploy:deploy
