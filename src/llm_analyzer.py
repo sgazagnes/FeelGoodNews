@@ -106,7 +106,7 @@ class LLMAnalyzer:
         cf_account_id: Optional[str] = None,
         cf_image_model: str = DEFAULT_CF_IMAGE_MODEL,
         cf_fallback_image_model: str = FALLBACK_CF_IMAGE_MODEL,
-        max_phoenix_per_run: int = 8,
+        max_phoenix_per_run: int = 4,
     ):
         self.model = model
         self.use_dall_e = use_dall_e

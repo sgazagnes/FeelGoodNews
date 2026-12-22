@@ -19,7 +19,7 @@ def parse_args():
         default=None,
         help="Output root directory (default: public; use staging_public for safe local tests)",
     )
-    parser.add_argument("--max-articles", type=int, default=4, help="Max articles per category")
+    parser.add_argument("--max-articles", type=int, default=3, help="Max articles per category (default 3 = ~18-21 curated stories/day)")
     parser.add_argument("--max-sources", type=int, default=None, help="Limit RSS sources for fast staging runs")
     parser.add_argument("--dry-run", action="store_true", help="Run without writing output files")
     parser.add_argument("--env-file", default=".env", help="Path to local .env file")
