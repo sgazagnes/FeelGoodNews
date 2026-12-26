@@ -1,0 +1,488 @@
+{
+  "version": 2,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:25:25Z",
+  "category_summaries": {
+    "health": {
+      "en": "Advancements in gene editing, global health triumphs, and deeper insights into our senses bring hopeful progress to medicine and well-being.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Endangered wildlife and ecosystems are benefiting from hopeful conservation efforts, Indigenous knowledge aiding scientific discovery, and nature’s own helpers supporting rainforest regeneration.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Exciting breakthroughs in science are bringing imaginative creatures to life for exploration and uncovering ancient life, inspiring wonder about our world's past and future.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Women around the world continue to break barriers and inspire change, making history from space exploration to cultural milestones.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Celebrating five years of the James Webb Space Telescope's incredible discoveries, including unveiling vibrant, star-forming galaxies from the universe's earliest times.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "New research reveals a kinder side to Neanderthals, challenging old misconceptions and enriching our understanding of ancient human history.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Today's uplifting stories celebrate generosity, community spirit, and heartwarming acts of kindness that brighten lives and inspire hope.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-73163318d6",
+      "kind": "today_news",
+      "question": {
+        "en": "By how much did burying seeds a few centimeters underground increase their likelihood to sprout, according to scientists studying giant dung beetles and chimpanzees?",
+        "fr": "De combien le fait d'enterrer les graines à quelques centimètres sous terre a-t-il augmenté leur probabilité de germer, selon les scientifiques étudiant les scarabées géants et les chimpanzés ?",
+        "es": "¿Cuánto aumentó la probabilidad de que germinaran las semillas enterradas a pocos centímetros bajo tierra, según los científicos que estudian los escarabajos gigantes y los chimpancés?"
+      },
+      "options": {
+        "en": [
+          "Up to 65 times more likely",
+          "Up to 20 times more likely",
+          "Up to 100 times more likely"
+        ],
+        "fr": [
+          "Jusqu'à 65 fois plus probable",
+          "Jusqu'à 20 fois plus probable",
+          "Jusqu'à 100 fois plus probable"
+        ],
+        "es": [
+          "Hasta 65 veces más probable",
+          "Hasta 20 veces más probable",
+          "Hasta 100 veces más probable"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that seeds buried just a few centimeters underground were up to 65 times more likely to sprout, highlighting the important role of dung beetles in rainforest regeneration.",
+        "fr": "L'article indique que les graines enterrées à quelques centimètres sous terre avaient jusqu'à 65 fois plus de chances de germer, soulignant le rôle important des scarabées dans la régénération de la forêt tropicale.",
+        "es": "El artículo indica que las semillas enterradas a pocos centímetros bajo tierra tenían hasta 65 veces más probabilidades de germinar, destacando el papel importante de los escarabajos en la regeneración de la selva tropical."
+      },
+      "source": "Conservation news",
+      "source_story_url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/"
+    },
+    {
+      "id": "fact-clean-water",
+      "kind": "factfulness",
+      "question": {
+        "en": "Roughly what share of the world's population now has access to at least basic clean drinking water?",
+        "fr": "Quelle part de la population mondiale a désormais accès à une source d'eau potable de base ?",
+        "es": "¿Qué proporción de la población mundial tiene ya acceso al menos a agua potable básica?"
+      },
+      "options": {
+        "en": [
+          "About 60%",
+          "About 75%",
+          "Over 90%"
+        ],
+        "fr": [
+          "Environ 60 %",
+          "Environ 75 %",
+          "Plus de 90 %"
+        ],
+        "es": [
+          "Un 60 %",
+          "Un 75 %",
+          "Más del 90 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Over 90% of people worldwide now have access to at least basic drinking water — over two billion more people than in 2000.",
+        "fr": "Plus de 90 % de l'humanité a désormais accès à une eau potable de base — soit plus de deux milliards de personnes supplémentaires depuis 2000.",
+        "es": "Más del 90 % de la humanidad accede hoy a agua potable básica, más de dos mil millones más que en el año 2000."
+      },
+      "source": "WHO / UNICEF JMP"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-26_health_311afd4f9261",
+      "date": "2026-12-26",
+      "category": "health",
+      "title": "CRISPR gene editing brings years of relief from severe sickle cell pain",
+      "title_fr": "L’édition génétique CRISPR offre des années de soulagement des douleurs sévères de la drépanocytose",
+      "title_es": "La edición genética CRISPR brinda años de alivio del dolor severo por anemia falciforme",
+      "hook": "A new gene therapy uses CRISPR to help people with sickle cell disease live pain-free for years.",
+      "hook_fr": "Une nouvelle thérapie génique utilise CRISPR pour aider les malades de la drépanocytose à vivre sans douleur pendant des années.",
+      "hook_es": "Una nueva terapia genética usa CRISPR para ayudar a personas con anemia falciforme a vivir sin dolor durante años.",
+      "presentation": "**Context** – Sickle cell disease is a genetic blood disorder causing red blood cells to become crescent-shaped. These misshapen cells block blood flow, causing severe pain attacks and long-term organ damage.\n\n**What happened** – A recent study followed 46 patients treated with a gene-editing therapy called exa-cel. This treatment uses CRISPR to fix the patients’ own blood stem cells. After treatment, all patients went at least a year without severe pain crises, and most stayed pain-free for nearly five years.\n\n**Impact** – The therapy reduced painful episodes by 93%, improved organ health, and boosted quality of life. It offers a lasting solution by fixing the root cause of the disease, unlike previous treatments that only managed symptoms.\n\n**What's next** – Researchers will continue to monitor patients for up to 13 years to see if the benefits last and watch for any rare side effects. This could lead to wider approval and use worldwide.\n\n**One-sentence takeaway** – CRISPR gene editing is changing lives by stopping sickle cell pain for years and giving hope to millions worldwide.",
+      "presentation_fr": "**Contexte** – La drépanocytose est une maladie génétique du sang qui déforme les globules rouges en forme de croissant. Ces cellules bloquent la circulation sanguine, causant de fortes douleurs et des dommages aux organes.\n\n**Ce qui s’est passé** – Une étude récente a suivi 46 patients traités avec une thérapie d’édition génétique appelée exa-cel. Ce traitement utilise CRISPR pour réparer les cellules souches sanguines des patients. Après traitement, tous ont passé au moins un an sans crise douloureuse sévère, et la plupart sont restés sans douleur près de cinq ans.\n\n**Impact** – La thérapie a réduit les crises douloureuses de 93%, amélioré la santé des organes et la qualité de vie. Elle agit à la source de la maladie, contrairement aux traitements qui ne gèrent que les symptômes.\n\n**Prochaines étapes** – Les chercheurs vont continuer à suivre les patients jusqu’à 13 ans pour vérifier la durée des bienfaits et surveiller d’éventuels effets secondaires rares. Cela pourrait permettre une utilisation plus large dans le monde.\n\n**Conclusion en une phrase** – L’édition génétique CRISPR transforme les vies en stoppant la douleur de la drépanocytose pendant des années, offrant de l’espoir à des millions de personnes.",
+      "presentation_es": "**Contexto** – La anemia falciforme es un trastorno genético de la sangre que deforma los glóbulos rojos en forma de media luna. Estas células bloquean el flujo sanguíneo, causando ataques de dolor severo y daños en órganos.\n\n**Qué pasó** – Un estudio reciente siguió a 46 pacientes tratados con una terapia de edición genética llamada exa-cel. Este tratamiento usa CRISPR para corregir las células madre sanguíneas de los pacientes. Tras el tratamiento, todos pasaron al menos un año sin crisis dolorosas severas, y la mayoría permaneció sin dolor cerca de cinco años.\n\n**Impacto** – La terapia redujo las crisis de dolor en un 93%, mejoró la salud de los órganos y la calidad de vida. Ataca la causa principal de la enfermedad, a diferencia de los tratamientos que solo manejan los síntomas.\n\n**Qué sigue** – Los investigadores continuarán monitoreando a los pacientes hasta por 13 años para ver si los beneficios persisten y detectar efectos secundarios raros. Esto podría llevar a una aprobación más amplia en todo el mundo.\n\n**Conclusión en una frase** – La edición genética CRISPR está cambiando vidas al detener el dolor de la anemia falciforme por años y dar esperanza a millones.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+      "published": "2026-12-25",
+      "sentiment_score": 0.95,
+      "reasoning": "This article reports a landmark phase 3 clinical trial demonstrating that a CRISPR-Cas9 gene-editing therapy (exa-cel) provides long-lasting relief from severe pain crises in sickle cell disease patients by targeting the root cause of the disease. The treatment significantly reduces pain episodes, improves organ function, and enhances quality of life over multiple years, representing a major breakthrough with broad global health impact for millions affected by this debilitating genetic disorder.",
+      "read_time_sec": 58,
+      "photo": {
+        "url": "public/images/news_image_CRISPR-gene-editing-delivers-years-of-relief-from-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_environment_ef7556cb27f7",
+      "date": "2026-12-26",
+      "category": "environment",
+      "title": "Congo’s endangered gorillas get a ray of hope",
+      "title_fr": "Un rayon d'espoir pour les gorilles en danger du Congo",
+      "title_es": "Un rayo de esperanza para los gorilas en peligro del Congo",
+      "hook": "A rescued baby gorilla in Congo has given birth in the wild, showing new hope for her endangered family.",
+      "hook_fr": "Un bébé gorille sauvé au Congo a donné naissance dans la nature, offrant un nouvel espoir à sa famille en danger.",
+      "hook_es": "Una cría de gorila rescatada en el Congo ha dado a luz en la naturaleza, mostrando nueva esperanza para su familia en peligro.",
+      "presentation": "**Context** – Grauer’s gorillas are a rare and endangered type of gorilla living in Congo’s Virunga National Park. Many have been lost to poaching and illegal trade.\n\n**What happened** – Lulingu, taken from her family at just 18 months and sold illegally, was rescued and cared for until she could return to the wild. Recently, she joined a small group of wild Grauer’s gorillas in the park.\n\n**Impact** – Lulingu gave birth to a baby girl, the first gorilla born in the wild from a rescued and reintroduced gorilla. This is a big step for saving her species and shows that conservation efforts can work.\n\n**What’s next** – Conservationists will keep watching Lulingu and her family to help protect them and support more gorillas returning safely to nature.\n\n**One-sentence takeaway** – A once-lost gorilla mother now brings new life to her wild family, lighting a hopeful path for endangered gorillas in Congo.",
+      "presentation_fr": "**Contexte** – Les gorilles de Grauer sont une espèce rare et en danger vivant dans le parc national des Virunga au Congo. Beaucoup ont été perdus à cause du braconnage et du commerce illégal.\n\n**Ce qui s'est passé** – Lulingu, enlevée à sa famille à seulement 18 mois et vendue illégalement, a été sauvée et soignée jusqu'à pouvoir retourner à la nature. Récemment, elle a rejoint un petit groupe de gorilles sauvages dans le parc.\n\n**Impact** – Lulingu a donné naissance à une petite fille, le premier gorille né à l'état sauvage d'une gorille sauvée et réintroduite. C'est un grand pas pour sauver son espèce et montre que la conservation peut réussir.\n\n**La suite** – Les conservationnistes vont continuer à surveiller Lulingu et sa famille pour les protéger et aider d’autres gorilles à revenir à la nature.\n\n**Message clé** – Une mère gorille autrefois perdue apporte maintenant une nouvelle vie à sa famille sauvage, allumant un espoir pour les gorilles en danger au Congo.",
+      "presentation_es": "**Contexto** – Los gorilas de Grauer son una especie rara y en peligro que vive en el Parque Nacional Virunga en el Congo. Muchos han sido perdidos por la caza furtiva y el comercio ilegal.\n\n**Qué pasó** – Lulingu, separada de su familia a los 18 meses y vendida ilegalmente, fue rescatada y cuidada hasta que pudo regresar a la naturaleza. Recientemente se unió a un pequeño grupo de gorilas salvajes en el parque.\n\n**Impacto** – Lulingu dio a luz a una bebé, la primera gorila nacida en libertad de una gorila rescatada y reintroducida. Esto es un gran paso para salvar su especie y muestra que los esfuerzos de conservación pueden funcionar.\n\n**Qué sigue** – Los conservacionistas seguirán cuidando a Lulingu y su familia para protegerlos y apoyar que más gorilas regresen a la naturaleza.\n\n**Resumen en una frase** – Una gorila madre que estuvo perdida trae nueva vida a su familia salvaje, iluminando un camino de esperanza para los gorilas en peligro del Congo.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a successful conservation effort with tangible positive impact on an endangered species, demonstrating hope for biodiversity recovery and wildlife protection in a significant ecological region.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_Congos-endangered-gorillas-get-a-ray-of-hope.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_technology_4b7a1182e1f6",
+      "date": "2026-12-26",
+      "category": "technology",
+      "title": "Scientists create Dune sandworm-inspired robot to explore underground and underwater",
+      "title_fr": "Des scientifiques créent un robot inspiré des vers des sables de Dune pour explorer sous terre et sous l’eau",
+      "title_es": "Científicos crean un robot inspirado en los gusanos de arena de Dune para explorar bajo tierra y bajo el agua",
+      "hook": "A new robot inspired by Dune’s sandworms can dig itself through soil to help us explore hidden places beneath Earth’s surface.",
+      "hook_fr": "Un nouveau robot inspiré des vers des sables de Dune peut creuser dans le sol pour explorer les endroits cachés sous la surface de la Terre.",
+      "hook_es": "Un nuevo robot inspirado en los gusanos de arena de Dune puede cavar en el suelo para ayudarnos a explorar lugares ocultos bajo la superficie de la Tierra.",
+      "presentation": "**Context** – Inspired by the giant sandworms from the sci-fi story 'Dune,' scientists wanted to build a robot that could move underground like these creatures.\n\n**What happened** – Researchers at ETH Zurich in Switzerland created a worm-like probe that uses two mechanical anchors to burrow through sand. It can move by gripping soil with one anchor while pushing forward with the other, switching back and forth to dig deeper. The probe also measures the soil as it moves.\n\n**Impact** – This new robot can explore places where regular drills are too big or hard to use, like near buildings, bridges, or underwater. It helps engineers understand what the ground is like without big machines or expensive ships.\n\n**What's next** – Scientists hope to use smaller boats to send many of these probes to different spots, making it easier and cheaper to study soil in tricky places.\n\n**One-sentence takeaway** – A clever robot inspired by Dune’s sandworms could change how we explore and understand the hidden world beneath our feet and seas.",
+      "presentation_fr": "**Contexte** – Inspirés par les énormes vers des sables de la science-fiction 'Dune', des scientifiques ont voulu construire un robot capable de se déplacer sous terre comme ces créatures.\n\n**Ce qui s’est passé** – Des chercheurs de l’ETH Zurich en Suisse ont créé une sonde semblable à un ver qui utilise deux ancres mécaniques pour creuser dans le sable. Elle avance en agrippant le sol avec une ancre pendant que l’autre pousse, puis elles alternent pour creuser plus profondément. La sonde mesure aussi le sol en avançant.\n\n**Impact** – Ce nouveau robot peut explorer des endroits où les foreuses normales sont trop grandes ou difficiles à utiliser, près des bâtiments, des ponts ou sous l’eau. Il aide les ingénieurs à comprendre la nature du sol sans machines lourdes ni navires coûteux.\n\n**Prochaines étapes** – Les scientifiques espèrent utiliser de petits bateaux pour envoyer plusieurs sondes à différents endroits, rendant l’étude du sol plus facile et moins chère.\n\n**Résumé en une phrase** – Un robot ingénieux inspiré des vers des sables de Dune pourrait transformer notre façon d’explorer et de comprendre le monde caché sous nos pieds et sous les mers.",
+      "presentation_es": "**Contexto** – Inspirados en los enormes gusanos de arena de la ciencia ficción 'Dune', científicos quisieron construir un robot que pudiera moverse bajo tierra como estas criaturas.\n\n**Qué pasó** – Investigadores en ETH Zurich, Suiza, crearon una sonda parecida a un gusano que usa dos anclas mecánicas para excavar en la arena. Avanza agarrando el suelo con un ancla mientras la otra empuja, y alternan para cavar más profundo. La sonda también mide el suelo mientras se mueve.\n\n**Impacto** – Este nuevo robot puede explorar lugares donde las perforadoras normales son muy grandes o difíciles de usar, cerca de edificios, puentes o bajo el agua. Ayuda a los ingenieros a entender el suelo sin máquinas grandes ni barcos costosos.\n\n**Qué sigue** – Los científicos esperan usar botes pequeños para enviar muchas sondas a diferentes lugares, haciendo que estudiar el suelo sea más fácil y barato.\n\n**Resumen en una frase** – Un robot inteligente inspirado en los gusanos de arena de Dune podría cambiar cómo exploramos y entendemos el mundo oculto bajo nuestros pies y mares.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+      "published": "2026-12-25",
+      "sentiment_score": 0.85,
+      "reasoning": "The development of a self-burrowing probe inspired by Dune sandworms offers a novel, efficient, and less invasive method for underground and undersea soil investigation. This innovation has tangible benefits for infrastructure safety and environmental monitoring, with potential to reduce costs and logistical challenges in difficult-to-access areas, representing a meaningful technological breakthrough with broad real-world impact.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Scientists-make-Dune-sandworms-a-reality-for-under.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_human_rights_24588a590265",
+      "date": "2026-12-26",
+      "category": "human_rights",
+      "title": "From the ISS to Paris concert halls: Women who made history in 2026",
+      "title_fr": "De l’ISS aux salles de concert parisiennes : Des femmes qui ont marqué l’histoire en 2026",
+      "title_es": "De la ISS a las salas de concierto de París: Mujeres que hicieron historia en 2026",
+      "hook": "Meet nine incredible women who broke records and inspired the world in 2026, from space to sports and politics.",
+      "hook_fr": "Découvrez neuf femmes incroyables qui ont battu des records et inspiré le monde en 2026, de l’espace au sport et à la politique.",
+      "hook_es": "Conoce a nueve mujeres increíbles que rompieron récords e inspiraron al mundo en 2026, desde el espacio hasta el deporte y la política.",
+      "presentation": "**Context** – In 2026, many women around the world achieved amazing things in different areas like science, music, sports, and politics.\n\n**What happened** – Sophie Adenot spent 235 days on the International Space Station, setting a European record and doing three spacewalks. Parastoo Ahmadi, an Iranian singer, was punished for singing without a headscarf, drawing global attention. Céline Dion made a strong comeback in Paris despite health challenges. Deb Haaland became the first Native American woman governor in the US. Navanethem Pillay won the Nobel Peace Prize for her human rights work. Masai Russell broke the world record in 100m hurdles and won top awards. Sanae Takaichi became Japan’s first female prime minister. Demi Vollering won her second Women’s Tour de France. Gabby Williams led her team to a WNBA championship and earned MVP honors.\n\n**Impact** – These women show courage, talent, and leadership, inspiring young people and breaking barriers in fields where women have been underrepresented. Their stories highlight progress in equality, sports, science, and human rights.\n\n**What's next** – Sophie Adenot hopes to return to space. Céline Dion will perform more concerts in Paris. Deb Haaland and Sanae Takaichi will continue shaping politics. Masai Russell and Demi Vollering aim for more sports victories. Gabby Williams looks forward to more basketball success.\n\n**One-sentence takeaway** – In 2026, women from all over the world made history by pushing limits and inspiring millions in space, sports, politics, and culture.",
+      "presentation_fr": "**Contexte** – En 2026, de nombreuses femmes dans le monde ont accompli des exploits remarquables dans des domaines variés comme la science, la musique, le sport et la politique.\n\n**Ce qui s’est passé** – Sophie Adenot a passé 235 jours à bord de la Station spatiale internationale, établissant un record européen et réalisant trois sorties dans l’espace. Parastoo Ahmadi, chanteuse iranienne, a été punie pour avoir chanté sans voile, attirant l’attention mondiale. Céline Dion a fait un retour fort à Paris malgré des problèmes de santé. Deb Haaland est devenue la première gouverneure amérindienne des États-Unis. Navanethem Pillay a reçu le prix Nobel de la paix pour son travail en droits humains. Masai Russell a battu le record du monde du 100 m haies et remporté des récompenses. Sanae Takaichi est devenue la première femme Premier ministre du Japon. Demi Vollering a remporté son deuxième Tour de France féminin. Gabby Williams a mené son équipe au titre WNBA et a été élue MVP.\n\n**Impact** – Ces femmes montrent du courage, du talent et du leadership, inspirant les jeunes et brisant les barrières dans des domaines où les femmes étaient peu représentées. Leurs histoires mettent en lumière des progrès en égalité, sport, science et droits humains.\n\n**À venir** – Sophie Adenot espère repartir dans l’espace. Céline Dion donnera plus de concerts à Paris. Deb Haaland et Sanae Takaichi continueront de marquer la politique. Masai Russell et Demi Vollering visent d’autres victoires sportives. Gabby Williams prépare de nouveaux succès au basket.\n\n**Message clé** – En 2026, des femmes du monde entier ont marqué l’histoire en repoussant les limites et en inspirant des millions dans l’espace, le sport, la politique et la culture.",
+      "presentation_es": "**Contexto** – En 2026, muchas mujeres en todo el mundo lograron cosas sorprendentes en áreas como la ciencia, la música, los deportes y la política.\n\n**Qué pasó** – Sophie Adenot pasó 235 días en la Estación Espacial Internacional, rompiendo un récord europeo y realizando tres caminatas espaciales. Parastoo Ahmadi, cantante iraní, fue castigada por cantar sin velo, llamando la atención mundial. Céline Dion regresó con fuerza en París a pesar de sus problemas de salud. Deb Haaland se convirtió en la primera gobernadora nativa americana en EE.UU. Navanethem Pillay ganó el Premio Nobel de la Paz por su labor en derechos humanos. Masai Russell batió el récord mundial de 100 m vallas y ganó premios importantes. Sanae Takaichi fue la primera mujer primera ministra de Japón. Demi Vollering ganó su segundo Tour de Francia femenino. Gabby Williams lideró a su equipo al campeonato WNBA y fue MVP.\n\n**Impacto** – Estas mujeres muestran valentía, talento y liderazgo, inspirando a jóvenes y rompiendo barreras en campos donde las mujeres estuvieron poco representadas. Sus historias muestran avances en igualdad, deportes, ciencia y derechos humanos.\n\n**Qué sigue** – Sophie Adenot quiere volver al espacio. Céline Dion dará más conciertos en París. Deb Haaland y Sanae Takaichi seguirán influyendo en la política. Masai Russell y Demi Vollering buscan más victorias deportivas. Gabby Williams espera más éxitos en el baloncesto.\n\n**Frase clave** – En 2026, mujeres de todo el mundo hicieron historia al superar límites e inspirar a millones en el espacio, el deporte, la política y la cultura.",
+      "source": "News and stories on CULTURE, movies, music, literature - France 24",
+      "url": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
+      "published": "2026-12-25",
+      "sentiment_score": 0.9,
+      "reasoning": "The article highlights multiple women breaking barriers and making historic achievements across diverse fields including space exploration, politics, sports, and human rights advocacy. These accomplishments have significant positive real-world impact by inspiring global audiences, advancing representation, and promoting justice and equality. The story focuses on concrete recent events in 2026 with clear context and broad societal significance.",
+      "read_time_sec": 79,
+      "photo": {
+        "url": "public/images/news_image_From-the-ISS-to-Paris-concert-halls-Some-of-the-wo.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_space_a1ff744cd236",
+      "date": "2026-12-26",
+      "category": "space",
+      "title": "5 years of the James Webb Space Telescope: 5 amazing cosmic gifts from NASA's flagship telescope",
+      "title_fr": "5 ans du télescope spatial James Webb : 5 cadeaux cosmiques incroyables du télescope phare de la NASA",
+      "title_es": "5 años del telescopio espacial James Webb: 5 increíbles regalos cósmicos del telescopio insignia de la NASA",
+      "hook": "Celebrate five years of the James Webb Space Telescope and its incredible discoveries that are changing how we see the universe!",
+      "hook_fr": "Célébrez les cinq ans du télescope James Webb et ses découvertes incroyables qui changent notre vision de l’univers !",
+      "hook_es": "¡Celebra cinco años del telescopio James Webb y sus increíbles descubrimientos que están cambiando cómo vemos el universo!",
+      "presentation": "**Context** – On Christmas Day 2021, NASA launched the James Webb Space Telescope (JWST), a powerful new tool to explore space and time.\n\n**What happened** – In its five years, JWST revealed amazing cosmic secrets: it may have spotted moons around planets outside our solar system for the first time; found supermassive black holes when the universe was very young; discovered mysterious 'Little Red Dots' that puzzle scientists; captured the most distant galaxy ever seen, named MoM z14; and took stunning pictures of planets like Uranus.\n\n**Impact** – These discoveries help scientists understand how the universe began and changed over billions of years. From searching for new moons to seeing the earliest galaxies, JWST is unlocking mysteries that were once impossible to explore.\n\n**What's next** – As JWST continues its mission, astronomers hope it will find even older galaxies, more exomoons, and solve the mysteries of objects like the Little Red Dots. More breathtaking images and discoveries are expected in the years ahead.\n\n**One-sentence takeaway** – Five years after launch, the James Webb Space Telescope keeps surprising us with cosmic gifts that deepen our view of the universe.",
+      "presentation_fr": "**Contexte** – Le jour de Noël 2021, la NASA a lancé le télescope spatial James Webb (JWST), un outil puissant pour explorer l’espace et le temps.\n\n**Ce qui s’est passé** – En cinq ans, JWST a révélé des secrets cosmiques étonnants : il aurait peut-être repéré pour la première fois des lunes autour de planètes hors de notre système solaire ; découvert des trous noirs supermassifs dans l’univers très jeune ; détecté les mystérieux « Petits Points Rouges » qui intriguent les scientifiques ; capturé la galaxie la plus éloignée jamais vue, nommée MoM z14 ; et pris des images impressionnantes de planètes comme Uranus.\n\n**Impact** – Ces découvertes aident les scientifiques à comprendre comment l’univers a commencé et a évolué pendant des milliards d’années. De la recherche de nouvelles lunes à l’observation des premières galaxies, JWST révèle des mystères auparavant impossibles à explorer.\n\n**À venir** – Alors que JWST poursuit sa mission, les astronomes espèrent découvrir des galaxies encore plus anciennes, plus de lunes extrasolaires, et élucider les mystères des Petits Points Rouges. D’autres images et découvertes époustouflantes sont attendues dans les années à venir.\n\n**Résumé en une phrase** – Cinq ans après son lancement, le télescope spatial James Webb continue de nous surprendre avec des cadeaux cosmiques qui approfondissent notre vision de l’univers.",
+      "presentation_es": "**Contexto** – El día de Navidad de 2021, la NASA lanzó el telescopio espacial James Webb (JWST), una herramienta poderosa para explorar el espacio y el tiempo.\n\n**Qué pasó** – En cinco años, JWST reveló secretos cósmicos sorprendentes: pudo haber detectado por primera vez lunas alrededor de planetas fuera de nuestro sistema solar; encontró agujeros negros supermasivos en el universo muy joven; descubrió los misteriosos “Puntos Rojos Pequeños” que desconciertan a los científicos; capturó la galaxia más distante jamás vista, llamada MoM z14; y tomó impresionantes fotos de planetas como Urano.\n\n**Impacto** – Estos descubrimientos ayudan a los científicos a entender cómo comenzó y cambió el universo durante miles de millones de años. Desde buscar nuevas lunas hasta ver las galaxias más antiguas, JWST está revelando misterios que antes eran imposibles de explorar.\n\n**Qué sigue** – Mientras JWST continúa su misión, los astrónomos esperan encontrar galaxias aún más antiguas, más exolunas y resolver los misterios de los Puntos Rojos Pequeños. Se esperan más imágenes y descubrimientos sorprendentes en los próximos años.\n\n**Resumen en una frase** – Cinco años después de su lanzamiento, el telescopio espacial James Webb sigue sorprendiendo con regalos cósmicos que profundizan nuestra visión del universo.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+      "published": "2026-12-25",
+      "sentiment_score": 0.9,
+      "reasoning": "The article highlights the significant scientific breakthroughs and discoveries made by the James Webb Space Telescope over five years, including potentially the first detection of exomoons, observations of early supermassive black holes, and the most distant galaxy ever seen. These findings have broad implications for our understanding of the universe and represent a major positive impact on astronomy and science.",
+      "read_time_sec": 63,
+      "photo": {
+        "url": "public/images/news_image_5-years-of-the-James-Webb-Space-Telescope-See-5-co.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_culture_9187dfc864e5",
+      "date": "2026-12-26",
+      "category": "culture",
+      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+      "title_fr": "Des os anciens suggèrent que les Néandertaliens n’étaient peut-être pas les cannibales qu’on croyait",
+      "title_es": "Huesos antiguos sugieren que los neandertales tal vez no fueron los caníbales que pensábamos",
+      "hook": "New research shows Neanderthals treated their dead differently, challenging the idea they were cannibals.",
+      "hook_fr": "Une nouvelle étude montre que les Néandertaliens traitaient leurs morts différemment, remettant en cause l’idée qu’ils étaient cannibales.",
+      "hook_es": "Una nueva investigación muestra que los neandertales trataban a sus muertos de forma diferente, desafiando la idea de que eran caníbales.",
+      "presentation": "**Context** – Neanderthals, our ancient cousins, have often been thought to sometimes eat their own kind, a practice called cannibalism.\n\n**What happened** – Scientists studied Neanderthal and reindeer bones found in southwestern France, around 57,000 years old. They looked closely at cut marks on the bones to see how flesh was removed.\n\n**Impact** – The marks on Neanderthal bones were very different from those on reindeer bones. Neanderthal bones lacked signs of meat drying and marrow eating, suggesting their flesh was removed for reasons other than food. This challenges the long-held belief that Neanderthals were cannibals.\n\n**What's next** – Researchers want to explore why Neanderthals removed flesh from their dead. It might have been for social or cultural reasons, not eating. More studies will help us understand their behavior better.\n\n**One-sentence takeaway** – Neanderthals may have cared for their dead in special ways, not just eaten them, changing how we see our ancient relatives.",
+      "presentation_fr": "**Contexte** – Les Néandertaliens, nos anciens cousins, ont souvent été considérés comme des cannibales occasionnels.\n\n**Ce qui s’est passé** – Des scientifiques ont étudié des os de Néandertaliens et de rennes vieux d’environ 57 000 ans, trouvés dans le sud-ouest de la France. Ils ont examiné de près les marques de coupe sur les os pour comprendre comment la chair était enlevée.\n\n**Impact** – Les marques sur les os de Néandertaliens sont très différentes de celles sur les os de rennes. Les os de Néandertaliens ne montrent pas de signes de séchage de la viande ni d’extraction de moelle, ce qui suggère que la chair était enlevée pour d’autres raisons que la nourriture. Cela remet en question l’idée qu’ils étaient cannibales.\n\n**Étapes suivantes** – Les chercheurs veulent comprendre pourquoi les Néandertaliens enlevaient la chair de leurs morts. Cela pourrait avoir une signification sociale ou culturelle plutôt que alimentaire. D’autres études aideront à mieux comprendre leur comportement.\n\n**En résumé** – Les Néandertaliens prenaient peut-être soin de leurs morts d’une manière spéciale, et non pas seulement pour les manger, changeant notre vision de ces anciens humains.",
+      "presentation_es": "**Contexto** – Los neandertales, nuestros antiguos parientes, han sido vistos a menudo como caníbales ocasionales.\n\n**Qué pasó** – Científicos estudiaron huesos de neandertales y renos de hace unos 57,000 años, encontrados en el suroeste de Francia. Examinaron cuidadosamente las marcas de corte para ver cómo se removía la carne.\n\n**Impacto** – Las marcas en los huesos de neandertales eran muy diferentes a las de los renos. No mostraban señales de secado de carne ni de extracción de médula, lo que sugiere que la carne se quitaba por razones distintas a la alimentación. Esto cuestiona la idea de que eran caníbales.\n\n**Qué sigue** – Los investigadores quieren descubrir por qué los neandertales quitaban la carne de sus muertos. Podría ser por razones sociales o culturales, no para comer. Más estudios ayudarán a entender mejor su comportamiento.\n\n**Conclusión en una frase** – Los neandertales podrían haber cuidado a sus muertos de manera especial, no solo para comerlos, cambiando cómo vemos a nuestros antiguos parientes.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+      "published": "2026-12-25",
+      "sentiment_score": 0.8,
+      "reasoning": "This study challenges long-held negative assumptions about Neanderthals, offering a more nuanced understanding of their social and cultural behaviors. It has broad significance for anthropology and human history by reshaping perceptions of our ancient relatives, promoting empathy and curiosity about human evolution.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_Ancient-bones-suggest-Neanderthals-may-not-have-be.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_everyday_heroes_dbb296f54a8b",
+      "date": "2026-12-26",
+      "category": "everyday_heroes",
+      "title": "‘Christmas Miracle’ Helps 81-Year-Old Lawn Mower Finally Retire",
+      "title_fr": "Un « miracle de Noël » aide un homme de 81 ans à prendre enfin sa retraite",
+      "title_es": "El «milagro de Navidad» ayuda a un hombre de 81 años a jubilarse por fin",
+      "hook": "An 81-year-old who mowed lawns every day can finally rest this Christmas thanks to a viral video and kindness from thousands.",
+      "hook_fr": "Un homme de 81 ans qui tondait les pelouses chaque jour peut enfin se reposer ce Noël grâce à une vidéo virale et à la gentillesse de milliers de personnes.",
+      "hook_es": "Un hombre de 81 años que cortaba césped todos los días puede finalmente descansar esta Navidad gracias a un video viral y la bondad de miles de personas.",
+      "presentation": "**Context** – Paul McCarthy, 81, spent over 50 years mowing lawns to support himself and his wife, who has been ill since 2002.\n\n**What happened** – A video creator and a gardener learned about Paul’s story, made a video that went viral, and started a fundraiser that raised over $669,000 from 27,000 people.\n\n**Impact** – The money lets Paul retire, spend time with his wife, and enjoy life after decades of hard work. He still plans to help neighbors by mowing lawns for free.\n\n**What’s next** – Paul will use the funds to pay off his home loan and take trips with his wife. He will also continue helping others without charging.\n\n**One-sentence takeaway** – After decades of selfless work, Paul’s Christmas wish came true through the kindness of strangers around the world.",
+      "presentation_fr": "**Contexte** – Paul McCarthy, 81 ans, a passé plus de 50 ans à tondre les pelouses pour subvenir aux besoins de lui-même et de sa femme, malade depuis 2002.\n\n**Ce qui s’est passé** – Un créateur de vidéos et un jardinier ont découvert son histoire, ont fait une vidéo devenue virale, et ont lancé une collecte qui a réuni plus de 669 000 dollars grâce à 27 000 donateurs.\n\n**Impact** – L’argent permet à Paul de prendre sa retraite, de passer du temps avec sa femme et de profiter de la vie après des décennies de dur labeur. Il continuera à aider ses voisins en tondant leurs pelouses gratuitement.\n\n**Ce qui va suivre** – Paul utilisera ces fonds pour rembourser son prêt immobilier et partir en voyage avec sa femme. Il continuera aussi à aider les autres sans demander d’argent.\n\n**Résumé en une phrase** – Après des décennies de travail désintéressé, le vœu de Noël de Paul s’est réalisé grâce à la bonté de milliers d’inconnus.",
+      "presentation_es": "**Contexto** – Paul McCarthy, de 81 años, pasó más de 50 años cortando césped para mantener a él y a su esposa, que está enferma desde 2002.\n\n**Qué pasó** – Un creador de videos y un jardinero conocieron su historia, hicieron un video viral y lanzaron una campaña que recaudó más de 669,000 dólares de 27,000 donantes.\n\n**Impacto** – El dinero le permite a Paul jubilarse, pasar tiempo con su esposa y disfrutar la vida tras décadas de trabajo duro. Seguirá ayudando a sus vecinos cortando césped gratis.\n\n**Qué sigue** – Paul usará los fondos para pagar su casa y hacer viajes con su esposa. También continuará ayudando a otros sin cobrar.\n\n**Resumen en una frase** – Después de décadas de trabajo desinteresado, el deseo de Navidad de Paul se hizo realidad gracias a la bondad de miles de desconocidos.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.95,
+      "reasoning": "This story highlights a grassroots community effort where a viral video and crowdfunding campaign enabled an elderly man, who selflessly helped others for decades, to finally retire and improve his and his wife's quality of life. It has broad emotional resonance, tangible positive impact on the couple, and inspires empathy and hope.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_Christmas-Miracle-Arrives-as-Viral-Video-Helps-81-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_health_db3758c43931",
+      "date": "2026-12-26",
+      "category": "health",
+      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+      "title_fr": "Le royaume bouddhiste devient le 48e pays à éradiquer le paludisme",
+      "title_es": "El reino budista se convierte en la 48ª nación en erradicar la malaria",
+      "hook": "Bhutan, high in the Himalayas, is now officially free of malaria after 60 years of hard work and teamwork.",
+      "hook_fr": "Le Bhoutan, haut dans l'Himalaya, est officiellement libre du paludisme après 60 ans de travail acharné et de collaboration.",
+      "hook_es": "Bután, en lo alto del Himalaya, ahora está oficialmente libre de malaria tras 60 años de trabajo duro y colaboración.",
+      "presentation": "**Context** – Malaria was once a big health problem in Bhutan, a mountain country with the highest average elevation in the world.\n\n**What happened** – After 60 years of effort, the World Health Organization (WHO) has officially declared Bhutan malaria-free. The country started fighting malaria in 1964. At its worst in 1994, there were about 40,000 malaria cases, mainly near the border with India. Bhutan worked hard with help from global groups and neighbors, improving how they find and treat malaria cases quickly.\n\n**Impact** – This means people in Bhutan are now safer from malaria, a disease that can make people very sick or even cause death. It also shows how teamwork between communities, the government, and other countries can beat big health problems.\n\n**What's next** – Bhutan will keep watching for malaria and act fast if any new cases appear, especially from people coming across the border, to make sure malaria doesn’t come back.\n\n**One-sentence takeaway** – Bhutan’s success in beating malaria proves that with patience and teamwork, even the toughest health challenges can be overcome.",
+      "presentation_fr": "**Contexte** – Le paludisme était autrefois un grave problème de santé au Bhoutan, un pays montagneux avec la plus haute altitude moyenne au monde.\n\n**Que s'est-il passé** – Après 60 ans d'efforts, l'Organisation mondiale de la santé (OMS) a officiellement déclaré le Bhoutan sans paludisme. Le pays a commencé à lutter contre le paludisme en 1964. En 1994, il y avait environ 40 000 cas, principalement près de la frontière avec l'Inde. Le Bhoutan a travaillé dur avec l'aide de groupes mondiaux et de voisins, améliorant la détection et le traitement rapides des cas.\n\n**Impact** – Cela signifie que les habitants du Bhoutan sont maintenant plus en sécurité contre le paludisme, une maladie qui peut rendre très malade ou même tuer. Cela montre aussi comment la collaboration entre communautés, gouvernement et pays voisins peut vaincre de grands problèmes de santé.\n\n**Prochaines étapes** – Le Bhoutan continuera de surveiller le paludisme et d'agir rapidement en cas de nouveaux cas, surtout venant de la frontière, pour empêcher son retour.\n\n**Conclusion en une phrase** – Le succès du Bhoutan montre qu'avec patience et travail d'équipe, même les défis sanitaires les plus difficiles peuvent être surmontés.",
+      "presentation_es": "**Contexto** – La malaria fue un gran problema de salud en Bután, un país montañoso con la mayor elevación promedio del mundo.\n\n**Qué pasó** – Después de 60 años de esfuerzo, la Organización Mundial de la Salud (OMS) declaró oficialmente a Bután libre de malaria. El país comenzó a combatir la malaria en 1964. En 1994, hubo cerca de 40,000 casos, principalmente en la frontera con India. Bután trabajó duro con ayuda internacional y vecinos, mejorando la detección y tratamiento rápido de casos.\n\n**Impacto** – Esto significa que la gente en Bután está más segura contra la malaria, una enfermedad que puede enfermar mucho o causar la muerte. También muestra cómo la colaboración entre comunidades, gobierno y países puede vencer grandes problemas de salud.\n\n**Qué sigue** – Bután seguirá vigilando la malaria y actuará rápido si aparecen nuevos casos, especialmente en la frontera, para evitar que la malaria regrese.\n\n**Resumen en una frase** – El éxito de Bután demuestra que con paciencia y trabajo en equipo se pueden superar los desafíos de salud más difíciles.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.9,
+      "reasoning": "Bhutan's official malaria-free certification by WHO represents a major public health victory with tangible benefits for the population, demonstrating successful long-term disease eradication efforts with international collaboration and community engagement. This achievement has broad significance beyond Bhutan as a model for malaria elimination.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_Buddhist-Kingdom-Becomes-48th-Nation-to-Eradicate-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_environment_cf086565ce59",
+      "date": "2026-12-26",
+      "category": "environment",
+      "title": "Indigenous hunters in Canada spot caribou disease linked to climate change",
+      "title_fr": "Des chasseurs autochtones du Canada détectent une maladie du caribou liée au changement climatique",
+      "title_es": "Cazadores indígenas en Canadá detectan enfermedad del caribú vinculada al cambio climático",
+      "hook": "Inuit hunters in Canada’s north helped scientists find a new disease hurting caribou, showing how climate change affects wildlife and food.",
+      "hook_fr": "Des chasseurs inuits du nord canadien ont aidé les scientifiques à découvrir une nouvelle maladie touchant le caribou, montrant l’impact du changement climatique sur la faune et la nourriture.",
+      "hook_es": "Cazadores inuit del norte de Canadá ayudaron a científicos a encontrar una nueva enfermedad que afecta al caribú, mostrando cómo el cambio climático impacta la fauna y la comida.",
+      "presentation": "**Context** – In northern Canada, the barren-ground caribou is a key food source for Inuit communities but its numbers have been falling for years.\n\n**What happened** – In September 2023, five Inuit hunters from Kugluktuk found strange yellow fluid in about 25% of the caribou they hunted. They reported this to local conservation officers, who worked with scientists to quickly identify a parasitic worm disease likely worsened by a warming Arctic.\n\n**Impact** – This disease threatens an already endangered caribou herd, which is vital for Inuit food and culture. The discovery shows how climate change may cause new wildlife diseases by increasing insect bites that spread parasites.\n\n**What's next** – Scientists and Indigenous hunters will keep working together to monitor caribou health and study how the disease affects the animals and the people who depend on them.\n\n**One-sentence takeaway** – Inuit hunters’ sharp eyes helped spot a new climate-linked disease threatening caribou and Indigenous food security in Canada’s north.",
+      "presentation_fr": "**Contexte** – Dans le nord du Canada, le caribou des plaines est une source alimentaire essentielle pour les communautés inuites, mais ses populations diminuent depuis des années.\n\n**Ce qui s’est passé** – En septembre 2023, cinq chasseurs inuits de Kugluktuk ont trouvé un liquide jaune inhabituel dans environ 25 % des caribous qu’ils avaient chassés. Ils ont signalé cela aux agents de conservation locaux, qui ont collaboré avec des scientifiques pour identifier rapidement une maladie parasitaire probablement aggravée par un Arctique en réchauffement.\n\n**Impact** – Cette maladie menace un troupeau de caribous déjà en danger, vital pour la nourriture et la culture inuit. Cette découverte montre comment le changement climatique peut provoquer de nouvelles maladies animales en augmentant les piqûres d’insectes qui transmettent des parasites.\n\n**Et après** – Les scientifiques et les chasseurs autochtones continueront de travailler ensemble pour surveiller la santé des caribous et étudier comment la maladie affecte les animaux et les populations qui en dépendent.\n\n**En résumé** – La vigilance des chasseurs inuits a permis de détecter une nouvelle maladie liée au climat qui menace le caribou et la sécurité alimentaire autochtone dans le nord du Canada.",
+      "presentation_es": "**Contexto** – En el norte de Canadá, el caribú de tierras áridas es una fuente principal de alimento para las comunidades inuit, pero su población ha estado disminuyendo durante años.\n\n**Qué pasó** – En septiembre de 2023, cinco cazadores inuit de Kugluktuk encontraron un líquido amarillo extraño en cerca del 25 % de los caribúes que cazaron. Informaron esto a oficiales de conservación locales, quienes trabajaron con científicos para identificar rápidamente una enfermedad parasitaria probablemente agravada por un Ártico en calentamiento.\n\n**Impacto** – Esta enfermedad amenaza a una manada de caribú ya en peligro, vital para la alimentación y cultura inuit. El hallazgo muestra cómo el cambio climático puede causar nuevas enfermedades en la vida silvestre al aumentar las picaduras de insectos que transmiten parásitos.\n\n**Qué sigue** – Científicos y cazadores indígenas seguirán colaborando para monitorear la salud del caribú y estudiar cómo la enfermedad afecta a los animales y a las personas que dependen de ellos.\n\n**Resumen en una frase** – La atención de los cazadores inuit ayudó a detectar una nueva enfermedad vinculada al clima que pone en riesgo al caribú y la seguridad alimentaria indígena en el norte de Canadá.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.85,
+      "reasoning": "This story highlights a concrete recent event where Indigenous hunters in Canada detected a disease outbreak in an endangered caribou species, enabling rapid scientific response and collaboration. It demonstrates positive real-world impact by supporting wildlife conservation and Indigenous food security, with significance beyond local anecdote due to its links to climate change and ecosystem health. The decade-long community-scientist partnership and culturally respectful monitoring program provide substantive evidence of effective environmental stewardship and climate adaptation.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Indigenous-hunters-in-Canada-help-scientists-detec.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_technology_e301f3bf8f24",
+      "date": "2026-12-26",
+      "category": "technology",
+      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+      "title_fr": "Des fossiles révèlent un petit mammifère à sabots qui vivait en Inde il y a des millions d’années",
+      "title_es": "Fósiles revelan un pequeño mamífero con pezuñas que habitó India hace millones de años",
+      "hook": "Scientists found fossils of a tiny hoofed mammal that lived in India 50 million years ago, changing what we know about ancient animals.",
+      "hook_fr": "Des scientifiques ont découvert des fossiles d’un petit mammifère à sabots qui vivait en Inde il y a 50 millions d’années, changeant nos connaissances sur les animaux anciens.",
+      "hook_es": "Científicos encontraron fósiles de un pequeño mamífero con pezuñas que vivió en India hace 50 millones de años, cambiando lo que sabemos sobre animales antiguos.",
+      "presentation": "**Context** – Artiodactyls are animals with even toes like deer, pigs, and cattle. Most alive today are medium or large, but some ancient ones were very small.\n\n**What happened** – Researchers found jaw fossils in northwestern India showing a tiny artiodactyl named Lilliputia gujjarorum. It lived about 50 million years ago and weighed only 300–500 grams, smaller than many modern relatives.\n\n**Impact** – This discovery changes what scientists thought about how small these animals could be long ago. It also suggests that early artiodactyls moved between Europe, North America, and India, giving clues about how mammals spread.\n\n**What's next** – Scientists will keep studying fossils in India to learn more about these ancient animals and how they lived. They want to understand how geography affected their evolution and movement.\n\n**One-sentence takeaway** – A tiny fossil found in India reveals a surprising new chapter in the story of hoofed mammals’ ancient history.",
+      "presentation_fr": "**Contexte** – Les artiodactyles sont des animaux aux doigts pairs comme les cerfs, les cochons et le bétail. La plupart des espèces vivantes sont moyennes ou grandes, mais certains ancêtres étaient très petits.\n\n**Ce qui s’est passé** – Des chercheurs ont trouvé des fossiles de mâchoires dans le nord-ouest de l’Inde montrant un petit artiodactyle nommé Lilliputia gujjarorum. Il vivait il y a environ 50 millions d’années et pesait seulement 300–500 grammes, plus petit que beaucoup de ses proches modernes.\n\n**Impact** – Cette découverte change ce que les scientifiques pensaient sur la taille minimale de ces animaux autrefois. Elle suggère aussi que les premiers artiodactyles ont voyagé entre l’Europe, l’Amérique du Nord et l’Inde, donnant des indices sur la dispersion des mammifères.\n\n**À venir** – Les scientifiques continueront d’étudier les fossiles en Inde pour mieux comprendre ces animaux anciens et leur mode de vie. Ils veulent savoir comment la géographie a influencé leur évolution et leur déplacement.\n\n**En une phrase** – Un petit fossile découvert en Inde révèle un chapitre surprenant de l’histoire ancienne des mammifères à sabots.",
+      "presentation_es": "**Contexto** – Los artiodáctilos son animales con dedos pares como ciervos, cerdos y ganado. La mayoría de los que existen hoy son medianos o grandes, pero algunos antiguos eran muy pequeños.\n\n**Qué pasó** – Investigadores encontraron fósiles de mandíbulas en el noroeste de India que muestran un pequeño artiodáctilo llamado Lilliputia gujjarorum. Vivió hace unos 50 millones de años y pesaba solo 300–500 gramos, más pequeño que muchos parientes actuales.\n\n**Impacto** – Este hallazgo cambia lo que los científicos pensaban sobre el tamaño mínimo de estos animales en el pasado. También sugiere que los primeros artiodáctilos se movieron entre Europa, Norteamérica e India, dando pistas sobre la dispersión de los mamíferos.\n\n**Qué sigue** – Los científicos continuarán estudiando fósiles en India para aprender más sobre estos antiguos animales y cómo vivían. Quieren entender cómo la geografía afectó su evolución y movimiento.\n\n**Frase clave** – Un pequeño fósil encontrado en India revela un capítulo sorprendente en la historia antigua de los mamíferos con pezuñas.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+      "published": "2026-12-25",
+      "sentiment_score": 0.8,
+      "reasoning": "The discovery of a new tiny artiodactyl species from Eocene India provides significant scientific insight into mammalian evolution, biogeography, and body size limits, advancing paleontology and evolutionary biology with broad implications.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Fossils-reveal-a-tiny-hoofed-mammal-that-roamed-In.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_space_1606de59d7d9",
+      "date": "2026-12-26",
+      "category": "space",
+      "title": "Two galaxies furiously forming stars in universe’s first billion years",
+      "title_fr": "Deux galaxies formant des étoiles à toute vitesse dans le premier milliard d’années de l’univers",
+      "title_es": "Dos galaxias formando estrellas intensamente en los primeros mil millones de años del universo",
+      "hook": "Astronomers found two distant, dust-hidden galaxies making stars thousands of times faster than our Milky Way!",
+      "hook_fr": "Des astronomes ont découvert deux galaxies lointaines cachées dans la poussière, créant des étoiles des milliers de fois plus vite que la Voie lactée !",
+      "hook_es": "¡Astrónomos hallaron dos galaxias lejanas y ocultas en polvo que crean estrellas miles de veces más rápido que nuestra Vía Láctea!",
+      "presentation": "**Context** – Scientists study galaxies from the early universe to understand how stars and galaxies first formed.\n\n**What happened** – A team led by Shuowen Jin confirmed two very bright, dusty galaxies named AzTECC63 and S2COS-84. They are seen as they were less than a billion years after the Big Bang, forming stars at rates 1,000 and 2,300 times the sun’s mass each year.\n\n**Impact** – These galaxies show how quickly stars could form in the early universe. They might be the ancestors of massive galaxies that stopped forming stars later. This discovery helps us learn how galaxies grew and changed long ago.\n\n**What’s next** – Scientists plan to use the James Webb Space Telescope to take sharper pictures. They want to see if black holes or stars create the bright infrared light.\n\n**One-sentence takeaway** – Two super-bright, star-making galaxies from the universe’s youth reveal how fast cosmic giants were born.\n",
+      "presentation_fr": "**Contexte** – Les scientifiques étudient les galaxies de l’univers primitif pour comprendre comment les étoiles et galaxies se sont formées.\n\n**Ce qui s’est passé** – Une équipe dirigée par Shuowen Jin a confirmé deux galaxies très brillantes et poussiéreuses appelées AzTECC63 et S2COS-84. Elles sont observées telles qu’elles étaient il y a moins d’un milliard d’années, formant des étoiles à des vitesses 1 000 et 2 300 fois la masse du Soleil par an.\n\n**Impact** – Ces galaxies montrent à quelle vitesse les étoiles pouvaient se former dans l’univers jeune. Elles pourraient être les ancêtres de galaxies massives qui ont cessé de former des étoiles plus tard. Cette découverte aide à comprendre la croissance et l’évolution des galaxies anciennes.\n\n**Et ensuite** – Les scientifiques prévoient d’utiliser le télescope spatial James Webb pour obtenir des images plus précises. Ils veulent savoir si ce sont les trous noirs ou les étoiles qui produisent cette lumière infrarouge brillante.\n\n**Résumé en une phrase** – Deux galaxies ultra-brillantes et formatrices d’étoiles dans la jeunesse de l’univers révèlent la naissance rapide des géants cosmiques.\n",
+      "presentation_es": "**Contexto** – Los científicos estudian galaxias del universo temprano para entender cómo se formaron las primeras estrellas y galaxias.\n\n**Qué pasó** – Un equipo liderado por Shuowen Jin confirmó dos galaxias muy brillantes y polvorientas llamadas AzTECC63 y S2COS-84. Se ven como eran hace menos de mil millones de años, formando estrellas a velocidades de 1,000 y 2,300 veces la masa del sol por año.\n\n**Impacto** – Estas galaxias muestran cuán rápido podían formarse estrellas en el universo joven. Podrían ser las antecesoras de galaxias masivas que dejaron de formar estrellas después. Este descubrimiento ayuda a entender cómo crecieron y cambiaron las galaxias antiguas.\n\n**Qué sigue** – Los científicos planean usar el telescopio espacial James Webb para obtener imágenes más nítidas. Quieren saber si los agujeros negros o las estrellas producen la luz infrarroja brillante.\n\n**Resumen en una frase** – Dos galaxias súper brillantes formando estrellas en la juventud del universo muestran cómo nacieron rápido los gigantes cósmicos.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "published": "2026-12-25",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of two hyperluminous, intensely star-forming galaxies from the universe's first billion years provides significant new insights into early galaxy formation and evolution. This concrete recent scientific finding has broad implications for understanding cosmic history and the origins of massive galaxies, representing a positive advancement in space science.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Two-intensely-star-forming-galaxies-confirmed-in-t.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_everyday_heroes_547fed6f864a",
+      "date": "2026-12-26",
+      "category": "everyday_heroes",
+      "title": "17-Year-Old ‘Sock Kid’ Donates Over 20,000 Winter Items in 10 Years",
+      "title_fr": "Un garçon de 17 ans, le « Sock Kid », donne plus de 20 000 articles d’hiver en 10 ans",
+      "title_es": "Adolescente de 17 años, el ‘Sock Kid’, dona más de 20,000 prendas de invierno en 10 años",
+      "hook": "Aiden Silverton, the ‘Sock Kid,’ spent a decade collecting winter clothes to keep thousands warm and is wrapping up his final drive.",
+      "hook_fr": "Aiden Silverton, le « Sock Kid », a passé dix ans à collecter des vêtements d’hiver pour réchauffer des milliers de personnes et termine sa dernière collecte.",
+      "hook_es": "Aiden Silverton, el ‘Sock Kid’, pasó una década recolectando ropa de invierno para mantener calientes a miles y está terminando su última campaña.",
+      "presentation": "**Context** – When Aiden Silverton was 7 years old, he noticed a stranger’s sock had a hole, and he wanted to help.\n\n**What happened** – Over 10 years in Fort Thomas, Kentucky, Aiden, known as the ‘Sock Kid,’ collected and donated more than 20,000 winter items like socks, hats, and coats to people in need.\n\n**Impact** – His efforts helped many, including homeless people and schoolchildren, stay warm during cold winters, inspiring his community and even people from across the U.S. and England to join in.\n\n**What's next** – Now 17 and finishing high school, Aiden is ending his annual drive to focus on college but plans to keep helping others in new ways.\n\n**One-sentence takeaway** – Aiden’s kind heart and hard work over 10 years wrapped thousands in warmth and hope during winter’s coldest days.",
+      "presentation_fr": "**Contexte** – À 7 ans, Aiden Silverton a remarqué un trou dans la chaussette d’un inconnu et a voulu aider.\n\n**Ce qui s’est passé** – Pendant 10 ans à Fort Thomas, Kentucky, Aiden, surnommé le « Sock Kid », a collecté et donné plus de 20 000 articles d’hiver comme des chaussettes, bonnets et manteaux aux personnes dans le besoin.\n\n**Impact** – Son action a aidé de nombreuses personnes, y compris des sans-abri et des enfants à l’école, à rester au chaud pendant l’hiver, inspirant sa communauté et même des donateurs des États-Unis et d’Angleterre.\n\n**Et ensuite** – Maintenant âgé de 17 ans et en fin de lycée, Aiden met fin à sa collecte annuelle pour se concentrer sur ses études supérieures mais prévoit de continuer à aider autrement.\n\n**Message clé** – Le cœur généreux et le travail acharné d’Aiden ont réchauffé des milliers de personnes, apportant chaleur et espoir pendant les hivers froids.",
+      "presentation_es": "**Contexto** – Cuando Aiden Silverton tenía 7 años, vio que un desconocido tenía un agujero en su calcetín y quiso ayudar.\n\n**Qué pasó** – Durante 10 años en Fort Thomas, Kentucky, Aiden, conocido como el ‘Sock Kid’, recogió y donó más de 20,000 prendas de invierno como calcetines, gorros y abrigos a personas necesitadas.\n\n**Impacto** – Su esfuerzo ayudó a muchas personas, incluidos sin hogar y estudiantes, a mantenerse calientes en invierno, inspirando a su comunidad y donaciones desde Estados Unidos e Inglaterra.\n\n**Qué sigue** – Ahora con 17 años y terminando la secundaria, Aiden terminará su campaña anual para enfocarse en la universidad, pero planea seguir ayudando de otras formas.\n\n**Mensaje clave** – El corazón amable y el esfuerzo de Aiden han dado calor y esperanza a miles durante los fríos inviernos.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.9,
+      "reasoning": "Aiden Silverton's decade-long grassroots effort to collect and donate over 20,000 winter items provides tangible support to vulnerable populations, inspiring community solidarity and demonstrating impactful youth-led philanthropy with broad social benefit.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "public/images/news_image_17-Year-Old-Sock-Kid-Collects-and-Donates-More-tha.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_health_95b81b812450",
+      "date": "2026-12-26",
+      "category": "health",
+      "title": "Different molecular features shape how we detect smells",
+      "title_fr": "Différentes caractéristiques moléculaires expliquent comment nous détectons les odeurs",
+      "title_es": "Diferentes características moleculares explican cómo detectamos los olores",
+      "hook": "New research shows our noses use different molecule clues to recognize different smells, not just shape alone.",
+      "hook_fr": "Une nouvelle étude révèle que notre nez utilise différents indices moléculaires pour reconnaître les odeurs, pas seulement la forme.",
+      "hook_es": "Una nueva investigación muestra que nuestra nariz usa distintas pistas moleculares para reconocer olores, no sólo la forma.",
+      "presentation": "**Context** – Scientists have wondered for a long time how our noses detect smells. Molecules float in the air, reach our noses, and activate receptors that send signals to the brain. But which parts of these molecules actually tell our brain what the smell is? Is it their shape, their vibrations, or their electronic makeup?\n\n**What happened** – A new study looked at over 3,400 molecules and used computer models to see which molecular features best predict different smells. They found that some smells, like cherry or horseradish, are mostly linked to how molecules vibrate. Others, like savory or sulfurous smells, depend more on electronic features. And some smells, like minty or fishy, are mostly about molecular shape. Some smells, like musk, need a mix of these features.\n\n**Impact** – This discovery helps us understand how smell works in a deeper way. It could lead to better artificial noses for detecting chemicals and improve how we study smell-related diseases. It also shows that our sense of smell is more complex than just matching shapes.\n\n**What's next** – Researchers want to explore more about how each receptor in the nose responds to these different features. This could help build better electronic noses and teach us more about how animals and humans evolved to smell.\n\n**One-sentence takeaway** – Our noses decode smells using a mix of molecular shapes, vibrations, and electronic properties, depending on the smell.\n",
+      "presentation_fr": "**Contexte** – Depuis longtemps, les scientifiques cherchent à comprendre comment notre nez détecte les odeurs. Des molécules flottent dans l’air, atteignent notre nez et activent des récepteurs qui envoient des signaux au cerveau. Mais quelles parties de ces molécules disent au cerveau quelle est l’odeur ? Est-ce leur forme, leurs vibrations ou leur structure électronique ?\n\n**Ce qui s’est passé** – Une nouvelle étude a analysé plus de 3 400 molécules et utilisé des modèles informatiques pour voir quelles caractéristiques moléculaires prédisent le mieux différentes odeurs. Ils ont découvert que certaines odeurs, comme la cerise ou le raifort, sont surtout liées aux vibrations des molécules. D’autres, comme les odeurs savoureuses ou sulfurées, dépendent davantage des propriétés électroniques. Et certaines odeurs, comme la menthe ou le poisson, concernent surtout la forme moléculaire. Certaines odeurs, comme le musc, nécessitent un mélange de ces caractéristiques.\n\n**Impact** – Cette découverte nous aide à mieux comprendre le sens de l’odorat. Elle pourrait permettre de créer de meilleurs nez artificiels pour détecter les produits chimiques et améliorer l’étude des maladies liées à l’odorat. Elle montre aussi que notre odorat est plus complexe que la simple reconnaissance de formes.\n\n**À venir** – Les chercheurs veulent étudier davantage comment chaque récepteur du nez réagit à ces différentes caractéristiques. Cela pourrait aider à construire de meilleurs nez électroniques et mieux comprendre l’évolution du sens de l’odorat chez les animaux et les humains.\n\n**Conclusion en une phrase** – Notre nez décode les odeurs grâce à un mélange de formes, vibrations et propriétés électroniques des molécules, selon l’odeur.\n",
+      "presentation_es": "**Contexto** – Los científicos han querido saber durante mucho tiempo cómo detecta nuestra nariz los olores. Las moléculas flotan en el aire, llegan a la nariz y activan receptores que envían señales al cerebro. Pero, ¿qué partes de estas moléculas le dicen al cerebro qué olor es? ¿Su forma, sus vibraciones o su estructura electrónica?\n\n**Qué pasó** – Un nuevo estudio analizó más de 3,400 moléculas y usó modelos de computadora para ver qué características moleculares predicen mejor diferentes olores. Encontraron que algunos olores, como cereza o rábano picante, se relacionan principalmente con las vibraciones moleculares. Otros, como olores sabrosos o sulfurosos, dependen más de las características electrónicas. Y algunos olores, como menta o pescado, se basan principalmente en la forma molecular. Algunos olores, como el almizcle, necesitan una combinación de estas características.\n\n**Impacto** – Este descubrimiento ayuda a entender mejor cómo funciona el olfato. Podría permitir crear mejores narices artificiales para detectar químicos y mejorar el estudio de enfermedades relacionadas con el olfato. También muestra que nuestro sentido del olfato es más complejo que sólo reconocer formas.\n\n**Qué sigue** – Los investigadores quieren estudiar más cómo cada receptor en la nariz responde a estas diferentes características. Esto podría ayudar a construir mejores narices electrónicas y entender mejor cómo evolucionó el sentido del olfato en animales y humanos.\n\n**Conclusión en una frase** – Nuestra nariz descifra los olores usando una mezcla de formas moleculares, vibraciones y propiedades electrónicas, según el olor.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-molecular-properties.html",
+      "published": "2026-12-25",
+      "sentiment_score": 0.8,
+      "reasoning": "This study advances scientific understanding of how molecular properties contribute to smell detection, which has broad implications for developing artificial olfactory systems and improving knowledge of sensory biology. It represents a concrete recent research event with potential real-world technological and health benefits.",
+      "read_time_sec": 78,
+      "photo": {
+        "url": "public/images/news_image_Which-molecular-properties-allow-us-to-detect-smel.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_environment_0f65e8e1ecc2",
+      "date": "2026-12-26",
+      "category": "environment",
+      "title": "Giant dung beetles help chimpanzees regrow rainforests in Côte d’Ivoire",
+      "title_fr": "Les scarabées géants aident les chimpanzés à régénérer les forêts tropicales en Côte d’Ivoire",
+      "title_es": "Escarabajos gigantes ayudan a chimpancés a regenerar selvas tropicales en Costa de Marfil",
+      "hook": "Tiny giant dung beetles bury seeds from chimpanzee droppings, giving new rainforest trees a better chance to grow.",
+      "hook_fr": "De petits scarabées géants enterrent les graines des crottes de chimpanzés, aidant les arbres de la forêt à mieux pousser.",
+      "hook_es": "Pequeños escarabajos gigantes entierran semillas de heces de chimpancés, ayudando a que crezcan nuevos árboles en la selva.",
+      "presentation": "**Context** – In Taï National Park, chimpanzees eat fruit and spread seeds through their droppings. But seeds need help to grow into new trees.\n\n**What happened** – Scientists found that giant dung beetles dig tunnels and bury some of these seeds beneath the soil. This helps the seeds avoid dangers on the surface and grow better.\n\n**Impact** – Seeds buried just a few centimeters underground were up to 65 times more likely to sprout. This shows how dung beetles play a big role in helping rainforests grow back.\n\n**What's next** – Researchers want to study more about how different beetle communities affect seed spreading and how this can help protect forests.\n\n**One-sentence takeaway** – Tiny dung beetles team up with chimpanzees to plant the seeds of a healthier rainforest.\n",
+      "presentation_fr": "**Contexte** – Dans le parc national de Taï, les chimpanzés mangent des fruits et dispersent des graines dans leurs crottes. Mais les graines ont besoin d’aide pour pousser.\n\n**Ce qui s’est passé** – Des scientifiques ont découvert que les scarabées géants creusent des tunnels et enterrent certaines graines sous le sol. Cela aide les graines à éviter les dangers et à mieux grandir.\n\n**Impact** – Les graines enterrées à quelques centimètres ont jusqu’à 65 fois plus de chances de germer. Cela montre que les scarabées jouent un grand rôle dans la régénération des forêts.\n\n**La suite** – Les chercheurs veulent étudier comment différentes communautés de scarabées affectent la dispersion des graines et aident à protéger les forêts.\n\n**En une phrase** – De petits scarabées travaillent avec les chimpanzés pour planter les graines d’une forêt tropicale en meilleure santé.\n",
+      "presentation_es": "**Contexto** – En el Parque Nacional Taï, los chimpancés comen frutas y dispersan semillas en sus excrementos. Pero las semillas necesitan ayuda para crecer.\n\n**Qué pasó** – Científicos descubrieron que escarabajos gigantes excavan túneles y entierran algunas semillas bajo la tierra. Esto protege las semillas y mejora su crecimiento.\n\n**Impacto** – Las semillas enterradas a pocos centímetros tenían hasta 65 veces más probabilidades de germinar. Esto muestra la importancia de los escarabajos en la regeneración de la selva.\n\n**Qué sigue** – Los investigadores quieren estudiar cómo diferentes comunidades de escarabajos afectan la dispersión de semillas y ayudan a proteger los bosques.\n\n**Una frase clave** – Pequeños escarabajos gigantes se unen a chimpancés para plantar las semillas de una selva más saludable.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.85,
+      "reasoning": "This study reveals a positive ecological interaction where giant dung beetles aid chimpanzees in regenerating rainforests by burying seeds, significantly improving seed germination rates and forest health. It highlights the importance of often-overlooked species in ecosystem maintenance and biodiversity conservation, with tangible benefits for rainforest regeneration in Côte d’Ivoire, thus having meaningful environmental impact beyond a local scale.",
+      "read_time_sec": 43,
+      "photo": {
+        "url": "public/images/news_image_Giant-dung-beetles-help-chimpanzees-regenerate-rai.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-26_everyday_heroes_9288d2e30147",
+      "date": "2026-12-26",
+      "category": "everyday_heroes",
+      "title": "Tech Team Transforms Old Ambulance into Santa’s Sleigh for Toy Drive",
+      "title_fr": "Une équipe tech transforme une vieille ambulance en traîneau du Père Noël pour une collecte de jouets",
+      "title_es": "Equipo tecnológico convierte vieja ambulancia en trineo de Santa para colecta de juguetes",
+      "hook": "A tech company turned a rusty ambulance into a festive sleigh to deliver Christmas gifts to families in need.",
+      "hook_fr": "Une entreprise tech a transformé une ambulance rouillée en traîneau festif pour offrir des cadeaux de Noël aux familles dans le besoin.",
+      "hook_es": "Una empresa tecnológica transformó una ambulancia oxidada en un trineo festivo para entregar regalos de Navidad a familias necesitadas.",
+      "presentation": "**Context** – A local tech company wanted to help families during Christmas by doing something fun and creative.\n\n**What happened** – They bought an old 1990 Ford ambulance and changed it into Santa’s sleigh. They added Christmas lights, speakers, and even a snow machine. Then, they used it to collect and deliver toys for children in need.\n\n**Impact** – This project helped many families get gifts they might not have received otherwise. It also encouraged other businesses and people in the community to join in and support the holiday toy drive.\n\n**What's next** – The company hopes their idea will inspire more people to help families during the holidays, and they plan to do this again next year.\n\n**One-sentence takeaway** – Turning an old ambulance into a magical sleigh brought joy and gifts to families while inspiring a whole community to give.",
+      "presentation_fr": "**Contexte** – Une entreprise locale de technologie voulait aider les familles à Noël en faisant quelque chose de créatif et amusant.\n\n**Ce qui s'est passé** – Ils ont acheté une vieille ambulance Ford de 1990 et l'ont transformée en traîneau du Père Noël. Ils ont ajouté des lumières de Noël, des haut-parleurs et même une machine à neige. Puis, ils l'ont utilisée pour collecter et livrer des jouets aux enfants dans le besoin.\n\n**Impact** – Ce projet a aidé de nombreuses familles à recevoir des cadeaux qu'elles n'auraient peut-être pas eus autrement. Il a aussi encouragé d'autres entreprises et personnes de la communauté à participer à la collecte de jouets.\n\n**À venir** – L'entreprise espère que leur idée inspirera plus de gens à aider les familles pendant les fêtes, et prévoit de recommencer l'année prochaine.\n\n**Message clé** – Transformer une vieille ambulance en traîneau magique a apporté joie et cadeaux aux familles tout en inspirant toute une communauté à donner.",
+      "presentation_es": "**Contexto** – Una empresa tecnológica local quería ayudar a las familias en Navidad haciendo algo divertido y creativo.\n\n**Qué pasó** – Compraron una vieja ambulancia Ford de 1990 y la convirtieron en el trineo de Santa. Le añadieron luces navideñas, bocinas e incluso una máquina de nieve. Luego, la usaron para recoger y entregar juguetes para niños necesitados.\n\n**Impacto** – Este proyecto ayudó a muchas familias a recibir regalos que quizás no habrían tenido. También motivó a otros negocios y personas en la comunidad a apoyar la colecta de juguetes.\n\n**Qué sigue** – La empresa espera que su idea inspire a más personas a ayudar a familias durante las fiestas, y planean repetirlo el próximo año.\n\n**Mensaje clave** – Convertir una vieja ambulancia en un trineo mágico llevó alegría y regalos a familias e inspiró a toda una comunidad a dar.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.85,
+      "reasoning": "A local tech company creatively repurposed an old ambulance into a festive sleigh to collect and deliver Christmas gifts to families in need, demonstrating community solidarity and inspiring others to support holiday charity efforts.",
+      "read_time_sec": 47,
+      "photo": {
+        "url": null,
+        "source": "editorial",
+        "mode": "editorial"
+      }
+    }
+  ]
+}

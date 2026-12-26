@@ -1,0 +1,638 @@
+{
+  "version": 2,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:31:27Z",
+  "category_summaries": {
+    "health": {
+      "en": "Recent health breakthroughs offer hope through innovative cancer treatments, promising anti-aging discoveries from seafood, and improved methods to assess lung health risks.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Ancient forests transformed into vibrant marine habitats, inspired conservation efforts by former shark hunters, and young Maasai warriors embracing new challenges all highlight inspiring strides in preserving nature and wildlife.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Advancements in biotechnology, environmental science, and smart transportation are making exciting strides, with bacteria-powered computing, innovative forensic tools, and public access to autonomous robotaxi services.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Today brings heartening progress in human rights as compassionate acts support trans communities, newfound visibility offers hope for indigenous peoples, and vital UN aid continues reaching millions worldwide.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Today's space news shines with inspiring milestones: NASA's ambitious plans for Moon and Mars exploration, SpaceX's groundbreaking full rocket recovery, and the delightful discovery of an ancient star that brings wonder to astronomers.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "Today’s Culture & Arts highlights celebrate remarkable discoveries from ancient royal treasures and prehistoric finds to heartwarming stories of dedicated dogs helping preserve museum collections.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Everyday Heroes shine brightly today as compassionate communities come together to break records, rescue those in need, and support loved ones facing tough health battles.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-31749781b8",
+      "kind": "today_news",
+      "question": {
+        "en": "How many young Maasai warriors participated in the seventh Maasai Olympics in 2026?",
+        "fr": "Combien de jeunes guerriers masaï ont participé aux septièmes Jeux olympiques masaï en 2026 ?",
+        "es": "¿Cuántos jóvenes guerreros masaai participaron en las séptimas Olimpiadas masaai en 2026?"
+      },
+      "options": {
+        "en": [
+          "Over 140",
+          "About 70",
+          "Nearly 200"
+        ],
+        "fr": [
+          "Plus de 140",
+          "Environ 70",
+          "Près de 200"
+        ],
+        "es": [
+          "Más de 140",
+          "Alrededor de 70",
+          "Casi 200"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that over 140 young Maasai warriors joined the seventh Maasai Olympics in 2026.",
+        "fr": "L'article indique que plus de 140 jeunes guerriers masaï ont participé aux septièmes Jeux olympiques masaï en 2026.",
+        "es": "El artículo indica que más de 140 jóvenes guerreros masaai participaron en las séptimas Olimpiadas masaai en 2026."
+      },
+      "source": "Conservation news",
+      "source_story_url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/"
+    },
+    {
+      "id": "fact-ozone-recovery",
+      "kind": "factfulness",
+      "question": {
+        "en": "Following the 1987 Montreal Protocol, what is happening to Earth's protective ozone layer?",
+        "fr": "Suite au protocole de Montréal de 1987, qu'advient-il de la couche d'ozone ?",
+        "es": "Tras el Protocolo de Montreal de 1987, ¿qué está ocurriendo con la capa de ozono?"
+      },
+      "options": {
+        "en": [
+          "Still shrinking steadily",
+          "Frozen at 1990 levels",
+          "On track for full recovery"
+        ],
+        "fr": [
+          "Elle diminue toujours",
+          "Figée au niveau de 1990",
+          "En voie de guérison complète"
+        ],
+        "es": [
+          "Sigue reduciéndose",
+          "Estancada desde 1990",
+          "En camino a recuperarse por completo"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "UN scientists confirmed the ozone layer is steadily healing and on track to recover to 1980 levels across most of the globe between 2040 and 2066.",
+        "fr": "L'ONU confirme que la couche d'ozone se reconstitue régulièrement et devrait retrouver son niveau de 1980 entre 2040 et 2066.",
+        "es": "La ONU confirma que la capa de ozono se está recuperando de forma constante y volverá a niveles de 1980 entre 2040 y 2066."
+      },
+      "source": "UNEP / WMO"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-23_health_112091bed288",
+      "date": "2026-12-23",
+      "category": "health",
+      "title": "Nanoparticles build themselves inside tumor cells to fight cancer in a new way",
+      "title_fr": "Des nanoparticules s’assemblent dans les cellules tumorales pour combattre le cancer d’une nouvelle façon",
+      "title_es": "Nanopartículas se ensamblan dentro de células tumorales para combatir el cáncer de una nueva manera",
+      "hook": "Tiny particles form inside tumor cells to destroy them and help the immune system fight cancer for a long time.",
+      "hook_fr": "De minuscules particules se forment dans les cellules tumorales pour les détruire et aider le système immunitaire à combattre le cancer longtemps.",
+      "hook_es": "Pequeñas partículas se forman dentro de células tumorales para destruirlas y ayudar al sistema inmunitario a luchar contra el cáncer por mucho tiempo.",
+      "presentation": "**Context** – Scientists are looking for new ways to treat cancer by helping the body’s immune system attack tumors.\n\n**What happened** – Researchers from China developed a method where tiny particles called nanoparticles assemble themselves inside the mitochondria of tumor cells. This causes a special kind of cell death called pyroptosis, which not only kills tumor cells but also wakes up the immune system to fight cancer. The study was published on December 2 in Nature Nanotechnology.\n\n**Impact** – In experiments with mice that had breast cancer, this treatment stopped tumors from growing and created long-lasting immune protection. This means the immune system remembered how to fight the cancer if it came back, without needing extra drugs called immune checkpoint inhibitors.\n\n**What’s next** – Scientists hope to test this method further and eventually use it to develop new cancer treatments that are safer and more effective for patients.\n\n**One-sentence takeaway** – Building nanoparticles inside tumor cells sparks their destruction and trains the immune system to fight cancer longer and better.",
+      "presentation_fr": "**Contexte** – Les scientifiques cherchent de nouvelles méthodes pour traiter le cancer en aidant le système immunitaire à attaquer les tumeurs.\n\n**Ce qui s’est passé** – Des chercheurs chinois ont développé une méthode où de minuscules particules appelées nanoparticules s’assemblent elles-mêmes à l’intérieur des mitochondries des cellules tumorales. Cela provoque un type spécial de mort cellulaire nommé pyroptose, qui tue les cellules tumorales et active le système immunitaire contre le cancer. L’étude a été publiée le 2 décembre dans Nature Nanotechnology.\n\n**Impact** – Dans des expériences sur des souris atteintes de cancer du sein, ce traitement a arrêté la croissance des tumeurs et créé une protection immunitaire durable. Cela signifie que le système immunitaire se souvenait comment combattre le cancer s’il revenait, sans médicaments supplémentaires appelés inhibiteurs de points de contrôle immunitaire.\n\n**Et après** – Les scientifiques espèrent tester cette méthode davantage et l’utiliser pour développer de nouveaux traitements du cancer plus sûrs et efficaces.\n\n**Résumé en une phrase** – Construire des nanoparticules dans les cellules tumorales déclenche leur destruction et entraîne le système immunitaire à combattre le cancer plus longtemps et mieux.",
+      "presentation_es": "**Contexto** – Los científicos buscan nuevas formas de tratar el cáncer ayudando al sistema inmunitario a atacar los tumores.\n\n**Qué pasó** – Investigadores de China desarrollaron un método donde pequeñas partículas llamadas nanopartículas se ensamblan solas dentro de las mitocondrias de las células tumorales. Esto causa un tipo especial de muerte celular llamada piroptosis, que no solo mata las células tumorales sino que también activa el sistema inmunitario para luchar contra el cáncer. El estudio fue publicado el 2 de diciembre en Nature Nanotechnology.\n\n**Impacto** – En experimentos con ratones con cáncer de mama, este tratamiento detuvo el crecimiento del tumor y creó una protección inmunitaria duradera. Esto significa que el sistema inmunitario recordaba cómo combatir el cáncer si regresaba, sin necesitar medicamentos adicionales llamados inhibidores de puntos de control inmunitario.\n\n**Qué sigue** – Los científicos esperan probar este método más a fondo y usarlo para desarrollar tratamientos contra el cáncer más seguros y efectivos.\n\n**Resumen en una frase** – Construir nanopartículas dentro de células tumorales provoca su destrucción y entrena al sistema inmunitario para luchar contra el cáncer más tiempo y mejor.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "The article describes a novel, promising cancer immunotherapy approach that triggers tumor cell death and durable immune memory, showing significant potential for improving cancer treatment outcomes and preventing recurrence. The research is recent, scientifically credible, and has broad implications for cancer patients beyond a single case or anecdote.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Nanoparticles-assemble-inside-tumor-cells-in-new-c.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_environment_a0d000c4b279",
+      "date": "2026-12-23",
+      "category": "environment",
+      "title": "Ancient forests under the sea turn into ‘peat reefs’ full of marine life",
+      "title_fr": "Des forêts anciennes sous la mer deviennent des « récifs de tourbe » remplis de vie marine",
+      "title_es": "Bosques antiguos bajo el mar se convierten en ‘arrecifes de turba’ llenos de vida marina",
+      "hook": "Lost ancient forests off Mozambique’s coast now shelter vibrant sea creatures like coral reefs do.",
+      "hook_fr": "Des forêts anciennes perdues au large du Mozambique abritent maintenant des créatures marines vibrantes comme les récifs coralliens.",
+      "hook_es": "Bosques antiguos perdidos frente a la costa de Mozambique ahora albergan criaturas marinas vibrantes como los arrecifes de coral.",
+      "presentation": "**Context** – Thousands of years ago, forests grew along Mozambique’s coast. Over time, rising seas covered them with water.\n\n**What happened** – Scientists found these sunken forests under the sea, now called 'peat reefs,' full of fish, turtles, and sharks, much like coral reefs. This discovery was made by Dr. Mario Lebrato and his team in October.\n\n**Impact** – These peat reefs provide homes and protection for many sea animals. They might also store a lot of carbon, helping slow climate change, but scientists still need to learn how much.\n\n**What's next** – Researchers want to study these peat reefs more to understand their role in ocean life and carbon storage and to figure out how to protect them.\n\n**One-sentence takeaway** – Ancient forests beneath the ocean have become thriving peat reefs, revealing a new underwater world full of life and climate secrets.",
+      "presentation_fr": "**Contexte** – Il y a des milliers d’années, des forêts poussaient sur la côte du Mozambique. Avec la montée des eaux, elles ont été submergées.\n\n**Ce qui s’est passé** – Des scientifiques ont découvert ces forêts englouties sous la mer, appelées « récifs de tourbe », remplies de poissons, tortues et requins, comme les récifs coralliens. Cette découverte a été faite par le Dr Mario Lebrato et son équipe en octobre.\n\n**Impact** – Ces récifs de tourbe offrent un habitat et une protection à de nombreux animaux marins. Ils pourraient aussi stocker beaucoup de carbone, aidant à ralentir le changement climatique, mais les scientifiques doivent encore mesurer cela.\n\n**À venir** – Les chercheurs veulent étudier ces récifs de tourbe pour mieux comprendre leur rôle dans la vie marine et le stockage du carbone, et savoir comment les protéger.\n\n**Résumé en une phrase** – Des forêts anciennes sous l’océan sont devenues des récifs de tourbe vivants, révélant un nouveau monde sous-marin plein de vie et de secrets climatiques.",
+      "presentation_es": "**Contexto** – Hace miles de años, bosques crecían en la costa de Mozambique. Con el aumento del nivel del mar, quedaron bajo el agua.\n\n**Qué pasó** – Científicos encontraron estos bosques hundidos en el mar, llamados 'arrecifes de turba', llenos de peces, tortugas y tiburones, similares a los arrecifes de coral. El descubrimiento fue hecho por el Dr. Mario Lebrato y su equipo en octubre.\n\n**Impacto** – Estos arrecifes de turba ofrecen hogar y protección a muchos animales marinos. También podrían almacenar mucho carbono, ayudando a frenar el cambio climático, pero aún se necesita estudiar cuánto.\n\n**Qué sigue** – Los investigadores quieren estudiar estos arrecifes de turba para entender mejor su papel en la vida marina y almacenamiento de carbono, y cómo protegerlos.\n\n**Resumen en una frase** – Bosques antiguos bajo el océano se han convertido en arrecifes de turba vibrantes, revelando un nuevo mundo submarino lleno de vida y secretos climáticos.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The discovery of ancient peat reefs teeming with marine life reveals a previously unknown, biodiverse marine ecosystem with significant potential for carbon storage, highlighting new opportunities for ocean conservation and climate action.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_Ancient-Forests-Swallowed-by-the-Ocean-Have-Become.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_technology_195777968a3f",
+      "date": "2026-12-23",
+      "category": "technology",
+      "title": "Bacteria-powered computer grows smarter as it multiplies",
+      "title_fr": "Un ordinateur vivant alimenté par des bactéries qui devient plus puissant en se multipliant",
+      "title_es": "Computadora viva impulsada por bacterias que se vuelve más poderosa al multiplicarse",
+      "hook": "Scientists have built a living computer using bacteria that solves big math problems by growing and multiplying like tiny workers.",
+      "hook_fr": "Des scientifiques ont créé un ordinateur vivant utilisant des bactéries qui résout de grands problèmes mathématiques en grandissant comme de petits ouvriers.",
+      "hook_es": "Científicos crearon una computadora viva con bacterias que resuelve grandes problemas matemáticos creciendo como pequeños trabajadores.",
+      "presentation": "**Context** – Scientists have long sought new ways to solve huge, complicated problems that regular computers find too slow or use too much power.\n\n**What happened** – Researchers from McGill University and other institutions created a living computer made of bacteria. These tiny organisms multiply quickly and explore many possible solutions to math problems all at once inside a network of tiny channels.\n\n**Impact** – This bacteria-based computer uses far less memory and energy than regular computers, making it a clever, eco-friendly tool for tackling tough puzzles in artificial intelligence, encryption, and biology.\n\n**What's next** – Scientists plan to improve this technology and combine it with traditional computers to solve problems that were once thought impossible or would take too long to finish.\n\n**One-sentence takeaway** – By letting bacteria multiply and work together, scientists have created a new kind of living computer that grows smarter as it grows bigger.",
+      "presentation_fr": "**Contexte** – Les scientifiques cherchent depuis longtemps de nouvelles façons de résoudre de grands problèmes compliqués que les ordinateurs classiques trouvent trop lents ou trop gourmands en énergie.\n\n**Ce qui s'est passé** – Des chercheurs de l'université McGill et d'autres institutions ont créé un ordinateur vivant composé de bactéries. Ces minuscules organismes se multiplient rapidement et explorent plusieurs solutions possibles aux problèmes mathématiques en même temps à l'intérieur d'un réseau de minuscules canaux.\n\n**Impact** – Cet ordinateur à base de bactéries utilise beaucoup moins de mémoire et d'énergie que les ordinateurs classiques, faisant de lui un outil malin et écologique pour résoudre des énigmes difficiles en intelligence artificielle, cryptographie et biologie.\n\n**Prochaines étapes** – Les scientifiques prévoient d'améliorer cette technologie et de la combiner avec les ordinateurs traditionnels pour résoudre des problèmes autrefois jugés impossibles ou trop longs à traiter.\n\n**Résumé en une phrase** – En laissant les bactéries se multiplier et travailler ensemble, les scientifiques ont créé un nouvel ordinateur vivant qui devient plus intelligent en grandissant.",
+      "presentation_es": "**Contexto** – Los científicos han buscado nuevas formas de resolver problemas enormes y complejos que las computadoras normales encuentran muy lentos o consumen mucha energía.\n\n**Qué pasó** – Investigadores de la Universidad McGill y otras instituciones crearon una computadora viva hecha de bacterias. Estos diminutos organismos se multiplican rápido y exploran muchas soluciones posibles a problemas matemáticos al mismo tiempo dentro de una red de canales microscópicos.\n\n**Impacto** – Esta computadora basada en bacterias usa mucha menos memoria y energía que las computadoras normales, convirtiéndola en una herramienta inteligente y ecológica para resolver problemas difíciles en inteligencia artificial, cifrado y biología.\n\n**Qué sigue** – Los científicos planean mejorar esta tecnología y combinarla con computadoras tradicionales para resolver problemas que antes se consideraban imposibles o que tardarían mucho en resolverse.\n\n**Frase clave** – Al dejar que las bacterias se multipliquen y trabajen juntas, los científicos crearon una nueva computadora viva que se vuelve más inteligente a medida que crece.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "This story describes a novel, resource-efficient living computer using bacteria to solve complex mathematical problems, representing a significant scientific breakthrough with broad potential applications in AI, encryption, and molecular biology. It offers a new computational paradigm with tangible benefits beyond conventional computing, addressing challenges previously considered impractical to solve.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_This-bacteria-powered-computer-gets-more-powerful-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_human_rights_180a4134194a",
+      "date": "2026-12-23",
+      "category": "human_rights",
+      "title": "Seattle artist removes deadnames from Christmas stockings for free to support trans folks",
+      "title_fr": "Une artiste de Seattle enlève gratuitement les anciens noms sur les bas de Noël pour soutenir les personnes trans",
+      "title_es": "Artista de Seattle elimina gratis los antiguos nombres de medias navideñas para apoyar a personas trans",
+      "hook": "A Seattle artist uses a vintage machine to lovingly erase deadnames from stockings, making holidays brighter for trans kids and adults.",
+      "hook_fr": "Une artiste de Seattle utilise une machine vintage pour effacer avec soin les anciens noms sur les bas, rendant les fêtes plus joyeuses pour les personnes trans.",
+      "hook_es": "Una artista de Seattle usa una máquina vintage para borrar con cariño los antiguos nombres en medias, haciendo las fiestas más felices para personas trans.",
+      "presentation": "**Context** – Molly Hottle runs a small Seattle business that hand-embroiders clothes and decorations using a 1930s chainstitch machine.\n\n**What happened** – This Christmas, Molly offered to remove deadnames—old names no longer used—from holiday stockings for free after a mom asked her to help her trans child.\n\n**Impact** – Over 40 people have asked Molly to update stockings and other items, helping trans people feel seen and celebrated during the holidays. Many shared stories of hiding or covering up deadnames before.\n\n**What's next** – Molly plans to continue making these changes after Christmas and encourages donations to Trans Lifeline to support trans and non-binary communities.\n\n**One-sentence takeaway** – Using a vintage machine and a big heart, Molly is stitching new joy into holiday traditions by removing deadnames for trans folks at no cost.",
+      "presentation_fr": "**Contexte** – Molly Hottle dirige une petite entreprise à Seattle qui brode à la main vêtements et décorations avec une machine à chaînette des années 1930.\n\n**Ce qui s’est passé** – Ce Noël, Molly a proposé d’enlever gratuitement les anciens noms – des noms plus utilisés – sur les bas de Noël après qu’une maman lui a demandé d’aider son enfant trans.\n\n**Impact** – Plus de 40 personnes ont demandé à Molly de mettre à jour bas et autres objets, aidant les personnes trans à se sentir reconnues et célébrées pendant les fêtes. Beaucoup ont partagé des histoires de cacher ou couvrir leurs anciens noms.\n\n**À venir** – Molly prévoit de continuer ces modifications après Noël et encourage les dons à Trans Lifeline pour soutenir les communautés trans et non binaires.\n\n**Phrase clé** – Avec une machine vintage et beaucoup de cœur, Molly coud une nouvelle joie dans les traditions de Noël en enlevant gratuitement les anciens noms pour les personnes trans.",
+      "presentation_es": "**Contexto** – Molly Hottle dirige un pequeño negocio en Seattle que borda a mano ropa y decoraciones con una máquina de puntada de cadena de los años 30.\n\n**Qué pasó** – Esta Navidad, Molly ofreció quitar gratis los antiguos nombres – nombres que ya no se usan – de medias navideñas tras la petición de una mamá para ayudar a su hijo trans.\n\n**Impacto** – Más de 40 personas han pedido a Molly actualizar medias y otros objetos, ayudando a personas trans a sentirse reconocidas y celebradas en las fiestas. Muchos compartieron historias de esconder o cubrir sus antiguos nombres.\n\n**Qué sigue** – Molly planea continuar con estas modificaciones después de Navidad y anima a donar a Trans Lifeline para apoyar a las comunidades trans y no binarias.\n\n**Frase clave** – Con una máquina vintage y mucho corazón, Molly borda nueva alegría en las tradiciones navideñas al eliminar gratis los antiguos nombres para personas trans.",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a meaningful grassroots effort by an artist to support transgender individuals by removing deadnames from cherished holiday items, fostering inclusion and emotional well-being. It has tangible positive impact on the trans community, resonates beyond a private anecdote, and is a recent concrete initiative with clear context.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_A-Seattle-artist-is-removing-deadnames-from-Christ.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_space_71b32625353a",
+      "date": "2026-12-23",
+      "category": "space",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "title_fr": "L’âge d’or de la NASA : une année historique 2026, de la Lune à Mars",
+      "title_es": "La Edad de Oro de la NASA: Un histórico 2026, de la Luna a Marte",
+      "hook": "In 2026, NASA sent astronauts around the Moon, planned a Moon Base, and launched a powerful space telescope—making history and inspiring the world.",
+      "hook_fr": "En 2026, la NASA a envoyé des astronautes autour de la Lune, planifié une base lunaire et lancé un puissant télescope spatial, marquant l’histoire et inspirant le monde.",
+      "hook_es": "En 2026, la NASA envió astronautas alrededor de la Luna, planificó una base lunar y lanzó un potente telescopio espacial, haciendo historia e inspirando al mundo.",
+      "presentation": "**Context** – NASA had a big year in 2026, marking a new era of space exploration by sending astronauts near the Moon for the first time in over 50 years and planning for future missions to the Moon and Mars.\n\n**What happened** – In April 2026, astronauts traveled around the Moon on the Artemis II mission, safely returning after breaking distance records. NASA also announced plans to build the first Moon Base by 2030 and launched the Nancy Grace Roman Space Telescope, which sent back stunning images of space. The agency made progress in nuclear-powered spacecraft and quiet supersonic planes. NASA continued work on the International Space Station and welcomed many new countries to global space agreements.\n\n**Impact** – These achievements show huge steps toward living and working on the Moon and eventually Mars. The new telescope helps scientists learn about the universe, and nuclear-powered rockets could make future missions faster. NASA’s work inspires people worldwide and strengthens America’s leadership in space.\n\n**What's next** – NASA will select new astronauts in 2027, choose companies to build commercial space stations, and prepare for Artemis III, which aims to land humans on the Moon again. They will keep developing nuclear propulsion and growing their fleet of research aircraft.\n\n**One-sentence takeaway** – NASA’s historic 2026 missions opened a new chapter in space exploration, bringing humanity closer to living on the Moon and exploring Mars.\n",
+      "presentation_fr": "**Contexte** – 2026 a été une grande année pour la NASA, marquant une nouvelle ère d’exploration spatiale en envoyant des astronautes près de la Lune pour la première fois depuis plus de 50 ans et en préparant des missions futures vers la Lune et Mars.\n\n**Ce qui s’est passé** – En avril 2026, des astronautes ont fait le tour de la Lune lors de la mission Artemis II, revenant en toute sécurité après avoir battu des records de distance. La NASA a aussi annoncé des plans pour construire la première base lunaire d’ici 2030 et a lancé le télescope spatial Nancy Grace Roman, qui a envoyé de superbes images de l’espace. L’agence a progressé dans les fusées à propulsion nucléaire et les avions supersoniques silencieux. La NASA a continué à travailler sur la Station spatiale internationale et a accueilli de nombreux nouveaux pays dans les accords spatiaux mondiaux.\n\n**Impact** – Ces réalisations montrent d’énormes progrès vers la vie et le travail sur la Lune puis Mars. Le nouveau télescope aide les scientifiques à mieux comprendre l’univers, et les fusées nucléaires pourraient accélérer les futures missions. Le travail de la NASA inspire le monde entier et renforce la position des États-Unis dans l’espace.\n\n**Prochaines étapes** – La NASA choisira de nouveaux astronautes en 2027, sélectionnera des entreprises pour construire des stations spatiales commerciales et préparera Artemis III, qui vise à poser des humains sur la Lune. Elle continuera à développer la propulsion nucléaire et à agrandir sa flotte d’avions de recherche.\n\n**Résumé en une phrase** – Les missions historiques de la NASA en 2026 ont ouvert un nouveau chapitre de l’exploration spatiale, rapprochant l’humanité de la vie sur la Lune et de l’exploration de Mars.\n",
+      "presentation_es": "**Contexto** – 2026 fue un gran año para la NASA, marcando una nueva era en la exploración espacial al enviar astronautas cerca de la Luna por primera vez en más de 50 años y preparar misiones futuras a la Luna y Marte.\n\n**Qué pasó** – En abril de 2026, astronautas viajaron alrededor de la Luna en la misión Artemis II, regresando sanos y salvos tras romper récords de distancia. La NASA también anunció planes para construir la primera base lunar para 2030 y lanzó el telescopio espacial Nancy Grace Roman, que envió imágenes impresionantes del espacio. La agencia avanzó en cohetes de propulsión nuclear y aviones supersónicos silenciosos. La NASA continuó trabajando en la Estación Espacial Internacional y dio la bienvenida a muchos países nuevos en acuerdos espaciales globales.\n\n**Impacto** – Estos logros muestran grandes avances hacia vivir y trabajar en la Luna y luego en Marte. El nuevo telescopio ayuda a los científicos a aprender más sobre el universo, y los cohetes nucleares podrían hacer las futuras misiones más rápidas. El trabajo de la NASA inspira al mundo y fortalece el liderazgo de Estados Unidos en el espacio.\n\n**Qué sigue** – La NASA seleccionará nuevos astronautas en 2027, elegirá empresas para construir estaciones espaciales comerciales y preparará Artemis III, que apunta a aterrizar humanos en la Luna. Seguirá desarrollando propulsión nuclear y ampliando su flota de aviones de investigación.\n\n**Resumen en una frase** – Las misiones históricas de la NASA en 2026 abrieron un nuevo capítulo en la exploración espacial, acercando a la humanidad a vivir en la Luna y explorar Marte.\n",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.95,
+      "reasoning": "NASA's 2026 achievements represent historic, tangible progress in human space exploration, science, and technology with broad global impact, including the Artemis II mission around the Moon, plans for a Moon Base, breakthroughs in nuclear propulsion for Mars missions, and the launch of the Nancy Grace Roman Space Telescope. These milestones inspire humanity's future in space and advance scientific understanding significantly.",
+      "read_time_sec": 77,
+      "photo": {
+        "url": "public/images/news_image_NASAs-Golden-Age-Historic-2026-From-Moon-to-Mars.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_culture_b8b809ac6c0b",
+      "date": "2026-12-23",
+      "category": "culture",
+      "title": "Archaeologists discover 3,200-year-old royal tombs of Ramses II's family in Egypt",
+      "title_fr": "Des archéologues découvrent des tombes royales vieilles de 3 200 ans de la famille de Ramsès II en Égypte",
+      "title_es": "Arqueólogos descubren tumbas reales de 3,200 años de la familia de Ramsés II en Egipto",
+      "hook": "Ancient royal tombs with stunning sarcophagi linked to Ramses the Great’s family were found deep beneath Egypt’s desert sands.",
+      "hook_fr": "Des tombes royales anciennes avec de magnifiques sarcophages liées à la famille de Ramsès le Grand ont été trouvées sous le désert égyptien.",
+      "hook_es": "Antiguas tumbas reales con sarcófagos impresionantes vinculados a la familia de Ramsés el Grande fueron halladas bajo las arenas del desierto egipcio.",
+      "presentation": "**Context** – In Egypt’s Saqqara desert, a famous ancient city, archaeologists have long searched for tombs from the time of Ramses II, a powerful pharaoh who ruled over 3,000 years ago.\n\n**What happened** – In December 2023, archaeologists uncovered a 36-foot-deep burial shaft containing three pink granite sarcophagi. These belonged to Queen Isetnofret I, one of Ramses II’s wives, and their son Prince Khaemwaset, known as the world’s first Egyptologist for restoring old monuments.\n\n**Impact** – This discovery helps solve mysteries about where Prince Khaemwaset was buried and shows how ancient Egyptians honored their dead with special objects like amulets and canopic jars. It also shines new light on royal family life and burial traditions from over 3,000 years ago.\n\n**What’s next** – Experts will carefully study the tombs and artifacts to learn more. The site will stay closed to visitors while scientists examine everything, and decisions will be made about preserving or displaying the finds.\n\n**One-sentence takeaway** – Deep beneath Egypt’s sands, royal tombs of Ramses II’s family reveal ancient secrets and a priceless link to history’s first Egyptologist.",
+      "presentation_fr": "**Contexte** – Dans le désert de Saqqara en Égypte, une ancienne ville célèbre, les archéologues cherchent depuis longtemps des tombes datant de l’époque de Ramsès II, un puissant pharaon ayant régné il y a plus de 3 000 ans.\n\n**Ce qui s’est passé** – En décembre 2023, des archéologues ont découvert un puits funéraire de 11 mètres de profondeur contenant trois sarcophages en granit rose. Ils appartenaient à la reine Isetnofret I, une des épouses de Ramsès II, et à leur fils le prince Khâemouaset, connu comme le premier égyptologue du monde pour la restauration d’anciens monuments.\n\n**Impact** – Cette découverte aide à résoudre le mystère sur la tombe du prince Khâemouaset et montre comment les anciens Égyptiens honoraient leurs morts avec des objets spéciaux comme des amulettes et des vases canopes. Elle éclaire aussi la vie familiale royale et les traditions funéraires d’il y a plus de 3 000 ans.\n\n**Prochaines étapes** – Les experts vont étudier soigneusement les tombes et les objets pour en apprendre davantage. Le site restera fermé aux visiteurs pendant les analyses, et des décisions seront prises pour préserver ou exposer les découvertes.\n\n**Résumé en une phrase** – Sous les sables d’Égypte, les tombes royales de la famille de Ramsès II révèlent des secrets anciens et un lien précieux avec le premier égyptologue de l’histoire.",
+      "presentation_es": "**Contexto** – En el desierto de Saqqara, Egipto, una antigua ciudad famosa, arqueólogos han buscado durante mucho tiempo tumbas de la época de Ramsés II, un poderoso faraón que gobernó hace más de 3,000 años.\n\n**Qué pasó** – En diciembre de 2023, arqueólogos descubrieron un pozo funerario de 11 metros de profundidad con tres sarcófagos de granito rosa. Pertenecían a la reina Isetnofret I, una esposa de Ramsés II, y a su hijo el príncipe Khaemwaset, considerado el primer egiptólogo del mundo por restaurar antiguos monumentos.\n\n**Impacto** – Este hallazgo ayuda a resolver el misterio sobre dónde fue enterrado el príncipe Khaemwaset y muestra cómo los antiguos egipcios honraban a sus muertos con objetos especiales como amuletos y vasos canopos. También ilumina la vida familiar real y las tradiciones funerarias de hace más de 3,000 años.\n\n**Qué sigue** – Los expertos estudiarán cuidadosamente las tumbas y los artefactos para aprender más. El sitio permanecerá cerrado a visitantes mientras se realizan análisis, y se decidirá cómo conservar o exhibir los hallazgos.\n\n**Conclusión en una frase** – Bajo las arenas de Egipto, las tumbas reales de la familia de Ramsés II revelan secretos antiguos y un valioso vínculo con el primer egiptólogo de la historia.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of a 3,200-year-old royal burial shaft and sarcophagi linked to Ramses II's family provides significant new insights into ancient Egyptian history and funerary practices, enriching global cultural heritage and advancing archaeological knowledge.",
+      "read_time_sec": 60,
+      "photo": {
+        "url": "public/images/news_image_Archaeologists-in-Egypt-Unearthed-a-3200-Year-Old-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_everyday_heroes_d35e8976a504",
+      "date": "2026-12-23",
+      "category": "everyday_heroes",
+      "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
+      "title_fr": "« Tatas for Toys » : des strip-teaseuses battent leur propre record en récoltant 70 000 $ pour les enfants hospitalisés",
+      "title_es": "‘Tatas for Toys’: strippers rompen su propio récord y recaudan 70,000 dólares para niños hospitalizados",
+      "hook": "Strippers in festive costumes raised a record $70,000 to bring toys and smiles to kids in the hospital.",
+      "hook_fr": "Des strip-teaseuses en costumes festifs ont récolté un record de 70 000 $ pour offrir des jouets et du bonheur aux enfants à l’hôpital.",
+      "hook_es": "Strippers con trajes festivos recaudaron un récord de 70,000 dólares para llevar juguetes y alegría a niños en el hospital.",
+      "presentation": "**Context** – Every year, a special show called “Tatas for Toys” brings together adult entertainers to raise money for children’s hospitals in Portland, Oregon.\n\n**What happened** – On December 18, at the Aladdin Theater, performers dressed in holiday outfits put on a lively show. They raised $70,000, breaking their previous record of $60,000 from last year. This money helps buy toys and therapy supplies for kids in the Doernbecher and Randall Children’s Hospitals.\n\n**Impact** – Thanks to their hard work, the event has raised a total of $320,000 over 16 years. The donations bring joy and support to many sick children, helping them feel cared for during tough times. The event also helps change how people see strippers, showing they can be kind and community heroes.\n\n**What's next** – The team plans to keep growing the event, adding new performers and guests to make it even bigger. They will continue shopping for toys with help from the children of team members to pick the best gifts.\n\n**One-sentence takeaway** – With teamwork and heart, “Tatas for Toys” turns a fun holiday show into a powerful gift of hope for kids in hospitals.\n",
+      "presentation_fr": "**Contexte** – Chaque année, un spectacle spécial appelé « Tatas for Toys » réunit des artistes adultes pour collecter des fonds pour les hôpitaux pour enfants à Portland, Oregon.\n\n**Ce qui s’est passé** – Le 18 décembre, au théâtre Aladdin, des artistes en tenues de fête ont donné un spectacle animé. Ils ont récolté 70 000 $, battant leur record précédent de 60 000 $ de l’année dernière. Cet argent sert à acheter des jouets et des fournitures de thérapie pour les enfants des hôpitaux Doernbecher et Randall.\n\n**Impact** – Grâce à leur travail acharné, l’événement a réuni au total 320 000 $ en 16 ans. Ces dons apportent joie et soutien aux enfants malades, leur montrant qu’ils sont entourés pendant des moments difficiles. L’événement aide aussi à changer la vision des strip-teaseuses, montrant qu’elles peuvent être généreuses et des héroïnes de la communauté.\n\n**Et ensuite** – L’équipe prévoit d’agrandir l’événement, en ajoutant de nouveaux artistes et invités pour le rendre encore plus grand. Ils continueront à faire les achats de jouets avec l’aide des enfants des membres de l’équipe pour choisir les meilleurs cadeaux.\n\n**Message clé** – Avec le travail d’équipe et le cœur, « Tatas for Toys » transforme un spectacle festif en un puissant cadeau d’espoir pour les enfants hospitalisés.\n",
+      "presentation_es": "**Contexto** – Cada año, un espectáculo especial llamado “Tatas for Toys” reúne a artistas adultos para recaudar fondos para hospitales infantiles en Portland, Oregón.\n\n**Qué pasó** – El 18 de diciembre, en el Teatro Aladdin, los artistas vestidos con ropa navideña ofrecieron un show animado. Recaudaron 70,000 dólares, rompiendo su récord anterior de 60,000 dólares del año pasado. Ese dinero ayuda a comprar juguetes y suministros de terapia para los niños en los hospitales Doernbecher y Randall.\n\n**Impacto** – Gracias a su esfuerzo, el evento ha recaudado un total de 320,000 dólares en 16 años. Las donaciones llevan alegría y apoyo a muchos niños enfermos, ayudándolos a sentirse queridos en momentos difíciles. El evento también cambia la forma en que la gente ve a las strippers, mostrando que pueden ser amables y héroes de la comunidad.\n\n**Qué sigue** – El equipo planea seguir creciendo el evento, agregando nuevos artistas e invitados para hacerlo aún más grande. Continuarán comprando juguetes con la ayuda de los hijos de los miembros del equipo para elegir los mejores regalos.\n\n**Resumen en una frase** – Con trabajo en equipo y corazón, “Tatas for Toys” convierte un show festivo en un poderoso regalo de esperanza para niños en hospitales.\n",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a grassroots community effort where adult entertainers organize an annual fundraiser that significantly benefits local children's hospitals by raising substantial donations and providing toys and therapy supplies. It also challenges social stereotypes, fostering empathy and community solidarity.",
+      "read_time_sec": 64,
+      "photo": {
+        "url": "public/images/news_image_Tatas-for-Toys-strippers-break-own-record-raising-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_health_2eda18440c16",
+      "date": "2026-12-23",
+      "category": "health",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "title_fr": "Des scientifiques de Stanford découvrent un fruit de mer surprenant qui pourrait inverser les signes du vieillissement",
+      "title_es": "Científicos de Stanford descubren un marisco sorprendente que podría revertir signos de envejecimiento",
+      "hook": "Scientists find a special compound in sea squirts that helped older mice remember better and grow new hair.",
+      "hook_fr": "Des scientifiques ont trouvé un composé spécial dans les ascidies qui a aidé de vieux souris à mieux se souvenir et à faire repousser leurs poils.",
+      "hook_es": "Científicos hallan un compuesto especial en las ascidias que ayudó a ratones viejos a recordar mejor y a hacer crecer nuevo pelo.",
+      "presentation": "**Context** – Scientists have long searched for ways to slow or reverse aging, especially its effects on the brain and memory. Sea squirts, a seafood eaten in parts of Asia, contain special molecules called plasmalogens.\n\n**What happened** – Researchers from Stanford and other universities gave plasmalogens extracted from sea squirts to older mice. After a few weeks, the mice showed better memory, less brain inflammation, and even grew thicker, darker hair. Tests showed the mice could learn and remember like younger mice.\n\n**Impact** – This discovery is important because plasmalogens may help protect and repair the brain as it ages. It could lead to new treatments for memory loss and diseases like Alzheimer's. Early human studies also found memory improvements in adults taking plasmalogen supplements.\n\n**What's next** – Scientists need bigger and longer studies in people to confirm if plasmalogens can really help with aging and brain health. They will also explore exactly how these molecules work in the brain and body.\n\n**One-sentence takeaway** – A special compound from sea squirts might one day help people stay sharp and healthy as they grow older.\n",
+      "presentation_fr": "**Contexte** – Les scientifiques cherchent depuis longtemps des moyens de ralentir ou d'inverser le vieillissement, en particulier ses effets sur le cerveau et la mémoire. Les ascidies, un fruit de mer consommé en Asie, contiennent des molécules spéciales appelées plasmalogènes.\n\n**Ce qui s'est passé** – Des chercheurs de Stanford et d'autres universités ont donné des plasmalogènes extraits d'ascidies à de vieux souris. Après quelques semaines, les souris avaient une meilleure mémoire, moins d'inflammation cérébrale et même des poils plus épais et plus foncés. Les tests ont montré que ces souris pouvaient apprendre et se souvenir comme des souris plus jeunes.\n\n**Impact** – Cette découverte est importante car les plasmalogènes pourraient aider à protéger et réparer le cerveau en vieillissant. Cela pourrait conduire à de nouveaux traitements contre la perte de mémoire et des maladies comme Alzheimer. Des études humaines préliminaires ont aussi trouvé des améliorations de la mémoire chez des adultes prenant des suppléments de plasmalogènes.\n\n**Prochaines étapes** – Les scientifiques doivent mener des études plus larges et plus longues chez les humains pour confirmer si les plasmalogènes peuvent vraiment aider le vieillissement et la santé du cerveau. Ils vont aussi explorer comment ces molécules agissent dans le cerveau et le corps.\n\n**Conclusion en une phrase** – Un composé spécial des ascidies pourrait un jour aider les gens à rester vifs et en bonne santé en vieillissant.\n",
+      "presentation_es": "**Contexto** – Los científicos han buscado durante mucho tiempo formas de frenar o revertir el envejecimiento, especialmente sus efectos en el cerebro y la memoria. Las ascidias, un marisco consumido en partes de Asia, contienen moléculas especiales llamadas plasmalógenos.\n\n**Qué pasó** – Investigadores de Stanford y otras universidades dieron plasmalógenos extraídos de ascidias a ratones viejos. Después de unas semanas, los ratones mostraron mejor memoria, menos inflamación cerebral e incluso crecieron pelo más grueso y oscuro. Las pruebas mostraron que podían aprender y recordar como ratones jóvenes.\n\n**Impacto** – Este descubrimiento es importante porque los plasmalógenos podrían ayudar a proteger y reparar el cerebro a medida que envejece. Podría llevar a nuevos tratamientos para la pérdida de memoria y enfermedades como el Alzheimer. Estudios iniciales en humanos también encontraron mejoras en la memoria con suplementos de plasmalógenos.\n\n**Qué sigue** – Los científicos necesitan estudios más grandes y largos en personas para confirmar si los plasmalógenos realmente ayudan con el envejecimiento y la salud cerebral. También explorarán cómo funcionan estas moléculas en el cerebro y el cuerpo.\n\n**Conclusión en una frase** – Un compuesto especial de las ascidias podría ayudar a las personas a mantenerse ágiles y saludables mientras envejecen.\n",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The discovery that plasmalogens extracted from sea squirts can reverse signs of aging in mice, including improved memory, reduced brain inflammation, and hair regrowth, represents a significant breakthrough with potential broad impact on aging-related cognitive decline and neurodegenerative diseases. Early human trials showing memory improvements further underscore its real-world positive impact and scientific substance.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_Stanford-scientists-discover-a-surprising-seafood-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_environment_57f969f716ce",
+      "date": "2026-12-23",
+      "category": "environment",
+      "title": "Former shark hunters become ocean guardians in eastern Indonesia",
+      "title_fr": "D'anciens chasseurs de requins deviennent gardiens des océans dans l'est de l'Indonésie",
+      "title_es": "Ex cazadores de tiburones se convierten en guardianes marinos en el este de Indonesia",
+      "hook": "In eastern Indonesia, former shark hunters now protect endangered sharks by working with science and their communities.",
+      "hook_fr": "Dans l'est de l'Indonésie, d'anciens chasseurs de requins protègent désormais les requins en danger grâce à la science et à leur communauté.",
+      "hook_es": "En el este de Indonesia, ex cazadores de tiburones protegen a estas especies en peligro gracias a la ciencia y su comunidad.",
+      "presentation": "**Context** – In eastern Indonesia, pelagic thresher sharks are endangered, and traditional shark hunting threatens their survival. Rafid Shidqi, a marine conservationist, co-founded Thresher Shark Indonesia (TSI) to protect these sharks by partnering with local communities.\n\n**What happened** – Since 2018, TSI has worked with former shark hunters on Alor Island, helping them switch to safer jobs like tuna fishing and farming. Using satellite and acoustic tags, they tracked sharks to find important habitats, leading to protected zones. Instead of strict bans, TSI built trust with fishers and offered support to stop shark hunting voluntarily.\n\n**Impact** – This approach reduced shark catches sharply over five years, saved pregnant sharks vital for species survival, and created new jobs. Local youth joined conservation programs, gaining skills and inspiring others. The project showed that respecting local lives and knowledge helps protect sharks and supports communities.\n\n**What's next** – TSI plans to expand its work to nearby islands like Banda and Flores, continue science research, and encourage more local leadership in conservation. They also aim to influence national policies to protect sharks from large fishing boats.\n\n**One-sentence takeaway** – By turning shark hunters into conservation champions, eastern Indonesia is creating hope for endangered sharks and their communities.\n",
+      "presentation_fr": "**Contexte** – Dans l'est de l'Indonésie, le requin-renard pélagique est en danger, et la chasse traditionnelle menace sa survie. Rafid Shidqi, un spécialiste de la conservation marine, a cofondé Thresher Shark Indonesia (TSI) pour protéger ces requins en collaborant avec les communautés locales.\n\n**Ce qui s'est passé** – Depuis 2018, TSI travaille avec d'anciens chasseurs de requins sur l'île d'Alor, les aidant à changer de métier vers la pêche au thon ou l'élevage. Grâce à des balises satellites et acoustiques, ils ont suivi les requins pour identifier des habitats clés, ce qui a permis de créer des zones protégées. Plutôt que des interdictions strictes, TSI a construit la confiance avec les pêcheurs et leur a offert un soutien pour arrêter volontairement la chasse.\n\n**Impact** – Cette méthode a fortement réduit les captures de requins en cinq ans, sauvé des femelles enceintes vitales pour l'espèce, et créé de nouveaux emplois. Les jeunes locaux ont rejoint des programmes de conservation, acquérant des compétences et inspirant les autres. Ce projet montre que respecter la vie locale et le savoir aide à protéger les requins et soutient les communautés.\n\n**Prochaines étapes** – TSI prévoit d'étendre son travail aux îles voisines comme Banda et Flores, de poursuivre la recherche scientifique, et de promouvoir un leadership local plus fort en conservation. Ils veulent aussi influencer les politiques nationales pour protéger les requins des grandes pêcheries.\n\n**Résumé en une phrase** – En transformant les chasseurs de requins en champions de la conservation, l'est de l'Indonésie crée de l'espoir pour les requins en danger et leurs communautés.\n",
+      "presentation_es": "**Contexto** – En el este de Indonesia, el tiburón zorro pelágico está en peligro, y la caza tradicional amenaza su supervivencia. Rafid Shidqi, conservacionista marino, cofundó Thresher Shark Indonesia (TSI) para proteger estos tiburones trabajando con las comunidades locales.\n\n**Qué pasó** – Desde 2018, TSI ha colaborado con ex cazadores de tiburones en la isla Alor, ayudándolos a cambiar a trabajos como la pesca de atún y la avicultura. Usando etiquetas satelitales y acústicas, rastrearon tiburones para identificar hábitats importantes, logrando zonas protegidas. En lugar de prohibiciones estrictas, TSI construyó confianza y apoyó la decisión voluntaria de dejar la caza.\n\n**Impacto** – Este método redujo notablemente la captura de tiburones en cinco años, salvó hembras embarazadas cruciales para la especie, y creó nuevos empleos. Jóvenes locales participaron en programas de conservación, aprendiendo habilidades e inspirando a otros. El proyecto muestra que respetar la vida y el conocimiento local ayuda a proteger tiburones y comunidades.\n\n**Qué sigue** – TSI planea expandirse a islas cercanas como Banda y Flores, continuar la investigación científica, y fomentar un liderazgo local más fuerte en conservación. También buscan influir en políticas nacionales para proteger tiburones de la pesca industrial.\n\n**Conclusión en una frase** – Al convertir a cazadores en campeones de conservación, el este de Indonesia crea esperanza para tiburones en peligro y sus comunidades.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a successful grassroots marine conservation initiative in Indonesia that transforms former shark hunters into conservationists by partnering with local communities, promoting sustainable livelihoods, and using scientific research to protect endangered pelagic thresher sharks. This approach has tangible positive impacts on shark populations, local economies, and community empowerment, with significant scope beyond a single locale.",
+      "read_time_sec": 68,
+      "photo": {
+        "url": "public/images/news_image_Former-shark-hunters-turn-frontline-guardians-in-e.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_technology_1cf94d0d2f5a",
+      "date": "2026-12-23",
+      "category": "technology",
+      "title": "Could Environmental DNA Help Identify People at Crime Scenes?",
+      "title_fr": "L’ADN environnemental pourrait-il aider à identifier des personnes sur des scènes de crime ?",
+      "title_es": "¿Podría el ADN ambiental ayudar a identificar personas en escenas del crimen?",
+      "hook": "Scientists are exploring how tiny bits of DNA floating in air and dust might solve crimes and find suspects.",
+      "hook_fr": "Des scientifiques explorent comment de minuscules traces d’ADN dans l’air et la poussière pourraient résoudre des crimes et retrouver des suspects.",
+      "hook_es": "Científicos exploran cómo pequeños fragmentos de ADN en el aire y polvo podrían resolver crímenes y encontrar sospechosos.",
+      "presentation": "**Context** – Scientists are testing if environmental DNA (eDNA), tiny genetic traces left in air and dust, can help forensic teams find people at crime scenes.\n\n**What happened** – At the University of Central Oklahoma and other places, researchers ran experiments using air samplers to catch DNA from volunteers in cars, rooms, and homes. They found that DNA in the air can sometimes show who was recently present, while DNA in dust can tell about people who were there longer ago.\n\n**Impact** – This new method could add powerful clues for police, especially when usual DNA evidence is hard to get. It might help identify suspects or victims even if they try to hide their presence. But it’s still early research, with challenges like how long DNA stays in the air and how to read mixed DNA from many people.\n\n**What's next** – Scientists will keep testing eDNA in different crime-like settings, improve how they collect and analyze it, and figure out how courts might use this evidence safely and fairly.\n\n**One-sentence takeaway** – Environmental DNA in the air and dust could become a new tool to catch criminals by revealing who was really at a crime scene.",
+      "presentation_fr": "**Contexte** – Des scientifiques testent si l’ADN environnemental (ADNe), de minuscules traces génétiques dans l’air et la poussière, peut aider les enquêteurs à retrouver des personnes sur des scènes de crime.\n\n**Ce qui s’est passé** – À l’Université centrale de l’Oklahoma et ailleurs, des chercheurs ont fait des expériences avec des collecteurs d’air pour attraper l’ADN de volontaires dans des voitures, des pièces et des maisons. Ils ont découvert que l’ADN dans l’air peut parfois montrer qui était présent récemment, tandis que l’ADN dans la poussière peut révéler des personnes qui étaient là plus longtemps.\n\n**Impact** – Cette nouvelle méthode pourrait fournir des indices puissants à la police, surtout quand les preuves ADN habituelles sont difficiles à obtenir. Elle pourrait aider à identifier suspects ou victimes même si elles essaient de cacher leur présence. Mais c’est encore une recherche en début, avec des défis comme la durée de vie de l’ADN dans l’air et l’analyse d’ADN mélangé de plusieurs personnes.\n\n**Ce qui vient ensuite** – Les scientifiques continueront à tester l’ADNe dans différents scénarios proches du crime, amélioreront la collecte et l’analyse, et étudieront comment les tribunaux pourraient utiliser ces preuves en toute sécurité et équité.\n\n**Conclusion en une phrase** – L’ADN environnemental dans l’air et la poussière pourrait devenir un nouvel outil pour attraper les criminels en révélant qui était vraiment sur une scène de crime.",
+      "presentation_es": "**Contexto** – Científicos están probando si el ADN ambiental (eDNA), diminutos rastros genéticos en el aire y polvo, puede ayudar a los investigadores a identificar personas en escenas del crimen.\n\n**Qué pasó** – En la Universidad Central de Oklahoma y otros lugares, los investigadores realizaron experimentos usando muestreadores de aire para capturar ADN de voluntarios en autos, habitaciones y casas. Descubrieron que el ADN en el aire puede mostrar quién estuvo presente recientemente, mientras que el ADN en el polvo puede revelar personas que estuvieron allí hace más tiempo.\n\n**Impacto** – Este nuevo método podría dar pistas valiosas a la policía, especialmente cuando las pruebas de ADN tradicionales son difíciles de obtener. Podría ayudar a identificar sospechosos o víctimas aunque intenten ocultar su presencia. Pero todavía es investigación inicial, con desafíos como cuánto tiempo permanece el ADN en el aire y cómo analizar mezclas de ADN de varias personas.\n\n**Qué sigue** – Los científicos seguirán probando el eDNA en diferentes escenarios similares a crímenes, mejorarán la recolección y análisis, y explorarán cómo los tribunales podrían usar esta evidencia de forma segura y justa.\n\n**Conclusión en una frase** – El ADN ambiental en el aire y polvo podría convertirse en una nueva herramienta para atrapar criminales al revelar quién estuvo realmente en la escena del crimen.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/innovation/could-environmental-dna-help-identify-people-at-crime-scenes-180990097/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.85,
+      "reasoning": "This story describes a novel scientific advancement in forensic technology using environmental DNA (eDNA) to potentially identify individuals at crime scenes. It has tangible real-world impact by promising to augment criminal investigations and improve justice processes. The research is significant beyond anecdotal interest, involving multiple international teams conducting controlled experiments and addressing practical forensic challenges. The article focuses on a concrete recent research development with clear context and potential societal benefits.",
+      "read_time_sec": 66,
+      "photo": {
+        "url": "public/images/news_image_Could-Environmental-DNA-Help-Identify-People-at-Cr.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_human_rights_dccd6a09e71b",
+      "date": "2026-12-23",
+      "category": "human_rights",
+      "title": "Uncontacted Awá tribe emerges from Brazil’s Amazon—what happens next?",
+      "title_fr": "La tribu Awá isolée émerge de l’Amazonie brésilienne — que va-t-il se passer ?",
+      "title_es": "La tribu Awá no contactada emerge de la Amazonía brasileña — ¿qué pasará ahora?",
+      "hook": "A hidden Amazon tribe appears at forest edge, seeking help—now Brazil must decide how to protect them.",
+      "hook_fr": "Une tribu cachée dans l’Amazonie demande de l’aide — le Brésil doit maintenant décider comment la protéger.",
+      "hook_es": "Una tribu oculta en la Amazonía pide ayuda—Brasil debe decidir cómo protegerla.",
+      "presentation": "**Context** – The Awá are an uncontacted Indigenous tribe living deep in Brazil’s Amazon rainforest. For decades, they have stayed isolated from the outside world to protect their way of life.\n\n**What happened** – In November, about 20 Awá men, women, and children appeared at the edge of the forest in Maranhão state, asking for food. Locals gave them yams, and the tribe has visited twice daily since. Government workers provided shelter and food but are careful to avoid direct contact.\n\n**Impact** – This rare appearance raises big questions about how to keep the Awá safe. Illegal logging, poaching, and climate change are damaging their forest home, making survival harder. Brazil’s policy has been to leave such tribes alone to avoid disease and harm, but now this approach faces new challenges.\n\n**What's next** – Officials must decide how to balance protecting the Awá’s isolation with giving them help. The situation calls for careful plans to respect their culture while guarding their future against environmental threats.\n\n**One-sentence takeaway** – The Awá tribe’s return from isolation spotlights a vital choice: protect their ancient way of life or risk losing it to a changing world.",
+      "presentation_fr": "**Contexte** – Les Awá sont une tribu indigène non contactée vivant au cœur de la forêt amazonienne au Brésil. Depuis des décennies, ils restent isolés du monde extérieur pour protéger leur mode de vie.\n\n**Ce qui s’est passé** – En novembre, environ 20 Awá, hommes, femmes et enfants, sont apparus à la lisière de la forêt dans l’état du Maranhão, demandant de la nourriture. Les habitants leur ont donné des ignames, et la tribu revient deux fois par jour depuis. Les agents gouvernementaux ont fourni un abri et de la nourriture, tout en évitant un contact direct.\n\n**Impact** – Cette apparition rare soulève de grandes questions sur comment protéger les Awá. Le déboisement illégal, le braconnage et le changement climatique endommagent leur forêt, rendant la survie plus difficile. La politique brésilienne est de laisser ces tribus seules pour éviter maladies et dangers, mais cette approche est mise à l’épreuve.\n\n**Ce qui suit** – Les autorités doivent décider comment équilibrer la protection de l’isolement des Awá avec leur apporter de l’aide. La situation demande des plans prudents pour respecter leur culture tout en protégeant leur avenir.\n\n**En une phrase** – Le retour des Awá de l’isolement met en lumière un choix essentiel : protéger leur mode de vie ancien ou risquer de le perdre face à un monde qui change.",
+      "presentation_es": "**Contexto** – Los Awá son una tribu indígena no contactada que vive en lo profundo de la selva amazónica de Brasil. Durante décadas han permanecido aislados para proteger su forma de vida.\n\n**Qué pasó** – En noviembre, unos 20 Awá, hombres, mujeres y niños, aparecieron en el borde del bosque en el estado de Maranhão, pidiendo comida. Los vecinos les dieron ñames, y la tribu ha vuelto dos veces al día desde entonces. Los agentes del gobierno les han dado refugio y comida, pero evitan el contacto directo.\n\n**Impacto** – Esta rara aparición plantea grandes preguntas sobre cómo mantener a los Awá seguros. La tala ilegal, la caza furtiva y el cambio climático dañan su hogar forestal, dificultando su supervivencia. La política de Brasil ha sido dejar a estas tribus solas para evitar enfermedades y daños, pero esta estrategia enfrenta nuevos retos.\n\n**Qué sigue** – Las autoridades deben decidir cómo equilibrar la protección del aislamiento de los Awá con brindarles ayuda. La situación requiere planes cuidadosos para respetar su cultura y proteger su futuro.\n\n**Frase clave** – El regreso de los Awá del aislamiento destaca una elección vital: proteger su antigua forma de vida o arriesgarse a perderla en un mundo cambiante.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23",
+      "sentiment_score": 0.75,
+      "reasoning": "The emergence of the Awá uncontacted tribe highlights critical issues around Indigenous rights, protection, and survival amid environmental threats. It raises important questions about government policy and the balance between respecting isolation and providing aid, with significant implications for Indigenous communities' wellbeing and cultural preservation.",
+      "read_time_sec": 64,
+      "photo": {
+        "url": "public/images/news_image_An-uncontacted-tribe-has-emerged-from-the-Amazon-i.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_space_0e2123531ee8",
+      "date": "2026-12-23",
+      "category": "space",
+      "title": "SpaceX Makes History with First Full Recovery of Orbit Rocket",
+      "title_fr": "SpaceX réalise une première historique avec la récupération complète d'une fusée orbitale",
+      "title_es": "SpaceX logra un hito histórico con la primera recuperación completa de un cohete orbital",
+      "hook": "SpaceX caught its giant Starship rocket twice in a row, making space history with the first-ever full recovery of an orbital rocket!",
+      "hook_fr": "SpaceX a attrapé sa gigantesque fusée Starship deux fois de suite, réussissant la toute première récupération complète d’une fusée orbitale !",
+      "hook_es": "¡SpaceX atrapó dos veces seguidas su enorme cohete Starship, logrando la primera recuperación completa de un cohete orbital en la historia!",
+      "presentation": "**Context** – SpaceX has been working on reusing rockets to make space travel cheaper and easier. Their Starship rocket is the biggest ever built and designed to be used many times.\n\n**What happened** – On December 22, 2026, SpaceX's Starship Flight 16 completed two amazing landings back-to-back at Starbase, Texas. First, the booster stage landed safely, and then the upper stage flipped and was caught by the launch tower’s arms. This was the first time ever that a whole orbital rocket was fully recovered.\n\n**Impact** – This success means SpaceX can reuse more parts of their rockets, saving money and helping launch many satellites and space missions faster. It also supports NASA’s plans to send astronauts to the Moon using Starship.\n\n**What's next** – SpaceX plans to launch Starship from Florida soon and work on refueling the rocket in space. They aim to fly Starship many times, even 30 launches a day by 2030, to build huge satellite networks and support moon missions.\n\n**One-sentence takeaway** – SpaceX’s double catch of Starship marks a giant leap toward cheaper, faster space travel and future moon landings.\n",
+      "presentation_fr": "**Contexte** – SpaceX travaille à réutiliser ses fusées pour rendre les voyages spatiaux moins chers et plus faciles. Leur fusée Starship est la plus grande jamais construite et conçue pour être utilisée plusieurs fois.\n\n**Ce qui s’est passé** – Le 22 décembre 2026, le vol 16 de Starship a réussi deux atterrissages incroyables à la suite à Starbase, Texas. D’abord, l’étage propulseur a atterri en toute sécurité, puis l’étage supérieur s’est retourné et a été attrapé par les bras de la tour de lancement. C’est la première fois qu’une fusée orbitale entière est récupérée.\n\n**Impact** – Ce succès signifie que SpaceX pourra réutiliser plus de parties de ses fusées, économisant de l’argent et lançant plus rapidement de nombreux satellites et missions spatiales. Cela soutient aussi les projets de la NASA pour envoyer des astronautes sur la Lune avec Starship.\n\n**À venir** – SpaceX prévoit bientôt des lancements depuis la Floride et travaille sur le ravitaillement de la fusée dans l’espace. Ils visent jusqu’à 30 vols par jour d’ici 2030 pour construire d’immenses réseaux de satellites et soutenir les missions lunaires.\n\n**Conclusion** – La double capture de Starship par SpaceX marque un grand pas vers des voyages spatiaux moins chers, plus rapides et des futures missions lunaires.\n",
+      "presentation_es": "**Contexto** – SpaceX ha estado trabajando para reutilizar cohetes y así hacer que los viajes espaciales sean más baratos y fáciles. Su cohete Starship es el más grande construido y está diseñado para usarse muchas veces.\n\n**Qué pasó** – El 22 de diciembre de 2026, el vuelo 16 de Starship logró dos aterrizajes increíbles uno tras otro en Starbase, Texas. Primero, la etapa propulsora aterrizó segura, y luego la etapa superior giró y fue atrapada por los brazos de la torre de lanzamiento. Es la primera vez que se recupera completamente un cohete orbital.\n\n**Impacto** – Este éxito significa que SpaceX puede reutilizar más partes de sus cohetes, ahorrando dinero y lanzando muchos satélites y misiones espaciales más rápido. También apoya los planes de la NASA para enviar astronautas a la Luna usando Starship.\n\n**Qué sigue** – SpaceX planea lanzar Starship desde Florida pronto y trabajar en reabastecer el cohete en el espacio. Quieren hacer hasta 30 lanzamientos diarios para 2030 y construir grandes redes de satélites y apoyar misiones lunares.\n\n**Resumen** – La doble captura de Starship por SpaceX es un gran salto hacia viajes espaciales más baratos, rápidos y futuras misiones a la Luna.\n",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+      "published": "2026-12-22",
+      "sentiment_score": 0.95,
+      "reasoning": "SpaceX achieved the first-ever full recovery of an orbital rocket, marking a historic breakthrough in reusable rocketry that significantly advances space exploration capabilities. This event has broad implications for reducing space launch costs, enabling large-scale satellite constellations, and supporting future human space missions, including NASA's Artemis lunar program.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_SpaceX-achieves-holy-grail-of-rocketry-with-back-t.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_culture_524b1d0f47e5",
+      "date": "2026-12-23",
+      "category": "culture",
+      "title": "Two Very Good Dogs Sniff Out Pests Threatening Priceless Museum Treasures",
+      "title_fr": "Deux chiens très doués détectent les nuisibles qui menacent les trésors des musées",
+      "title_es": "Dos perros muy buenos detectan plagas que amenazan los tesoros de los museos",
+      "hook": "Meet Tarlie and Stan, two clever Labradors protecting museum treasures by sniffing out tiny, harmful pests in over 25,000 items.",
+      "hook_fr": "Découvrez Tarlie et Stan, deux labradors intelligents qui protègent les trésors des musées en reniflant plus de 25 000 objets pour trouver de minuscules nuisibles.",
+      "hook_es": "Conoce a Tarlie y Stan, dos inteligentes labradores que protegen tesoros de museos olfateando más de 25,000 objetos para encontrar pequeñas plagas.",
+      "presentation": "**Context** – Museums keep precious artifacts made from materials like wool, feathers, and leather that can be damaged by tiny pests such as carpet beetles and moths.\n\n**What happened** – In South Australia, two trained Labradors named Tarlie and Stan have been sniffing out these pests by detecting the bugs’ tiny chemicals since 2023. They’ve already checked more than 25,000 museum items.\n\n**Impact** – These dogs find pests earlier and more accurately than humans, helping save valuable collections from damage that is hard to see with the naked eye.\n\n**What’s next** – Researchers will publish their full findings in 2027 and hope this method will help museums and libraries worldwide protect their collections better.\n\n**One-sentence takeaway** – Two furry detectives are using their amazing noses to keep museum treasures safe from tiny, sneaky pests.",
+      "presentation_fr": "**Contexte** – Les musées conservent des objets précieux faits de laine, plumes et cuir, qui peuvent être abîmés par de petits nuisibles comme les dermestes et les mites.\n\n**Ce qui s'est passé** – En Australie du Sud, deux labradors entraînés, Tarlie et Stan, détectent ces nuisibles depuis 2023 en sentant les minuscules substances chimiques qu’ils émettent. Ils ont déjà inspecté plus de 25 000 objets.\n\n**Impact** – Ces chiens trouvent les nuisibles plus tôt et avec plus de précision que les humains, aidant ainsi à sauver des collections précieuses de dégâts difficiles à voir.\n\n**Prochaines étapes** – Les chercheurs publieront leurs résultats complets en 2027 et espèrent que cette méthode aidera les musées et bibliothèques du monde entier.\n\n**Résumé en une phrase** – Deux détectives poilus utilisent leur incroyable flair pour protéger les trésors des musées contre de minuscules nuisibles furtifs.",
+      "presentation_es": "**Contexto** – Los museos guardan objetos valiosos hechos de lana, plumas y cuero, que pueden dañarse por pequeñas plagas como escarabajos y polillas.\n\n**Qué pasó** – En Australia del Sur, dos labradores entrenados, Tarlie y Stan, han estado detectando estas plagas desde 2023 al oler las pequeñas sustancias químicas que emiten. Ya han revisado más de 25,000 objetos.\n\n**Impacto** – Estos perros encuentran las plagas antes y con más precisión que los humanos, ayudando a salvar colecciones valiosas de daños difíciles de ver.\n\n**Qué sigue** – Los investigadores publicarán sus resultados completos en 2027 y esperan que este método ayude a museos y bibliotecas en todo el mundo.\n\n**Resumen en una frase** – Dos detectives peludos usan su increíble olfato para mantener a salvo los tesoros de los museos de pequeñas plagas furtivas.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights a novel, impactful use of trained dogs to protect priceless museum collections from destructive pests, benefiting cultural heritage preservation on a significant scale. It involves a concrete recent project with clear context and broad relevance to museums, galleries, and archives internationally.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "public/images/news_image_These-Two-Very-Good-Dogs-Are-Sniffing-Out-Pests-in.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_everyday_heroes_53405cefda28",
+      "date": "2026-12-23",
+      "category": "everyday_heroes",
+      "title": "A faint cry led rescuers to lost boy who survived a freezing Arizona mountain night",
+      "title_fr": "Un faible cri a conduit les sauveteurs à un garçon perdu qui a survécu à une nuit glaciale dans les montagnes d'Arizona",
+      "title_es": "Un débil llanto llevó a los rescatistas al niño perdido que sobrevivió una noche helada en las montañas de Arizona",
+      "hook": "A 6-year-old boy survived a freezing night alone in Arizona mountains, found smiling after a huge rescue search.",
+      "hook_fr": "Un garçon de 6 ans a survécu une nuit glaciale seul dans les montagnes d'Arizona, retrouvé souriant après une grande opération de sauvetage.",
+      "hook_es": "Un niño de 6 años sobrevivió una noche helada solo en las montañas de Arizona, encontrado sonriente tras una gran búsqueda de rescate.",
+      "presentation": "**Context** – A 6-year-old boy named Genghis Ahmed got lost during a family hike in the cold mountains near Tucson, Arizona. He was wearing only a sweatsuit.\n\n**What happened** – After Genghis disappeared on December 5th, more than 50 people joined a search to find him. Rescuers called his name through the night. The next day, a homeowner heard a faint cry. Southern Arizona Rescue Association’s medical director Nicola Baker found Genghis standing on a rocky hill, smiling and safe.\n\n**Impact** – Genghis survived a freezing night alone in rough terrain, showing bravery and some knowledge from outdoor survival classes. The rescue showed how teamwork, kindness, and careful searching can save lives. His family felt deep relief and gratitude.\n\n**What's next** – Experts remind parents to teach children to stay still if lost, making it easier for rescuers to find them. Genghis was taken to a hospital and reunited with his family, who will keep enjoying outdoor adventures safely.\n\n**One-sentence takeaway** – A brave boy’s faint cry and a caring community’s teamwork saved him from a freezing night alone in the mountains.",
+      "presentation_fr": "**Contexte** – Un garçon de 6 ans nommé Genghis Ahmed s'est perdu lors d'une randonnée familiale dans les montagnes froides près de Tucson, en Arizona. Il portait seulement un survêtement.\n\n**Ce qui s'est passé** – Après la disparition de Genghis le 5 décembre, plus de 50 personnes ont rejoint la recherche pour le retrouver. Les sauveteurs appelaient son nom toute la nuit. Le lendemain, un habitant a entendu un faible cri. Nicola Baker, directrice médicale de la Southern Arizona Rescue Association, a trouvé Genghis debout sur une colline rocheuse, souriant et sain et sauf.\n\n**Impact** – Genghis a survécu une nuit glaciale seul dans un terrain accidenté, montrant du courage et des connaissances grâce à des cours de survie en plein air. Le sauvetage a montré comment le travail d'équipe, la gentillesse et une recherche minutieuse peuvent sauver des vies. Sa famille a ressenti un profond soulagement et une grande gratitude.\n\n**Et ensuite** – Les experts rappellent aux parents d'apprendre aux enfants à rester immobiles s'ils se perdent, ce qui facilite la recherche par les sauveteurs. Genghis a été emmené à l'hôpital et réuni avec sa famille, qui continuera à profiter des aventures en plein air en toute sécurité.\n\n**Résumé en une phrase** – Le faible cri d'un garçon courageux et le travail d'équipe d'une communauté bienveillante l'ont sauvé d'une nuit glaciale seul dans les montagnes.",
+      "presentation_es": "**Contexto** – Un niño de 6 años llamado Genghis Ahmed se perdió durante una caminata familiar en las frías montañas cerca de Tucson, Arizona. Solo llevaba un chándal.\n\n**Qué pasó** – Después de que Genghis desapareciera el 5 de diciembre, más de 50 personas se unieron para buscarlo. Los rescatistas llamaban su nombre durante toda la noche. Al día siguiente, un vecino escuchó un débil llanto. Nicola Baker, directora médica de la Southern Arizona Rescue Association, encontró a Genghis de pie en una roca, sonriendo y a salvo.\n\n**Impacto** – Genghis sobrevivió una noche helada solo en un terreno difícil, mostrando valentía y algo de conocimiento gracias a cursos de supervivencia al aire libre. El rescate mostró cómo el trabajo en equipo, la amabilidad y la búsqueda cuidadosa pueden salvar vidas. Su familia sintió un gran alivio y gratitud.\n\n**Qué sigue** – Los expertos aconsejan a los padres enseñar a los niños a quedarse quietos si se pierden, para facilitar la búsqueda. Genghis fue llevado al hospital y reunido con su familia, que seguirá disfrutando de aventuras al aire libre con seguridad.\n\n**Resumen en una frase** – El débil llanto de un valiente niño y el trabajo en equipo de una comunidad solidaria lo salvaron de una noche helada solo en las montañas.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a successful community rescue effort saving a lost child in harsh conditions, demonstrating the impact of coordinated volunteer search teams and the importance of preparedness and kindness in emergencies. It has broad emotional resonance and tangible positive impact on the family and community.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_A-Faint-Cry-Led-Rescuers-to-Lost-Boy-Who-Survived-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_health_699ee6696fa5",
+      "date": "2026-12-23",
+      "category": "health",
+      "title": "Blood markers point to a new way to assess pulmonary hypertension risk",
+      "title_fr": "Des marqueurs sanguins montrent une nouvelle façon d’évaluer le risque d’hypertension pulmonaire",
+      "title_es": "Marcadores en sangre apuntan a una nueva forma de evaluar el riesgo de hipertensión pulmonar",
+      "hook": "Scientists find 10 blood proteins that can spot lung high blood pressure risk early, before people get sick.",
+      "hook_fr": "Des scientifiques trouvent 10 protéines dans le sang pour détecter tôt le risque d’hypertension pulmonaire, avant que la maladie n’apparaisse.",
+      "hook_es": "Científicos hallan 10 proteínas en sangre que pueden detectar temprano el riesgo de hipertensión pulmonar, antes de que aparezcan síntomas.",
+      "presentation": "**Context** – Pulmonary hypertension is a serious condition where blood pressure in the lungs is too high, making it hard to breathe and causing heart problems. Detecting it early is very important but has been hard.\n\n**What happened** – Brazilian researchers discovered 10 proteins in the blood that can show if someone might develop pulmonary hypertension, even before any symptoms appear. This research was recently completed and offers a new, less painful way to test for the disease early.\n\n**Impact** – This discovery means doctors could find out who is at risk sooner, allowing patients to get treatment earlier. It also helps scientists understand how the disease works, which might lead to new medicines.\n\n**What’s next** – Researchers will work on creating easy blood tests using these proteins and test them in hospitals. They will also explore new treatments based on this discovery.\n\n**One-sentence takeaway** – Ten special blood proteins could help doctors catch lung blood pressure problems early, saving lives and guiding new treatments.",
+      "presentation_fr": "**Contexte** – L’hypertension pulmonaire est une maladie grave où la pression sanguine dans les poumons est trop élevée, rendant la respiration difficile et affectant le cœur. La détection précoce est très importante mais difficile.\n\n**Ce qui s’est passé** – Des chercheurs brésiliens ont découvert 10 protéines dans le sang qui peuvent montrer si une personne risque de développer l’hypertension pulmonaire, même avant l’apparition des symptômes. Cette recherche récente offre une nouvelle méthode moins invasive pour détecter la maladie tôt.\n\n**Impact** – Cette découverte permettrait aux médecins de repérer les personnes à risque plus rapidement, donnant la chance d’un traitement plus précoce. Elle aide aussi les scientifiques à mieux comprendre la maladie pour trouver de nouveaux médicaments.\n\n**Prochaines étapes** – Les chercheurs vont développer des tests sanguins simples avec ces protéines et les essayer dans les hôpitaux. Ils vont aussi étudier de nouveaux traitements basés sur cette découverte.\n\n**Résumé en une phrase** – Dix protéines spéciales dans le sang pourraient aider à détecter tôt les problèmes de pression dans les poumons, sauver des vies et guider de nouveaux traitements.",
+      "presentation_es": "**Contexto** – La hipertensión pulmonar es una enfermedad grave donde la presión de la sangre en los pulmones es demasiado alta, dificultando la respiración y afectando el corazón. Detectarla a tiempo es muy importante pero difícil.\n\n**Qué pasó** – Investigadores brasileños descubrieron 10 proteínas en la sangre que pueden indicar si alguien podría desarrollar hipertensión pulmonar, incluso antes de que aparezcan síntomas. Esta investigación reciente ofrece una forma menos invasiva de detectar la enfermedad temprano.\n\n**Impacto** – Este hallazgo significa que los médicos podrían identificar a las personas en riesgo más rápido, permitiendo tratamientos tempranos. También ayuda a los científicos a entender mejor la enfermedad para crear nuevos medicamentos.\n\n**Qué sigue** – Los investigadores trabajarán en pruebas de sangre fáciles usando estas proteínas y las probarán en hospitales. También explorarán nuevos tratamientos basados en este descubrimiento.\n\n**Resumen en una frase** – Diez proteínas especiales en la sangre podrían ayudar a los médicos a detectar temprano problemas de presión en los pulmones, salvando vidas y guiando nuevos tratamientos.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-blood-markers-pulmonary-hypertension.html",
+      "published": "2026-12-22",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of blood protein markers for early detection of pulmonary hypertension represents a significant medical breakthrough with potential for early diagnosis and improved treatment, benefiting patients and healthcare broadly.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_Blood-markers-point-to-a-new-way-to-assess-pulmona.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_environment_581ec100e575",
+      "date": "2026-12-23",
+      "category": "environment",
+      "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+      "title_fr": "Jeunes guerriers Maasai échangent la chasse au lion contre les sports olympiques pour montrer leur bravoure",
+      "title_es": "Jóvenes guerreros Maasai cambian la caza de leones por deportes olímpicos para demostrar su valor",
+      "hook": "Maasai youth trade lion hunts for games in a bold new way to show strength and protect lions.",
+      "hook_fr": "Les jeunes Maasai troquent la chasse aux lions contre des jeux pour montrer leur force et protéger les lions.",
+      "hook_es": "Los jóvenes Maasai cambian la caza de leones por juegos para mostrar su fuerza y proteger a los leones.",
+      "presentation": "**Context** – The Maasai people have a tradition where young warriors prove their bravery by hunting lions. But lions are now endangered and need protection.\n\n**What happened** – In Kimana, Kenya, over 140 young Maasai warriors joined the seventh Maasai Olympics in 2026. Instead of hunting lions, they competed in sports like running, javelin, and rungu throwing to show their strength.\n\n**Impact** – This event helps protect lions by offering a new way for Maasai youth to become warriors without harming animals. It supports lion conservation and keeps Maasai cultural pride alive.\n\n**What's next** – The Maasai Olympics will continue every two years, encouraging more young people to choose sports over hunting and helping communities work with wildlife groups to reduce conflicts with lions.\n\n**One-sentence takeaway** – Maasai youth are proving their courage through sports, protecting lions and preserving their culture at the same time.",
+      "presentation_fr": "**Contexte** – Chez les Maasai, les jeunes guerriers prouvent leur bravoure en chassant les lions. Mais les lions sont maintenant en danger et doivent être protégés.\n\n**Ce qui s’est passé** – À Kimana, au Kenya, plus de 140 jeunes guerriers Maasai ont participé aux septièmes Jeux Olympiques Maasai en 2026. Au lieu de chasser les lions, ils ont montré leur force en courant, lançant le javelot et le rungu.\n\n**Impact** – Cet événement aide à protéger les lions en offrant une nouvelle façon aux jeunes Maasai de devenir guerriers sans nuire aux animaux. Il soutient la conservation des lions et garde la fierté culturelle Maasai.\n\n**Prochaines étapes** – Les Jeux Olympiques Maasai continueront tous les deux ans, encourageant plus de jeunes à choisir le sport plutôt que la chasse et aidant les communautés à travailler avec les groupes de protection des animaux.\n\n**Une phrase clé** – Les jeunes Maasai prouvent leur courage par le sport, protégeant les lions et leur culture en même temps.",
+      "presentation_es": "**Contexto** – Entre los Maasai, los jóvenes guerreros demuestran su valentía cazando leones. Pero los leones están en peligro y necesitan protección.\n\n**Qué pasó** – En Kimana, Kenia, más de 140 jóvenes guerreros Maasai participaron en la séptima edición de las Olimpiadas Maasai en 2026. En lugar de cazar leones, mostraron su fuerza corriendo y lanzando jabalina y rungu.\n\n**Impacto** – Este evento ayuda a proteger a los leones ofreciendo una nueva forma para que los jóvenes Maasai se conviertan en guerreros sin dañar a los animales. Apoya la conservación de los leones y mantiene viva la cultura Maasai.\n\n**Qué sigue** – Las Olimpiadas Maasai continuarán cada dos años, animando a más jóvenes a elegir el deporte en lugar de la caza y ayudando a las comunidades a trabajar con grupos de conservación.\n\n**Una frase clave** – Los jóvenes Maasai demuestran su valentía a través del deporte, protegiendo a los leones y su cultura al mismo tiempo.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The Maasai Olympics provide a culturally significant, community-led alternative to lion killing, promoting lion conservation and reducing human-wildlife conflict. This event has tangible positive impact on wildlife protection and local culture, with broad significance for conservation efforts and indigenous empowerment.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_Young-Maasai-warriors-swap-lion-killing-for-Olympi.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_technology_e93c4eb92831",
+      "date": "2026-12-23",
+      "category": "technology",
+      "title": "XPENG launches YOYO Robotaxi service for everyone in Guangzhou",
+      "title_fr": "XPENG lance le service Robotaxi YOYO pour tous à Guangzhou",
+      "title_es": "XPENG lanza el servicio Robotaxi YOYO para todos en Guangzhou",
+      "hook": "XPENG’s self-driving YOYO Robotaxi is now open to the public, bringing futuristic rides to Guangzhou streets.",
+      "hook_fr": "Le Robotaxi autonome YOYO de XPENG est désormais ouvert au public, apportant des trajets futuristes dans les rues de Guangzhou.",
+      "hook_es": "El Robotaxi autónomo YOYO de XPENG ya está abierto al público, llevando viajes futuristas a las calles de Guangzhou.",
+      "presentation": "**Context** – XPENG is a technology company in China that builds smart electric cars and self-driving robotaxis using advanced artificial intelligence.\n\n**What happened** – In late 2026, XPENG opened its YOYO Robotaxi, a Level 4 self-driving taxi service, to all people in certain parts of Guangzhou. Before this, only employees and invited users could try it. Now anyone can book rides using a WeChat app.\n\n**Impact** – This is one of the first times a fully self-driving taxi has been available to the public in a big city. It shows how AI can safely help people get around without drivers. The YOYO Robotaxi also uses smart features like seat massage and music, making rides comfortable and fun.\n\n**What's next** – XPENG will keep improving the service with user feedback and hopes to expand to more areas soon. They are also working with other companies worldwide to bring Robotaxi services to more cities.\n\n**One-sentence takeaway** – XPENG’s YOYO Robotaxi is making self-driving taxis a real and exciting part of city life in Guangzhou.\n",
+      "presentation_fr": "**Contexte** – XPENG est une entreprise technologique chinoise qui fabrique des voitures électriques intelligentes et des robotaxis autonomes utilisant une intelligence artificielle avancée.\n\n**Ce qui s'est passé** – Fin 2026, XPENG a ouvert son service Robotaxi YOYO, un taxi autonome de niveau 4, à tous les habitants de certaines zones de Guangzhou. Avant cela, seuls les employés et utilisateurs invités pouvaient l’essayer. Maintenant, tout le monde peut réserver via une application WeChat.\n\n**Impact** – C’est l’une des premières fois qu’un taxi totalement autonome est accessible au public dans une grande ville. Cela montre comment l’IA peut aider les gens à se déplacer en toute sécurité sans conducteur. Le Robotaxi YOYO offre aussi des fonctions confortables comme le massage des sièges et la musique.\n\n**À venir** – XPENG continuera à améliorer le service grâce aux retours des utilisateurs et espère étendre la zone de service bientôt. Ils collaborent aussi avec d’autres entreprises dans le monde pour déployer leurs robotaxis dans plus de villes.\n\n**Message clé** – Le Robotaxi YOYO de XPENG rend les taxis autonomes réels et passionnants dans la vie urbaine de Guangzhou.\n",
+      "presentation_es": "**Contexto** – XPENG es una empresa tecnológica china que fabrica autos eléctricos inteligentes y robotaxis autónomos usando inteligencia artificial avanzada.\n\n**Qué pasó** – A finales de 2026, XPENG abrió su servicio Robotaxi YOYO, un taxi autónomo nivel 4, a todo el público en ciertas áreas de Guangzhou. Antes, solo empleados y usuarios invitados podían usarlo. Ahora cualquiera puede reservar viajes con una app de WeChat.\n\n**Impacto** – Esta es una de las primeras veces que un taxi completamente autónomo está disponible para el público en una gran ciudad. Demuestra cómo la IA puede ayudar a las personas a moverse sin conductor, de forma segura. El Robotaxi YOYO también ofrece funciones cómodas como masaje en los asientos y música.\n\n**Qué sigue** – XPENG seguirá mejorando el servicio con opiniones de los usuarios y espera ampliar las zonas de servicio pronto. También trabaja con otras empresas globales para llevar los robotaxis a más ciudades.\n\n**Conclusión en una frase** – El Robotaxi YOYO de XPENG está haciendo que los taxis autónomos sean una parte real y emocionante de la vida urbana en Guangzhou.\n",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "XPENG's public launch of Level 4 Robotaxi service in Guangzhou represents a significant real-world deployment of advanced autonomous driving technology, offering tangible benefits in urban mobility and paving the way for global expansion. The story focuses on a concrete recent event with broad technological and societal impact, highlighting innovation in AI-powered transportation and sustainable smart city solutions.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_XPENG-Opens-Its-YOYO-Robotaxi-Service-to-the-Publi.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_human_rights_909985ea0a5a",
+      "date": "2026-12-23",
+      "category": "human_rights",
+      "title": "UN aid saves 95 million lives in 2026 amid crises in Yemen and DR Congo",
+      "title_fr": "L’aide de l’ONU sauve 95 millions de vies en 2026 malgré les crises au Yémen et en RDC",
+      "title_es": "La ayuda de la ONU salva 95 millones de vidas en 2026 pese a las crisis en Yemen y RDC",
+      "hook": "Despite huge challenges, the UN helped 95 million people in 2026, while urgent needs grow in Yemen and Congo.",
+      "hook_fr": "Malgré de grands défis, l’ONU a aidé 95 millions de personnes en 2026, alors que les besoins urgents augmentent au Yémen et en RDC.",
+      "hook_es": "A pesar de grandes desafíos, la ONU ayudó a 95 millones en 2026, mientras aumentan las necesidades urgentes en Yemen y Congo.",
+      "presentation": "**Context** – In 2026, many parts of the world faced serious emergencies like floods, disease outbreaks, and conflicts.\n\n**What happened** – The United Nations and partners provided life-saving help to 95 million people, even though they had less than half the funding needed. In Yemen, fighting has forced over 400,000 people to leave their homes, possibly doubling by next year. In eastern DR Congo, violence has stopped some Ebola response efforts.\n\n**Impact** – These efforts saved many lives and eased suffering during disasters and conflicts. But millions still need help, especially in Yemen and Congo where people face danger, illness, and lack of basic supplies.\n\n**What's next** – The UN is asking countries to give $37 billion in 2027 to reach 148 million people needing aid. They also urge protection for civilians and workers helping in these crises.\n\n**One-sentence takeaway** – Even with big challenges, the UN’s teamwork saved millions in 2026, but urgent help is still needed for those caught in war and disease.\n",
+      "presentation_fr": "**Contexte** – En 2026, de nombreuses régions du monde ont fait face à de graves urgences comme des inondations, des épidémies et des conflits.\n\n**Ce qui s’est passé** – Les Nations Unies et leurs partenaires ont apporté une aide vitale à 95 millions de personnes, malgré moins de la moitié des fonds nécessaires. Au Yémen, les combats ont forcé plus de 400 000 personnes à fuir leur domicile, un chiffre qui pourrait doubler l’an prochain. En RDC orientale, la violence a interrompu certaines actions contre Ebola.\n\n**Impact** – Ces efforts ont sauvé de nombreuses vies et réduit les souffrances lors de catastrophes et conflits. Mais des millions ont encore besoin d’aide, notamment au Yémen et en RDC où les populations manquent de sécurité, de soins et de ressources essentielles.\n\n**Prochaines étapes** – L’ONU demande aux pays de fournir 37 milliards de dollars en 2027 pour aider 148 millions de personnes dans le besoin. Elle appelle aussi à protéger les civils et les travailleurs humanitaires.\n\n**Message clé en une phrase** – Malgré de grands défis, la coopération de l’ONU a sauvé des millions en 2026, mais l’aide urgente reste indispensable pour ceux pris dans la guerre et la maladie.\n",
+      "presentation_es": "**Contexto** – En 2026, muchas partes del mundo enfrentaron emergencias graves como inundaciones, brotes de enfermedades y conflictos.\n\n**Qué pasó** – Las Naciones Unidas y sus socios brindaron ayuda vital a 95 millones de personas, aunque contaron con menos de la mitad de los fondos necesarios. En Yemen, los combates han obligado a más de 400,000 personas a abandonar sus hogares, y esta cifra podría duplicarse el próximo año. En el este de RDC, la violencia ha interrumpido algunas respuestas al Ébola.\n\n**Impacto** – Estos esfuerzos salvaron muchas vidas y aliviar el sufrimiento durante desastres y conflictos. Pero millones aún necesitan ayuda, especialmente en Yemen y RDC, donde enfrentan peligro, enfermedad y falta de suministros básicos.\n\n**Qué sigue** – La ONU pide a los países que donen 37 mil millones de dólares en 2027 para alcanzar a 148 millones de personas necesitadas. También insta a proteger a civiles y trabajadores humanitarios.\n\n**Mensaje clave en una frase** – A pesar de grandes desafíos, el trabajo en equipo de la ONU salvó millones en 2026, pero todavía se necesita ayuda urgente para quienes están atrapados en la guerra y la enfermedad.\n",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "published": "2026-12-22",
+      "sentiment_score": 0.7,
+      "reasoning": "The UN and partners successfully provided life-saving aid to 95 million people in 2026 despite severe funding shortfalls and access challenges, demonstrating effective humanitarian coordination and resilience. This has a broad positive impact on vulnerable populations across multiple crises, including Yemen and DR Congo, highlighting urgent humanitarian needs and ongoing efforts to protect and assist displaced and affected civilians.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_World-News-in-Brief-UN-aid-reaches-95-million-peop.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_space_a3db2beb8deb",
+      "date": "2026-12-23",
+      "category": "space",
+      "title": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
+      "title_fr": "Cette étoile ancienne récemment découverte est un mystérieux cadeau de Noël pour les astronomes",
+      "title_es": "Esta estrella antigua recién descubierta es un misterioso regalo de Navidad para los astrónomos",
+      "hook": "Astronomers unwrap a cosmic Christmas gift: a rare ancient star that could reveal secrets of the universe’s first stars.",
+      "hook_fr": "Les astronomes déballent un cadeau cosmique de Noël : une étoile ancienne rare qui pourrait révéler les secrets des premières étoiles de l’univers.",
+      "hook_es": "Los astrónomos reciben un regalo cósmico de Navidad: una estrella antigua rara que podría revelar secretos de las primeras estrellas del universo.",
+      "presentation": "**Context** – Shortly after the Big Bang, the first stars formed mostly from hydrogen and helium. These stars made heavier elements and spread them when they exploded, helping new stars to form.\n\n**What happened** – Astronomers found a star named DESI 1917 that is very old and unusual. It has almost no iron but many other heavy elements. This mix is different from any star seen before and might come from the universe’s very first stars.\n\n**Impact** – DESI 1917 could help scientists understand how the first stars lived and died, and how the universe changed in its early years. It is like a time capsule from over 13 billion years ago.\n\n**What’s next** – Researchers plan to study more stars like DESI 1917 to solve the mystery of its strange chemistry and learn more about the early universe.\n\n**One-sentence takeaway** – A newly discovered ancient star, with rare chemistry, shines light on the universe’s first stars and their explosive secrets.",
+      "presentation_fr": "**Contexte** – Peu après le Big Bang, les premières étoiles se sont formées principalement à partir d’hydrogène et d’hélium. Ces étoiles ont créé des éléments plus lourds qu’elles ont dispersés en explosant, aidant à la formation de nouvelles étoiles.\n\n**Ce qui s’est passé** – Les astronomes ont découvert une étoile nommée DESI 1917, très ancienne et inhabituelle. Elle contient presque pas de fer mais beaucoup d’autres éléments lourds. Ce mélange est différent de tout ce qui a été vu auparavant et pourrait venir des toutes premières étoiles de l’univers.\n\n**Impact** – DESI 1917 pourrait aider les scientifiques à comprendre comment les premières étoiles ont vécu et sont mortes, et comment l’univers a changé à ses débuts. C’est comme une capsule temporelle vieille de plus de 13 milliards d’années.\n\n**Prochaines étapes** – Les chercheurs prévoient d’étudier plus d’étoiles comme DESI 1917 pour résoudre le mystère de sa chimie étrange et en apprendre plus sur l’univers primitif.\n\n**Résumé en une phrase** – Une étoile ancienne découverte récemment, avec une chimie rare, éclaire les premières étoiles de l’univers et leurs secrets explosifs.",
+      "presentation_es": "**Contexto** – Poco después del Big Bang, las primeras estrellas se formaron principalmente de hidrógeno y helio. Estas estrellas crearon elementos más pesados que dispersaron al explotar, ayudando a formar nuevas estrellas.\n\n**Qué pasó** – Los astrónomos encontraron una estrella llamada DESI 1917, muy antigua y única. Tiene casi nada de hierro pero muchos otros elementos pesados. Esta mezcla es diferente a cualquier estrella vista antes y podría venir de las primeras estrellas del universo.\n\n**Impacto** – DESI 1917 podría ayudar a los científicos a entender cómo vivieron y murieron las primeras estrellas, y cómo cambió el universo en sus primeros años. Es como una cápsula del tiempo de más de 13 mil millones de años.\n\n**Qué sigue** – Los investigadores planean estudiar más estrellas como DESI 1917 para resolver el misterio de su extraña química y aprender más sobre el universo temprano.\n\n**Resumen en una frase** – Una estrella antigua recién descubierta, con química rara, ilumina las primeras estrellas del universo y sus secretos explosivos.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
+      "published": "2026-12-22",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of the ancient star DESI 1917 offers significant new insights into the early universe and the formation of the first stars, representing a meaningful advancement in astronomy with broad scientific impact and genuine excitement in the research community.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_This-newly-discovered-ancient-star-is-a-mysterious.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_culture_9843630ed031",
+      "date": "2026-12-23",
+      "category": "culture",
+      "title": "Girl, 12, discovers 700,000-year-old mammoth tooth on beach",
+      "title_fr": "Une fille de 12 ans découvre une dent de mammouth vieille de 700 000 ans sur la plage",
+      "title_es": "Niña de 12 años encuentra un diente de mamut de 700,000 años en la playa",
+      "hook": "A 12-year-old girl finds a giant mammoth tooth nearly lost to the sea, unlocking a piece of prehistoric history.",
+      "hook_fr": "Une fille de 12 ans trouve une énorme dent de mammouth presque perdue en mer, révélant un morceau d’histoire préhistorique.",
+      "hook_es": "Una niña de 12 años encuentra un gran diente de mamut casi perdido en el mar, revelando un pedazo de historia prehistórica.",
+      "presentation": "**Context** – A young girl named Jess loves searching for fossils near her home in Suffolk, England.\n\n**What happened** – While walking on Covehithe beach in February with her mum, Jess found a fossilized tooth. Experts at the University of East Anglia confirmed it is a 700,000-year-old tooth from a steppe mammoth, a giant prehistoric animal.\n\n**Impact** – Jess’s discovery connects us to a time hundreds of thousands of years ago, showing how exciting and real history can be. It also encourages curiosity about nature and the past.\n\n**What's next** – Jess plans to keep the tooth on a shelf as a special treasure. Scientists may study it further to learn more about mammoths and the ancient world.\n\n**One-sentence takeaway** – A curious 12-year-old’s fossil find brings a giant mammoth’s story back to life after 700,000 years.",
+      "presentation_fr": "**Contexte** – Une jeune fille nommée Jess adore chercher des fossiles près de chez elle à Suffolk, en Angleterre.\n\n**Ce qui s'est passé** – En se promenant sur la plage de Covehithe en février avec sa maman, Jess a trouvé une dent fossilisée. Des experts de l’Université de East Anglia ont confirmé qu’il s’agit d’une dent de mammouth des steppes vieille de 700 000 ans, un grand animal préhistorique.\n\n**Impact** – La découverte de Jess nous relie à une époque il y a des centaines de milliers d’années, montrant à quel point l’histoire peut être passionnante et réelle. Cela encourage aussi la curiosité pour la nature et le passé.\n\n**La suite** – Jess prévoit de garder la dent sur une étagère comme un trésor spécial. Les scientifiques pourraient l’étudier davantage pour en apprendre plus sur les mammouths et le monde ancien.\n\n**Résumé en une phrase** – La découverte d’un fossile par une fille curieuse de 12 ans redonne vie à l’histoire d’un grand mammouth après 700 000 ans.",
+      "presentation_es": "**Contexto** – Una niña llamada Jess disfruta buscar fósiles cerca de su casa en Suffolk, Inglaterra.\n\n**Qué pasó** – En febrero, mientras caminaba con su mamá en la playa de Covehithe, Jess encontró un diente fosilizado. Expertos de la Universidad de East Anglia confirmaron que es un diente de mamut de las estepas de 700,000 años, un enorme animal prehistórico.\n\n**Impacto** – El hallazgo de Jess nos conecta con un tiempo hace cientos de miles de años, mostrando cuán emocionante y real puede ser la historia. También inspira curiosidad sobre la naturaleza y el pasado.\n\n**Qué sigue** – Jess planea conservar el diente en una repisa como un tesoro especial. Los científicos podrían estudiarlo más para aprender sobre los mamuts y el mundo antiguo.\n\n**Resumen en una frase** – El descubrimiento de un fósil por una niña curiosa de 12 años revive la historia de un enorme mamut después de 700,000 años.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23",
+      "sentiment_score": 0.8,
+      "reasoning": "A young girl discovering a 700,000-year-old mammoth tooth confirmed by experts highlights an inspiring connection to prehistoric history, fostering curiosity and appreciation for natural heritage. The story has tangible educational and cultural value beyond a private anecdote.",
+      "read_time_sec": 46,
+      "photo": {
+        "url": "public/images/news_image_Girl-12-finds-700000-year-old-mammoth-tooth.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-23_everyday_heroes_baa982eb5c5d",
+      "date": "2026-12-23",
+      "category": "everyday_heroes",
+      "title": "Three Fifth Graders Raise Over $4,500 for Teacher Facing Husband’s Brain Cancer",
+      "title_fr": "Trois élèves de cinquième récoltent plus de 4 500 $ pour l’enseignante dont le mari est atteint d’un cancer du cerveau",
+      "title_es": "Tres alumnos de quinto grado recaudan más de $4,500 para la maestra tras el diagnóstico de cáncer cerebral de su esposo",
+      "hook": "Three brave fifth graders sold hot chocolate to help their teacher’s family after tough cancer news.",
+      "hook_fr": "Trois courageux élèves de cinquième ont vendu du chocolat chaud pour aider la famille de leur enseignante après une dure nouvelle.",
+      "hook_es": "Tres valientes alumnos de quinto grado vendieron chocolate caliente para ayudar a la familia de su maestra tras una dura noticia.",
+      "presentation": "**Context** – At the start of the school year, teacher Melissa Port shared with her fifth grade class that her husband was diagnosed with a serious brain cancer.\n\n**What happened** – Moved by the news, students Danny, Ari, and Devyn set up a hot chocolate stand. They expected to raise a few hundred dollars but ended up collecting over $4,500 in just two hours.\n\n**Impact** – Their kindness brought the community together and gave Melissa’s family much-needed financial support during a difficult time.\n\n**What’s next** – The students surprised their teacher with the money, and a GoFundMe page continues to raise funds to help the family.\n\n**One-sentence takeaway** – Three caring fifth graders turned a hot chocolate stand into a powerful act of love and support for their teacher’s family.",
+      "presentation_fr": "**Contexte** – Au début de l’année scolaire, l’enseignante Melissa Port a annoncé à sa classe que son mari souffrait d’un grave cancer du cerveau.\n\n**Ce qui s’est passé** – Touchés par la nouvelle, les élèves Danny, Ari et Devyn ont organisé un stand de chocolat chaud. Ils espéraient récolter quelques centaines de dollars, mais ont finalement collecté plus de 4 500 $ en seulement deux heures.\n\n**Impact** – Leur gentillesse a rassemblé la communauté et apporté un soutien financier essentiel à la famille de Melissa pendant cette période difficile.\n\n**Ce qui suit** – Les élèves ont surpris leur enseignante avec l’argent, et une page GoFundMe continue de collecter des fonds pour aider la famille.\n\n**Message clé** – Trois élèves attentionnés ont transformé un stand de chocolat chaud en un acte puissant d’amour et de soutien pour la famille de leur enseignante.",
+      "presentation_es": "**Contexto** – Al comenzar el año escolar, la maestra Melissa Port contó a su clase que su esposo tenía un cáncer cerebral grave.\n\n**Qué pasó** – Conmovidos por la noticia, los estudiantes Danny, Ari y Devyn montaron un puesto de chocolate caliente. Esperaban recaudar unos cientos de dólares, pero juntaron más de $4,500 en solo dos horas.\n\n**Impacto** – Su bondad unió a la comunidad y brindó un apoyo financiero muy necesario a la familia de Melissa en un momento difícil.\n\n**Qué sigue** – Los estudiantes sorprendieron a su maestra con el dinero, y una página de GoFundMe sigue recaudando fondos para ayudar a la familia.\n\n**Conclusión en una frase** – Tres alumnos solidarios convirtieron un puesto de chocolate caliente en un poderoso acto de amor y apoyo para la familia de su maestra.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.85,
+      "reasoning": "Three young students organized a community fundraiser that raised significant financial support for their teacher's family facing a serious health crisis, demonstrating grassroots compassion and impactful local solidarity.",
+      "read_time_sec": 43,
+      "photo": {
+        "url": "public/images/news_image_Three-Fifth-Graders-Raise-More-Than-4500-for-Their.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

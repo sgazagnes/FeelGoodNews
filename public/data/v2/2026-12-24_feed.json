@@ -1,0 +1,638 @@
+{
+  "version": 2,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:41:09Z",
+  "category_summaries": {
+    "health": {
+      "en": "Promising advances in health include a hopeful new vaccine for stomach cancer, effective digital support boosting teen spine surgery recovery, and Kenya successfully ending its Ebola outbreak.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Inspired by dedication and youthful passion, communities are restoring nature and combating pollution, as beavers return after centuries and young people lead the way toward a greener future.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Today's technology highlights showcase inspiring advances in solar energy efficiency, innovative ways to observe the unseen at the atomic level, and exciting breakthroughs in understanding natural patterns through scientific exploration.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "A historic legacy of justice inspires hope as a wrongful conviction is overturned, global leadership advances with a new UN caretaker Secretary-General, and a heartfelt Christmas ceasefire brings a moment of peace amid conflict.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Today’s space news celebrates humanity’s enduring exploration spirit with NASA’s Curiosity rover breaking records, SpaceX’s Starship advancing toward a historic launch, and new gravitational wave discoveries unveiling cosmic mysteries.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "Recent discoveries and restorations in art and archaeology are beautifully bringing ancient history and cultural heritage to life, celebrating timeless creativity and human connection.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Heartwarming stories this season celebrate joyful connections, enduring kindness, and cherished traditions that brighten lives across generations and around the world.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-9bc69ad003",
+      "kind": "today_news",
+      "question": {
+        "en": "How much plastic waste did Andreas Noe collect on Portugal’s coastline over seven years?",
+        "fr": "Combien de déchets plastiques Andreas Noe a-t-il ramassés sur la côte portugaise en sept ans ?",
+        "es": "¿Cuánto plástico recogió Andreas Noe en la costa de Portugal durante siete años?"
+      },
+      "options": {
+        "en": [
+          "1.6 tons",
+          "3.2 tons",
+          "0.8 tons"
+        ],
+        "fr": [
+          "1,6 tonnes",
+          "3,2 tonnes",
+          "0,8 tonnes"
+        ],
+        "es": [
+          "1,6 toneladas",
+          "3,2 toneladas",
+          "0,8 toneladas"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states Andreas Noe collected about 1.6 tons of plastic waste over seven years.",
+        "fr": "L'article indique qu'Andreas Noe a ramassé environ 1,6 tonne de déchets plastiques en sept ans.",
+        "es": "El artículo indica que Andreas Noe recogió aproximadamente 1,6 toneladas de desechos plásticos en siete años."
+      },
+      "source": "Good News Network",
+      "source_story_url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/"
+    },
+    {
+      "id": "fact-girls-school",
+      "kind": "factfulness",
+      "question": {
+        "en": "Roughly what percentage of primary-school-age girls worldwide are enrolled in school?",
+        "fr": "Quel pourcentage de filles en âge d'aller à l'école primaire dans le monde sont scolarisées ?",
+        "es": "¿Qué porcentaje de niñas en edad de escuela primaria en el mundo están escolarizadas?"
+      },
+      "options": {
+        "en": [
+          "About 55%",
+          "About 72%",
+          "Nearly 90%"
+        ],
+        "fr": [
+          "Environ 55 %",
+          "Environ 72 %",
+          "Près de 90 %"
+        ],
+        "es": [
+          "Un 55 %",
+          "Un 72 %",
+          "Casi el 90 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Nearly 9 in 10 primary-age girls worldwide attend school today, closing historic gender gaps in education across dozens of countries.",
+        "fr": "Près de 9 filles sur 10 dans le monde vont aujourd'hui à l'école primaire, réduisant fortement les écarts historiques.",
+        "es": "Casi 9 de cada 10 niñas en edad escolar primaria asisten hoy a la escuela en todo el mundo."
+      },
+      "source": "UNESCO / World Bank"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-24_health_76920a911e73",
+      "date": "2026-12-24",
+      "category": "health",
+      "title": "Experimental vaccine shows promise in protecting against stomach cancer",
+      "title_fr": "Un vaccin expérimental prometteur contre le cancer de l’estomac",
+      "title_es": "Vacuna experimental muestra promesa en la protección contra el cáncer de estómago",
+      "hook": "A new vaccine stops stomach cancer in mice by boosting the body's natural defense against harmful bacteria.",
+      "hook_fr": "Un nouveau vaccin empêche le cancer de l’estomac chez la souris en renforçant la défense naturelle contre une bactérie nocive.",
+      "hook_es": "Una nueva vacuna detiene el cáncer de estómago en ratones al fortalecer la defensa natural del cuerpo contra una bacteria dañina.",
+      "presentation": "**Context** – Stomach cancer is a serious disease often linked to a common stomach bacterium called Helicobacter pylori. This bacterium causes inflammation that can lead to cancer in some people.\n\n**What happened** – Scientists at Umeå University in Sweden discovered how the immune system naturally protects the stomach by producing special antibodies that block this bacterium from sticking to the stomach lining. Using this knowledge, they created a vaccine that helped mice produce these protective antibodies and completely prevented stomach cancer in the mice.\n\n**Impact** – This vaccine could one day offer a new way to stop stomach cancer before it starts, without relying on antibiotics that can cause other problems. Since stomach cancer affects around 1 million people each year worldwide, this discovery could save many lives.\n\n**What's next** – Researchers need to test the vaccine in humans to see if it works as well as it did in mice. They also want to explore using the protective antibodies directly as a treatment.\n\n**One-sentence takeaway** – A new vaccine that boosts the body’s natural defense shows exciting promise in preventing stomach cancer caused by a common bacterium.\n",
+      "presentation_fr": "**Contexte** – Le cancer de l’estomac est une maladie grave souvent liée à une bactérie commune appelée Helicobacter pylori. Cette bactérie cause une inflammation qui peut conduire au cancer chez certaines personnes.\n\n**Ce qui s’est passé** – Des scientifiques de l’université d’Umeå en Suède ont découvert comment le système immunitaire protège naturellement l’estomac en produisant des anticorps spéciaux bloquant cette bactérie. Grâce à cette découverte, ils ont créé un vaccin qui a aidé des souris à produire ces anticorps protecteurs et a complètement empêché le cancer de l’estomac chez elles.\n\n**Impact** – Ce vaccin pourrait un jour offrir une nouvelle façon de prévenir le cancer de l’estomac sans utiliser d’antibiotiques qui peuvent poser d’autres problèmes. Comme le cancer de l’estomac touche environ 1 million de personnes dans le monde chaque année, cette découverte pourrait sauver de nombreuses vies.\n\n**À venir** – Les chercheurs doivent tester ce vaccin chez l’humain pour voir s’il est aussi efficace que chez la souris. Ils veulent aussi explorer l’utilisation directe des anticorps protecteurs comme traitement.\n\n**Résumé en une phrase** – Un nouveau vaccin qui renforce la défense naturelle du corps montre un grand espoir pour prévenir le cancer de l’estomac causé par une bactérie courante.\n",
+      "presentation_es": "**Contexto** – El cáncer de estómago es una enfermedad grave que a menudo está relacionada con una bacteria común llamada Helicobacter pylori. Esta bacteria causa inflamación que puede conducir al cáncer en algunas personas.\n\n**Qué pasó** – Científicos de la Universidad de Umeå en Suecia descubrieron cómo el sistema inmunológico protege naturalmente el estómago produciendo anticuerpos especiales que bloquean a esta bacteria para que no se adhiera al revestimiento del estómago. Usando este conocimiento, crearon una vacuna que ayudó a ratones a producir estos anticuerpos protectores y previno completamente el cáncer de estómago en ellos.\n\n**Impacto** – Esta vacuna podría ofrecer una nueva forma de prevenir el cáncer de estómago antes de que comience, sin depender de antibióticos que pueden causar otros problemas. Dado que el cáncer de estómago afecta a alrededor de 1 millón de personas cada año en todo el mundo, este descubrimiento podría salvar muchas vidas.\n\n**Qué sigue** – Los investigadores necesitan probar la vacuna en humanos para ver si funciona tan bien como en ratones. También quieren explorar el uso directo de los anticuerpos protectores como tratamiento.\n\n**Conclusión en una frase** – Una nueva vacuna que fortalece la defensa natural del cuerpo muestra una gran promesa para prevenir el cáncer de estómago causado por una bacteria común.\n",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "This article reports a significant scientific breakthrough where researchers developed an experimental vaccine that prevents stomach cancer in mice by enhancing the immune system's natural defense against Helicobacter pylori. The discovery has broad implications for preventing a major global cancer burden, addressing antibiotic resistance concerns, and opening new preventive and therapeutic avenues. The story is recent, evidence-based, and involves a large international collaboration, demonstrating meaningful real-world impact beyond anecdote or routine news.",
+      "read_time_sec": 63,
+      "photo": {
+        "url": "public/images/news_image_Experimental-vaccine-shows-promise-in-protecting-a.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_environment_3dd39331aeaf",
+      "date": "2026-12-24",
+      "category": "environment",
+      "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+      "title_fr": "Un homme a passé 7 ans à ramasser du plastique sur la côte portugaise – 1,6 tonne et un million de mégots",
+      "title_es": "Hombre pasó 7 años recogiendo plástico en la costa de Portugal – 1,6 toneladas y un millón de colillas",
+      "hook": "A man walked thousands of miles around Portugal’s shores, collecting 1.6 tons of plastic and 1 million cigarette butts.",
+      "hook_fr": "Un homme a parcouru des milliers de kilomètres sur les côtes du Portugal, ramassant 1,6 tonne de plastique et un million de mégots.",
+      "hook_es": "Un hombre caminó miles de kilómetros por las costas de Portugal, recogiendo 1,6 toneladas de plástico y un millón de colillas.",
+      "presentation": "**Context** – Andreas Noe, a man from Germany known as the Trash Traveller, started a project in 2019 to clean up Portugal’s beaches.\n\n**What happened** – Over seven years, he walked along Portugal’s mainland and islands, picking up about 1.6 tons of plastic waste and 1.1 million cigarette butts. He traveled over 1,300 miles, meeting locals, schoolchildren, and environmental groups who helped him clean.\n\n**Impact** – His work showed how big the plastic pollution problem is and how trash travels far across oceans. It also inspired many people to learn about and help protect the environment.\n\n**What’s next** – Andreas now shares what he learned through talks and workshops to teach others about plastic pollution and how to reduce it.\n\n**One-sentence takeaway** – One man’s long journey cleaned beaches and opened eyes to the problem of plastic pollution in Portugal.",
+      "presentation_fr": "**Contexte** – Andreas Noe, un Allemand surnommé le Voyageur des Déchets, a commencé en 2019 un projet pour nettoyer les plages du Portugal.\n\n**Ce qui s’est passé** – Pendant sept ans, il a marché le long de la côte et des îles portugaises, ramassant environ 1,6 tonne de déchets plastiques et 1,1 million de mégots. Il a parcouru plus de 2 100 kilomètres, rencontrant des habitants, des élèves et des groupes environnementaux qui l’ont aidé.\n\n**Impact** – Son travail a montré l’ampleur de la pollution plastique et la façon dont les déchets voyagent loin sur les océans. Il a aussi inspiré beaucoup de gens à protéger la nature.\n\n**La suite** – Andreas partage maintenant ses découvertes lors de conférences et d’ateliers pour sensibiliser les autres à la pollution plastique.\n\n**Résumé en une phrase** – Le long voyage d’un homme a nettoyé des plages et ouvert les yeux sur le problème de la pollution plastique au Portugal.",
+      "presentation_es": "**Contexto** – Andreas Noe, un hombre de Alemania conocido como el Viajero de la Basura, comenzó en 2019 un proyecto para limpiar las playas de Portugal.\n\n**Qué pasó** – Durante siete años, caminó por la costa y las islas portuguesas, recogiendo cerca de 1,6 toneladas de residuos plásticos y 1,1 millones de colillas. Recorrió más de 2,100 kilómetros, encontrándose con locales, escolares y grupos ambientales que lo ayudaron.\n\n**Impacto** – Su trabajo mostró la gran magnitud de la contaminación plástica y cómo la basura viaja lejos por los océanos. También inspiró a muchas personas a proteger el medio ambiente.\n\n**Qué sigue** – Andreas ahora comparte lo aprendido en charlas y talleres para enseñar sobre la contaminación plástica y cómo reducirla.\n\n**Resumen en una frase** – El largo viaje de un hombre limpió playas y abrió los ojos al problema de la contaminación plástica en Portugal.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "A single individual's sustained effort over 7 years to remove a massive amount of plastic pollution from Portugal's coastline demonstrates significant positive environmental impact, raises public awareness, and involves community engagement, making it a meaningful and inspiring environmental story.",
+      "read_time_sec": 47,
+      "photo": {
+        "url": "public/images/news_image_Man-Spent-7-Years-Picking-up-Plastic-on-Portugals-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_technology_50ae80cffdd0",
+      "date": "2026-12-24",
+      "category": "technology",
+      "title": "Physicists use light to “see” an atom, without actually illuminating it",
+      "title_fr": "Des physiciens utilisent la lumière pour « voir » un atome sans l’éclairer directement",
+      "title_es": "Físicos usan luz para “ver” un átomo sin iluminarlo directamente",
+      "hook": "Scientists have found a way to detect an atom’s state using light—without shining light directly on the atom!",
+      "hook_fr": "Les scientifiques ont trouvé comment détecter l’état d’un atome grâce à la lumière—sans l’éclairer directement !",
+      "hook_es": "¡Científicos descubren cómo detectar el estado de un átomo usando luz sin iluminarlo directamente!",
+      "presentation": "**Context** – Measuring an atom’s quantum state usually means shining light on it, which can destroy the state and slow down quantum computers.\n\n**What happened** – MIT physicists used a special kind of light called polaritons, which are part light and part matter, to sense an atom’s quantum state from a distance without directly lighting it up.\n\n**Impact** – This new method can read an atom’s state over 100 times faster and without harm, helping future quantum computers work more quickly and reliably.\n\n**What's next** – Researchers will continue improving this technique to speed up quantum computers and build more powerful machines that use thousands of atoms as qubits.\n\n**One-sentence takeaway** – Using light in a clever new way, scientists can now ‘see’ atoms without shining light on them, opening doors to faster quantum computers.",
+      "presentation_fr": "**Contexte** – Mesurer l’état quantique d’un atome signifie souvent l’éclairer, ce qui peut détruire cet état et ralentir les ordinateurs quantiques.\n\n**Ce qui s’est passé** – Des physiciens du MIT ont utilisé un type spécial de lumière appelé polaritons, à la fois lumière et matière, pour détecter l’état quantique d’un atome à distance, sans l’éclairer directement.\n\n**Impact** – Cette méthode nouvelle peut lire l’état d’un atome plus de 100 fois plus vite et sans l’endommager, aidant les futurs ordinateurs quantiques à être plus rapides et fiables.\n\n**Prochaines étapes** – Les chercheurs vont continuer à améliorer cette technique pour accélérer les ordinateurs quantiques et construire des machines plus puissantes utilisant des milliers d’atomes comme qubits.\n\n**Message-clé en une phrase** – Grâce à une nouvelle façon ingénieuse d’utiliser la lumière, les scientifiques peuvent désormais « voir » des atomes sans les éclairer, ouvrant la voie à des ordinateurs quantiques plus rapides.",
+      "presentation_es": "**Contexto** – Medir el estado cuántico de un átomo normalmente requiere iluminarlo, lo que puede destruir ese estado y ralentizar las computadoras cuánticas.\n\n**Qué pasó** – Físicos del MIT usaron un tipo especial de luz llamada polaritones, que es parte luz y parte materia, para detectar el estado cuántico de un átomo desde lejos sin iluminarlo directamente.\n\n**Impacto** – Este método puede leer el estado de un átomo más de 100 veces más rápido y sin dañarlo, ayudando a que las futuras computadoras cuánticas sean más rápidas y estables.\n\n**Qué sigue** – Los investigadores seguirán mejorando esta técnica para acelerar las computadoras cuánticas y construir máquinas más poderosas que usen miles de átomos como qubits.\n\n**Conclusión en una frase** – Usando la luz de una manera ingeniosa, los científicos ahora pueden “ver” átomos sin iluminarlos, abriendo camino a computadoras cuánticas más rápidas.",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "The article describes a significant recent scientific breakthrough in nondestructive quantum state measurement using polaritons, which could accelerate quantum computer read-out processes. This advancement has broad implications for the development of scalable, stable quantum computing technology, representing a positive real-world impact with clear substance and significance beyond a niche academic context.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "public/images/news_image_Physicists-use-light-to-see-an-atom-without-actual.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_human_rights_ab327814f4c2",
+      "date": "2026-12-24",
+      "category": "human_rights",
+      "title": "Judge Frees Man Wrongfully Jailed for Nearly 20 Years, Honoring Grandfather’s Civil Rights Legacy",
+      "title_fr": "Un juge libère un homme emprisonné à tort pendant près de 20 ans, honorant l’héritage des droits civiques de son grand-père",
+      "title_es": "Un juez libera a un hombre encarcelado injustamente casi 20 años, honrando el legado de derechos civiles de su abuelo",
+      "hook": "A Memphis judge’s heartfelt words go viral after freeing a man wrongly imprisoned for almost two decades.",
+      "hook_fr": "Les paroles touchantes d’un juge de Memphis deviennent virales après avoir libéré un homme injustement emprisonné pendant presque deux décennies.",
+      "hook_es": "Las emotivas palabras de un juez de Memphis se vuelven virales tras liberar a un hombre condenado erróneamente por casi dos décadas.",
+      "presentation": "**Context** – Judge Javier Bailey II of Memphis comes from a family with a powerful civil rights history. His grandfather, Walter L. Bailey Jr., represented Martin Luther King Jr. and fought for justice decades ago.\n\n**What happened** – On December 18, Judge Bailey overturned the conviction of Andrew Hayes, who spent nearly 20 years in prison for a murder he did not commit. Hayes was convicted after a false confession during a long police interrogation.\n\n**Impact** – This decision means Hayes is finally free to live his life and celebrate with family after losing two decades. The judge’s emotional speech recognized the pain of lost years and the importance of correcting such wrongs.\n\n**What’s next** – Hayes will begin rebuilding his life with the love and support of his family. The case also raises awareness about wrongful convictions and the need for justice reform.\n\n**One-sentence takeaway** – A judge’s powerful act of justice frees a man after 20 years, carrying forward a family legacy of fighting for what’s right.",
+      "presentation_fr": "**Contexte** – Le juge Javier Bailey II de Memphis vient d’une famille au fort héritage des droits civiques. Son grand-père, Walter L. Bailey Jr., a représenté Martin Luther King Jr. et lutté pour la justice il y a des décennies.\n\n**Ce qui s’est passé** – Le 18 décembre, le juge Bailey a annulé la condamnation d’Andrew Hayes, qui a passé près de 20 ans en prison pour un meurtre qu’il n’a pas commis. Hayes avait été condamné après une fausse confession lors d’une longue interrogation policière.\n\n**Impact** – Cette décision signifie que Hayes est enfin libre de vivre sa vie et de célébrer avec sa famille après avoir perdu deux décennies. Le discours émouvant du juge a reconnu la douleur des années perdues et l’importance de corriger ces erreurs.\n\n**Ce qui va suivre** – Hayes va commencer à reconstruire sa vie avec l’amour et le soutien de sa famille. Cette affaire sensibilise aussi aux erreurs judiciaires et au besoin de réformes pour la justice.\n\n**Résumé en une phrase** – L’acte puissant d’un juge rend justice en libérant un homme après 20 ans, perpétuant un héritage familial de lutte pour ce qui est juste.",
+      "presentation_es": "**Contexto** – El juez Javier Bailey II de Memphis proviene de una familia con un poderoso legado en derechos civiles. Su abuelo, Walter L. Bailey Jr., representó a Martin Luther King Jr. y luchó por la justicia hace décadas.\n\n**Qué pasó** – El 18 de diciembre, el juez Bailey anuló la condena de Andrew Hayes, quien pasó casi 20 años en prisión por un asesinato que no cometió. Hayes fue condenado tras una confesión falsa durante un largo interrogatorio policial.\n\n**Impacto** – Esta decisión significa que Hayes finalmente es libre para vivir su vida y celebrar con su familia después de perder dos décadas. El emotivo discurso del juez reconoció el dolor de los años perdidos y la importancia de corregir estas injusticias.\n\n**Qué sigue** – Hayes comenzará a reconstruir su vida con el amor y apoyo de su familia. El caso también aumenta la conciencia sobre condenas erróneas y la necesidad de reforma en la justicia.\n\n**Conclusión en una frase** – El poderoso acto de justicia de un juez libera a un hombre tras 20 años, llevando adelante un legado familiar de lucha por lo correcto.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a significant legal correction where a judge overturned a wrongful conviction, freeing a man who spent nearly 20 years in prison for a crime he did not commit. This has a profound positive real-world impact on justice and human rights, addressing systemic injustice and wrongful imprisonment. The case involves new evidence and community efforts, and the judge's emotional speech adds depth and public awareness to wrongful convictions. The story is concrete, recent, and meaningful beyond a private or celebrity context.",
+      "read_time_sec": 56,
+      "photo": {
+        "url": "public/images/news_image_His-Grandfather-Represented-MLK-Now-This-Judge-Is-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_space_8dd0f9d03c62",
+      "date": "2026-12-24",
+      "category": "space",
+      "title": "NASA’s Curiosity rover sets record as longest-running mission on Mars",
+      "title_fr": "Le rover Curiosity de la NASA établit le record de la mission la plus longue sur Mars",
+      "title_es": "El rover Curiosity de la NASA establece récord como la misión más larga en Marte",
+      "hook": "NASA’s Curiosity rover celebrates a new record with a special selfie after exploring Mars for over 5,100 days!",
+      "hook_fr": "Le rover Curiosity de la NASA fête un nouveau record avec un selfie spécial après avoir exploré Mars pendant plus de 5 100 jours !",
+      "hook_es": "¡El rover Curiosity de la NASA celebra un nuevo récord con una selfie especial después de explorar Marte por más de 5,100 días!",
+      "presentation": "**Context** – NASA’s Curiosity rover landed on Mars in 2012 to explore Gale Crater and study the planet’s surface.\n\n**What happened** – On December 23, 2026, Curiosity worked on Mars for 5,112 Martian days, breaking the record for the longest mission on Mars. To celebrate, it took a special selfie showing the dusty rover with Mars’ rocky landscape in the background.\n\n**Impact** – This achievement shows how strong and reliable Curiosity is, helping scientists learn more about Mars for over 14 years. It also inspires people about space exploration and the technology that makes it possible.\n\n**What’s next** – Curiosity will keep exploring and sending back important information about Mars’ rocks and soil, helping prepare for future missions.\n\n**One-sentence takeaway** – NASA’s Curiosity rover keeps making history by exploring Mars longer than any mission before it, capturing a memorable selfie along the way.",
+      "presentation_fr": "**Contexte** – Le rover Curiosity de la NASA a atterri sur Mars en 2012 pour explorer le cratère Gale et étudier la surface de la planète.\n\n**Ce qui s’est passé** – Le 23 décembre 2026, Curiosity a travaillé sur Mars pendant 5 112 jours martiens, battant le record de la mission la plus longue sur Mars. Pour célébrer, il a pris un selfie spécial montrant le rover couvert de poussière avec le paysage rocheux de Mars en arrière-plan.\n\n**Impact** – Cette réussite montre la solidité et la fiabilité de Curiosity, aidant les scientifiques à en apprendre davantage sur Mars depuis plus de 14 ans. Cela inspire aussi les gens à propos de l’exploration spatiale et de la technologie qui la rend possible.\n\n**Ce qui suit** – Curiosity continuera d’explorer et d’envoyer des informations importantes sur les roches et le sol de Mars, aidant à préparer les futures missions.\n\n**Une phrase clé** – Le rover Curiosity de la NASA continue de faire l’histoire en explorant Mars plus longtemps que toute mission précédente, prenant un selfie mémorable en chemin.",
+      "presentation_es": "**Contexto** – El rover Curiosity de la NASA aterrizó en Marte en 2012 para explorar el cráter Gale y estudiar la superficie del planeta.\n\n**Qué pasó** – El 23 de diciembre de 2026, Curiosity trabajó en Marte durante 5,112 días marcianos, rompiendo el récord de la misión más larga en Marte. Para celebrar, tomó una selfie especial mostrando el rover cubierto de polvo con el paisaje rocoso de Marte al fondo.\n\n**Impacto** – Este logro muestra lo fuerte y confiable que es Curiosity, ayudando a los científicos a aprender más sobre Marte durante más de 14 años. También inspira a las personas sobre la exploración espacial y la tecnología que la hace posible.\n\n**Qué sigue** – Curiosity seguirá explorando y enviando información importante sobre las rocas y el suelo de Marte, ayudando a preparar futuras misiones.\n\n**Una frase clave** – El rover Curiosity de la NASA sigue haciendo historia al explorar Marte más tiempo que cualquier misión anterior, capturando una selfie memorable en el camino.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "NASA's Curiosity rover breaking the record for longest-operating mission on Mars represents a significant milestone in space exploration with broad scientific and inspirational impact, demonstrating durable robotic technology and ongoing valuable data collection about Mars.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_NASAs-Curiosity-Mars-Rover-Becomes-Longest-Operati.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_culture_d12508678937",
+      "date": "2026-12-24",
+      "category": "culture",
+      "title": "Archaeologists uncover stunning pebble mosaic at Aristotle’s school where Alexander the Great learned",
+      "title_fr": "Des archéologues découvrent une mosaïque en galets à l’école d’Aristote où Alexandre le Grand a étudié",
+      "title_es": "Arqueólogos descubren impresionante mosaico de guijarros en la escuela de Aristóteles donde estudió Alejandro Magno",
+      "hook": "A colorful pebble floor with blooming flowers and gold-adorned nymphs shines new light on Alexander the Great’s ancient school.",
+      "hook_fr": "Un sol en galets colorés avec fleurs et nymphes dorées éclaire l’école antique d’Alexandre le Grand.",
+      "hook_es": "Un suelo colorido de guijarros con flores y ninfas doradas ilumina la antigua escuela de Alejandro Magno.",
+      "presentation": "**Context** – In northern Greece, the ancient royal gymnasium of Mieza was where Aristotle taught a young Alexander the Great over 2,300 years ago.\n\n**What happened** – Archaeologists recently found a huge, beautiful pebble mosaic floor inside a banquet hall at the gymnasium. The floor shows blooming flowers and golden nymphs and dates back to the mid-4th century B.C.E. Experts say it is one of the finest artworks of its kind from that time.\n\n**Impact** – This discovery helps us understand more about how Alexander and other noble students lived and learned. The banquet hall where the mosaic was found was a place for dining, debates, and learning, showing how education and friendship mixed in ancient Greece.\n\n**What's next** – Archaeologists will continue to uncover the rest of the mosaic next season. They also hope to learn more about the school’s history and its role in shaping Greek culture and education.\n\n**One-sentence takeaway** – A dazzling ancient pebble floor reveals the rich world where Aristotle taught Alexander the Great to think, debate, and lead.",
+      "presentation_fr": "**Contexte** – Dans le nord de la Grèce, le gymnase royal antique de Mieza est l’endroit où Aristote a enseigné au jeune Alexandre le Grand il y a plus de 2 300 ans.\n\n**Ce qui s’est passé** – Des archéologues ont récemment découvert un immense et magnifique sol en mosaïque de galets dans une salle de banquet du gymnase. Le sol montre des fleurs en pleine floraison et des nymphes dorées, datant du milieu du IVe siècle avant J.-C. Les experts disent que c’est l’une des plus belles œuvres d’art de ce type de cette époque.\n\n**Impact** – Cette découverte nous aide à mieux comprendre la vie et l’apprentissage d’Alexandre et d’autres jeunes nobles. La salle de banquet où la mosaïque a été trouvée était un lieu de repas, de débats et d’études, montrant comment l’éducation et l’amitié se mêlaient dans la Grèce antique.\n\n**Prochaines étapes** – Les archéologues continueront à découvrir le reste de la mosaïque la saison prochaine. Ils espèrent aussi en apprendre davantage sur l’histoire de l’école et son rôle dans la culture et l’éducation grecques.\n\n**Résumé en une phrase** – Un sol en galets ancien et éblouissant révèle le monde riche où Aristote enseignait à Alexandre le Grand à penser, débattre et diriger.",
+      "presentation_es": "**Contexto** – En el norte de Grecia, el antiguo gimnasio real de Mieza fue donde Aristóteles enseñó al joven Alejandro Magno hace más de 2.300 años.\n\n**Qué pasó** – Recientemente, arqueólogos encontraron un enorme y hermoso suelo de mosaico hecho con guijarros dentro de un salón de banquetes en el gimnasio. El suelo muestra flores florecientes y ninfas doradas, y data de mediados del siglo IV a.C. Los expertos dicen que es una de las obras de arte más finas de su tipo de esa época.\n\n**Impacto** – Este hallazgo nos ayuda a entender mejor cómo vivían y aprendían Alejandro y otros jóvenes nobles. El salón de banquetes donde se encontró el mosaico era un lugar para comer, debatir y aprender, mostrando cómo la educación y la amistad se mezclaban en la antigua Grecia.\n\n**Qué sigue** – Los arqueólogos continuarán descubriendo el resto del mosaico en la próxima temporada. También esperan aprender más sobre la historia de la escuela y su papel en la cultura y educación griegas.\n\n**Resumen en una frase** – Un deslumbrante suelo antiguo de guijarros revela el rico mundo donde Aristóteles enseñó a Alejandro Magno a pensar, debatir y liderar.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of a remarkably well-preserved, large pebble mosaic floor at the historic gymnasium where Aristotle tutored Alexander the Great offers significant cultural and historical insight. This find enriches understanding of ancient education, art, and philosophy, with broad cultural and scholarly impact beyond a private or commercial context.",
+      "read_time_sec": 58,
+      "photo": {
+        "url": "public/images/news_image_Archaeologists-in-Greece-Unearthed-a-Pebble-Mosaic.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_everyday_heroes_f1e59d30e257",
+      "date": "2026-12-24",
+      "category": "everyday_heroes",
+      "title": "Deaf children meet Santa who signs back in Maryland",
+      "title_fr": "Les enfants sourds rencontrent un Père Noël qui répond en langue des signes dans le Maryland",
+      "title_es": "Niños sordos conocen a un Santa que responde en lengua de señas en Maryland",
+      "hook": "This year, Santa signed back to Deaf children, making holiday magic truly special at Maryland’s Deaf Community Center.",
+      "hook_fr": "Cette année, le Père Noël a répondu en langue des signes aux enfants sourds, rendant la magie de Noël spéciale au Centre communautaire sourd du Maryland.",
+      "hook_es": "Este año, Santa respondió en lengua de señas a niños sordos, haciendo que la magia navideña sea especial en el Centro Comunitario Sordo de Maryland.",
+      "presentation": "**Context** – The Maryland Deaf Community Center opened in August 2026 to support Deaf families in Frederick.\n\n**What happened** – On December 20, over 75 Deaf children visited the Center to meet Santa Claus, who signed back to them instead of just giving thumbs-up or using interpreters. Deaf volunteers, including Santa and Mrs. Claus, made the event warm and inclusive.\n\n**Impact** – For many kids, it was the first real conversation with Santa, making visits joyful and meaningful for both children and parents. It showed how important communication is in creating strong community bonds.\n\n**What's next** – The Center plans more events like New Year’s Eve parties, teen nights, and dances. They also encourage everyone to learn American Sign Language to build bridges with the Deaf community.\n\n**One-sentence takeaway** – When Santa signs back, holiday wishes become a heartfelt conversation, lighting up smiles and building community.\n",
+      "presentation_fr": "**Contexte** – Le Centre communautaire sourd du Maryland a ouvert en août 2026 pour soutenir les familles sourdes à Frederick.\n\n**Ce qui s'est passé** – Le 20 décembre, plus de 75 enfants sourds ont rencontré le Père Noël au Centre, qui leur a répondu en langue des signes au lieu de faire un simple pouce levé ou d’utiliser un interprète. Des bénévoles sourds, dont le Père Noël et Mme Noël, ont rendu l’événement chaleureux et inclusif.\n\n**Impact** – Pour beaucoup d’enfants, c’était la première vraie conversation avec le Père Noël, rendant les visites joyeuses et importantes pour les enfants et leurs parents. Cela montre l’importance de la communication pour créer des liens solides dans la communauté.\n\n**Et ensuite** – Le Centre prévoit d’autres événements comme une fête du Nouvel An, des soirées pour ados et des bals. Ils encouragent aussi tout le monde à apprendre la langue des signes américaine pour mieux se connecter avec la communauté sourde.\n\n**Phrase clé** – Quand le Père Noël répond en langue des signes, les vœux de Noël deviennent une conversation sincère, illuminant les sourires et renforçant la communauté.\n",
+      "presentation_es": "**Contexto** – El Centro Comunitario Sordo de Maryland abrió en agosto de 2026 para apoyar a familias sordas en Frederick.\n\n**Qué pasó** – El 20 de diciembre, más de 75 niños sordos visitaron el Centro para conocer a Santa Claus, quien les respondió en lengua de señas en lugar de dar solo un pulgar arriba o usar intérpretes. Voluntarios sordos, incluyendo a Santa y a la Sra. Claus, hicieron el evento cálido e inclusivo.\n\n**Impacto** – Para muchos niños fue la primera conversación real con Santa, haciendo que las visitas fueran alegres y significativas para ellos y sus padres. Esto mostró lo importante que es la comunicación para crear lazos fuertes en la comunidad.\n\n**Qué sigue** – El Centro planea más eventos como fiestas de Año Nuevo, noches para adolescentes y bailes. También animan a todos a aprender lengua de señas americana para conectar mejor con la comunidad sorda.\n\n**Resumen en una frase** – Cuando Santa responde en lengua de señas, los deseos navideños se convierten en una conversación sincera que ilumina sonrisas y fortalece la comunidad.\n",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a meaningful community event where Deaf children experienced inclusive communication with Santa Claus signing back to them, fostering connection and joy. It showcases grassroots efforts by the Maryland Deaf Community Center to build a stronger, supportive environment for Deaf families, with tangible positive impact on children and parents. The event is a concrete recent occurrence with clear social significance beyond private anecdotes.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": "public/images/news_image_When-Deaf-children-meet-Santa-Claus-they-typically.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_health_fc07fa9459e3",
+      "date": "2026-12-24",
+      "category": "health",
+      "title": "Free mobile app helps teens recover better after spine surgery",
+      "title_fr": "Une application gratuite aide les adolescents à mieux récupérer après une chirurgie de la colonne vertébrale",
+      "title_es": "Una app gratuita ayuda a los adolescentes a recuperarse mejor tras cirugía de columna",
+      "hook": "A free app called SurgeryPal helps teens ease pain and get back to life faster after spine surgery.",
+      "hook_fr": "Une application gratuite, SurgeryPal, aide les ados à soulager la douleur et à reprendre vite leur vie après une chirurgie de la colonne.",
+      "hook_es": "Una app gratuita llamada SurgeryPal ayuda a los adolescentes a aliviar el dolor y volver rápido a su vida tras cirugía de columna.",
+      "presentation": "**Context** – Every year, almost half a million kids and teens have major surgeries, like spinal fusion for scoliosis. Sometimes, pain lasts long after they heal.\n\n**What happened** – A big study with 430 teens found that those who used the free SurgeryPal app after their spine surgery had less pain stopping them from doing daily activities. The study showed fewer teens had long-lasting pain when they used the app after surgery, but not if they used it before.\n\n**Impact** – This app helps teens feel better and return to school, sports, and fun faster. It gives families a new way to support recovery at home, beyond the hospital.\n\n**What's next** – SurgeryPal is now free on Apple and Google stores. Researchers want to add Spanish versions and test it for other surgeries.\n\n**One-sentence takeaway** – A free app is giving teens real help to beat pain and live fully after spine surgery.\n",
+      "presentation_fr": "**Contexte** – Chaque année, près d’un demi-million d’enfants et d’adolescents subissent une chirurgie majeure, comme la fusion vertébrale pour la scoliose. Parfois, la douleur persiste longtemps après la guérison.\n\n**Ce qui s’est passé** – Une grande étude avec 430 ados a montré que ceux qui ont utilisé l’application gratuite SurgeryPal après leur chirurgie avaient moins de douleur gênant leurs activités quotidiennes. Moins d’adolescents ont eu une douleur chronique avec l’application après la chirurgie, mais pas s’ils l’utilisaient avant.\n\n**Impact** – Cette application aide les ados à se sentir mieux et à retourner à l’école, au sport et aux loisirs plus vite. Elle offre aux familles un nouveau soutien à domicile, au-delà de l’hôpital.\n\n**À venir** – SurgeryPal est maintenant gratuite sur Apple et Google. Les chercheurs veulent ajouter une version en espagnol et tester l’application pour d’autres opérations.\n\n**Conclusion en une phrase** – Une application gratuite offre un vrai soutien aux ados pour vaincre la douleur et profiter pleinement de la vie après une chirurgie de la colonne.\n",
+      "presentation_es": "**Contexto** – Cada año, casi medio millón de niños y adolescentes se someten a cirugías importantes, como la fusión espinal por escoliosis. A veces, el dolor continúa mucho tiempo después de sanar.\n\n**Qué pasó** – Un gran estudio con 430 adolescentes encontró que quienes usaron la app gratuita SurgeryPal después de la cirugía tuvieron menos dolor que les impedía hacer sus actividades diarias. Menos adolescentes tuvieron dolor crónico usando la app después, pero no si la usaron antes.\n\n**Impacto** – Esta app ayuda a los adolescentes a sentirse mejor y regresar a la escuela, deportes y diversión más rápido. Ofrece a las familias una nueva forma de apoyo en casa, fuera del hospital.\n\n**Qué sigue** – SurgeryPal ya está gratis en Apple y Google. Los investigadores quieren crear versión en español y probarla para otras cirugías.\n\n**Mensaje en una frase** – Una app gratuita está ayudando a los adolescentes a superar el dolor y vivir plenamente tras cirugía de columna.\n",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "A large randomized clinical trial demonstrated that a free mobile app significantly improves recovery and reduces chronic pain interference in teens after spinal fusion surgery, offering a scalable, accessible digital therapy with lasting real-world benefits for adolescent patients.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_National-trial-finds-free-mobile-app-improves-teen.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_environment_62548d2423cf",
+      "date": "2026-12-24",
+      "category": "environment",
+      "title": "Young people take on the challenges of protecting the natural world in 2026",
+      "title_fr": "Les jeunes relèvent les défis de la protection de la nature en 2026",
+      "title_es": "Los jóvenes enfrentan los retos de proteger la naturaleza en 2026",
+      "hook": "Kids and teens worldwide are leading exciting efforts to protect animals, plants, and rivers in 2026.",
+      "hook_fr": "Des enfants et adolescents du monde entier mènent des actions passionnantes pour protéger les animaux, les plantes et les rivières en 2026.",
+      "hook_es": "Niños y adolescentes de todo el mundo lideran esfuerzos emocionantes para proteger animales, plantas y ríos en 2026.",
+      "presentation": "**Context** – In 2026, young people everywhere are stepping up to help protect nature and wildlife.\n\n**What happened** – Mongabay explored many youth-led conservation projects, including Mongabay Kids’ new Wild Guardians series, which uses videos, comics, and activities to teach children about animals and habitats. Stories cover giraffe habitats in Tanzania, wild bees, and waterways in Tennessee. Indigenous girls called the NAIWA Daughters helped the Eastern Band of Cherokee Indians pass a law recognizing the legal rights of the Longperson waterway system.\n\n**Impact** – These efforts show how young people can make a real difference in saving the environment. Educational programs inspire kids to care for nature, while legal actions protect important waterways with cultural meaning.\n\n**What's next** – The report “Ecologies of Empowerment” urges more funding for youth conservation projects to ensure future leaders can keep protecting biodiversity. The Wild Guardians series will continue to share stories that connect kids to wildlife.\n\n**One-sentence takeaway** – Young people worldwide are becoming powerful protectors of nature through education, legal action, and hope.\n",
+      "presentation_fr": "**Contexte** – En 2026, les jeunes du monde entier s’engagent pour protéger la nature et la faune.\n\n**Ce qui s’est passé** – Mongabay a exploré plusieurs projets de conservation dirigés par des jeunes, notamment la nouvelle série Wild Guardians de Mongabay Kids, qui utilise des vidéos, des bandes dessinées et des activités pour enseigner aux enfants la nature. Les histoires parlent des habitats des girafes en Tanzanie, des abeilles sauvages et des cours d’eau au Tennessee. Des filles indigènes, les NAIWA Daughters, ont aidé la tribu Cherokee à reconnaître légalement les droits du système d’eau Longperson.\n\n**Impact** – Ces actions montrent comment les jeunes peuvent vraiment aider à sauver l’environnement. Les programmes éducatifs motivent les enfants à protéger la nature, tandis que les décisions légales protègent des cours d’eau importants pour la culture.\n\n**Et ensuite** – Le rapport « Écologies de l’autonomisation » demande plus de financement pour les projets de conservation jeunesse afin d’assurer la protection de la biodiversité à l’avenir. La série Wild Guardians continuera à partager des histoires reliant les enfants à la faune.\n\n**Résumé en une phrase** – Les jeunes du monde entier deviennent de puissants protecteurs de la nature grâce à l’éducation, à l’action juridique et à l’espoir.\n",
+      "presentation_es": "**Contexto** – En 2026, los jóvenes de todo el mundo están tomando un papel activo para proteger la naturaleza y la vida silvestre.\n\n**Qué pasó** – Mongabay exploró varios proyectos de conservación liderados por jóvenes, incluyendo la nueva serie Wild Guardians de Mongabay Kids, que usa videos, cómics y actividades para enseñar a los niños sobre animales y hábitats. Las historias incluyen la restauración del hábitat de jirafas en Tanzania, las abejas silvestres y los ríos en Tennessee. Un grupo de niñas indígenas llamado NAIWA Daughters ayudó a la Tribu Cherokee a aprobar una ley que reconoce los derechos legales del sistema de agua Longperson.\n\n**Impacto** – Estos esfuerzos muestran cómo los jóvenes pueden hacer una diferencia real en la protección del medio ambiente. Los programas educativos inspiran a los niños a cuidar la naturaleza, y las acciones legales protegen ríos importantes con significado cultural.\n\n**Qué sigue** – El informe “Ecologías del Empoderamiento” pide más fondos para proyectos de conservación juvenil para asegurar que futuros líderes puedan proteger la biodiversidad. La serie Wild Guardians continuará compartiendo historias que conectan a los niños con la vida silvestre.\n\n**Conclusión en una frase** – Los jóvenes de todo el mundo se están convirtiendo en poderosos protectores de la naturaleza a través de la educación, la acción legal y la esperanza.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "This story highlights impactful youth-led conservation initiatives worldwide, including educational programs and Indigenous legal recognition of waterways, demonstrating tangible positive environmental stewardship and empowerment with broad significance.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Young-people-take-on-the-challenges-of-protecting-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_technology_76ed969b2536",
+      "date": "2026-12-24",
+      "category": "technology",
+      "title": "RadianX’s New Lumacore Solar Panel Powers Cameras Even in Low Light",
+      "title_fr": "Le nouveau panneau solaire Lumacore de RadianX alimente les caméras même par faible luminosité",
+      "title_es": "El nuevo panel solar Lumacore de RadianX alimenta cámaras incluso con poca luz",
+      "hook": "A new solar panel from RadianX keeps outdoor cameras charged anytime, even on cloudy or shady days.",
+      "hook_fr": "Un nouveau panneau solaire de RadianX maintient les caméras extérieures chargées à tout moment, même par temps nuageux ou ombragé.",
+      "hook_es": "Un nuevo panel solar de RadianX mantiene las cámaras exteriores cargadas en todo momento, incluso en días nublados o con sombra.",
+      "presentation": "**Context** – Many outdoor security cameras run on batteries and solar panels, but regular panels need direct sunlight to work well. This limits where cameras can be placed and how long they last.\n\n**What happened** – RadianX announced their Lumacore Solar Panel using AlphaGlass™ perovskite technology that collects 61% more energy than top panels when not facing the sun and 16% more in full sun. It charges cameras from all kinds of light, even cloudy or shaded areas.\n\n**Impact** – This means cameras can stay powered longer without needing frequent battery changes, protecting homes better and making life easier for families and businesses. It also helps reduce battery waste and energy use.\n\n**What's next** – RadianX will show the Lumacore Solar Panel at CES 2027 and plans to launch it in mid-2027. Camera users can sign up early to get one when it’s available.\n\n**One-sentence takeaway** – RadianX’s Lumacore Solar Panel keeps outdoor cameras charged in any light, making home security smarter and simpler.",
+      "presentation_fr": "**Contexte** – De nombreuses caméras de sécurité extérieures fonctionnent sur batterie et panneaux solaires, mais les panneaux classiques ont besoin de lumière directe du soleil. Cela limite l’emplacement des caméras et leur autonomie.\n\n**Ce qui s’est passé** – RadianX a annoncé son panneau solaire Lumacore utilisant la technologie AlphaGlass™ au pérovskite, qui capte 61 % d’énergie en plus que les meilleurs panneaux lorsqu’il ne fait pas face au soleil, et 16 % de plus en plein soleil. Il recharge les caméras avec toutes sortes de lumière, même par temps nuageux ou à l’ombre.\n\n**Impact** – Cela signifie que les caméras restent alimentées plus longtemps sans changer souvent la batterie, protégeant mieux les maisons et facilitant la vie des familles et entreprises. Cela réduit aussi les déchets de batteries et la consommation d’énergie.\n\n**Et ensuite** – RadianX présentera le panneau Lumacore au CES 2027 et prévoit de le lancer à la mi-2027. Les utilisateurs peuvent s’inscrire pour le recevoir en priorité.\n\n**Résumé en une phrase** – Le panneau solaire Lumacore de RadianX garde les caméras extérieures chargées en toute lumière, rendant la sécurité à la maison plus intelligente et simple.",
+      "presentation_es": "**Contexto** – Muchas cámaras de seguridad exteriores funcionan con baterías y paneles solares, pero los paneles normales necesitan luz solar directa. Esto limita dónde se pueden colocar las cámaras y cuánto duran.\n\n**Qué pasó** – RadianX anunció su panel solar Lumacore que usa tecnología AlphaGlass™ perovskita, que recoge un 61 % más de energía que los mejores paneles cuando no está frente al sol y un 16 % más en sol directo. Carga las cámaras con todo tipo de luz, incluso en días nublados o a la sombra.\n\n**Impacto** – Esto significa que las cámaras pueden estar encendidas más tiempo sin cambiar la batería con frecuencia, protegiendo mejor hogares y facilitando la vida de familias y negocios. También ayuda a reducir el desperdicio de baterías y el uso de energía.\n\n**Qué sigue** – RadianX mostrará el panel Lumacore en CES 2027 y planea lanzarlo a mediados de 2027. Los usuarios pueden inscribirse para obtenerlo primero.\n\n**Resumen en una frase** – El panel solar Lumacore de RadianX mantiene las cámaras exteriores cargadas con cualquier tipo de luz, haciendo la seguridad en casa más inteligente y sencilla.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/23/radianxs-new-lumacore-solar-panel-outperforms-leading-conventional-panel-in-all-kinds-of-light/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "The announcement of RadianX's Lumacore Solar Panel represents a significant technological advancement in solar energy harvesting for wire-free outdoor cameras, enabling reliable charging in all light conditions including low and indirect light. This innovation has broad real-world impact by improving the usability and sustainability of security and IoT devices, reducing battery waste and enhancing energy efficiency. The story is focused on a concrete recent product launch with clear context and measurable benefits.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_RadianXs-New-Lumacore-Solar-Panel-Outperforms-Lead.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_human_rights_0f38f956c11d",
+      "date": "2026-12-24",
+      "category": "human_rights",
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "title_fr": "L'Assemblée générale de l'ONU nomme Catherine Pollard Secrétaire générale par intérim",
+      "title_es": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
+      "hook": "Catherine Pollard becomes the first woman to lead the United Nations, starting January 1, 2027, as Caretaker Secretary-General.",
+      "hook_fr": "Catherine Pollard devient la première femme à diriger l'ONU à partir du 1er janvier 2027 en tant que Secrétaire générale par intérim.",
+      "hook_es": "Catherine Pollard se convierte en la primera mujer en liderar la ONU desde el 1 de enero de 2027 como Secretaria General interina.",
+      "presentation": "**Context** – The United Nations is a global organization where countries work together. The Secretary-General is the UN’s top leader. António Guterres’s term ends on December 31, 2026.\n\n**What happened** – On December 21, 2026, the UN Security Council recommended, and on December 30, the General Assembly appointed Catherine Pollard as Caretaker Secretary-General. She will lead the UN from January 1 to February 28, 2027. She is the first woman to hold this role.\n\n**Impact** – This is a historic moment for women’s leadership worldwide. Pollard’s appointment breaks the highest “glass ceiling” in global diplomacy, showing progress toward gender equality. She promises to lead with honesty, openness, and respect during a difficult time for the world.\n\n**What's next** – The UN will continue searching for a permanent Secretary-General while Pollard serves as caretaker. Her role is temporary, and she will not be considered for the permanent position.\n\n**One-sentence takeaway** – For the first time ever, a woman leads the United Nations, marking a hopeful step toward equality and strong global leadership.\n",
+      "presentation_fr": "**Contexte** – Les Nations Unies sont une organisation mondiale où les pays coopèrent. Le Secrétaire général est le principal dirigeant de l’ONU. Le mandat d’António Guterres se termine le 31 décembre 2026.\n\n**Ce qui s'est passé** – Le 21 décembre 2026, le Conseil de sécurité de l’ONU a recommandé, et le 30 décembre, l’Assemblée générale a nommé Catherine Pollard Secrétaire générale par intérim. Elle dirigera l’ONU du 1er janvier au 28 février 2027. C’est la première femme à occuper ce poste.\n\n**Impact** – C’est un moment historique pour le leadership féminin dans le monde. La nomination de Pollard brise le « plafond de verre » le plus élevé en diplomatie mondiale, montrant des progrès vers l’égalité des sexes. Elle promet de diriger avec honnêteté, ouverture et respect en ces temps difficiles.\n\n**À venir** – L’ONU poursuivra la recherche d’un Secrétaire général permanent pendant que Pollard assure l’intérim. Son rôle est temporaire et elle ne sera pas candidate au poste permanent.\n\n**Résumé en une phrase** – Pour la première fois, une femme dirige les Nations Unies, un pas d’espoir vers l’égalité et un leadership mondial fort.\n",
+      "presentation_es": "**Contexto** – Las Naciones Unidas son una organización mundial donde los países trabajan juntos. El Secretario General es el líder principal de la ONU. El mandato de António Guterres termina el 31 de diciembre de 2026.\n\n**Qué pasó** – El 21 de diciembre de 2026, el Consejo de Seguridad recomendó, y el 30 de diciembre, la Asamblea General nombró a Catherine Pollard como Secretaria General interina. Ella dirigirá la ONU del 1 de enero al 28 de febrero de 2027. Es la primera mujer en ocupar este cargo.\n\n**Impacto** – Este es un momento histórico para el liderazgo femenino en el mundo. El nombramiento de Pollard rompe el “techo de cristal” más alto en la diplomacia global, mostrando avances hacia la igualdad de género. Ella promete liderar con honestidad, apertura y respeto en tiempos difíciles.\n\n**Qué sigue** – La ONU seguirá buscando un Secretario General permanente mientras Pollard sirve como interina. Su papel es temporal y no será considerada para el puesto permanente.\n\n**Conclusión en una frase** – Por primera vez, una mujer lidera las Naciones Unidas, un paso esperanzador hacia la igualdad y un liderazgo global fuerte.\n",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "The appointment of Catherine Pollard as the first woman Caretaker Secretary-General of the UN represents a historic milestone for gender equality and women's leadership on a global scale, with significant symbolic and practical impact on international diplomacy and multilateral cooperation.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_UN-General-Assembly-appoints-Catherine-Pollard-as-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_space_663d2db794bf",
+      "date": "2026-12-24",
+      "category": "space",
+      "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+      "title_fr": "Quelle est la prochaine étape pour Starship ? Le géant de SpaceX se dirige vers la célèbre Space Coast en Floride pour son prochain lancement",
+      "title_es": "¿Qué sigue para Starship? El gigante cohete de SpaceX se dirige a la histórica Costa Espacial en Florida para su próximo lanzamiento",
+      "hook": "SpaceX’s giant Starship rocket just made history and is gearing up for a big launch from Florida’s famous Space Coast in 2027!",
+      "hook_fr": "La fusée géante Starship de SpaceX vient de faire l’histoire et se prépare pour un grand lancement sur la célèbre Space Coast de Floride en 2027 !",
+      "hook_es": "¡El gigante cohete Starship de SpaceX acaba de hacer historia y se prepara para un gran lanzamiento desde la famosa Costa Espacial de Florida en 2027!",
+      "presentation": "**Context** – SpaceX recently made history by fully catching its giant Starship rocket after launch, showing it can be reused again and again.\n\n**What happened** – On December 21, 2026, SpaceX launched Starship Flight 16 from Texas and successfully recovered both the rocket's booster and upper stage. Now, the company is preparing to launch Starship from Kennedy Space Center in Florida for the first time in early 2027, a site famous for moon and space shuttle launches.\n\n**Impact** – This upcoming Florida launch is very important because NASA plans to use Starship to send astronauts to the moon for the Artemis III mission. Starship’s reusability and power will also help launch more satellites and test new space technologies.\n\n**What's next** – SpaceX is building more launch pads in Florida to support many future Starship flights. They will continue testing things like refueling rockets in space and sending more satellites up. NASA and SpaceX are working closely to prepare for the Artemis moon mission.\n\n**One-sentence takeaway** – SpaceX’s Starship rocket is ready to make history again with its first launch from Florida’s Space Coast, bringing us closer to new moon missions and exciting space adventures.",
+      "presentation_fr": "**Contexte** – SpaceX a récemment fait l’histoire en récupérant entièrement sa grande fusée Starship après un lancement, montrant qu’elle peut être réutilisée plusieurs fois.\n\n**Ce qui s’est passé** – Le 21 décembre 2026, SpaceX a lancé le vol Starship 16 depuis le Texas et a récupéré avec succès à la fois le booster et l’étage supérieur de la fusée. Maintenant, la société prépare le premier lancement de Starship depuis le Kennedy Space Center en Floride, un site célèbre pour les lancements lunaires et de navettes spatiales.\n\n**Impact** – Ce lancement en Floride est très important car la NASA prévoit d’utiliser Starship pour envoyer des astronautes sur la lune lors de la mission Artemis III. La réutilisabilité et la puissance de Starship aideront aussi à lancer plus de satellites et à tester de nouvelles technologies spatiales.\n\n**Prochaines étapes** – SpaceX construit plus de pas de tir en Floride pour soutenir de futurs vols Starship. Ils continueront de tester le ravitaillement en carburant dans l’espace et d’envoyer plus de satellites. La NASA et SpaceX travaillent ensemble pour préparer la mission lunaire Artemis.\n\n**Résumé en une phrase** – La fusée Starship de SpaceX est prête à faire de nouveau l’histoire avec son premier lancement depuis la Space Coast de Floride, nous rapprochant de nouvelles missions lunaires et d’aventures spatiales passionnantes.",
+      "presentation_es": "**Contexto** – SpaceX hizo historia al recuperar completamente su enorme cohete Starship después del lanzamiento, demostrando que puede reutilizarse muchas veces.\n\n**Qué pasó** – El 21 de diciembre de 2026, SpaceX lanzó el vuelo Starship 16 desde Texas y recuperó con éxito tanto el propulsor como la etapa superior del cohete. Ahora la compañía se prepara para lanzar Starship desde el Centro Espacial Kennedy en Florida por primera vez a principios de 2027, un lugar famoso por lanzamientos lunares y de transbordadores espaciales.\n\n**Impacto** – Este lanzamiento en Florida es muy importante porque la NASA planea usar Starship para enviar astronautas a la luna en la misión Artemis III. La reutilización y potencia de Starship también ayudarán a lanzar más satélites y probar nuevas tecnologías espaciales.\n\n**Qué sigue** – SpaceX está construyendo más plataformas de lanzamiento en Florida para apoyar futuros vuelos de Starship. Continuarán probando el reabastecimiento de combustible en el espacio y enviando más satélites. NASA y SpaceX trabajan juntos para preparar la misión lunar Artemis.\n\n**Resumen en una frase** – El cohete Starship de SpaceX está listo para hacer historia de nuevo con su primer lanzamiento desde la Costa Espacial de Florida, acercándonos a nuevas misiones lunares y emocionantes aventuras espaciales.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "The successful full recovery of SpaceX's Starship launch vehicle marks a historic milestone in space exploration with tangible benefits for future lunar missions and satellite deployment. The upcoming launch from Florida's historic Kennedy Space Center underscores significant progress toward NASA's Artemis program and broader space exploration goals, inspiring hope and excitement globally.",
+      "read_time_sec": 65,
+      "photo": {
+        "url": "public/images/news_image_Whats-next-for-Starship-SpaceXs-giant-rocket-is-he.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_culture_62e176653b7a",
+      "date": "2026-12-24",
+      "category": "culture",
+      "title": "Alphonse Mucha’s 'Slav Epic' to Find a Permanent Home in Prague After 100 Years",
+      "title_fr": "Les 'Épopées slaves' d'Alphonse Mucha auront enfin une maison permanente à Prague après 100 ans",
+      "title_es": "Las 'Épicas eslavas' de Alphonse Mucha tendrán un hogar permanente en Praga tras 100 años",
+      "hook": "After a century of waiting, Alphonse Mucha’s giant paintings telling Slavic stories are finally getting a special home in Prague.",
+      "hook_fr": "Après un siècle d’attente, les grandes peintures d’Alphonse Mucha racontant les histoires slaves auront enfin un lieu spécial à Prague.",
+      "hook_es": "Tras un siglo de espera, las enormes pinturas de Alphonse Mucha que cuentan historias eslavas tendrán un lugar especial en Praga.",
+      "presentation": "**Context** – Over 100 years ago, Czech artist Alphonse Mucha painted 20 huge canvases called the 'Slav Epic,' showing the history and legends of Slavic people. He gave these paintings to Prague, asking for a special place to display them.\n\n**What happened** – For many years, the paintings moved around and faced legal fights. Mucha’s family even sued the city because the paintings were not shown as promised. But recently, after a decade of arguments, the family and Prague agreed on a plan to build a proper home for the paintings at the Výstaviště Praha exhibition grounds.\n\n**Impact** – This decision means the public will soon have a safe, permanent place to see these important artworks that tell stories of Czech and Slavic heritage. It helps protect the paintings and honors Mucha’s wish.\n\n**What's next** – The city plans to expand and renovate the Lapidarium at Výstaviště Praha within the next five to ten years to create a fitting museum space for the Slav Epic. Meanwhile, the paintings are on display in Moravský Krumlov Castle until 2031.\n\n**One-sentence takeaway** – After 100 years, Prague is finally preparing a special home to share Alphonse Mucha’s beautiful stories of Slavic history with the world.",
+      "presentation_fr": "**Contexte** – Il y a plus de 100 ans, l’artiste tchèque Alphonse Mucha a peint 20 grandes toiles appelées « Épopée slave », montrant l’histoire et les légendes des peuples slaves. Il a offert ces peintures à Prague en demandant un lieu spécial pour les exposer.\n\n**Ce qui s’est passé** – Pendant de nombreuses années, les peintures ont été déplacées et ont fait face à des conflits juridiques. La famille de Mucha a même poursuivi la ville car les peintures n’étaient pas exposées comme promis. Mais récemment, après une décennie de disputes, la famille et Prague ont accepté un plan pour construire un lieu adapté aux peintures aux terrains d’exposition Výstaviště Praha.\n\n**Impact** – Cette décision signifie que le public aura bientôt un endroit sûr et permanent pour voir ces œuvres importantes qui racontent l’héritage tchèque et slave. Cela aide à protéger les peintures et honore le souhait de Mucha.\n\n**Prochaines étapes** – La ville prévoit d’agrandir et de rénover le Lapidaire aux terrains d’exposition Výstaviště Praha dans les cinq à dix prochaines années pour créer un musée adapté à l’Épopée slave. En attendant, les peintures sont exposées au château de Moravský Krumlov jusqu’en 2031.\n\n**Résumé en une phrase** – Après 100 ans, Prague prépare enfin un lieu spécial pour partager avec le monde les magnifiques histoires de l’histoire slave peintes par Alphonse Mucha.",
+      "presentation_es": "**Contexto** – Hace más de 100 años, el artista checo Alphonse Mucha pintó 20 enormes lienzos llamados la 'Épica eslava', que muestran la historia y las leyendas de los pueblos eslavos. Él regaló estas pinturas a Praga con la condición de que se construyera un lugar especial para exhibirlas.\n\n**Qué pasó** – Durante muchos años, las pinturas se movieron y enfrentaron peleas legales. La familia de Mucha incluso demandó a la ciudad porque las pinturas no se mostraban como se había prometido. Pero recientemente, tras una década de disputas, la familia y Praga acordaron un plan para construir un hogar adecuado para las pinturas en los terrenos de exposición Výstaviště Praha.\n\n**Impacto** – Esta decisión significa que el público pronto tendrá un lugar seguro y permanente para ver estas importantes obras que cuentan la herencia checa y eslava. Ayuda a proteger las pinturas y honra el deseo de Mucha.\n\n**Qué sigue** – La ciudad planea ampliar y renovar el Lapidario en Výstaviště Praha en los próximos cinco a diez años para crear un museo adecuado para la Épica eslava. Mientras tanto, las pinturas están en exhibición en el Castillo de Moravský Krumlov hasta 2031.\n\n**Resumen en una frase** – Después de 100 años, Praga finalmente prepara un lugar especial para compartir con el mundo las hermosas historias de la historia eslava pintadas por Alphonse Mucha.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "The resolution of a decade-long legal dispute enables the permanent, proper public display of Alphonse Mucha's culturally significant Slav Epic paintings in Prague, preserving and honoring a major national artistic heritage with broad cultural impact.",
+      "read_time_sec": 67,
+      "photo": {
+        "url": "public/images/news_image_Czech-Painter-Alphonse-Muchas-Slav-Epic-Shows-the-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_everyday_heroes_56a04728ebd8",
+      "date": "2026-12-24",
+      "category": "everyday_heroes",
+      "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+      "title_fr": "Le Père Noël atteint toujours les endroits les plus reculés de la Terre grâce à la mission humanitaire la plus ancienne",
+      "title_es": "Santa todavía llega a los lugares más remotos de la Tierra gracias a la misión humanitaria más antigua",
+      "hook": "For 75 years, parachutes have carried Christmas joy and supplies to the most distant islands in the Pacific.",
+      "hook_fr": "Depuis 75 ans, des parachutes transportent la joie de Noël et des fournitures vers les îles les plus éloignées du Pacifique.",
+      "hook_es": "Durante 75 años, paracaídas han llevado alegría navideña y suministros a las islas más lejanas del Pacífico.",
+      "presentation": "**Context** – Every Christmas since 1952, a special mission called Operation Christmas Drop has delivered gifts and supplies to remote Pacific islands.\n\n**What happened** – On December 15, 2023, U.S. Air Force crews flew C-130 planes from Guam and nearby bases, dropping 300 bundles filled with food, toys, and school supplies by parachute to 63 islands spread across the ocean.\n\n**Impact** – This mission helps over 40,000 island residents who live far from stores and cities, bringing them essential items and a bit of holiday magic. It also involves hundreds of volunteers and shows how teamwork and kindness can reach even the hardest places.\n\n**What's next** – The mission will continue every Christmas, with volunteers collecting donations and crews preparing bundles ahead of next year’s drops to keep spreading joy and help.\n\n**One-sentence takeaway** – For 75 years, a special Christmas mission has flown supplies by parachute to bring hope and happiness to the world’s most distant islands.",
+      "presentation_fr": "**Contexte** – Chaque Noël depuis 1952, une mission spéciale appelée Operation Christmas Drop livre des cadeaux et des fournitures aux îles reculées du Pacifique.\n\n**Ce qui s’est passé** – Le 15 décembre 2023, des équipages de l’Armée de l’air américaine ont piloté des avions C-130 depuis Guam et d’autres bases proches, larguant 300 colis remplis de nourriture, jouets et fournitures scolaires par parachute sur 63 îles dispersées dans l’océan.\n\n**Impact** – Cette mission aide plus de 40 000 habitants des îles, souvent éloignés des magasins et des villes, en leur apportant des objets essentiels et un peu de magie de Noël. Elle mobilise aussi des centaines de bénévoles, montrant que le travail d’équipe et la gentillesse peuvent atteindre même les lieux les plus difficiles.\n\n**Prochaines étapes** – La mission continuera chaque Noël, avec des bénévoles qui collecteront des dons et des équipages qui prépareront les colis pour les largages de l’année prochaine afin de continuer à répandre joie et aide.\n\n**Conclusion en une phrase** – Depuis 75 ans, une mission spéciale de Noël largue des fournitures par parachute pour apporter espoir et bonheur aux îles les plus éloignées du monde.",
+      "presentation_es": "**Contexto** – Cada Navidad desde 1952, una misión especial llamada Operation Christmas Drop entrega regalos y suministros a islas remotas del Pacífico.\n\n**Qué pasó** – El 15 de diciembre de 2023, tripulaciones de la Fuerza Aérea de EE. UU. volaron aviones C-130 desde Guam y bases cercanas, lanzando 300 paquetes con comida, juguetes y útiles escolares por paracaídas a 63 islas esparcidas en el océano.\n\n**Impacto** – Esta misión ayuda a más de 40,000 residentes isleños, que viven lejos de tiendas y ciudades, llevándoles artículos esenciales y un poco de magia navideña. También involucra a cientos de voluntarios y muestra cómo el trabajo en equipo y la bondad pueden llegar a los lugares más difíciles.\n\n**Qué sigue** – La misión continuará cada Navidad, con voluntarios recolectando donaciones y tripulaciones preparando los paquetes para los lanzamientos del próximo año para seguir difundiendo alegría y ayuda.\n\n**Conclusión en una frase** – Por 75 años, una misión especial de Navidad ha lanzado suministros por paracaídas para llevar esperanza y felicidad a las islas más distantes del mundo.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "This story highlights a long-running humanitarian mission delivering essential supplies and holiday joy to remote island communities, positively impacting over 40,000 residents. It involves coordinated volunteer efforts and military collaboration, demonstrating grassroots solidarity and kindness with broad cultural and social significance.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Santa-Still-Reaches-the-Most-Remote-Places-on-Eart.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_health_1e37336b38f2",
+      "date": "2026-12-24",
+      "category": "health",
+      "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+      "title_fr": "Le Kenya déclare la fin de l'épidémie d'Ebola après 42 jours sans nouveau cas",
+      "title_es": "Kenia declara el fin del brote de ébola tras 42 días sin nuevos casos",
+      "hook": "Kenya is now Ebola-free after 42 days with no new infections, showing strong teamwork and health care success!",
+      "hook_fr": "Le Kenya est maintenant sans Ebola après 42 jours sans nouvelles infections, une belle réussite collective et sanitaire !",
+      "hook_es": "¡Kenia está libre de ébola después de 42 días sin nuevos contagios, mostrando trabajo en equipo y éxito en salud!",
+      "presentation": "**Context** – Kenya faced its first Ebola outbreak starting in October when a traveler from the Democratic Republic of Congo brought the virus into the country.\n\n**What happened** – After 42 days without any new Ebola cases, Kenya’s government officially declared the country free of Ebola. The outbreak caused 9 cases and 2 deaths, all linked to the first patient.\n\n**Impact** – This is a big win for Kenya and the whole region because it shows how well the country handled a dangerous disease. It also helps keep people safe and healthy beyond Kenya’s borders.\n\n**What’s next** – Kenya will keep strong health checks at its borders for at least three more months to stop Ebola from coming back. Health teams and communities will stay alert.\n\n**One-sentence takeaway** – Kenya’s victory over Ebola after 42 days without new cases shows the power of careful teamwork and strong health protection.",
+      "presentation_fr": "**Contexte** – Le Kenya a connu sa première épidémie d’Ebola en octobre, lorsqu’un voyageur venu de la République démocratique du Congo a introduit le virus dans le pays.\n\n**Ce qui s’est passé** – Après 42 jours sans nouveaux cas d’Ebola, le gouvernement kenyan a officiellement déclaré le pays débarrassé du virus. L’épidémie a causé 9 cas et 2 décès, tous liés au premier patient.\n\n**Impact** – C’est une grande victoire pour le Kenya et la région, car cela montre la bonne gestion d’une maladie dangereuse. Cela aide aussi à protéger la santé au-delà des frontières du Kenya.\n\n**Ce qui suit** – Le Kenya maintiendra des contrôles sanitaires renforcés à ses frontières pendant au moins trois mois pour empêcher le retour d’Ebola. Les équipes de santé et les communautés resteront vigilantes.\n\n**Conclusion en une phrase** – La victoire du Kenya contre Ebola après 42 jours sans nouveaux cas montre la force du travail d’équipe et de la protection sanitaire solide.",
+      "presentation_es": "**Contexto** – Kenia enfrentó su primer brote de ébola en octubre cuando un viajero de la República Democrática del Congo llevó el virus al país.\n\n**Qué pasó** – Tras 42 días sin nuevos casos, el gobierno de Kenia declaró oficialmente que el país está libre de ébola. El brote causó 9 casos y 2 muertes, todas relacionadas con el primer paciente.\n\n**Impacto** – Esta es una gran victoria para Kenia y la región porque muestra cómo el país controló una enfermedad peligrosa. También ayuda a proteger la salud más allá de las fronteras de Kenia.\n\n**Qué sigue** – Kenia mantendrá controles sanitarios estrictos en sus fronteras por al menos tres meses más para evitar que el ébola regrese. Los equipos de salud y las comunidades seguirán vigilantes.\n\n**Conclusión en una frase** – La victoria de Kenia sobre el ébola tras 42 días sin nuevos casos demuestra el poder del trabajo en equipo y la protección sanitaria fuerte.",
+      "source": "Health: news, videos, reports and analysis - France 24",
+      "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+      "published": "2026-12-23",
+      "sentiment_score": 0.9,
+      "reasoning": "Kenya's official declaration of being Ebola-free after successfully containing the outbreak demonstrates a significant public health achievement with tangible benefits for national and regional health security. The story highlights effective disease control, vigilance, and cross-border health collaboration, which has meaningful impact beyond Kenya alone.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Kenya-declares-end-of-Ebola-outbreak-after-42-days.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_environment_bed7243d5791",
+      "date": "2026-12-24",
+      "category": "environment",
+      "title": "Beavers return to valley after 500-year absence",
+      "title_fr": "Les castors reviennent dans la vallée après 500 ans d'absence",
+      "title_es": "Los castores regresan al valle tras 500 años de ausencia",
+      "hook": "After 500 years, beavers are back in West Yorkshire, building homes and helping nature thrive once again.",
+      "hook_fr": "Après 500 ans, les castors reviennent dans le Yorkshire de l'Ouest, construisant des maisons et aidant la nature à prospérer à nouveau.",
+      "hook_es": "Después de 500 años, los castores vuelven a West Yorkshire, construyendo hogares y ayudando a que la naturaleza prospere de nuevo.",
+      "presentation": "**Context** – Beavers disappeared from the Wharfedale valley in West Yorkshire about 500 years ago.\n\n**What happened** – A family of beavers was released into a 13-acre fenced area on the Denton Reserve, a large 2,500-acre nature estate near Ilkley. They were moved from Scotland with permission and help from wildlife groups.\n\n**Impact** – The beavers will help slow down water flow, reduce flooding, create new wetlands, and improve the variety of plants and animals in the area.\n\n**What's next** – The project teams will watch how the beavers settle in and continue working to protect and grow this natural habitat.\n\n**One-sentence takeaway** – After centuries away, beavers are back in Wharfedale, helping nature and people by creating safer, wetter, and richer lands.",
+      "presentation_fr": "**Contexte** – Les castors ont disparu de la vallée de Wharfedale dans le Yorkshire de l'Ouest il y a environ 500 ans.\n\n**Ce qui s'est passé** – Une famille de castors a été relâchée dans une zone clôturée de 13 acres sur la réserve de Denton, un grand domaine naturel de 2 500 acres près d'Ilkley. Ils ont été déplacés d'Écosse avec l'autorisation et l'aide de groupes de protection de la nature.\n\n**Impact** – Les castors aideront à ralentir le débit de l'eau, réduire les inondations, créer de nouvelles zones humides et améliorer la diversité des plantes et des animaux dans la région.\n\n**Les prochaines étapes** – Les équipes du projet vont observer comment les castors s'adaptent et continuer à protéger et développer cet habitat naturel.\n\n**Message clé** – Après des siècles d'absence, les castors reviennent à Wharfedale, aidant la nature et les habitants en créant des terres plus sûres, plus humides et plus riches.",
+      "presentation_es": "**Contexto** – Los castores desaparecieron del valle de Wharfedale en West Yorkshire hace unos 500 años.\n\n**Qué pasó** – Una familia de castores fue liberada en un área cercada de 13 acres en la Reserva Denton, una gran finca natural de 2,500 acres cerca de Ilkley. Fueron trasladados desde Escocia con permiso y ayuda de grupos de conservación.\n\n**Impacto** – Los castores ayudarán a ralentizar el flujo del agua, reducir las inundaciones, crear nuevos humedales y aumentar la variedad de plantas y animales en la zona.\n\n**Qué sigue** – Los equipos del proyecto observarán cómo se adaptan los castores y seguirán trabajando para proteger y ampliar este hábitat natural.\n\n**Mensaje clave** – Tras siglos de ausencia, los castores regresan a Wharfedale, ayudando a la naturaleza y a las personas al crear tierras más seguras, húmedas y ricas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "sentiment_score": 0.9,
+      "reasoning": "The reintroduction of beavers after 500 years to a large nature reserve in West Yorkshire is a concrete recent event with significant positive environmental impact, including flood risk reduction, wetland creation, and biodiversity enhancement. The project involves multiple organizations and represents meaningful ecological restoration beyond a local anecdote.",
+      "read_time_sec": 41,
+      "photo": {
+        "url": "public/images/news_image_Beavers-return-to-valley-after-500-year-absence.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_technology_90af529bd929",
+      "date": "2026-12-24",
+      "category": "technology",
+      "title": "Scientists recreate tiger stripes in a gel, proving Turing's 70-year-old theory",
+      "title_fr": "Des scientifiques recréent les rayures du tigre dans un gel, prouvant la théorie de Turing vieille de 70 ans",
+      "title_es": "Científicos recrean las rayas del tigre en un gel, demostrando la teoría de Turing de hace 70 años",
+      "hook": "Scientists made tiger-like stripes inside a soft gel, showing how nature’s patterns form all by themselves.",
+      "hook_fr": "Des scientifiques ont créé des rayures comme celles d’un tigre dans un gel mou, montrant comment les motifs de la nature se forment tout seuls.",
+      "hook_es": "Científicos crearon rayas como las de un tigre dentro de un gel suave, mostrando cómo se forman solos los patrones de la naturaleza.",
+      "presentation": "**Context** – In 1952, mathematician Alan Turing suggested that natural patterns like tiger stripes form because of special molecules called morphogens that tell cells where to make colors or shapes.\n\n**What happened** – More than 70 years later, researchers at the Weizmann Institute created a soft gel that mimics this idea. They used chemicals that react and move like morphogens to form dots, stripes, and nets inside the gel.\n\n**Impact** – This discovery helps us understand how animals get their beautiful patterns naturally. It also opens the door to making smart materials that can change color, swell, or break down in specific areas, useful for medicine, sensors, and soft robots.\n\n**What's next** – Scientists are now working on making three-dimensional patterns inside materials, which is harder but could lead to even more advanced technologies.\n\n**One-sentence takeaway** – Researchers turned a 70-year-old math idea into real-life colorful patterns inside a gel, unlocking new ways to create smart materials.\n",
+      "presentation_fr": "**Contexte** – En 1952, le mathématicien Alan Turing a proposé que les motifs naturels comme les rayures du tigre se forment grâce à des molécules spéciales appelées morphogènes qui indiquent aux cellules où faire des couleurs ou des formes.\n\n**Ce qui s’est passé** – Plus de 70 ans plus tard, des chercheurs de l’Institut Weizmann ont créé un gel mou qui imite cette idée. Ils ont utilisé des produits chimiques qui réagissent et se déplacent comme des morphogènes pour former des points, des rayures et des réseaux dans le gel.\n\n**Impact** – Cette découverte aide à comprendre comment les animaux obtiennent naturellement leurs beaux motifs. Elle ouvre aussi la voie à la création de matériaux intelligents qui peuvent changer de couleur, gonfler ou se dissoudre à certains endroits, utiles pour la médecine, les capteurs et les robots souples.\n\n**À venir** – Les scientifiques travaillent maintenant à créer des motifs en trois dimensions dans les matériaux, ce qui est plus difficile mais pourrait mener à des technologies encore plus avancées.\n\n**En une phrase** – Des chercheurs ont transformé une idée mathématique vieille de 70 ans en motifs colorés réels dans un gel, ouvrant de nouvelles façons de créer des matériaux intelligents.\n",
+      "presentation_es": "**Contexto** – En 1952, el matemático Alan Turing propuso que los patrones naturales como las rayas del tigre se forman gracias a moléculas especiales llamadas morfógenos que indican a las células dónde hacer colores o formas.\n\n**Qué pasó** – Más de 70 años después, investigadores del Instituto Weizmann crearon un gel suave que imita esta idea. Usaron químicos que reaccionan y se mueven como morfógenos para formar puntos, rayas y redes dentro del gel.\n\n**Impacto** – Este descubrimiento ayuda a entender cómo los animales obtienen sus hermosos patrones de forma natural. También abre la puerta para crear materiales inteligentes que pueden cambiar de color, hincharse o disolverse en áreas específicas, útiles para medicina, sensores y robots blandos.\n\n**Qué sigue** – Los científicos ahora trabajan en crear patrones tridimensionales dentro de materiales, lo que es más difícil pero podría llevar a tecnologías aún más avanzadas.\n\n**Resumen en una frase** – Investigadores convirtieron una idea matemática de 70 años en patrones coloridos reales dentro de un gel, desbloqueando nuevas formas de crear materiales inteligentes.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "The article describes a recent scientific breakthrough where researchers successfully recreated Alan Turing's theoretical morphogen-based pattern formation in a synthetic gel system. This achievement has broad implications for understanding natural pattern formation and enables the development of advanced smart materials with applications in tissue engineering, drug delivery, sensors, and soft robotics. The work is a concrete, recent event with significant real-world impact beyond academia, demonstrating innovative technology inspired by fundamental biological principles.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_How-the-tiger-got-its-stripes-Putting-Turings-theo.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_human_rights_63c7b35bc78e",
+      "date": "2026-12-24",
+      "category": "human_rights",
+      "title": "Two-day Christmas ceasefire brings brief peace to Ukraine after heavy attacks",
+      "title_fr": "Un cessez-le-feu de Noël de deux jours apporte une pause en Ukraine après de lourdes attaques",
+      "title_es": "Alto el fuego navideño de dos días trae breve paz a Ucrania tras fuertes ataques",
+      "hook": "For the first time since spring, Ukraine and Russia pause fighting for two days, giving families a rare moment of peace this Christmas.",
+      "hook_fr": "Pour la première fois depuis le printemps, l’Ukraine et la Russie suspendent les combats pendant deux jours, offrant aux familles un rare moment de paix ce Noël.",
+      "hook_es": "Por primera vez desde la primavera, Ucrania y Rusia detienen los combates por dos días, dando a las familias un raro momento de paz esta Navidad.",
+      "presentation": "**Context** – Ukraine and Russia have been fighting since 2022, with many ceasefires failing to hold and causing ongoing suffering.\n\n**What happened** – Starting late Wednesday, a two-day Christmas ceasefire began between Ukraine and Russia after heavy Russian attacks killed at least 16 people. This is the first of three planned holiday ceasefires.\n\n**Impact** – The truce offers Ukrainians a rare chance to rest, spend time with loved ones, and enjoy moments of calm after weeks of fear and destruction.\n\n**What's next** – Two more 48-hour ceasefires will happen over New Year and Orthodox Christmas. Both sides say they will try to keep the peace but remain ready to respond if fighting resumes.\n\n**One-sentence takeaway** – After weeks of violence, a two-day Christmas ceasefire gives Ukrainians a hopeful, if fragile, pause to breathe and be together.",
+      "presentation_fr": "**Contexte** – L’Ukraine et la Russie se battent depuis 2022, avec de nombreux cessez-le-feu qui n’ont pas tenu, causant beaucoup de souffrance.\n\n**Ce qui s’est passé** – À partir de mercredi soir, un cessez-le-feu de Noël de deux jours a commencé entre l’Ukraine et la Russie après de lourdes attaques russes qui ont tué au moins 16 personnes. C’est le premier de trois cessez-le-feu prévus pendant les fêtes.\n\n**Impact** – Ce cessez-le-feu offre aux Ukrainiens une rare chance de se reposer, de passer du temps avec leurs proches et de profiter d’un moment de calme après des semaines de peur et de destruction.\n\n**Ce qui suit** – Deux autres cessez-le-feu de 48 heures auront lieu pour le Nouvel An et Noël orthodoxe. Les deux camps disent qu’ils essaieront de maintenir la paix mais resteront prêts à réagir en cas de reprise des combats.\n\n**Résumé en une phrase** – Après des semaines de violence, un cessez-le-feu de Noël de deux jours offre aux Ukrainiens une pause fragile mais porteuse d’espoir pour respirer et être ensemble.",
+      "presentation_es": "**Contexto** – Ucrania y Rusia han estado en guerra desde 2022, con muchos ceses al fuego que no se han cumplido causando sufrimiento constante.\n\n**Qué pasó** – Desde el miércoles por la noche empezó un alto el fuego navideño de dos días entre Ucrania y Rusia tras fuertes ataques rusos que mataron al menos a 16 personas. Es el primero de tres ceses al fuego planeados para las fiestas.\n\n**Impacto** – La tregua ofrece a los ucranianos una rara oportunidad para descansar, estar con sus seres queridos y disfrutar de momentos de calma después de semanas de miedo y destrucción.\n\n**Qué sigue** – Habrá dos ceses al fuego más de 48 horas para Año Nuevo y Navidad ortodoxa. Ambas partes dicen que intentarán mantener la paz pero están listas para responder si vuelve la violencia.\n\n**Mensaje en una frase** – Tras semanas de violencia, un alto el fuego navideño de dos días ofrece a Ucrania una pausa frágil pero llena de esperanza para respirar y estar juntos.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24",
+      "sentiment_score": 0.7,
+      "reasoning": "The two-day Christmas ceasefire between Ukraine and Russia provides a tangible, though fragile, respite from violence, offering civilians a moment of relief and hope amidst ongoing conflict. It has real-world humanitarian impact by reducing immediate harm to people and communities, and is significant as part of a series of agreed ceasefires with potential to build toward peace.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "public/images/news_image_Two-day-Christmas-ceasefire-between-Ukraine-and-Ru.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_space_f9fdfe193b0b",
+      "date": "2026-12-24",
+      "category": "space",
+      "title": "100 new gravitational wave signals whisper secrets of black holes across the universe",
+      "title_fr": "100 nouveaux signaux d’ondes gravitationnelles murmurent les secrets des trous noirs à travers l’univers",
+      "title_es": "100 nuevas señales de ondas gravitacionales susurran secretos de agujeros negros en todo el universo",
+      "hook": "Scientists have detected 100 new ripples in space-time, revealing surprising stories about black holes far away.",
+      "hook_fr": "Les scientifiques ont détecté 100 nouvelles ondulations dans l’espace-temps, révélant des histoires surprenantes sur des trous noirs lointains.",
+      "hook_es": "Los científicos detectaron 100 nuevas ondas en el espacio-tiempo que revelan sorprendentes historias sobre agujeros negros lejanos.",
+      "presentation": "**Context** – Gravitational waves are tiny ripples in space and time caused by massive objects like black holes crashing together. Since 2015, scientists have been listening to these waves to learn about the universe.\n\n**What happened** – Between May 2023 and November 2025, detectors in the U.S., Italy, and Japan picked up 100 new gravitational wave signals. These waves came from black holes merging, some very big and spinning oddly, traveling millions of light-years to Earth.\n\n**Impact** – This brings the total number of detected signals to nearly 500, helping scientists understand how black holes grow and behave. Some black holes are bigger than expected, hinting they formed after earlier collisions. Others spin in strange ways, showing black holes live complicated lives in crowded space.\n\n**What's next** – Researchers will study these signals to learn more about black holes’ formation and the universe’s expansion. Future detections will help solve cosmic mysteries and improve our knowledge of space.\n\n**One-sentence takeaway** – For the first time, scientists have heard 100 new space ripples that reveal surprising secrets about black holes and their cosmic dances.",
+      "presentation_fr": "**Contexte** – Les ondes gravitationnelles sont de minuscules ondulations dans l’espace et le temps causées par des objets très massifs comme les trous noirs qui entrent en collision. Depuis 2015, les scientifiques les écoutent pour mieux comprendre l’univers.\n\n**Ce qui s’est passé** – Entre mai 2023 et novembre 2025, des détecteurs aux États-Unis, en Italie et au Japon ont capté 100 nouveaux signaux d’ondes gravitationnelles. Ces ondes viennent de trous noirs en fusion, certains très gros et tournant de façon étrange, voyageant sur des millions d’années-lumière jusqu’à la Terre.\n\n**Impact** – Cela porte le nombre total de signaux détectés à presque 500, aidant les scientifiques à comprendre comment les trous noirs grandissent et se comportent. Certains trous noirs sont plus gros que prévu, ce qui suggère qu’ils se sont formés après des collisions précédentes. D’autres tournent d’une manière inhabituelle, montrant que les trous noirs ont une vie compliquée dans des espaces denses.\n\n**Ce qui suit** – Les chercheurs étudieront ces signaux pour en apprendre plus sur la formation des trous noirs et l’expansion de l’univers. Les futures détections aideront à résoudre des mystères cosmiques et à approfondir nos connaissances de l’espace.\n\n**Résumé en une phrase** – Pour la première fois, les scientifiques ont entendu 100 nouvelles ondulations spatiales qui révèlent des secrets surprenants sur les trous noirs et leurs danses cosmiques.",
+      "presentation_es": "**Contexto** – Las ondas gravitacionales son pequeñas ondulaciones en el espacio y el tiempo causadas por objetos muy masivos como agujeros negros que chocan. Desde 2015, los científicos las escuchan para aprender sobre el universo.\n\n**Qué pasó** – Entre mayo de 2023 y noviembre de 2025, detectores en Estados Unidos, Italia y Japón captaron 100 nuevas señales de ondas gravitacionales. Estas ondas provienen de agujeros negros fusionándose, algunos muy grandes y girando de forma extraña, viajando millones de años luz hasta la Tierra.\n\n**Impacto** – Esto eleva el total de señales detectadas a casi 500, ayudando a los científicos a entender cómo los agujeros negros crecen y se comportan. Algunos son más grandes de lo esperado, lo que sugiere que se formaron tras colisiones anteriores. Otros giran de formas inusuales, mostrando que los agujeros negros tienen vidas complicadas en espacios densos.\n\n**Qué sigue** – Los investigadores estudiarán estas señales para aprender más sobre la formación de agujeros negros y la expansión del universo. Las futuras detecciones ayudarán a resolver misterios cósmicos y a mejorar nuestro conocimiento del espacio.\n\n**Resumen en una frase** – Por primera vez, los científicos han escuchado 100 nuevas ondas espaciales que revelan sorprendentes secretos sobre agujeros negros y sus danzas cósmicas.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "The detection of 100 new gravitational wave signals significantly advances our understanding of black holes and the universe's evolution, representing a major scientific breakthrough with broad impact on astrophysics and cosmology.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_100-new-gravitational-wave-signals-rang-across-the.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_culture_ef412c05047f",
+      "date": "2026-12-24",
+      "category": "culture",
+      "title": "Ice Age cave at La Garma reveals how ancient people lived and ate",
+      "title_fr": "La grotte de l’âge de glace à La Garma révèle comment vivaient et mangeaient les anciens",
+      "title_es": "La cueva de la Edad de Hielo en La Garma revela cómo vivían y comían los antiguos",
+      "hook": "Scientists uncover 17,000-year-old clues of Ice Age life inside a sealed cave in Spain.",
+      "hook_fr": "Des scientifiques découvrent des indices vieux de 17 000 ans sur la vie à l’âge de glace dans une grotte scellée en Espagne.",
+      "hook_es": "Científicos descubren pistas de hace 17,000 años sobre la vida en la Edad de Hielo dentro de una cueva sellada en España.",
+      "presentation": "**Context** – Over 10,000 years ago, a cave entrance in La Garma, Spain, collapsed and stayed closed, keeping a perfect record of Ice Age life inside.\n\n**What happened** – Recently, scientists used special cameras and digital mapping to study thousands of animal bones and tools found exactly where ancient people left them in the cave. They discovered that 17,000 years ago, hunter-gatherers carefully butchered animals like red deer and wild horses near a central fireplace and kept their home clean and organized.\n\n**Impact** – This study gives a rare, clear look at how Ice Age people lived, ate, and arranged their living space without disturbing the fragile cave floor. It also shows how they used every part of the animals they hunted and made decorations from bones and shells.\n\n**What's next** – Researchers hope to use these careful, non-damaging methods at other ancient sites to learn more about how our distant ancestors lived.\n\n**One-sentence takeaway** – A hidden cave in Spain offers a time capsule revealing how Ice Age families hunted, cooked, and lived 17,000 years ago.",
+      "presentation_fr": "**Contexte** – Il y a plus de 10 000 ans, l’entrée d’une grotte à La Garma, en Espagne, s’est effondrée et est restée fermée, gardant un enregistrement parfait de la vie à l’âge de glace à l’intérieur.\n\n**Ce qui s’est passé** – Récemment, des scientifiques ont utilisé des caméras spéciales et la cartographie numérique pour étudier des milliers d’ossements d’animaux et d’outils trouvés exactement là où les anciens les avaient laissés dans la grotte. Ils ont découvert qu’il y a 17 000 ans, des chasseurs-cueilleurs découpaient soigneusement des animaux comme le cerf rouge et le cheval sauvage près d’un foyer central et gardaient leur maison propre et organisée.\n\n**Impact** – Cette étude offre un regard rare et clair sur la façon dont les hommes de l’âge de glace vivaient, mangeaient et arrangeaient leur espace de vie sans abîmer le sol fragile de la grotte. Elle montre aussi comment ils utilisaient chaque partie des animaux chassés et fabriquaient des décorations avec des os et des coquillages.\n\n**Et après** – Les chercheurs espèrent utiliser ces méthodes précises et non destructrices sur d’autres sites anciens pour en apprendre davantage sur la vie de nos ancêtres lointains.\n\n**Résumé en une phrase** – Une grotte cachée en Espagne offre une capsule temporelle révélant comment les familles de l’âge de glace chassaient, cuisinaient et vivaient il y a 17 000 ans.",
+      "presentation_es": "**Contexto** – Hace más de 10,000 años, la entrada de una cueva en La Garma, España, se derrumbó y permaneció cerrada, manteniendo un registro perfecto de la vida en la Edad de Hielo adentro.\n\n**Qué pasó** – Recientemente, científicos usaron cámaras especiales y mapas digitales para estudiar miles de huesos de animales y herramientas encontrados justo donde las personas antiguas los dejaron en la cueva. Descubrieron que hace 17,000 años, cazadores-recolectores cortaban cuidadosamente animales como ciervos rojos y caballos salvajes cerca de una hoguera central y mantenían su hogar limpio y organizado.\n\n**Impacto** – Este estudio ofrece una mirada rara y clara sobre cómo vivían, comían y organizaban su espacio las personas de la Edad de Hielo sin dañar el frágil suelo de la cueva. También muestra cómo usaban todas las partes de los animales cazados y creaban adornos con huesos y conchas.\n\n**Qué sigue** – Los investigadores esperan usar estos métodos cuidadosos y no destructivos en otros sitios antiguos para aprender más sobre cómo vivían nuestros antepasados.\n\n**Resumen en una frase** – Una cueva oculta en España ofrece una cápsula del tiempo que revela cómo las familias de la Edad de Hielo cazaban, cocinaban y vivían hace 17,000 años.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-ice-age-reveal-life-la.html",
+      "published": "2026-12-23",
+      "sentiment_score": 0.8,
+      "reasoning": "This study reveals new, detailed insights into Ice Age human life and subsistence strategies through noninvasive archaeological methods, enriching our understanding of prehistoric culture and daily living. The preservation and innovative digital mapping of the site have significant cultural and scientific value, offering a meaningful contribution beyond routine archaeological findings.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_Ice-Age-remains-reveal-life-at-La-Garma-from-butch.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-24_everyday_heroes_39c31d7a0ed4",
+      "date": "2026-12-24",
+      "category": "everyday_heroes",
+      "title": "102-Year-Old ‘Mimmie’ Hand-Stitches 129 Christmas Ornaments for Her Great-Grandchildren",
+      "title_fr": "« Mimmie » de 102 ans coud à la main 129 décorations de Noël pour ses arrière-petits-enfants",
+      "title_es": "‘Mimmie’ de 102 años ha cosido a mano 129 adornos navideños para sus bisnietos",
+      "hook": "Every December, 102-year-old Mimmie mails hand-stitched Christmas ornaments to her nine great-grandchildren across four states.",
+      "hook_fr": "Chaque décembre, Mimmie, 102 ans, envoie des décorations de Noël cousues main à ses neuf arrière-petits-enfants dans quatre États.",
+      "hook_es": "Cada diciembre, Mimmie, de 102 años, envía adornos navideños hechos a mano a sus nueve bisnietos en cuatro estados.",
+      "presentation": "**Context** – Toni Tuttle, called Mimmie by her family, is 102 years old and lives in Naples, Florida. For more than 22 years, she has created special Christmas ornaments by hand for her nine great-grandchildren.\n\n**What happened** – Each December, Mimmie sends a package with a unique, hand-stitched ornament to each of her great-grandchildren, who now range from 4 to 22 years old and live in four different states. Over the years, she has made about 129 ornaments featuring Santas, angels, sleds, and even a giraffe.\n\n**Impact** – These ornaments bring joy and surprise to her great-grandchildren every year, creating a loving family tradition that connects them across distance and time. The ornaments have become so numerous that they fill an entire Christmas tree at one grandchild’s home.\n\n**What’s next** – Mimmie is already stitching ornaments for next Christmas and even 2027. She plans to keep sending her hand-made gifts to her great-grandchildren, continuing this heartwarming tradition.\n\n**One-sentence takeaway** – At 102, Mimmie’s hand-stitched Christmas ornaments are a beautiful gift of love that ties her family together every holiday season.",
+      "presentation_fr": "**Contexte** – Toni Tuttle, surnommée Mimmie par sa famille, a 102 ans et habite à Naples, en Floride. Depuis plus de 22 ans, elle crée à la main des décorations de Noël spéciales pour ses neuf arrière-petits-enfants.\n\n**Ce qui s’est passé** – Chaque décembre, Mimmie envoie un paquet contenant une décoration unique cousue à la main à chacun de ses arrière-petits-enfants, âgés de 4 à 22 ans et vivant dans quatre États différents. Elle a réalisé environ 129 décorations représentant des Pères Noël, anges, traîneaux, et même une girafe.\n\n**Impact** – Ces décorations apportent joie et surprise à ses arrière-petits-enfants chaque année, créant une belle tradition familiale qui les relie à travers la distance et le temps. Les décorations remplissent désormais tout un sapin de Noël chez l’un des petits-enfants.\n\n**Ce qui vient ensuite** – Mimmie est déjà en train de coudre les décorations pour Noël prochain et même pour 2027. Elle prévoit de continuer à envoyer ses cadeaux faits main pour entretenir cette tradition chaleureuse.\n\n**En résumé** – À 102 ans, les décorations de Noël cousues main de Mimmie sont un beau cadeau d’amour qui unit sa famille chaque saison des fêtes.",
+      "presentation_es": "**Contexto** – Toni Tuttle, llamada Mimmie por su familia, tiene 102 años y vive en Naples, Florida. Durante más de 22 años, ha hecho a mano adornos navideños especiales para sus nueve bisnietos.\n\n**Qué pasó** – Cada diciembre, Mimmie envía un paquete con un adorno único y cosido a mano a cada uno de sus bisnietos, que ahora tienen entre 4 y 22 años y viven en cuatro estados diferentes. Ha hecho alrededor de 129 adornos con diseños como Papás Noel, ángeles, trineos e incluso una jirafa.\n\n**Impacto** – Estos adornos traen alegría y sorpresa a sus bisnietos cada año, creando una tradición familiar cariñosa que los une a pesar de la distancia y el tiempo. Los adornos llenan ahora todo un árbol de Navidad en la casa de uno de sus bisnietos.\n\n**Qué sigue** – Mimmie ya está cosiendo adornos para la próxima Navidad e incluso para 2027. Planea seguir enviando sus regalos hechos a mano para mantener esta hermosa tradición.\n\n**Frase clave** – A sus 102 años, los adornos navideños cosidos a mano de Mimmie son un regalo de amor que une a su familia cada temporada navideña.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+      "published": "2026-12-23",
+      "sentiment_score": 0.85,
+      "reasoning": "This story highlights a heartwarming, long-term family tradition where a 102-year-old woman creates handmade Christmas ornaments for her great-grandchildren, fostering family bonds and preserving a meaningful legacy. It has tangible positive emotional impact across multiple generations and communities, showcasing dedication, creativity, and love.",
+      "read_time_sec": 60,
+      "photo": {
+        "url": "public/images/news_image_102-Year-Old-Mimmie-Has-Hand-Stitched-About-129-Ch.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "version": 2,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:51:17Z",
+  "category_summaries": {
+    "health": {
+      "en": "Heartwarming advances in neonatal care, innovative nerve implants, and the benefits of maternal exercise are bringing new hope and support to families and health.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Hope blooms as diverse wildlife, from Eurasian otters in Seoul to vibrant orchids in Tanzania and manatees in the Caribbean, signals thriving ecosystems and inspires collaborative conservation efforts worldwide.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Advancements in precision science, the transformative impact of AI on perspectives, and exciting strides in electric vehicle delivery together showcase inspiring progress in technology.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "A new monument in Paris celebrates and honors the enduring spirit of human rights, inspiring hope and unity worldwide.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Today's space news brings heartening progress as groundbreaking discoveries unveil early galaxy formations, innovative eco-friendly satellites promise a sustainable future, and dedicated astronauts perform vital repairs to keep the ISS thriving.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Everyday Heroes shine brightly today through selfless acts of courage and kindness, from inmates bravely saving a family from a fire to bringing Christmas hope to Ukraine’s frontline communities.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-3aa08d92b0",
+      "kind": "today_news",
+      "question": {
+        "en": "How many Eurasian otters were expected to live in Seoul's Han River by 2026?",
+        "fr": "Combien de loutres d'Eurasie étaient attendues dans la rivière Han de Séoul en 2026 ?",
+        "es": "¿Cuántas nutrias euroasiáticas se esperaban en el río Han de Seúl para 2026?"
+      },
+      "options": {
+        "en": [
+          "27",
+          "15",
+          "30"
+        ],
+        "fr": [
+          "27",
+          "15",
+          "30"
+        ],
+        "es": [
+          "27",
+          "15",
+          "30"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that the number of Eurasian otters in Seoul's Han River is expected to reach 27 by 2026.",
+        "fr": "L'article indique que le nombre de loutres d'Eurasie dans la rivière Han de Séoul devrait atteindre 27 en 2026.",
+        "es": "El artículo indica que se espera que el número de nutrias euroasiáticas en el río Han de Seúl alcance 27 para 2026."
+      },
+      "source": "Good News Network",
+      "source_story_url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
+    },
+    {
+      "id": "fact-humpback-whales",
+      "kind": "factfulness",
+      "question": {
+        "en": "Since commercial whaling was banned in 1986, how have South Atlantic humpback whales fared?",
+        "fr": "Depuis l'interdiction de la chasse commerciale en 1986, comment ont évolué les baleines à bosse de l'Atlantique Sud ?",
+        "es": "Desde la prohibición de la caza comercial en 1986, ¿cómo han evolucionado las ballenas jorobadas del Atlántico Sur?"
+      },
+      "options": {
+        "en": [
+          "Remained near extinction",
+          "Slight uptick",
+          "Rebounded to >90% of historic numbers"
+        ],
+        "fr": [
+          "Restées proches de l'extinction",
+          "Légère hausse",
+          "Revenues à >90 % de leur niveau historique"
+        ],
+        "es": [
+          "Cerca de la extinción",
+          "Leve aumento",
+          "Recuperadas a >90 % de su población histórica"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "From fewer than 500 individuals in the 1950s, South Atlantic humpback whales rebounded to over 25,000 — proving nature recovers when given protection.",
+        "fr": "Passées de moins de 500 individus dans les années 1950 à plus de 25 000 aujourd'hui : protégée, la nature sait renaître.",
+        "es": "De menos de 500 ejemplares en los años 50 a más de 25.000 hoy, demostrando que la naturaleza se recupera cuando se la protege."
+      },
+      "source": "Royal Society Open Science"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-25_health_3d110c300bf9",
+      "date": "2026-12-25",
+      "category": "health",
+      "title": "Twins Born at 23 Weeks Celebrate First Christmas Together After 509 Days in NICU",
+      "title_fr": "Des jumeaux nés à 23 semaines célèbrent leur premier Noël ensemble après 509 jours en néonatalogie",
+      "title_es": "Gemelos nacidos a las 23 semanas celebran su primera Navidad juntos tras 509 días en la UCIN",
+      "hook": "After 509 days in the NICU, twins born at just 23 weeks finally share their first Christmas at home.",
+      "hook_fr": "Après 509 jours en néonatalogie, des jumeaux nés à seulement 23 semaines partagent enfin leur premier Noël à la maison.",
+      "hook_es": "Después de 509 días en la UCIN, gemelos nacidos a solo 23 semanas finalmente disfrutan su primera Navidad en casa.",
+      "presentation": "**Context** – Twins Case and Cooper Brown were born very early, at just 23 weeks and 4 days, weighing only 1 pound, 9 ounces each. Babies born this early often face serious health challenges.\n\n**What happened** – Born on December 27, 2024, in Katy, Texas, the twins spent a long time in the neonatal intensive care unit (NICU). Case went home after about seven months, but Cooper stayed for 509 days, facing many surgeries and health struggles before coming home in May 2026.\n\n**Impact** – The twins’ story is a powerful example of hope and strength. They survived against the odds and are now growing and learning new skills at home. Their journey inspires families going through similar tough times.\n\n**What’s next** – Case is already walking and exploring, while Cooper is working on crawling and becoming stronger. The family continues to care for the boys’ special needs and looks forward to watching them grow.\n\n**One-sentence takeaway** – After a long fight in the NICU, these tiny twins are finally home, celebrating their first Christmas as a family and showing incredible courage and hope.",
+      "presentation_fr": "**Contexte** – Les jumeaux Case et Cooper Brown sont nés très prématurément, à seulement 23 semaines et 4 jours, pesant chacun 760 grammes environ. Les bébés nés aussi tôt rencontrent souvent de graves problèmes de santé.\n\n**Ce qui s'est passé** – Nés le 27 décembre 2024 à Katy, Texas, les jumeaux ont passé beaucoup de temps en unité de soins intensifs néonatals (USIN). Case est rentré à la maison après environ sept mois, mais Cooper est resté 509 jours, subissant de nombreuses opérations avant de rentrer chez lui en mai 2026.\n\n**Impact** – L’histoire des jumeaux est un exemple fort d’espoir et de courage. Ils ont survécu contre toute attente et grandissent maintenant bien chez eux. Leur parcours inspire les familles traversant des moments difficiles similaires.\n\n**Et ensuite** – Case marche déjà et explore, tandis que Cooper apprend à ramper et devient plus fort. La famille continue de s’occuper des besoins particuliers des garçons et attend avec impatience de les voir grandir.\n\n**Résumé en une phrase** – Après un long combat en USIN, ces tout petits jumeaux sont enfin à la maison, célébrant leur premier Noël en famille avec beaucoup de courage et d’espoir.",
+      "presentation_es": "**Contexto** – Los gemelos Case y Cooper Brown nacieron muy prematuros, con solo 23 semanas y 4 días, pesando cada uno 760 gramos. Los bebés nacidos tan temprano suelen enfrentar graves problemas de salud.\n\n**Qué pasó** – Nacidos el 27 de diciembre de 2024 en Katy, Texas, los gemelos pasaron mucho tiempo en la unidad de cuidados intensivos neonatales (UCIN). Case pudo ir a casa después de unos siete meses, pero Cooper permaneció 509 días, enfrentando muchas cirugías antes de regresar en mayo de 2026.\n\n**Impacto** – La historia de los gemelos es un ejemplo fuerte de esperanza y valentía. Sobrevivieron contra todo pronóstico y ahora crecen y aprenden en casa. Su viaje inspira a familias que atraviesan momentos difíciles similares.\n\n**Qué sigue** – Case ya camina y explora, mientras Cooper se prepara para gatear y fortalecerse. La familia sigue cuidando las necesidades especiales de los niños y espera verlos crecer.\n\n**Resumen en una frase** – Tras una larga lucha en la UCIN, estos diminutos gemelos finalmente están en casa, celebrando su primera Navidad en familia con gran valentía y esperanza.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "published": "2026-12-24",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a remarkable medical and familial milestone where extremely premature twins survived a prolonged NICU stay and are now thriving at home, offering hope and inspiration to families facing similar challenges.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_Twins-Born-at-23-Weeks-Spend-First-Christmas-Toget.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_environment_dcb57ea2c21d",
+      "date": "2026-12-25",
+      "category": "environment",
+      "title": "Eurasian otters return to Seoul’s Han River after 30 years",
+      "title_fr": "Les loutres d’Eurasie reviennent dans la rivière Han à Séoul après 30 ans d’absence",
+      "title_es": "Las nutrias euroasiáticas regresan al río Han de Seúl tras 30 años de ausencia",
+      "hook": "After 30 years away, playful Eurasian otters are back in Seoul’s Han River, showing nature’s comeback in a busy city.",
+      "hook_fr": "Après 30 ans d’absence, les loutres d’Eurasie jouent à nouveau dans la rivière Han de Séoul, signe du retour de la nature en ville.",
+      "hook_es": "Tras 30 años fuera, juguetonas nutrias euroasiáticas vuelven al río Han en Seúl, mostrando el regreso de la naturaleza en la ciudad.",
+      "presentation": "**Context** – The Eurasian river otter disappeared from Seoul’s Han River about 30 years ago due to pollution and habitat loss.\n\n**What happened** – Since 2016, scientists have seen otters slowly return to the Han River. From just one otter in 2016, their numbers grew to 15 in 2022 and are expected to reach 27 by 2026.\n\n**Impact** – This return shows that Seoul’s efforts to clean and green the riverbanks are working. The otters are a top predator, so their presence means the river’s ecosystem is healthy again.\n\n**What’s next** – The city plans to remove all remaining concrete riverbanks by 2028 and keep improving parks and natural spaces along the river to help wildlife thrive.\n\n**One-sentence takeaway** – After decades of hard work, Seoul’s Han River is alive again, welcoming back otters as a sign of nature’s triumph in the city.",
+      "presentation_fr": "**Contexte** – La loutre d’Eurasie avait disparu de la rivière Han à Séoul il y a environ 30 ans à cause de la pollution et de la perte d’habitat.\n\n**Ce qui s’est passé** – Depuis 2016, les scientifiques ont observé un retour progressif des loutres. De une seule loutre en 2016, leur nombre est passé à 15 en 2022 et devrait atteindre 27 en 2026.\n\n**Impact** – Ce retour montre que les efforts de Séoul pour nettoyer et verdir les berges fonctionnent. Les loutres sont des prédateurs au sommet de la chaîne alimentaire, leur présence signifie que l’écosystème de la rivière est sain.\n\n**Prochaines étapes** – La ville prévoit de retirer tous les murs en béton restants d’ici 2028 et de continuer à améliorer les parcs et espaces naturels le long de la rivière pour aider la faune.\n\n**Phrase-clé** – Après des décennies de travail, la rivière Han à Séoul reprend vie, accueillant les loutres comme un signe de la victoire de la nature en ville.",
+      "presentation_es": "**Contexto** – La nutria euroasiática desapareció del río Han en Seúl hace unos 30 años por la contaminación y la pérdida de hábitat.\n\n**Qué pasó** – Desde 2016, los científicos han visto la lenta vuelta de las nutrias al río Han. De una sola nutria en 2016, su número creció a 15 en 2022 y se espera que llegue a 27 en 2026.\n\n**Impacto** – Este regreso muestra que los esfuerzos de Seúl para limpiar y reverdecer las orillas están funcionando. Las nutrias son depredadores principales, por lo que su presencia indica que el ecosistema del río está sano.\n\n**Qué sigue** – La ciudad planea eliminar todas las orillas de concreto restantes para 2028 y seguir mejorando parques y espacios naturales a lo largo del río para apoyar la vida silvestre.\n\n**Conclusión en una frase** – Después de décadas de trabajo, el río Han en Seúl está vivo de nuevo, recibiendo a las nutrias como señal del triunfo de la naturaleza en la ciudad.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "published": "2026-12-24",
+      "sentiment_score": 0.9,
+      "reasoning": "The return of Eurasian otters to Seoul's Han River after 30 years signifies a successful urban ecological restoration with tangible benefits for biodiversity and ecosystem health in a major metropolitan area. This event reflects significant environmental progress with broad ecological and social impact, beyond a private or anecdotal story.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_Seoul-Sees-Return-of-Eurasian-Otters-After-30-Year.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_technology_9fdaa7788121",
+      "date": "2026-12-25",
+      "category": "technology",
+      "title": "Scientists design proteins to grow crystals with atomic precision",
+      "title_fr": "Des scientifiques conçoivent des protéines pour faire pousser des cristaux avec une précision atomique",
+      "title_es": "Científicos diseñan proteínas para cultivar cristales con precisión atómica",
+      "hook": "Researchers create proteins that guide mineral growth just like nature, opening doors to new materials and cleaner manufacturing.",
+      "hook_fr": "Des chercheurs créent des protéines qui guident la croissance des minéraux comme dans la nature, ouvrant la voie à de nouveaux matériaux et une fabrication plus propre.",
+      "hook_es": "Investigadores crean proteínas que guían el crecimiento mineral como la naturaleza, abriendo puertas a nuevos materiales y fabricación más limpia.",
+      "presentation": "**Context** – Scientists have long wanted to control how tiny crystals grow to make strong materials like bone or useful metals for electronics.\n\n**What happened** – At the University of Washington, researchers designed special proteins that can guide crystals to grow in exact shapes and sizes, just like natural proteins do in bones. They also made proteins that help grow metal crystals used in electronics.\n\n**Impact** – This means we can now make materials with amazing precision, atom by atom. It could lead to cheaper and greener ways to produce electronics and stronger bone-like materials.\n\n**What's next** – Scientists will work on using these proteins to build new materials in factories, maybe even using bacteria to grow electronics components.\n\n**One-sentence takeaway** – Custom-designed proteins can now guide crystal growth with atomic-level control, changing how we build materials forever.",
+      "presentation_fr": "**Contexte** – Les scientifiques ont longtemps voulu contrôler la croissance de minuscules cristaux pour fabriquer des matériaux solides comme l’os ou des métaux utiles pour l’électronique.\n\n**Ce qui s’est passé** – À l’Université de Washington, des chercheurs ont conçu des protéines spéciales qui guident la croissance des cristaux avec des formes et tailles exactes, comme les protéines naturelles dans les os. Ils ont aussi créé des protéines qui aident à faire pousser des cristaux métalliques utilisés en électronique.\n\n**Impact** – Cela veut dire que nous pouvons fabriquer des matériaux avec une précision incroyable, atome par atome. Cela pourrait rendre la production d’électronique moins chère et plus écologique, ainsi que créer des matériaux osseux plus solides.\n\n**Prochaines étapes** – Les scientifiques vont travailler à utiliser ces protéines pour fabriquer de nouveaux matériaux en usine, peut-être même en utilisant des bactéries pour faire pousser des composants électroniques.\n\n**En résumé** – Des protéines conçues sur mesure peuvent désormais guider la croissance des cristaux avec un contrôle atomique, changeant à jamais la façon dont nous fabriquons les matériaux.",
+      "presentation_es": "**Contexto** – Los científicos han querido controlar cómo crecen los pequeños cristales para hacer materiales fuertes como el hueso o metales útiles para electrónica.\n\n**Qué pasó** – En la Universidad de Washington, investigadores diseñaron proteínas especiales que guían el crecimiento de cristales con formas y tamaños exactos, igual que las proteínas naturales en los huesos. También crearon proteínas que ayudan a cultivar cristales metálicos usados en electrónica.\n\n**Impacto** – Esto significa que ahora podemos fabricar materiales con precisión increíble, átomo por átomo. Podría hacer que la producción de electrónica sea más barata y ecológica, además de crear materiales parecidos al hueso más fuertes.\n\n**Qué sigue** – Los científicos trabajarán en usar estas proteínas para construir nuevos materiales en fábricas, quizás usando bacterias para cultivar componentes electrónicos.\n\n**Conclusión en una frase** – Proteínas diseñadas a medida pueden guiar el crecimiento de cristales con control atómico, cambiando para siempre cómo fabricamos materiales.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "published": "2026-12-24",
+      "sentiment_score": 0.9,
+      "reasoning": "The story describes a significant scientific breakthrough where researchers designed proteins that can precisely guide mineral growth at the atomic level. This innovation has broad implications for manufacturing advanced materials like bone-like minerals and metal oxides used in electronics, promising scalable, environmentally friendly production methods with wide-reaching impact in materials science and technology.",
+      "read_time_sec": 46,
+      "photo": {
+        "url": "public/images/news_image_Custom-protein-scaffolds-guide-crystal-growth-with.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_human_rights_f17d1da5f6b2",
+      "date": "2026-12-25",
+      "category": "human_rights",
+      "title": "Monument to Human Rights stands tall near Eiffel Tower in Paris",
+      "title_fr": "Le monument des droits de l’homme s’élève près de la Tour Eiffel à Paris",
+      "title_es": "Monumento a los Derechos Humanos se alza cerca de la Torre Eiffel en París",
+      "hook": "A mysterious monument near the Eiffel Tower tells the powerful story of human rights through art and symbols.",
+      "hook_fr": "Un monument mystérieux près de la Tour Eiffel raconte l’histoire puissante des droits de l’homme à travers l’art et des symboles.",
+      "hook_es": "Un monumento misterioso cerca de la Torre Eiffel cuenta la poderosa historia de los derechos humanos con arte y símbolos.",
+      "presentation": "**Context** – In Paris, the French Declaration of the Rights of Man and of the Citizen is a famous document that helped start ideas about human rights around the world.\n\n**What happened** – To celebrate 200 years since the French Revolution, Paris built a tall monument near the Eiffel Tower. It is covered with bronze panels and stone carvings filled with symbols, figures, and texts in many languages. The monument was designed by artist Ivan Theimar and includes inspirations from ancient Egypt, classical art, and famous thinkers.\n\n**Impact** – This monument helps people remember and think about important human rights that protect everyone. It also shows how these rights connect to history and other countries.\n\n**What’s next** – Visitors and experts will continue exploring and learning from the many symbols and details on the monument. It will remain a place for education and reflection on human rights.\n\n**One-sentence takeaway** – Near the Eiffel Tower, a detailed monument invites us to discover and celebrate the roots of human rights that protect us all.",
+      "presentation_fr": "**Contexte** – À Paris, la Déclaration française des droits de l’homme et du citoyen est un document célèbre qui a aidé à lancer des idées sur les droits humains dans le monde.\n\n**Ce qui s’est passé** – Pour célébrer les 200 ans de la Révolution française, Paris a construit un grand monument près de la Tour Eiffel. Il est couvert de panneaux de bronze et de sculptures en pierre remplies de symboles, figures et textes en plusieurs langues. Le monument a été conçu par l’artiste Ivan Theimar et s’inspire de l’Égypte ancienne, de l’art classique et de penseurs célèbres.\n\n**Impact** – Ce monument aide les gens à se souvenir et à réfléchir aux droits humains importants qui protègent tout le monde. Il montre aussi comment ces droits sont liés à l’histoire et à d’autres pays.\n\n**Prochaines étapes** – Les visiteurs et les experts continueront à explorer et à apprendre des nombreux symboles et détails du monument. Il restera un lieu d’éducation et de réflexion sur les droits de l’homme.\n\n**Résumé en une phrase** – Près de la Tour Eiffel, un monument détaillé nous invite à découvrir et à célébrer les racines des droits de l’homme qui nous protègent tous.",
+      "presentation_es": "**Contexto** – En París, la Declaración francesa de los Derechos del Hombre y del Ciudadano es un documento famoso que ayudó a iniciar ideas sobre los derechos humanos en todo el mundo.\n\n**Qué pasó** – Para celebrar los 200 años de la Revolución Francesa, París construyó un alto monumento cerca de la Torre Eiffel. Está cubierto con paneles de bronce y relieves de piedra llenos de símbolos, figuras y textos en varios idiomas. El monumento fue diseñado por el artista Ivan Theimar y toma inspiración del antiguo Egipto, el arte clásico y pensadores famosos.\n\n**Impacto** – Este monumento ayuda a las personas a recordar y reflexionar sobre los importantes derechos humanos que protegen a todos. También muestra cómo estos derechos se conectan con la historia y otros países.\n\n**Qué sigue** – Visitantes y expertos seguirán explorando y aprendiendo de los muchos símbolos y detalles del monumento. Será un lugar para la educación y la reflexión sobre los derechos humanos.\n\n**Conclusión en una frase** – Cerca de la Torre Eiffel, un detallado monumento nos invita a descubrir y celebrar las raíces de los derechos humanos que nos protegen a todos.",
+      "source": "Atlas Obscura - Latest Articles and Places",
+      "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
+      "published": "2026-12-24",
+      "sentiment_score": 0.85,
+      "reasoning": "The unveiling of the Monument to the French Declaration of the Rights of Man and of the Citizen in Paris commemorates a foundational human rights document with broad historical and cultural significance. It promotes awareness and reflection on universal human rights, inspiring hope and empathy on a global scale.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Monument-to-Human-Rights-in-Paris-France.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_space_bb63356eefcd",
+      "date": "2026-12-25",
+      "category": "space",
+      "title": "JWST discovers 'The Bazaar,' a group of young galaxies forming a cluster core",
+      "title_fr": "JWST découvre « Le Bazaar », un groupe de jeunes galaxies formant un noyau de groupe",
+      "title_es": "JWST descubre 'El Bazaar', un grupo de jóvenes galaxias formando un núcleo de cúmulo",
+      "hook": "NASA’s Webb telescope spots five early galaxies joining forces just 1.7 billion years after the Big Bang.",
+      "hook_fr": "Le télescope Webb de la NASA repère cinq galaxies anciennes s’unissant seulement 1,7 milliard d’années après le Big Bang.",
+      "hook_es": "El telescopio Webb de la NASA observa cinco galaxias tempranas uniéndose solo 1.7 mil millones de años tras el Big Bang.",
+      "presentation": "**Context** – Astronomers want to understand how giant galaxies and galaxy clusters form in the early universe, soon after the Big Bang.\n\n**What happened** – Using the James Webb Space Telescope (JWST), scientists found a group of five galaxies nicknamed “The Bazaar” about 1.7 billion years after the Big Bang. This group is seen in the process of merging into the brightest galaxy at the center of a cluster. The system includes a huge central galaxy, nearby companions, and some galaxies with active black holes.\n\n**Impact** – This discovery shows how galaxies interacted and changed early on, with some stopping star formation due to their environment. It offers a rare look at the early stages of a galaxy cluster’s core forming, helping scientists learn about galaxy growth and black hole effects in the young universe.\n\n**What's next** – Researchers plan more detailed observations to confirm the galaxies’ distances and study their gas and black holes. These steps will help confirm how these galaxies influence each other and grow together.\n\n**One-sentence takeaway** – JWST has captured a rare cosmic snapshot of five young galaxies coming together to build a giant galaxy cluster core just 1.7 billion years after the universe began.",
+      "presentation_fr": "**Contexte** – Les astronomes cherchent à comprendre comment les grandes galaxies et les amas de galaxies se forment tôt dans l’univers, peu après le Big Bang.\n\n**Ce qui s’est passé** – Grâce au télescope spatial James Webb (JWST), les scientifiques ont découvert un groupe de cinq galaxies surnommé « Le Bazaar », datant d’environ 1,7 milliard d’années après le Big Bang. Ce groupe est en train de fusionner pour former la galaxie la plus brillante au centre d’un amas. Le système comprend une énorme galaxie centrale, des voisines proches, et certaines galaxies avec des trous noirs actifs.\n\n**Impact** – Cette découverte montre comment les galaxies ont interagi et évolué très tôt, certaines arrêtant la formation d’étoiles à cause de leur environnement. Cela offre un aperçu rare des premiers stades de formation d’un noyau d’amas de galaxies, aidant les scientifiques à mieux comprendre la croissance des galaxies et les effets des trous noirs dans l’univers jeune.\n\n**Prochaines étapes** – Les chercheurs prévoient des observations plus précises pour confirmer la distance des galaxies et étudier leur gaz et leurs trous noirs. Ces étapes aideront à vérifier comment ces galaxies s’influencent mutuellement et grandissent ensemble.\n\n**Résumé en une phrase** – JWST a capturé une image cosmique rare de cinq jeunes galaxies s’unissant pour construire un noyau d’amas géant seulement 1,7 milliard d’années après le début de l’univers.",
+      "presentation_es": "**Contexto** – Los astrónomos quieren entender cómo se forman las galaxias gigantes y los cúmulos de galaxias en el universo temprano, poco después del Big Bang.\n\n**Qué pasó** – Usando el telescopio espacial James Webb (JWST), científicos encontraron un grupo de cinco galaxias llamado “El Bazaar” hace aproximadamente 1.7 mil millones de años tras el Big Bang. Este grupo está en proceso de unirse para formar la galaxia más brillante en el centro de un cúmulo. El sistema incluye una gran galaxia central, compañeras cercanas y algunas galaxias con agujeros negros activos.\n\n**Impacto** – Este descubrimiento muestra cómo las galaxias interactuaban y cambiaban temprano, con algunas deteniendo la formación de estrellas por su entorno. Ofrece una mirada rara a las primeras etapas de formación del núcleo de un cúmulo de galaxias, ayudando a los científicos a aprender sobre el crecimiento galáctico y el impacto de los agujeros negros en el universo joven.\n\n**Qué sigue** – Los investigadores planean observaciones más detalladas para confirmar las distancias de las galaxias y estudiar su gas y agujeros negros. Estos pasos ayudarán a entender cómo estas galaxias se influyen y crecen juntas.\n\n**Resumen en una frase** – JWST capturó una rara imagen cósmica de cinco jóvenes galaxias uniendo fuerzas para formar un núcleo gigante de cúmulo solo 1.7 mil millones de años después del inicio del universo.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+      "published": "2026-12-24",
+      "sentiment_score": 0.85,
+      "reasoning": "This discovery by JWST reveals a young brightest cluster galaxy forming just 1.7 billion years after the Big Bang, providing significant new insights into galaxy evolution and cluster formation. It has broad scientific impact by advancing understanding of early universe processes and galaxy interactions, based on recent, concrete observational data.",
+      "read_time_sec": 67,
+      "photo": {
+        "url": "public/images/news_image_JWST-spots-The-Bazaar-a-group-of-early-galaxies-ta.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_everyday_heroes_799a95d47cce",
+      "date": "2026-12-25",
+      "category": "everyday_heroes",
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "title_fr": "Trois détenus se précipitent dans une maison en feu pour sauver deux enfants et leur grand-mère",
+      "title_es": "Tres presos corren hacia una casa en llamas para rescatar a dos niños y su abuela",
+      "hook": "Three inmates bravely ran into a burning house to save two kids and their grandma, showing true courage and kindness.",
+      "hook_fr": "Trois détenus ont courageusement couru dans une maison en flammes pour sauver deux enfants et leur grand-mère, montrant un vrai courage et une grande gentillesse.",
+      "hook_es": "Tres presos valientes entraron corriendo en una casa en llamas para salvar a dos niños y a su abuela, mostrando verdadero coraje y bondad.",
+      "presentation": "**Context** – Three men serving time for minor crimes in Kentucky work a recycling job each morning.\n\n**What happened** – On December 4, 2023, while riding to work, Kevin Dennis, George Ridener, and Michael Talley saw a house on fire. They quickly ran inside and rescued a 2-year-old, a 4-year-old, and their grandmother.\n\n**Impact** – Their quick actions saved lives and showed that even people with past mistakes can be heroes. They also gave the children their own sweatshirts to keep them warm.\n\n**What's next** – The men were praised by local officials but say they just did what felt right. They hope the family they saved is doing well.\n\n**One-sentence takeaway** – Three inmates risked their own safety to rescue children and their grandmother from a burning home, proving kindness comes from the heart.",
+      "presentation_fr": "**Contexte** – Trois hommes incarcérés pour des délits mineurs au Kentucky travaillent chaque matin dans un programme de recyclage.\n\n**Ce qui s'est passé** – Le 4 décembre 2023, en route pour le travail, Kevin Dennis, George Ridener et Michael Talley ont vu une maison en feu. Ils sont rapidement entrés et ont sauvé un enfant de 2 ans, un autre de 4 ans et leur grand-mère.\n\n**Impact** – Leur rapidité a sauvé des vies et montre que même ceux qui ont fait des erreurs peuvent être des héros. Ils ont aussi donné leurs propres sweatshirts aux enfants pour les réchauffer.\n\n**La suite** – Les hommes ont été félicités par les autorités locales mais disent avoir simplement fait ce qui leur semblait juste. Ils espèrent que la famille sauvée va bien.\n\n**En une phrase** – Trois détenus ont risqué leur vie pour sauver des enfants et leur grand-mère d’une maison en feu, prouvant que la gentillesse vient du cœur.",
+      "presentation_es": "**Contexto** – Tres hombres que cumplen condena por delitos menores en Kentucky trabajan cada mañana en un programa de reciclaje.\n\n**Qué pasó** – El 4 de diciembre de 2023, camino al trabajo, Kevin Dennis, George Ridener y Michael Talley vieron una casa en llamas. Rápidamente entraron y rescataron a un niño de 2 años, otro de 4 años y a su abuela.\n\n**Impacto** – Sus acciones rápidas salvaron vidas y demostraron que incluso quienes han cometido errores pueden ser héroes. También les dieron a los niños sus propias sudaderas para abrigarlos.\n\n**Qué sigue** – Los hombres fueron elogiados por autoridades locales, pero dicen que solo hicieron lo correcto. Esperan que la familia a la que ayudaron esté bien.\n\n**Resumen en una frase** – Tres presos arriesgaron su seguridad para rescatar a niños y a su abuela de una casa en llamas, demostrando que la bondad nace del corazón.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "published": "2026-12-24",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights selfless, courageous actions by inmates who saved children and their grandmother from a fire, demonstrating human kindness and heroism beyond personal circumstances. It has positive real-world impact by inspiring empathy and challenging stereotypes, with clear recent context and meaningful community significance.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "public/images/news_image_Three-Inmates-Rush-Into-Burning-Home-to-Rescue-2-C.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_health_3d8be6577848",
+      "date": "2026-12-25",
+      "category": "health",
+      "title": "Nerve implant helps rats with spinal injuries urinate on their own",
+      "title_fr": "Un implant nerveux aide les rats blessés à la moelle épinière à uriner seuls",
+      "title_es": "Un implante nervioso ayuda a ratas con lesiones medulares a orinar solas",
+      "hook": "A tiny nerve implant could one day give people with spinal injuries control over their bladder and bowels again.",
+      "hook_fr": "Un petit implant nerveux pourrait un jour redonner aux personnes blessées à la moelle épinière le contrôle de leur vessie et de leurs intestins.",
+      "hook_es": "Un pequeño implante nervioso podría devolver a personas con lesiones medulares el control de su vejiga e intestinos algún día.",
+      "presentation": "**Context** – Many people with spinal cord injuries lose the ability to control their bladder and bowels, which affects their daily lives deeply.\n\n**What happened** – Scientists from the University of Cambridge and Houston Methodist created a flexible nerve implant that wraps around a nerve in the pelvis. Tested on rats, this implant can tell when the bladder is full and automatically trigger urination.\n\n**Impact** – This device could help people with spinal injuries gain independence by managing bladder and bowel functions without needing catheters or other aids.\n\n**What's next** – Researchers will test the implant’s safety and effectiveness in humans before it can become a treatment option.\n\n**One-sentence takeaway** – A small nerve implant shows promise to restore bladder control for people paralyzed by spinal injuries, offering hope for more independence.",
+      "presentation_fr": "**Contexte** – De nombreuses personnes souffrant de lésions de la moelle épinière perdent le contrôle de leur vessie et de leurs intestins, ce qui affecte profondément leur vie quotidienne.\n\n**Ce qui s'est passé** – Des scientifiques de l'Université de Cambridge et de Houston Methodist ont créé un implant nerveux flexible qui s'enroule autour d'un nerf dans le bassin. Testé sur des rats, cet implant peut détecter quand la vessie est pleine et déclencher automatiquement la miction.\n\n**Impact** – Cet appareil pourrait aider les personnes blessées à la moelle épinière à retrouver leur indépendance en gérant la fonction de la vessie et des intestins sans avoir besoin de cathéters ou d'autres aides.\n\n**Prochaines étapes** – Les chercheurs testeront la sécurité et l'efficacité de l'implant chez l'humain avant qu'il ne devienne une option de traitement.\n\n**Résumé en une phrase** – Un petit implant nerveux promet de restaurer le contrôle de la vessie chez les personnes paralysées par une lésion de la moelle épinière, offrant un espoir d'indépendance accrue.",
+      "presentation_es": "**Contexto** – Muchas personas con lesiones en la médula espinal pierden el control de su vejiga y intestinos, lo que afecta mucho su vida diaria.\n\n**Qué pasó** – Científicos de la Universidad de Cambridge y Houston Methodist crearon un implante nervioso flexible que se envuelve alrededor de un nervio en la pelvis. Probado en ratas, este implante puede detectar cuando la vejiga está llena y activar la micción automáticamente.\n\n**Impacto** – Este dispositivo podría ayudar a las personas con lesiones medulares a recuperar independencia al controlar la función de la vejiga y los intestinos sin necesidad de catéteres u otros dispositivos.\n\n**Qué sigue** – Los investigadores probarán la seguridad y efectividad del implante en humanos antes de que pueda usarse como tratamiento.\n\n**Resumen en una frase** – Un pequeño implante nervioso promete devolver el control de la vejiga a personas paralizadas por lesiones medulares, ofreciendo esperanza para mayor independencia.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-nerve-implant-triggers-urination-rats.html",
+      "published": "2026-12-24",
+      "sentiment_score": 0.9,
+      "reasoning": "This story reports a significant medical breakthrough where a flexible nerve implant can detect bladder fullness and trigger urination in rats with spinal cord injuries, potentially restoring bladder and bowel control for paralyzed people. This has a tangible positive impact on quality of life for a large patient group, addresses a high-priority recovery need, and represents a concrete recent scientific advance with clear future clinical implications.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_Nerve-implant-triggers-urination-in-rats-with-spin.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_environment_0e22f06591f7",
+      "date": "2026-12-25",
+      "category": "environment",
+      "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+      "title_fr": "Découverte d'une orchidée magenta révèle la riche biodiversité des montagnes tanzaniennes",
+      "title_es": "Descubrimiento de orquídea magenta destaca la rica biodiversidad en montañas de Tanzania",
+      "hook": "A stunning magenta orchid, new to science, blooms in Tanzania’s Udzungwa Mountains, shining a light on nature’s hidden treasures.",
+      "hook_fr": "Une orchidée magenta éblouissante, nouvelle pour la science, fleurit dans les montagnes Udzungwa en Tanzanie, dévoilant les trésors cachés de la nature.",
+      "hook_es": "Una brillante orquídea magenta, nueva para la ciencia, florece en las montañas Udzungwa de Tanzania, revelando los tesoros ocultos de la naturaleza.",
+      "presentation": "**Context** – In Tanzania’s Udzungwa Mountains, a special place full of unique plants and animals, scientists have been exploring to learn more about the forests and wildlife.\n\n**What happened** – In 2025, botanists found a new orchid species with bright magenta flowers growing near waterfalls in two valleys. They named it Cynorkis ronchiniana. Around 1,000 of these orchids live only in this small area, making it very rare.\n\n**Impact** – This discovery shows how rich and special the Udzungwa Mountains are. It reminds us that protecting these forests helps save rare plants and animals. Thanks to a rewilding project, the land is being restored, and wildlife like buffalo are returning.\n\n**What's next** – Conservationists will keep planting native trees and protecting the land to help the orchids and other wildlife survive. Scientists expect to find more new species as they explore.\n\n**One-sentence takeaway** – A rare magenta orchid’s discovery in Tanzania’s Udzungwa Mountains reveals the magic and urgency of protecting fragile mountain forests.",
+      "presentation_fr": "**Contexte** – Dans les montagnes Udzungwa en Tanzanie, un lieu riche en plantes et animaux uniques, des scientifiques explorent pour mieux comprendre les forêts et la faune.\n\n**Ce qui s'est passé** – En 2025, des botanistes ont découvert une nouvelle espèce d'orchidée aux fleurs magenta près des cascades dans deux vallées. Ils l'ont nommée Cynorkis ronchiniana. Environ 1 000 orchidées vivent uniquement dans cette petite zone, ce qui la rend très rare.\n\n**Impact** – Cette découverte montre combien les montagnes Udzungwa sont riches et spéciales. Elle rappelle que protéger ces forêts aide à sauver des plantes et animaux rares. Grâce à un projet de restauration, la nature revient, avec des animaux comme les buffles.\n\n**À venir** – Les conservateurs continueront à planter des arbres indigènes et à protéger la terre pour aider les orchidées et la faune à survivre. Les scientifiques s’attendent à découvrir d’autres espèces.\n\n**Résumé en une phrase** – La découverte d’une orchidée magenta rare dans les montagnes Udzungwa révèle la beauté et l’urgence de protéger ces forêts fragiles.",
+      "presentation_es": "**Contexto** – En las montañas Udzungwa de Tanzania, un lugar lleno de plantas y animales únicos, los científicos exploran para conocer mejor los bosques y la vida silvestre.\n\n**Qué pasó** – En 2025, botánicos encontraron una nueva especie de orquídea con flores magenta cerca de cascadas en dos valles. La llamaron Cynorkis ronchiniana. Alrededor de 1,000 orquídeas viven sólo en esta pequeña área, por lo que es muy rara.\n\n**Impacto** – Este descubrimiento muestra lo rica y especial que es la región Udzungwa. Nos recuerda que proteger estos bosques ayuda a salvar plantas y animales raros. Gracias a un proyecto de rewilding, la tierra se está restaurando y animales como búfalos están regresando.\n\n**Qué sigue** – Los conservacionistas seguirán plantando árboles nativos y protegiendo la tierra para ayudar a las orquídeas y a la vida silvestre a sobrevivir. Los científicos esperan encontrar más especies nuevas.\n\n**Resumen en una frase** – El descubrimiento de una rara orquídea magenta en las montañas Udzungwa revela la magia y la urgencia de proteger los frágiles bosques montañosos.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+      "published": "2026-12-24",
+      "sentiment_score": 0.9,
+      "reasoning": "The discovery of a new orchid species in Tanzania's Udzungwa Mountains highlights the region's rich biodiversity and underscores the importance of ongoing conservation and rewilding efforts, which have tangible positive impacts on ecosystem restoration and wildlife connectivity.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_Magenta-orchid-discovery-highlights-rich-biodivers.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_technology_7576545ec0fb",
+      "date": "2026-12-25",
+      "category": "technology",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "title_fr": "Juste 5 minutes avec une IA ont changé l'avis de près d’1 personne sur 3",
+      "title_es": "Solo 5 minutos con IA cambiaron la opinión de casi 1 de cada 3 personas",
+      "hook": "A quick chat with an AI convinced almost one-third of people to change a false belief—especially when they thought they were talking to a human expert.",
+      "hook_fr": "Une courte discussion avec une IA a convaincu presque un tiers des personnes de changer une fausse croyance, surtout quand elles croyaient parler à un expert humain.",
+      "hook_es": "Una charla rápida con una IA convenció a casi un tercio de las personas para cambiar una creencia falsa, especialmente cuando pensaban hablar con un experto humano.",
+      "presentation": "**Context** – Many people hold false beliefs about important topics, like elections or energy, which can cause misunderstandings and division.\n\n**What happened** – In a recent study, 1,730 Americans talked for five minutes with an AI chatbot about a false belief they had. The chatbot used smart arguments to persuade them to reconsider. The twist: some thought they were chatting with a human expert, others knew it was AI.\n\n**Impact** – Nearly 1 in 3 people (29%) changed their minds after the chat. The biggest change happened when people believed they were talking to a human expert, showing that trust matters a lot. This means AI could help fight misinformation, but only if people trust it.\n\n**What’s next** – Researchers want to explore how to build trust in AI and use it to help people think carefully about what they believe, especially around tricky political topics.\n\n**One-sentence takeaway** – A short conversation with AI can change minds, but it works best when people think they’re talking to a trusted human expert.",
+      "presentation_fr": "**Contexte** – Beaucoup de gens ont de fausses croyances sur des sujets importants, comme les élections ou l’énergie, ce qui cause des malentendus et des divisions.\n\n**Ce qui s’est passé** – Dans une étude récente, 1 730 Américains ont parlé pendant cinq minutes avec un chatbot IA à propos d’une fausse croyance. Le chatbot a utilisé des arguments pour les convaincre de revoir leur avis. La surprise : certains pensaient discuter avec un expert humain, d’autres savaient que c’était une IA.\n\n**Impact** – Près d’1 personne sur 3 (29 %) a changé d’avis après la discussion. Le plus grand changement s’est produit quand les gens pensaient parler à un expert humain, montrant que la confiance est très importante. Cela signifie que l’IA peut aider à lutter contre la désinformation, mais seulement si les gens lui font confiance.\n\n**Et ensuite** – Les chercheurs veulent apprendre à renforcer la confiance dans l’IA pour aider les gens à réfléchir sérieusement à leurs croyances, surtout sur des sujets politiques sensibles.\n\n**En une phrase** – Une courte conversation avec une IA peut changer les opinions, mais cela fonctionne mieux quand on croit parler à un expert humain de confiance.",
+      "presentation_es": "**Contexto** – Muchas personas tienen creencias falsas sobre temas importantes, como elecciones o energía, lo que causa malentendidos y divisiones.\n\n**Qué pasó** – En un estudio reciente, 1,730 estadounidenses conversaron cinco minutos con un chatbot de IA sobre una creencia falsa que tenían. El chatbot usó argumentos para persuadirlos a reconsiderar. La sorpresa: algunos creían que hablaban con un experto humano, otros sabían que era IA.\n\n**Impacto** – Casi 1 de cada 3 personas (29 %) cambió de opinión tras la charla. El mayor cambio ocurrió cuando pensaban que hablaban con un experto humano, mostrando que la confianza es clave. Esto significa que la IA puede ayudar a combatir la desinformación, pero solo si la gente confía en ella.\n\n**Qué sigue** – Los investigadores quieren descubrir cómo generar confianza en la IA y usarla para ayudar a la gente a pensar bien lo que creen, especialmente en temas políticos difíciles.\n\n**Una frase para recordar** – Una charla corta con IA puede cambiar opiniones, pero funciona mejor cuando la gente cree que habla con un experto humano confiable.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "published": "2026-12-24",
+      "sentiment_score": 0.85,
+      "reasoning": "The study demonstrates a significant positive impact of AI chatbots in reducing false beliefs, which has broad societal implications for combating misinformation and improving informed decision-making. The research is a concrete recent event with clear context and meaningful scope beyond anecdotal evidence.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Just-5-minutes-with-AI-changed-nearly-1-in-3-peopl.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_space_6e4bd6571fc4",
+      "date": "2026-12-25",
+      "category": "space",
+      "title": "Air-breathing satellites could solve space pollution by refueling from Earth’s atmosphere",
+      "title_fr": "Des satellites qui respirent l’air pour se ravitailler pourraient réduire la pollution spatiale",
+      "title_es": "Satélites que respiran aire para repostar podrían reducir la contaminación espacial",
+      "hook": "New satellites might soon breathe in air to refuel and stay in space longer, cutting down dangerous space junk.",
+      "hook_fr": "Bientôt, des satellites pourraient respirer l’air pour se ravitailler et rester plus longtemps dans l’espace, réduisant ainsi les débris dangereux.",
+      "hook_es": "Pronto, los satélites podrían respirar aire para repostar y durar más tiempo en el espacio, reduciendo los peligrosos desechos espaciales.",
+      "presentation": "**Context** – More and more satellites circle Earth, but most only last about five years before falling and burning up, creating pollution and space debris.\n\n**What happened** – A California company called Viridian Space is building satellites that can dip into Earth’s upper atmosphere to scoop up air and turn it into fuel. This lets satellites fly longer without running out of gas.\n\n**Impact** – This technology could stop satellites from becoming space trash, help them take clearer pictures, and improve communication signals by flying closer to Earth. It’s like switching from old gas cars to electric ones in space.\n\n**What's next** – Viridian plans to test their air-breathing engines on the ground in early 2027 and launch a demonstration satellite by the end of that year. They’re also working with NASA to design satellites that can handle flying low and fast.\n\n**One-sentence takeaway** – Satellites that breathe air to refuel could keep Earth’s skies cleaner and bring better space technology for everyone.",
+      "presentation_fr": "**Contexte** – De plus en plus de satellites tournent autour de la Terre, mais la plupart ne durent qu’environ cinq ans avant de retomber et de brûler, créant de la pollution et des débris spatiaux.\n\n**Ce qui s’est passé** – Une entreprise californienne appelée Viridian Space construit des satellites capables de plonger dans la haute atmosphère terrestre pour aspirer l’air et le transformer en carburant. Cela permet aux satellites de voler plus longtemps sans manquer de gaz.\n\n**Impact** – Cette technologie pourrait empêcher les satellites de devenir des déchets spatiaux, aider à prendre des images plus nettes, et améliorer les communications en volant plus près de la Terre. C’est comme passer des voitures à essence aux voitures électriques dans l’espace.\n\n**Prochaines étapes** – Viridian prévoit de tester ses moteurs respirant l’air au sol début 2027 et de lancer un satellite de démonstration d’ici la fin de l’année. Ils collaborent aussi avec la NASA pour concevoir des satellites adaptés au vol à basse altitude.\n\n**En résumé** – Des satellites qui respirent pour se ravitailler pourraient garder le ciel terrestre plus propre et offrir une meilleure technologie spatiale pour tous.",
+      "presentation_es": "**Contexto** – Cada vez hay más satélites alrededor de la Tierra, pero la mayoría solo dura unos cinco años antes de caer y quemarse, creando contaminación y basura espacial.\n\n**Qué pasó** – Una empresa de California llamada Viridian Space está desarrollando satélites que pueden sumergirse en la alta atmósfera terrestre para recoger aire y convertirlo en combustible. Esto permite que los satélites vuelen más tiempo sin quedarse sin gas.\n\n**Impacto** – Esta tecnología podría evitar que los satélites se conviertan en basura espacial, ayudar a tomar imágenes más claras y mejorar las comunicaciones al volar más cerca de la Tierra. Es como cambiar los coches de gasolina por eléctricos, pero en el espacio.\n\n**Qué sigue** – Viridian planea probar sus motores que respiran aire en tierra a principios de 2027 y lanzar un satélite de demostración a finales de ese año. También trabajan con la NASA para diseñar satélites que puedan volar bajos y rápido.\n\n**Conclusión en una frase** – Los satélites que respiran aire para repostar podrían mantener el espacio más limpio y traer mejor tecnología espacial para todos.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+      "published": "2026-12-24",
+      "sentiment_score": 0.85,
+      "reasoning": "The development of air-breathing, low-orbiting satellites that can refuel using Earth's atmosphere represents a significant technological breakthrough with positive real-world impact. It addresses the growing problem of space debris by extending satellite lifespans and reducing pollution, while enabling higher-resolution imaging and improved communications. This innovation has broad significance for space sustainability and satellite operations, and is based on a concrete recent company initiative with planned tests and NASA support.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_What-were-doing-is-truly-revolutionary-Air-breathi.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_everyday_heroes_f086eb0ffb6b",
+      "date": "2026-12-25",
+      "category": "everyday_heroes",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "title_fr": "Rendre les miracles de Noël possibles dans les communautés de première ligne en Ukraine",
+      "title_es": "Haciendo posibles los milagros de Navidad en las comunidades del frente en Ucrania",
+      "hook": "In a Ukrainian village, a family’s Christmas wish is simple: warmth, safety, and an end to war for their children.",
+      "hook_fr": "Dans un village ukrainien, le souhait de Noël d’une famille est simple : chaleur, sécurité et la fin de la guerre pour leurs enfants.",
+      "hook_es": "En un pueblo ucraniano, el deseo de Navidad de una familia es simple: calor, seguridad y el fin de la guerra para sus hijos.",
+      "presentation": "**Context** – In Ukraine’s Kherson region, the war has made life hard for many families, especially children who dream of peace.\n\n**What happened** – In the village of Mala Shesternia, Oleksandra and Oleksii now care for five children, including three they became guardians of after a family loss. Thanks to the NEW WAY foundation and UN support, they repaired their war-damaged home and can celebrate Christmas together in warmth.\n\n**Impact** – Humanitarian help brings essential warmth, food, and hope to families near the frontline. It allows parents to give children some happiness despite the war’s hardships, showing how kindness can create real miracles.\n\n**What’s next** – Aid groups like NEW WAY will keep working closely with local communities and the UN to safely deliver help, ensuring more families get support during tough winters and ongoing conflict.\n\n**One-sentence takeaway** – Even amid war, a family’s Christmas hope shines bright with warmth, love, and a dream for peace.\n",
+      "presentation_fr": "**Contexte** – Dans la région de Kherson en Ukraine, la guerre rend la vie difficile pour de nombreuses familles, surtout les enfants qui rêvent de paix.\n\n**Ce qui s’est passé** – Dans le village de Mala Shesternia, Oleksandra et Oleksii s’occupent maintenant de cinq enfants, dont trois dont ils sont devenus tuteurs après une perte familiale. Grâce à la fondation NEW WAY et au soutien de l’ONU, ils ont réparé leur maison endommagée par la guerre et peuvent célébrer Noël ensemble au chaud.\n\n**Impact** – L’aide humanitaire apporte chaleur, nourriture et espoir essentiels aux familles proches de la ligne de front. Elle permet aux parents d’offrir un peu de bonheur aux enfants malgré les difficultés de la guerre, montrant comment la gentillesse peut créer de vrais miracles.\n\n**Ce qui suit** – Les groupes d’aide comme NEW WAY continueront à travailler en étroite collaboration avec les communautés locales et l’ONU pour apporter de l’aide en toute sécurité, afin que plus de familles reçoivent du soutien pendant les hivers difficiles et le conflit en cours.\n\n**Phrase clé** – Même en temps de guerre, l’espoir de Noël d’une famille brille avec chaleur, amour et un rêve de paix.\n",
+      "presentation_es": "**Contexto** – En la región de Jersón en Ucrania, la guerra ha hecho la vida difícil para muchas familias, especialmente para los niños que sueñan con la paz.\n\n**Qué pasó** – En el pueblo de Mala Shesternia, Oleksandra y Oleksii ahora cuidan de cinco niños, incluidos tres de los que se hicieron responsables tras una pérdida familiar. Gracias a la fundación NEW WAY y al apoyo de la ONU, repararon su casa dañada por la guerra y pueden celebrar la Navidad juntos en un hogar cálido.\n\n**Impacto** – La ayuda humanitaria brinda calor, comida y esperanza esenciales a las familias cerca del frente. Permite a los padres dar algo de felicidad a sus hijos a pesar de las dificultades de la guerra, mostrando cómo la bondad puede crear milagros reales.\n\n**Qué sigue** – Grupos de ayuda como NEW WAY seguirán trabajando de cerca con las comunidades locales y la ONU para entregar ayuda de forma segura, asegurando que más familias reciban apoyo durante los duros inviernos y el conflicto en curso.\n\n**Frase clave** – Incluso en medio de la guerra, la esperanza navideña de una familia brilla con calor, amor y un sueño de paz.\n",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "published": "2026-12-24",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights the impactful humanitarian efforts by a charitable foundation and UN support to bring warmth, safety, and hope to frontline Ukrainian families during wartime, demonstrating grassroots solidarity and tangible positive impact on vulnerable communities.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_Making-Christmas-miracles-possible-in-Ukraines-fro.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_health_6b153eb461de",
+      "date": "2026-12-25",
+      "category": "health",
+      "title": "A workout could make breast milk richer in molecules that support newborn metabolism",
+      "title_fr": "Un exercice peut enrichir le lait maternel en molécules qui soutiennent le métabolisme du nouveau-né",
+      "title_es": "Un ejercicio puede enriquecer la leche materna con moléculas que apoyan el metabolismo del recién nacido",
+      "hook": "A 30-minute walk boosts tiny messengers in breast milk that help newborns use energy better.",
+      "hook_fr": "Une marche de 30 minutes augmente des messagers dans le lait maternel qui aident les nouveau-nés à mieux utiliser l’énergie.",
+      "hook_es": "Una caminata de 30 minutos aumenta mensajeros en la leche materna que ayudan a los recién nacidos a usar mejor la energía.",
+      "presentation": "**Context** – Breast milk is vital for newborns, providing nutrients and tiny packages called small extracellular vesicles (sEVs) that carry important biological signals to help babies grow and stay healthy.\n\n**What happened** – Researchers studied 11 new mothers who did a 30-minute moderate treadmill walk. They found that exercise increased the number of sEVs in breast milk for at least two hours and changed their content to include more molecules that support metabolism.\n\n**Impact** – These exercise-boosted vesicles helped human stem cells produce more energy, suggesting breast milk after exercise may better support a baby’s metabolism and growth.\n\n**What's next** – Scientists want to explore how different kinds of exercise and timing affect breast milk and how this benefits babies directly.\n\n**One-sentence takeaway** – A simple workout by new mothers can enrich breast milk with powerful helpers that boost newborn energy and health.",
+      "presentation_fr": "**Contexte** – Le lait maternel est essentiel pour les nouveau-nés, fournissant des nutriments et de petites bulles appelées petites vésicules extracellulaires (sEVs) qui transportent des signaux biologiques importants pour aider les bébés à grandir et rester en bonne santé.\n\n**Ce qui s’est passé** – Des chercheurs ont étudié 11 nouvelles mamans qui ont marché 30 minutes à intensité modérée sur un tapis roulant. Ils ont constaté que l’exercice augmentait le nombre de sEVs dans le lait maternel pendant au moins deux heures et modifiait leur contenu avec plus de molécules soutenant le métabolisme.\n\n**Impact** – Ces vésicules enrichies par l’exercice ont aidé des cellules souches humaines à produire plus d’énergie, suggérant que le lait maternel post-exercice peut mieux soutenir le métabolisme et la croissance du bébé.\n\n**Prochaines étapes** – Les scientifiques veulent explorer comment différents types d’exercice et moments influencent le lait maternel et ses bienfaits directs pour les bébés.\n\n**Conclusion en une phrase** – Un simple exercice des nouvelles mamans peut enrichir le lait maternel avec des aides puissantes qui stimulent l’énergie et la santé des nouveau-nés.",
+      "presentation_es": "**Contexto** – La leche materna es vital para los recién nacidos, proporcionando nutrientes y pequeñas burbujas llamadas pequeñas vesículas extracelulares (sEVs) que transportan señales biológicas importantes para ayudar a los bebés a crecer y mantenerse saludables.\n\n**Qué pasó** – Investigadores estudiaron a 11 madres recientes que caminaron 30 minutos a intensidad moderada en una cinta. Encontraron que el ejercicio aumentó el número de sEVs en la leche materna durante al menos dos horas y cambió su contenido para incluir más moléculas que apoyan el metabolismo.\n\n**Impacto** – Estas vesículas enriquecidas por el ejercicio ayudaron a células madre humanas a producir más energía, sugiriendo que la leche materna tras el ejercicio puede apoyar mejor el metabolismo y crecimiento del bebé.\n\n**Qué sigue** – Los científicos quieren explorar cómo diferentes tipos de ejercicio y tiempos afectan la leche materna y cómo beneficia directamente a los bebés.\n\n**Resumen en una frase** – Un simple ejercicio de las nuevas madres puede enriquecer la leche materna con poderosos ayudantes que aumentan la energía y salud de los recién nacidos.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html",
+      "published": "2026-12-24",
+      "sentiment_score": 0.85,
+      "reasoning": "This recent scientific study demonstrates that moderate exercise in lactating mothers enriches breast milk with small extracellular vesicles that carry molecules supporting newborn metabolism, indicating a tangible positive impact on infant health and metabolic function. The findings have broad significance for postpartum care and infant nutrition, with clear scientific evidence and potential for improving early-life health outcomes.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_A-workout-could-make-breast-milk-richer-in-molecul.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_environment_406a471c5b44",
+      "date": "2026-12-25",
+      "category": "environment",
+      "title": "Manatees return to the Caribbean, sparking new teamwork to protect them",
+      "title_fr": "Les lamantins réapparaissent dans les Caraïbes, poussant à une coopération régionale",
+      "title_es": "Los manatíes reaparecen en el Caribe y fomentan la cooperación regional",
+      "hook": "After nearly 100 years, manatees are reappearing across Caribbean islands, inspiring countries to join forces to keep them safe.",
+      "hook_fr": "Après près de 100 ans, les lamantins reviennent dans les îles des Caraïbes, incitant les pays à unir leurs forces pour les protéger.",
+      "hook_es": "Después de casi 100 años, los manatíes vuelven a las islas del Caribe, motivando a los países a unirse para protegerlos.",
+      "presentation": "**Context** – Manatees, gentle sea animals once common in the Caribbean, had almost disappeared from many islands like Guadeloupe for about 100 years.\n\n**What happened** – In July 2025, a manatee named Taicaraya appeared in Guadeloupe’s waters, the first in a century. She was previously rescued and released in Puerto Rico. Scientists have since noticed more manatees in nearby islands, showing the species might be returning.\n\n**Impact** – This return offers hope for the endangered Greater Caribbean manatee but also challenges because many islands lack the tools and experts to help these animals. To fix this, a new group called the Wider Caribbean Manatee Alliance was created in 2024 to help countries work together to protect manatees.\n\n**What's next** – The alliance plans workshops, shared monitoring, and rescue plans to better care for manatees that appear in different places. They want to track these animals to understand their movements and prepare for their future.\n\n**One-sentence takeaway** – Caribbean manatees are making a hopeful comeback, and countries are teaming up to protect these gentle giants across island waters.",
+      "presentation_fr": "**Contexte** – Les lamantins, animaux marins doux autrefois communs dans les Caraïbes, avaient presque disparu de nombreuses îles comme la Guadeloupe depuis environ 100 ans.\n\n**Ce qui s'est passé** – En juillet 2025, un lamantin nommé Taicaraya est apparu dans les eaux de Guadeloupe, le premier en un siècle. Elle avait été sauvée et relâchée à Porto Rico. Depuis, les scientifiques ont observé plus de lamantins sur d’autres îles proches, ce qui montre que l’espèce pourrait revenir.\n\n**Impact** – Ce retour offre de l’espoir pour le lamantin des Grandes Caraïbes en danger, mais pose aussi des défis car beaucoup d’îles manquent d’outils et d’experts pour aider ces animaux. Pour cela, un nouveau groupe, l’Alliance élargie pour les lamantins des Caraïbes, a été créé en 2024 pour aider les pays à collaborer à leur protection.\n\n**Prochaines étapes** – L’alliance prévoit des ateliers, une surveillance partagée et des plans de sauvetage pour mieux s’occuper des lamantins qui apparaissent dans différents endroits. Ils veulent suivre ces animaux pour comprendre leurs déplacements et préparer leur avenir.\n\n**Résumé en une phrase** – Les lamantins des Caraïbes font un retour prometteur, et les pays s’unissent pour protéger ces géants doux dans les eaux des îles.",
+      "presentation_es": "**Contexto** – Los manatíes, animales marinos amables que antes eran comunes en el Caribe, habían desaparecido casi por completo de muchas islas como Guadalupe durante cerca de 100 años.\n\n**Qué pasó** – En julio de 2025, un manatí llamado Taicaraya apareció en las aguas de Guadalupe, el primero en un siglo. Había sido rescatada y liberada en Puerto Rico. Desde entonces, los científicos han visto más manatíes en islas cercanas, lo que indica que la especie podría estar regresando.\n\n**Impacto** – Este regreso es una esperanza para el manatí del Gran Caribe en peligro, pero también un desafío porque muchas islas no tienen los recursos ni expertos para ayudarlos. Por eso, en 2024 se creó la Alianza del Manatí del Gran Caribe para que los países trabajen juntos en su protección.\n\n**Qué sigue** – La alianza planea talleres, monitoreo compartido y planes de rescate para cuidar mejor a los manatíes que aparecen en diferentes lugares. Quieren rastrear a estos animales para entender sus movimientos y prepararse para su futuro.\n\n**Resumen en una frase** – Los manatíes del Caribe están regresando con esperanza, y los países se están uniendo para proteger a estos gentiles gigantes en las aguas isleñas.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.85,
+      "reasoning": "The article reports on the encouraging reappearance of endangered Greater Caribbean manatees in the Lesser Antilles after about a century, highlighting a new regional conservation alliance that fosters collaboration across multiple countries to monitor, protect, and rehabilitate this vulnerable species. This represents a significant positive environmental impact with broad regional scope and concrete recent developments.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_As-manatees-reappear-across-the-Caribbean-conserva.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_technology_6be754ab20d8",
+      "date": "2026-12-25",
+      "category": "technology",
+      "title": "Tesla Delivers First Customer Cybercab Just Before Christmas",
+      "title_fr": "Tesla livre son premier Cybercab client juste avant Noël",
+      "title_es": "Tesla entrega el primer Cybercab para cliente justo antes de Navidad",
+      "hook": "Tesla’s first self-driving Cybercab arrives at a happy Austin owner’s home just days before Christmas!",
+      "hook_fr": "Le premier Cybercab autonome de Tesla arrive chez un heureux propriétaire à Austin quelques jours avant Noël !",
+      "hook_es": "¡El primer Cybercab autónomo de Tesla llega a una feliz casa en Austin justo antes de Navidad!",
+      "presentation": "**Context** – Tesla has been working on a self-driving electric car called the Cybercab, designed to operate in limited areas with full autonomy.\n\n**What happened** – Just a few days before Christmas 2026, Tesla delivered its very first Cybercab to a customer named Matt Holm in Austin, Texas. The car reportedly drove itself to his home.\n\n**Impact** – This delivery shows that Tesla’s self-driving technology is moving from testing to real-world use, even if it’s still limited to certain areas. It hints at a future where cars can drive themselves safely and help reduce pollution.\n\n**What’s next** – Tesla will likely continue improving the Cybercab’s driving range and capabilities. More customers may receive Cybercabs, and we’ll see if Tesla can expand where these cars can drive on their own.\n\n**One-sentence takeaway** – Tesla’s first self-driving Cybercab has arrived, bringing the future of driverless cars a little closer to today.",
+      "presentation_fr": "**Contexte** – Tesla travaille sur une voiture électrique autonome appelée Cybercab, conçue pour fonctionner dans des zones limitées.\n\n**Ce qui s’est passé** – Quelques jours avant Noël 2026, Tesla a livré son tout premier Cybercab à un client nommé Matt Holm à Austin, Texas. La voiture s’est rendue seule chez lui.\n\n**Impact** – Cette livraison montre que la technologie de conduite autonome de Tesla passe des tests aux usages réels, même si elle reste limitée à certaines zones. Cela laisse entrevoir un futur où les voitures se conduisent seules et aident à réduire la pollution.\n\n**Ce qui va suivre** – Tesla va probablement améliorer l’autonomie et les capacités du Cybercab. D’autres clients pourraient en recevoir, et Tesla pourrait étendre les zones où ces voitures peuvent circuler seules.\n\n**Message clé** – Le premier Cybercab autonome de Tesla est arrivé, rapprochant un peu plus le futur des voitures sans conducteur.",
+      "presentation_es": "**Contexto** – Tesla ha estado desarrollando un auto eléctrico autónomo llamado Cybercab, diseñado para funcionar en áreas limitadas.\n\n**Qué pasó** – A pocos días de Navidad 2026, Tesla entregó su primer Cybercab a un cliente llamado Matt Holm en Austin, Texas. El auto se condujo solo hasta su casa.\n\n**Impacto** – Esta entrega muestra que la tecnología de conducción autónoma de Tesla avanza de pruebas a uso real, aunque todavía en zonas limitadas. Esto apunta a un futuro donde los autos se manejen solos y ayuden a reducir la contaminación.\n\n**Qué sigue** – Tesla probablemente mejorará la autonomía y capacidades del Cybercab. Más clientes podrían recibirlo y Tesla podría ampliar las áreas donde el auto puede manejar solo.\n\n**Mensaje clave** – El primer Cybercab autónomo de Tesla ha llegado, acercando el futuro de los autos sin conductor a la realidad.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
+      "published": "2026-12-25",
+      "sentiment_score": 0.7,
+      "reasoning": "The delivery of Tesla's first customer Cybercab marks a significant milestone in autonomous vehicle technology, demonstrating real-world deployment of self-driving cars with potential broad impact on transportation and sustainability.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Tesla-Delivers-1st-Customer-Cybercab-Just-Before-C.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-25_space_2325402779a2",
+      "date": "2026-12-25",
+      "category": "space",
+      "title": "Astronauts brave Christmas Eve spacewalk to fix ISS cooling pump",
+      "title_fr": "Des astronautes effectuent une sortie spatiale la veille de Noël pour réparer la pompe de refroidissement de l’ISS",
+      "title_es": "Astronautas realizan paseo espacial en Nochebuena para reparar la bomba de enfriamiento de la ISS",
+      "hook": "Two astronauts stepped outside the space station on Christmas Eve to fix a broken cooling pump and keep the ISS safe.",
+      "hook_fr": "Deux astronautes sont sortis de la station spatiale la veille de Noël pour réparer une pompe de refroidissement cassée et assurer la sécurité de l’ISS.",
+      "hook_es": "Dos astronautas salieron de la estación espacial en Nochebuena para arreglar una bomba rota y mantener segura la ISS.",
+      "presentation": "**Context** – The International Space Station (ISS) is a giant laboratory orbiting Earth that has been lived in for 25 years.\n\n**What happened** – On Christmas Eve, two astronauts, Canadian Joshua Kutryk and NASA's Anil Menon, went on a spacewalk to replace a broken cooling pump on the outside of the ISS. This pump helps keep the station from getting too hot. The spacewalk started at 7:22 a.m. Eastern time and was the first of up to three needed to fix the problem.\n\n**Impact** – Fixing the pump is very important because it makes sure the ISS stays at a safe temperature. The crew of seven astronauts is safe because another cooling system is still working. The repair keeps the space station running smoothly so scientists can keep doing experiments.\n\n**What's next** – Astronauts will do another spacewalk on Saturday and possibly a third on Tuesday to finish the repairs and restore full cooling power.\n\n**One-sentence takeaway** – On Christmas Eve, brave astronauts worked outside the ISS to fix a vital cooling pump and keep space science alive and well.",
+      "presentation_fr": "**Contexte** – La Station spatiale internationale (ISS) est un grand laboratoire en orbite autour de la Terre où l’on vit depuis 25 ans.\n\n**Que s’est-il passé** – La veille de Noël, deux astronautes, le Canadien Joshua Kutryk et Anil Menon de la NASA, ont effectué une sortie spatiale pour remplacer une pompe de refroidissement cassée à l’extérieur de l’ISS. Cette pompe aide à éviter que la station ne surchauffe. La sortie spatiale a commencé à 7h22 heure de l’Est et pourrait être la première de trois nécessaires pour réparer le problème.\n\n**Impact** – Réparer la pompe est très important car cela garantit que l’ISS reste à une température sûre. Les sept astronautes à bord sont en sécurité grâce à un autre système de refroidissement qui fonctionne toujours. La réparation permet à la station spatiale de continuer à fonctionner correctement pour que les scientifiques puissent poursuivre leurs expériences.\n\n**Ce qui suit** – Les astronautes effectueront une autre sortie spatiale samedi et peut-être une troisième mardi pour finir les réparations et restaurer la puissance complète du refroidissement.\n\n**Résumé en une phrase** – La veille de Noël, des astronautes courageux ont travaillé à l’extérieur de l’ISS pour réparer une pompe de refroidissement vitale et maintenir la science spatiale en vie.",
+      "presentation_es": "**Contexto** – La Estación Espacial Internacional (ISS) es un gran laboratorio que orbita la Tierra y ha estado habitado por 25 años.\n\n**Qué pasó** – En Nochebuena, dos astronautas, el canadiense Joshua Kutryk y Anil Menon de la NASA, realizaron un paseo espacial para reemplazar una bomba de enfriamiento rota en el exterior de la ISS. Esta bomba ayuda a que la estación no se caliente demasiado. El paseo espacial comenzó a las 7:22 a.m. hora del Este y puede ser el primero de hasta tres necesarios para reparar el problema.\n\n**Impacto** – Reparar la bomba es muy importante porque asegura que la ISS mantenga una temperatura segura. La tripulación de siete astronautas está segura porque otro sistema de enfriamiento sigue funcionando. La reparación mantiene la estación espacial funcionando bien para que los científicos continúen sus experimentos.\n\n**Qué sigue** – Los astronautas harán otro paseo espacial el sábado y posiblemente un tercero el martes para completar las reparaciones y restaurar toda la capacidad de enfriamiento.\n\n**Una frase clave** – En Nochebuena, valientes astronautas trabajaron fuera de la ISS para arreglar una bomba vital y mantener viva la ciencia espacial.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+      "published": "2026-12-24",
+      "sentiment_score": 0.75,
+      "reasoning": "The successful spacewalk to replace a failed cooling pump on the ISS ensures the continued safe operation of a key international scientific platform, highlighting ongoing international cooperation and human ingenuity in space exploration.",
+      "read_time_sec": 60,
+      "photo": {
+        "url": "public/images/news_image_Astronauts-make-Christmas-Eve-spacewalk-to-replace.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

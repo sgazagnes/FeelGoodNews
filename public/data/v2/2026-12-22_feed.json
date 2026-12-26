@@ -1,0 +1,750 @@
+{
+  "version": 2,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:23:44Z",
+  "category_summaries": {
+    "health": {
+      "en": "Today’s health breakthroughs shine with hope as innovative treatments and technologies—from pioneering pacemakers for chimpanzees to advanced nanoparticles, personalized lifestyle guidance, and life-saving flexible electronics—are transforming recovery and care.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Today's uplifting environment news highlights breakthroughs in supporting bee populations, inspiring wildlife conservation success, innovative community efforts to restore glaciers, and empowering local women to rejuvenate grasslands against drought.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Today's technology breakthroughs warmly showcase innovative advances in sustainable energy, quantum marvels, genetic wonders, and improved glowing materials, highlighting human creativity and progress.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "In a meaningful step toward upholding dignity and respect, the US has passed a bill banning prediction market bets on death and war, promoting ethical standards in public discourse.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Exciting progress in space exploration and science shines through with successful rocket launches, groundbreaking solar storm predictions, intriguing discoveries from the James Webb telescope, and a celebrated year of extraordinary scientific achievements.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "Today's Culture & Arts news warmly celebrates timeless legacies, creative traditions, and the rediscovery of inspiring stories that enrich our shared heritage.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Everyday heroes are inspiring communities with acts of kindness, creativity, and generosity, from raising charity funds and uniting neighbors to restoring confidence and spreading joy through music.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-d19b098b09",
+      "kind": "today_news",
+      "question": {
+        "en": "By how much did the new bee food increase the number of young bees raised to the pupal stage in greenhouse tests?",
+        "fr": "De combien la nouvelle nourriture pour abeilles a-t-elle augmenté le nombre de jeunes abeilles élevées au stade de la nymphe lors des tests en serre ?",
+        "es": "¿Cuánto aumentó el nuevo alimento para abejas el número de abejas jóvenes criadas hasta la etapa de pupa en pruebas de invernadero?"
+      },
+      "options": {
+        "en": [
+          "Up to 15 times more",
+          "Up to 5 times more",
+          "Up to 25 times more"
+        ],
+        "fr": [
+          "Jusqu'à 15 fois plus",
+          "Jusqu'à 5 fois plus",
+          "Jusqu'à 25 fois plus"
+        ],
+        "es": [
+          "Hasta 15 veces más",
+          "Hasta 5 veces más",
+          "Hasta 25 veces más"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that feeding the new bee food helped honeybee colonies raise up to 15 times more young bees to the pupal stage in greenhouse tests.",
+        "fr": "L'article indique que nourrir les colonies d'abeilles avec cette nouvelle nourriture a permis d'élever jusqu'à 15 fois plus de jeunes abeilles au stade de la nymphe lors des tests en serre.",
+        "es": "El artículo indica que alimentar a las colonias de abejas con este nuevo alimento ayudó a criar hasta 15 veces más abejas jóvenes hasta la etapa de pupa en pruebas de invernadero."
+      },
+      "source": "Latest Science News -- ScienceDaily",
+      "source_story_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+    },
+    {
+      "id": "fact-solar-cost",
+      "kind": "factfulness",
+      "question": {
+        "en": "Between 2010 and today, the cost of generating utility-scale solar electricity dropped by about how much?",
+        "fr": "Depuis 2010, le coût de production de l'électricité solaire a baissé d'environ combien ?",
+        "es": "Desde 2010, ¿cuánto ha caído aproximadamente el coste de producir electricidad solar?"
+      },
+      "options": {
+        "en": [
+          "About 30%",
+          "About 60%",
+          "Nearly 90%"
+        ],
+        "fr": [
+          "Environ 30 %",
+          "Environ 60 %",
+          "Près de 90 %"
+        ],
+        "es": [
+          "Un 30 %",
+          "Un 60 %",
+          "Casi un 90 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Utility-scale solar costs plunged nearly 90% in just over a decade, making sunshine the cheapest new electricity in most of the world.",
+        "fr": "Le coût du solaire a chuté de près de 90 % en une décennie, devenant l'électricité nouvelle la moins chère dans la majeure partie du monde.",
+        "es": "El coste solar cayó casi un 90 % en una década, convirtiéndose en la electricidad nueva más barata en casi todo el mundo."
+      },
+      "source": "IRENA / Our World in Data"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-22_health_42508634bf76",
+      "date": "2026-12-22",
+      "category": "health",
+      "title": "MIT engineers develop nanoparticles to treat muscular dystrophy",
+      "title_fr": "Des ingénieurs du MIT développent des nanoparticules pour traiter la dystrophie musculaire",
+      "title_es": "Ingenieros del MIT desarrollan nanopartículas para tratar la distrofia muscular",
+      "hook": "MIT scientists create tiny particles that could help muscles work better in people with muscular dystrophy.",
+      "hook_fr": "Des scientifiques du MIT créent de minuscules particules qui pourraient aider les muscles à mieux fonctionner chez les personnes atteintes de dystrophie musculaire.",
+      "hook_es": "Científicos del MIT crean pequeñas partículas que podrían ayudar a que los músculos funcionen mejor en personas con distrofia muscular.",
+      "presentation": "**Context** – Muscular dystrophy is a disease that makes muscles weak over time and affects about 250,000 people in the U.S., often causing trouble walking, breathing, and in severe cases, can be fatal.\n\n**What happened** – Engineers at MIT designed special nanoparticles that deliver RNA to repair the faulty gene causing Duchenne muscular dystrophy, the most common form. Their method helps muscle cells take in RNA that can restore muscle function. Tests in mice showed big improvements in muscle strength and movement.\n\n**Impact** – This discovery offers hope for a new treatment that might need only one injection to help patients with this serious disease. It could be safer and easier to produce than current virus-based gene therapies.\n\n**What's next** – Researchers plan to test the nanoparticles in more animal models and improve their design. They also want to try this approach on other types of muscular dystrophy caused by different gene problems.\n\n**One-sentence takeaway** – Tiny MIT-made particles could soon help muscles heal and move stronger in people with muscular dystrophy.",
+      "presentation_fr": "**Contexte** – La dystrophie musculaire est une maladie qui affaiblit les muscles avec le temps et touche environ 250 000 personnes aux États-Unis, causant souvent des difficultés à marcher, à respirer, et dans les cas graves, peut être fatale.\n\n**Ce qui s'est passé** – Des ingénieurs du MIT ont conçu des nanoparticules spéciales qui délivrent de l'ARN pour réparer le gène défectueux responsable de la dystrophie musculaire de Duchenne, la forme la plus courante. Leur méthode aide les cellules musculaires à absorber l'ARN qui peut restaurer la fonction musculaire. Les tests sur des souris ont montré de grandes améliorations de la force et du mouvement des muscles.\n\n**Impact** – Cette découverte offre de l'espoir pour un nouveau traitement qui pourrait ne nécessiter qu'une seule injection pour aider les patients atteints de cette maladie grave. Ce traitement pourrait être plus sûr et plus facile à produire que les thérapies géniques actuelles à base de virus.\n\n**Prochaines étapes** – Les chercheurs prévoient de tester ces nanoparticules sur d'autres modèles animaux et d'améliorer leur conception. Ils souhaitent aussi appliquer cette approche à d'autres types de dystrophie musculaire causés par différents problèmes génétiques.\n\n**Résumé en une phrase** – De minuscules particules créées au MIT pourraient bientôt aider les muscles à guérir et à devenir plus forts chez les personnes atteintes de dystrophie musculaire.",
+      "presentation_es": "**Contexto** – La distrofia muscular es una enfermedad que debilita los músculos con el tiempo y afecta a unas 250,000 personas en EE.UU., causando problemas para caminar, respirar y, en casos graves, puede ser fatal.\n\n**Qué pasó** – Ingenieros del MIT diseñaron nanopartículas especiales que entregan ARN para reparar el gen defectuoso que causa la distrofia muscular de Duchenne, la forma más común. Su método ayuda a las células musculares a absorber ARN que puede restaurar la función muscular. Las pruebas en ratones mostraron grandes mejoras en fuerza y movimiento muscular.\n\n**Impacto** – Este descubrimiento ofrece esperanza para un nuevo tratamiento que podría necesitar solo una inyección para ayudar a pacientes con esta enfermedad grave. Podría ser más seguro y fácil de producir que las terapias génicas actuales basadas en virus.\n\n**Qué sigue** – Los investigadores planean probar las nanopartículas en más modelos animales y mejorar su diseño. También quieren aplicar este método a otros tipos de distrofia muscular causados por diferentes problemas genéticos.\n\n**Resumen en una frase** – Pequeñas partículas hechas en MIT podrían pronto ayudar a que los músculos sanen y se fortalezcan en personas con distrofia muscular.",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+      "published": "2026-12-21",
+      "sentiment_score": 0.95,
+      "reasoning": "This article reports a significant biomedical breakthrough where MIT engineers have developed specialized nanoparticles to deliver RNA therapies targeting Duchenne muscular dystrophy, a severe genetic disease affecting many people. The approach shows promising results in mice with improved muscle function and potential for long-term treatment with a single injection. This has tangible positive impact on patients, addresses a major unmet medical need, and represents a concrete recent scientific advancement with broad human health implications.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_MIT-engineers-new-nanoparticles-could-be-used-to-t.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_environment_1d92d747d103",
+      "date": "2026-12-22",
+      "category": "environment",
+      "title": "Scientists find missing nutrients to boost honeybee colonies by up to 15 times",
+      "title_fr": "Des scientifiques découvrent les nutriments manquants qui multiplient par 15 les colonies d'abeilles",
+      "title_es": "Científicos encuentran nutrientes que multiplican por 15 las colonias de abejas",
+      "hook": "New bee food with missing nutrients helps honeybee colonies grow stronger and survive winter better than ever before.",
+      "hook_fr": "Une nouvelle nourriture pour abeilles avec les nutriments manquants aide les colonies à grandir et à mieux survivre l’hiver.",
+      "hook_es": "Un nuevo alimento para abejas con nutrientes faltantes ayuda a que las colonias crezcan y sobrevivan mejor el invierno.",
+      "presentation": "**Context** – Honeybees need special nutrients from pollen to grow and stay healthy, but many struggle because these nutrients are missing from usual bee feeds.\n\n**What happened** – Scientists from Oxford and other universities created a new bee food using engineered yeast that provides six key nutrients missing in regular diets. Feeding this to honeybee colonies helped them raise up to 15 times more young bees to the pupal stage in greenhouse tests. Later field trials showed this special feed nearly cut winter colony losses in half.\n\n**Impact** – This discovery could save many honeybee colonies, which are vital for pollinating crops like almonds and apples. Healthier bees mean better food production and less pressure on wild bees. Beekeepers may also earn more by using this improved feed.\n\n**What's next** – The new pollen replacement feed is starting to be sold commercially. Scientists will keep studying how it helps bees long-term and if it can support wild pollinators too. There is also work to create special feeds for different bee species with different needs.\n\n**One-sentence takeaway** – A breakthrough bee food with missing nutrients could save honeybees and protect the crops we all depend on.\n",
+      "presentation_fr": "**Contexte** – Les abeilles ont besoin de nutriments spéciaux du pollen pour grandir et rester en bonne santé, mais beaucoup souffrent car ces nutriments manquent dans les aliments habituels.\n\n**Ce qui s’est passé** – Des scientifiques d’Oxford et d’autres universités ont créé une nouvelle nourriture pour abeilles utilisant une levure modifiée qui fournit six nutriments clés absents des régimes classiques. En nourrissant les colonies avec cette nourriture, elles ont élevé jusqu’à 15 fois plus de jeunes abeilles jusqu’au stade nymphal lors d’expériences en serre. Des essais sur le terrain ont ensuite montré que cette alimentation spéciale réduisait presque de moitié les pertes hivernales.\n\n**Impact** – Cette découverte pourrait sauver de nombreuses colonies d’abeilles, essentielles pour la pollinisation des cultures comme les amandes et les pommes. Des abeilles plus saines signifient une meilleure production alimentaire et moins de pression sur les abeilles sauvages. Les apiculteurs pourraient aussi gagner davantage en utilisant cette nourriture améliorée.\n\n**Prochaines étapes** – Le nouveau substitut de pollen commence à être vendu commercialement. Les scientifiques continueront d’étudier ses effets à long terme sur les abeilles et son aide possible aux pollinisateurs sauvages. Ils travaillent aussi à créer des aliments adaptés à différentes espèces d’abeilles.\n\n**Résumé en une phrase** – Une nourriture révolutionnaire pour abeilles pourrait sauver les colonies et protéger les cultures dont nous dépendons tous.\n",
+      "presentation_es": "**Contexto** – Las abejas necesitan nutrientes especiales del polen para crecer y mantenerse saludables, pero muchas sufren porque estos nutrientes faltan en los alimentos habituales.\n\n**Qué pasó** – Científicos de Oxford y otras universidades crearon un nuevo alimento para abejas con levadura modificada que aporta seis nutrientes clave que faltan en las dietas normales. Al alimentar a las colonias con este alimento, criaron hasta 15 veces más abejas jóvenes hasta la etapa de pupa en pruebas en invernadero. Ensayos en campo posteriores mostraron que este alimento especial redujo casi a la mitad las pérdidas invernales.\n\n**Impacto** – Este descubrimiento podría salvar muchas colonias de abejas, vitales para polinizar cultivos como almendras y manzanas. Abejas más sanas significan mejor producción de alimentos y menos presión sobre las abejas silvestres. Los apicultores también podrían ganar más usando este alimento mejorado.\n\n**Qué sigue** – El nuevo sustituto de polen ya se vende comercialmente. Los científicos seguirán estudiando sus beneficios a largo plazo y si puede ayudar a polinizadores silvestres. También trabajan en alimentos especiales para diferentes especies de abejas.\n\n**Resumen en una frase** – Un alimento revolucionario con nutrientes faltantes podría salvar a las abejas y proteger los cultivos que todos necesitamos.\n",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "published": "2026-12-21",
+      "sentiment_score": 0.95,
+      "reasoning": "The discovery and development of a nutritionally complete bee feed using engineered yeast significantly boosts honeybee colony survival and reproduction, addressing a critical environmental and agricultural challenge. This breakthrough has broad real-world impact by supporting pollinator health, reducing colony losses, benefiting global food security, and potentially aiding wild pollinators. The story is focused on a recent, concrete scientific advancement with clear ecological and economic benefits.",
+      "read_time_sec": 65,
+      "photo": {
+        "url": "public/images/news_image_Scientists-found-the-missing-nutrients-bees-need-b.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_technology_d57d14847b68",
+      "date": "2026-12-22",
+      "category": "technology",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "title_fr": "Des ingénieurs du MIT utilisent l’IA pour réduire l’usure dans la production d’hydrogène vert",
+      "title_es": "Ingenieros del MIT usan IA para reducir el desgaste en la producción de hidrógeno verde",
+      "hook": "MIT’s AI smart brain helps green hydrogen machines last longer and work better with changing energy.",
+      "hook_fr": "Le cerveau intelligent de l’IA du MIT aide les machines à hydrogène vert à durer plus longtemps et mieux s’adapter à l’énergie changeante.",
+      "hook_es": "El cerebro inteligente de IA del MIT ayuda a que las máquinas de hidrógeno verde duren más y funcionen mejor con energía variable.",
+      "presentation": "**Context** – Green hydrogen, made by splitting water with clean electricity, can help cut pollution in industries like transportation and steelmaking. But the machines that make hydrogen, called electrolyzers, break down faster when they have to start and stop a lot because of changing energy supply.\n\n**What happened** – MIT researchers created an AI system that learns how to run these electrolyzers in a smarter way. It decides when to turn them on or off and how fast to change their power, so they don’t wear out as quickly. Tests showed this AI reduced damage by about 60% compared to normal methods.\n\n**Impact** – This means the machines can last much longer and make green hydrogen more affordable and reliable. It helps clean energy grow faster and could also improve other energy devices like batteries.\n\n**What's next** – The team plans to apply this AI approach to other electrochemical systems and hopes it will speed up energy research by doing many tests quickly using computer models.\n\n**One-sentence takeaway** – MIT’s AI-powered system helps green hydrogen machines work smarter and last longer, boosting clean energy’s future.",
+      "presentation_fr": "**Contexte** – L’hydrogène vert, produit en séparant l’eau avec de l’électricité propre, peut aider à réduire la pollution dans des industries comme le transport et la sidérurgie. Mais les machines qui fabriquent l’hydrogène, appelées électrolyseurs, s’usent plus vite lorsqu’elles doivent souvent démarrer et s’arrêter à cause des variations d’énergie.\n\n**Ce qui s’est passé** – Des chercheurs du MIT ont créé un système d’IA qui apprend à faire fonctionner ces électrolyseurs de manière plus intelligente. Il décide quand les allumer ou les éteindre et à quelle vitesse changer leur puissance, pour éviter qu’ils s’usent trop vite. Les tests ont montré que cette IA réduit les dégâts d’environ 60 % par rapport aux méthodes normales.\n\n**Impact** – Cela signifie que les machines peuvent durer beaucoup plus longtemps et rendre l’hydrogène vert plus abordable et fiable. Cela aide les énergies propres à se développer plus rapidement et pourrait aussi améliorer d’autres dispositifs énergétiques comme les batteries.\n\n**Prochaines étapes** – L’équipe prévoit d’appliquer cette approche d’IA à d’autres systèmes électrochimiques et espère accélérer la recherche énergétique en réalisant rapidement de nombreux tests via des modèles informatiques.\n\n**Conclusion en une phrase** – Le système intelligent à base d’IA du MIT aide les machines d’hydrogène vert à mieux fonctionner et à durer plus longtemps, renforçant l’avenir des énergies propres.",
+      "presentation_es": "**Contexto** – El hidrógeno verde, hecho al separar agua con electricidad limpia, puede ayudar a reducir la contaminación en industrias como transporte y fabricación de acero. Pero las máquinas que producen hidrógeno, llamadas electrolizadores, se desgastan más rápido cuando tienen que arrancar y detenerse mucho por cambios en la energía.\n\n**Qué pasó** – Investigadores del MIT crearon un sistema de IA que aprende a operar estos electrolizadores de forma más inteligente. Decide cuándo prenderlos o apagarlos y qué tan rápido cambiar su potencia para que no se desgasten tan rápido. Las pruebas mostraron que esta IA redujo el daño en un 60% comparado con métodos normales.\n\n**Impacto** – Esto significa que las máquinas pueden durar mucho más y hacer que el hidrógeno verde sea más barato y confiable. Ayuda a que la energía limpia crezca más rápido y también podría mejorar otros dispositivos como baterías.\n\n**Qué sigue** – El equipo planea aplicar este enfoque de IA a otros sistemas electroquímicos y espera acelerar la investigación energética haciendo muchas pruebas rápidamente con modelos computacionales.\n\n**Conclusión en una frase** – El sistema impulsado por IA del MIT ayuda a que las máquinas de hidrógeno verde funcionen mejor y duren más, impulsando el futuro de la energía limpia.",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "This story describes a recent, concrete breakthrough where MIT researchers developed an AI system that optimizes green hydrogen electrolyzer operation to reduce material degradation by about 60%, significantly extending device lifespan and improving economic competitiveness. This has broad positive implications for scaling green hydrogen production, a key clean energy technology for decarbonizing heavy industries. The AI-driven approach also accelerates research and can be applied to other electrochemical systems, demonstrating meaningful real-world impact beyond a single lab or company.",
+      "read_time_sec": 62,
+      "photo": {
+        "url": "public/images/news_image_MIT-engineers-use-AI-to-reduce-wear-and-tear-in-gr.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_human_rights_5c2b122bbfd0",
+      "date": "2026-12-22",
+      "category": "human_rights",
+      "title": "US passes bill banning bets on death and war in prediction markets",
+      "title_fr": "Les États-Unis adoptent une loi interdisant les paris sur la mort et la guerre dans les marchés prédictifs",
+      "title_es": "EE.UU. aprueba ley que prohíbe apuestas sobre muerte y guerra en mercados predictivos",
+      "hook": "The US is stopping online bets on death and war to protect respect for human life.",
+      "hook_fr": "Les États-Unis interdisent les paris en ligne sur la mort et la guerre pour protéger le respect de la vie humaine.",
+      "hook_es": "EE.UU. detiene las apuestas en línea sobre muerte y guerra para proteger el respeto a la vida humana.",
+      "presentation": "**Context** – Prediction markets let people bet on real-world events, but some bets on death and war have caused concern.\n\n**What happened** – On Monday, the US Congress approved the Death Bets Act to ban federally regulated platforms like Kalshi and Polymarket from allowing bets on deaths, wars, or events linked to a person’s death. The bill now awaits President Trump’s signature.\n\n**Impact** – This law stops people from gambling on tragic events, showing respect for human life and preventing insensitive financial speculation.\n\n**What's next** – Once signed into law, platforms regulated by the US Commodity Futures Trading Commission will have to remove these types of bets and follow the new rules.\n\n**One-sentence takeaway** – The US is taking a strong step to end betting on death and war, protecting dignity and human respect online.",
+      "presentation_fr": "**Contexte** – Les marchés prédictifs permettent de parier sur des événements réels, mais certains paris sur la mort et la guerre ont suscité des inquiétudes.\n\n**Ce qui s'est passé** – Lundi, le Congrès américain a approuvé la loi Death Bets Act pour interdire aux plateformes fédérales comme Kalshi et Polymarket d'autoriser les paris sur la mort, la guerre ou des événements liés au décès d'une personne. Le président Trump doit encore la signer.\n\n**Impact** – Cette loi empêche de parier sur des événements tragiques, montrant du respect pour la vie humaine et évitant des spéculations financières insensibles.\n\n**Prochaines étapes** – Une fois signée, les plateformes régulées par la Commodity Futures Trading Commission devront supprimer ces types de paris et respecter les nouvelles règles.\n\n**Résumé en une phrase** – Les États-Unis prennent une mesure forte pour mettre fin aux paris sur la mort et la guerre, protégeant la dignité et le respect humain en ligne.",
+      "presentation_es": "**Contexto** – Los mercados predictivos permiten apostar en eventos reales, pero algunas apuestas sobre muerte y guerra han generado preocupación.\n\n**Qué pasó** – El lunes, el Congreso de EE.UU. aprobó la Ley Death Bets Act para prohibir que plataformas federales como Kalshi y Polymarket permitan apuestas sobre muertes, guerras o eventos relacionados con la muerte de una persona. La ley espera la firma del presidente Trump.\n\n**Impacto** – Esta ley impide que las personas apuesten sobre eventos trágicos, mostrando respeto por la vida humana y evitando especulaciones financieras insensibles.\n\n**Qué sigue** – Una vez firmada, las plataformas reguladas por la Commodity Futures Trading Commission tendrán que eliminar este tipo de apuestas y seguir las nuevas reglas.\n\n**Conclusión en una frase** – EE.UU. da un paso firme para terminar con las apuestas sobre muerte y guerra, protegiendo la dignidad y el respeto humano en línea.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22",
+      "sentiment_score": 0.75,
+      "reasoning": "The US Congress passed a bipartisan bill to ban prediction market bets on death, war, and related sensitive events, addressing ethical concerns and protecting human dignity by preventing financial speculation on human suffering and loss. This law has broad societal impact by setting a legal standard against commodifying tragic events, reflecting respect for human life and public interest.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY3NDAyfDB8MXxzZWFyY2h8MXx8cGVvcGxlJTIwdXNpbmclMjBsYXB0b3BzJTIwb24lMjBwcmVkaWN0aW9uJTIwbWFya2V0JTIwd2Vic2l0ZXN8ZW58MXwxfHx8MTc5NzkzODYwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "source": "unsplash",
+        "mode": "photo",
+        "credit_name": "Annie Spratt (Unsplash)",
+        "credit_url": "https://unsplash.com/@anniespratt?utm_source=feelgoodnews&utm_medium=referral"
+      }
+    },
+    {
+      "id": "2026-12-22_space_51918e8e51c6",
+      "date": "2026-12-22",
+      "category": "space",
+      "title": "2026: A Year of Amazing NASA Discoveries and Space Adventures",
+      "title_fr": "2026 : Une année extraordinaire de découvertes et d'aventures spatiales pour la NASA",
+      "title_es": "2026: Un año de descubrimientos y aventuras espaciales extraordinarias de la NASA",
+      "hook": "NASA made history in 2026 with incredible space missions and discoveries that brought us closer to the stars and our future in space.",
+      "hook_fr": "En 2026, la NASA a marqué l'histoire avec des missions spatiales incroyables qui nous rapprochent des étoiles et de notre avenir dans l'espace.",
+      "hook_es": "En 2026, la NASA hizo historia con misiones espaciales increíbles que nos acercan a las estrellas y a nuestro futuro en el espacio.",
+      "presentation": "**Context** – In 2026, NASA achieved many incredible milestones in space exploration, science, and Earth observation that showed how much humans can learn and do beyond our planet.\n\n**What happened** – NASA’s Artemis II mission sent astronauts farther from Earth than ever before, orbiting the Moon and capturing new images. The Nancy Grace Roman Space Telescope launched early and revealed stunning pictures of space. NASA’s rovers on Mars found signs that the planet might have once supported life. The DART spacecraft changed the orbit of an asteroid, proving we can protect Earth from space threats. NASA also helped communities worldwide prepare for natural disasters using satellite data. Missions like Lucy and Voyager 1 traveled farther than any before, exploring distant parts of our solar system and beyond.\n\n**Impact** – These missions expanded our knowledge about the Moon, Mars, asteroids, and the universe. They helped protect Earth, inspired millions, and prepared us for future space exploration, including building a Moon Base and searching for life on other planets.\n\n**What's next** – In 2027, NASA plans to launch new missions like the PROMISE rover to the Moon, continue Artemis III for lunar exploration, and push further into space with advanced telescopes and spacecraft. The agency is ready to discover even more about our universe and how humans can live beyond Earth.\n\n**One-sentence takeaway** – 2026 was a historic year where NASA’s bold missions and discoveries opened new doors to understanding space and our place in the cosmos.\n\n",
+      "presentation_fr": "**Contexte** – En 2026, la NASA a réalisé de nombreux jalons incroyables en exploration spatiale, en science et en observation de la Terre, montrant tout ce que l’humanité peut apprendre et accomplir au-delà de notre planète.\n\n**Ce qui s’est passé** – La mission Artemis II a envoyé des astronautes plus loin que jamais, en orbite autour de la Lune, capturant de nouvelles images. Le télescope spatial Nancy Grace Roman a été lancé en avance et a révélé des images époustouflantes de l’espace. Les rovers de la NASA sur Mars ont trouvé des signes que la planète a peut-être autrefois accueilli la vie. La sonde DART a modifié l’orbite d’un astéroïde, prouvant que nous pouvons protéger la Terre des dangers spatiaux. La NASA a aussi aidé des communautés du monde entier à se préparer aux catastrophes naturelles grâce aux données satellites. Des missions comme Lucy et Voyager 1 ont voyagé plus loin que jamais, explorant des régions lointaines de notre système solaire et au-delà.\n\n**Impact** – Ces missions ont élargi nos connaissances sur la Lune, Mars, les astéroïdes et l’univers. Elles ont aidé à protéger la Terre, inspiré des millions de personnes et préparé l’avenir de l’exploration spatiale, notamment la construction d’une base lunaire et la recherche de vie sur d’autres planètes.\n\n**Et ensuite** – En 2027, la NASA prévoit de lancer de nouvelles missions comme le rover PROMISE vers la Lune, de poursuivre Artemis III pour l’exploration lunaire et de repousser encore plus loin dans l’espace avec des télescopes et des engins spatiaux avancés. L’agence est prête à découvrir encore plus sur notre univers et la vie humaine au-delà de la Terre.\n\n**Résumé en une phrase** – 2026 a été une année historique où les missions audacieuses et les découvertes de la NASA ont ouvert de nouvelles portes pour comprendre l’espace et notre place dans le cosmos.\n\n",
+      "presentation_es": "**Contexto** – En 2026, la NASA logró muchos hitos increíbles en exploración espacial, ciencia y observación de la Tierra que muestran cuánto pueden aprender y hacer los humanos más allá de nuestro planeta.\n\n**Qué pasó** – La misión Artemis II envió astronautas más lejos que nunca, orbitando la Luna y capturando nuevas imágenes. El telescopio espacial Nancy Grace Roman se lanzó antes de tiempo y reveló imágenes impresionantes del espacio. Los rovers de la NASA en Marte encontraron señales de que el planeta pudo haber albergado vida. La nave DART cambió la órbita de un asteroide, demostrando que podemos proteger la Tierra de amenazas espaciales. La NASA también ayudó a comunidades de todo el mundo a prepararse para desastres naturales usando datos satelitales. Misiones como Lucy y Voyager 1 viajaron más lejos que nunca, explorando partes distantes de nuestro sistema solar y más allá.\n\n**Impacto** – Estas misiones ampliaron nuestro conocimiento sobre la Luna, Marte, asteroides y el universo. Ayudaron a proteger la Tierra, inspiraron a millones y prepararon el futuro de la exploración espacial, incluyendo construir una base lunar y buscar vida en otros planetas.\n\n**Qué sigue** – En 2027, la NASA planea lanzar nuevas misiones como el rover PROMISE a la Luna, continuar con Artemis III para exploración lunar y avanzar más en el espacio con telescopios y naves espaciales avanzadas. La agencia está lista para descubrir aún más sobre nuestro universo y cómo los humanos pueden vivir fuera de la Tierra.\n\n**Resumen en una frase** – 2026 fue un año histórico donde las audaces misiones y descubrimientos de la NASA abrieron nuevas puertas para entender el espacio y nuestro lugar en el cosmos.\n\n",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.95,
+      "reasoning": "The article highlights multiple groundbreaking NASA missions and discoveries in 2026 that have expanded humanity's understanding of the cosmos, advanced planetary defense, and supported Earth disaster response. These achievements have broad scientific significance, inspire global curiosity, and represent tangible progress in space exploration benefiting humanity's future.",
+      "read_time_sec": 82,
+      "photo": {
+        "url": "public/images/news_image_2026-The-Year-of-Extraordinary-Science-Lets-Take-a.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_culture_fde325372432",
+      "date": "2026-12-22",
+      "category": "culture",
+      "title": "On the road with a relic of St. Francis of Assisi",
+      "title_fr": "Sur la route avec une relique de saint François d’Assise",
+      "title_es": "En la ruta con una reliquia de San Francisco de Asís",
+      "hook": "A sacred cloth soaked in St. Francis’s blood tours 11 U.S. cities, inviting all to reflect on healing and hope.",
+      "hook_fr": "Un tissu sacré taché du sang de saint François parcourt 11 villes américaines, invitant tous à réfléchir à la guérison et à l’espoir.",
+      "hook_es": "Un tejido sagrado manchado con la sangre de San Francisco recorre 11 ciudades de EE.UU., invitando a todos a reflexionar sobre sanación y esperanza.",
+      "presentation": "**Context** – To mark 800 years since St. Francis of Assisi died, a special cloth stained with his blood is traveling across America. This relic has never left Italy before.\n\n**What happened** – Starting in late November, Franciscan Friars Charities began showing the relic at churches in 11 cities, from Santa Barbara to New York. It’s carefully protected, traveling in special cases and watched over by two people at all times.\n\n**Impact** – The relic connects people to St. Francis’s story of caring for the poor, animals, and nature. Visitors of all faiths come to see it, reflect on their own wounds, and find hope for healing during a tough time of year.\n\n**What's next** – After the U.S. tour, the cloth will return to Italy for a ceremony at La Verna, the holy mountain where St. Francis received his wounds.\n\n**One-sentence takeaway** – A centuries-old relic of St. Francis journeys across America, inviting everyone to heal their hearts and the world.\n",
+      "presentation_fr": "**Contexte** – Pour marquer les 800 ans de la mort de saint François d’Assise, un tissu spécial taché de son sang voyage à travers l’Amérique. Cette relique n’a jamais quitté l’Italie auparavant.\n\n**Ce qui s’est passé** – Depuis fin novembre, les Œuvres caritatives des Frères franciscains exposent la relique dans des églises de 11 villes, de Santa Barbara à New York. Elle est soigneusement protégée, transportée dans des caisses spéciales et surveillée par deux personnes en permanence.\n\n**Impact** – La relique relie les gens à l’histoire de saint François, qui prenait soin des pauvres, des animaux et de la nature. Des visiteurs de toutes confessions viennent la voir, réfléchir à leurs propres blessures et trouver de l’espoir en cette période difficile.\n\n**La suite** – Après la tournée américaine, le tissu retournera en Italie pour une cérémonie à La Verna, la montagne sainte où saint François reçut ses blessures.\n\n**En résumé** – Une relique vieille de plusieurs siècles de saint François voyage à travers l’Amérique, invitant chacun à guérir son cœur et le monde.\n",
+      "presentation_es": "**Contexto** – Para celebrar los 800 años desde la muerte de San Francisco de Asís, un tejido especial manchado con su sangre está viajando por Estados Unidos. Esta reliquia nunca había salido de Italia.\n\n**Qué pasó** – Desde finales de noviembre, Franciscan Friars Charities está exhibiendo la reliquia en iglesias de 11 ciudades, desde Santa Bárbara hasta Nueva York. Se transporta con mucho cuidado, en cajas especiales y siempre vigilada por dos personas.\n\n**Impacto** – La reliquia conecta a las personas con la historia de San Francisco, quien cuidaba a los pobres, animales y la naturaleza. Visitantes de todas las religiones vienen a verla, reflexionar sobre sus propias heridas y encontrar esperanza para sanar en una época difícil.\n\n**Qué sigue** – Después del recorrido por EE.UU., el tejido regresará a Italia para una ceremonia en La Verna, la montaña sagrada donde San Francisco recibió sus heridas.\n\n**Conclusión en una frase** – Una reliquia centenaria de San Francisco viaja por Estados Unidos, invitando a todos a sanar sus corazones y el mundo.\n",
+      "source": "Atlas Obscura - Latest Articles and Places",
+      "url": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "The cross-country exhibition of St. Francis of Assisi's relic fosters cultural and spiritual connection across diverse communities, promoting healing, empathy, and unity beyond religious boundaries. It is a significant, tangible event with broad emotional and cultural impact during a meaningful anniversary and holiday season.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_On-the-Road-With-a-Relic-of-St-Francis-of-Assisi.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_everyday_heroes_1192ee5ed5a3",
+      "date": "2026-12-22",
+      "category": "everyday_heroes",
+      "title": "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
+      "title_fr": "Un homme autiste non verbal recycle 1 million de canettes et bouteilles, récoltant 32 000 $ pour une association",
+      "title_es": "Hombre autista no verbal recicla 1 millón de latas y botellas, recaudando $32,000 para caridad",
+      "hook": "Ryan, a non-verbal autistic man, recycled over 1 million cans to help his community and raise $32,000 for charity.",
+      "hook_fr": "Ryan, un homme autiste non verbal, a recyclé plus d'un million de canettes pour aider sa communauté et récolter 32 000 $ pour une association.",
+      "hook_es": "Ryan, un hombre autista no verbal, recicló más de un millón de latas para ayudar a su comunidad y recaudar $32,000 para caridad.",
+      "presentation": "**Context** – Ryan Gilligan is an autistic man living in Australia’s capital who wanted to find a way to help his community and feel useful.\n\n**What happened** – Since 2021, Ryan started a project called RecycleAbilities with support from his mother and a disability program. He collected over 1 million cans and bottles from homes and businesses, turning them in to raise $32,000 for charity.\n\n**Impact** – Ryan’s work shows that anyone can make a big difference, no matter their challenges. His project also gives jobs to other people with disabilities, helping them feel included and valued.\n\n**What’s next** – RecycleAbilities plans to keep growing, with Ryan and his team collecting more recyclables from many local places like cafes and universities, continuing to support charities and the community.\n\n**One-sentence takeaway** – Ryan’s amazing recycling work proves everyone can shine and help their community in powerful ways.\n",
+      "presentation_fr": "**Contexte** – Ryan Gilligan est un homme autiste vivant dans la capitale australienne qui voulait trouver un moyen d’aider sa communauté et de se sentir utile.\n\n**Ce qui s'est passé** – Depuis 2021, Ryan a lancé un projet appelé RecycleAbilities avec le soutien de sa mère et d’un programme pour personnes handicapées. Il a collecté plus d’un million de canettes et bouteilles chez des particuliers et commerces, les recyclant pour récolter 32 000 $ pour une association.\n\n**Impact** – Le travail de Ryan montre que chacun peut faire une grande différence, peu importe ses défis. Son projet offre aussi des emplois à d’autres personnes handicapées, les aidant à se sentir incluses et valorisées.\n\n**Ce qui vient ensuite** – RecycleAbilities prévoit de continuer à grandir, avec Ryan et son équipe récupérant plus de recyclables dans de nombreux endroits locaux comme cafés et universités, soutenant toujours les associations et la communauté.\n\n**Résumé en une phrase** – Le travail incroyable de Ryan en recyclage prouve que chacun peut briller et aider sa communauté de manière puissante.\n",
+      "presentation_es": "**Contexto** – Ryan Gilligan es un hombre autista que vive en la capital de Australia y quería encontrar una forma de ayudar a su comunidad y sentirse útil.\n\n**Qué pasó** – Desde 2021, Ryan inició un proyecto llamado RecycleAbilities con el apoyo de su madre y un programa para personas con discapacidad. Ha recolectado más de un millón de latas y botellas de casas y negocios, reciclando para recaudar $32,000 para caridad.\n\n**Impacto** – El trabajo de Ryan muestra que cualquiera puede hacer una gran diferencia, sin importar sus desafíos. Su proyecto también crea empleos para otras personas con discapacidades, ayudándolas a sentirse incluidas y valoradas.\n\n**Qué sigue** – RecycleAbilities planea seguir creciendo, con Ryan y su equipo recolectando más reciclables en varios lugares locales como cafés y universidades, continuando con el apoyo a caridades y la comunidad.\n\n**Resumen en una frase** – El increíble trabajo de reciclaje de Ryan demuestra que todos pueden brillar y ayudar a su comunidad de formas poderosas.\n",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.95,
+      "reasoning": "This story highlights a non-verbal autistic man who has made a significant positive impact on his community by recycling over 1 million cans and bottles, raising substantial funds for charity, and creating employment opportunities for others with intellectual disabilities. It demonstrates empowerment, inclusion, and community benefit on a meaningful scale.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1591076704217-248d5081a807?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY3NDAyfDB8MXxzZWFyY2h8M3x8Y29tbXVuaXR5JTIwcmVjeWNsaW5nJTIwY29sbGVjdGlvbiUyMHBvaW50JTIwd2l0aCUyMHZvbHVudGVlcnN8ZW58MXwxfHx8MTc5NzkzODUzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+        "source": "unsplash",
+        "mode": "photo",
+        "credit_name": "Joshua Koblin (Unsplash)",
+        "credit_url": "https://unsplash.com/@joshkoblin?utm_source=feelgoodnews&utm_medium=referral"
+      }
+    },
+    {
+      "id": "2026-12-22_health_4bdfe7bdc482",
+      "date": "2026-12-22",
+      "category": "health",
+      "title": "Roger the Chimpanzee Makes History as First of His Species to Get a Pacemaker",
+      "title_fr": "Roger le chimpanzé fait l’histoire en recevant un pacemaker, une première pour son espèce",
+      "title_es": "Roger, el chimpancé, hace historia al ser el primero en recibir un marcapasos",
+      "hook": "Roger, a 35-year-old chimp, received a life-saving pacemaker and is now back as the alpha male at his Florida sanctuary.",
+      "hook_fr": "Roger, chimpanzé de 35 ans, a reçu un pacemaker qui lui a sauvé la vie, retrouvant sa place de mâle alpha en Floride.",
+      "hook_es": "Roger, un chimpancé de 35 años, recibió un marcapasos que le salvó la vida y volvió a ser el macho alfa de su santuario en Florida.",
+      "presentation": "**Context** – Roger is a 35-year-old chimpanzee living at a Florida sanctuary, where he is the leader of his group. Earlier this year, he was diagnosed with a serious heart problem called a complete heart block.\n\n**What happened** – In August, Roger became the first chimpanzee to receive a special leadless pacemaker to fix his heart. This new device was implanted during a quick surgery thanks to a team of human and animal heart experts.\n\n**Impact** – This surgery saved Roger’s life and helps him continue leading his family group. It also shows new hope for treating heart disease in great apes, a common cause of death for them.\n\n**What's next** – While this surgery is rare and expensive, it might be used in other chimpanzees with serious heart problems. Experts will watch Roger’s health and learn how to help more animals.\n\n**One-sentence takeaway** – Roger’s groundbreaking pacemaker surgery brings new hope to aging chimpanzees facing deadly heart disease.",
+      "presentation_fr": "**Contexte** – Roger est un chimpanzé de 35 ans vivant dans un sanctuaire en Floride, où il est le chef de son groupe. Au début de l’année, il a été diagnostiqué avec un grave problème cardiaque appelé bloc cardiaque complet.\n\n**Ce qui s’est passé** – En août, Roger est devenu le premier chimpanzé à recevoir un pacemaker sans fil pour réparer son cœur. Cette nouvelle technologie a été implantée lors d’une opération rapide grâce à une équipe d’experts en cardiologie humaine et animale.\n\n**Impact** – Cette opération a sauvé la vie de Roger et lui permet de continuer à diriger sa famille. Elle ouvre aussi de nouvelles possibilités pour soigner les maladies cardiaques, qui sont une cause fréquente de décès chez les grands singes.\n\n**Prochaines étapes** – Bien que cette chirurgie soit rare et coûteuse, elle pourrait être utilisée pour d’autres chimpanzés souffrant de graves problèmes cardiaques. Les experts suivront la santé de Roger et apprendront comment aider davantage d’animaux.\n\n**Résumé en une phrase** – L’opération révolutionnaire de Roger apporte un nouvel espoir aux chimpanzés vieillissants atteints de maladies cardiaques mortelles.",
+      "presentation_es": "**Contexto** – Roger es un chimpancé de 35 años que vive en un santuario en Florida, donde es el líder de su grupo. A principios de año, le diagnosticaron un problema grave del corazón llamado bloqueo cardíaco completo.\n\n**Qué pasó** – En agosto, Roger se convirtió en el primer chimpancé en recibir un marcapasos sin cables para reparar su corazón. Esta nueva tecnología se implantó en una cirugía rápida gracias a un equipo de expertos en cardiología humana y animal.\n\n**Impacto** – Esta cirugía salvó la vida de Roger y le permite seguir liderando a su familia. También abre nuevas esperanzas para tratar enfermedades cardíacas, que son una causa común de muerte en los grandes simios.\n\n**Qué sigue** – Aunque esta cirugía es rara y costosa, podría usarse en otros chimpancés con problemas cardíacos graves. Los expertos seguirán la salud de Roger y aprenderán cómo ayudar a más animales.\n\n**Resumen en una frase** – La cirugía innovadora de Roger trae nueva esperanza para los chimpancés mayores con enfermedades cardíacas mortales.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.9,
+      "reasoning": "This story highlights a groundbreaking medical procedure where a chimpanzee received a leadless pacemaker, marking a significant advancement in veterinary cardiology with positive implications for aging great apes. It demonstrates tangible health benefits, cross-species medical innovation, and collaboration between human and veterinary medicine, impacting animal welfare and conservation efforts.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Meet-Roger-a-35-Year-Old-Chimpanzee-Who-Just-Made-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_environment_18021f59dadf",
+      "date": "2026-12-22",
+      "category": "environment",
+      "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
+      "title_fr": "Comment un gobe-mouche des Galápagos gagne la bataille contre la perte d’habitat",
+      "title_es": "Cómo un atrapamoscas de Galápagos está ganando la batalla contra la pérdida de hábitat",
+      "hook": "A tiny Galápagos bird once nearly gone is now growing in number thanks to forest restoration and clever science.",
+      "hook_fr": "Un petit oiseau des Galápagos presque disparu se multiplie grâce à la restauration de la forêt et à la science ingénieuse.",
+      "hook_es": "Un pequeño pájaro de Galápagos casi desaparecido ahora crece en número gracias a la restauración del bosque y la ciencia inteligente.",
+      "presentation": "**Context** – The brujo flycatcher, a small bird found only in the Galápagos Islands, Ecuador, was almost extinct on Santa Cruz Island a few years ago.\n\n**What happened** – Scientists and conservationists worked to restore the bird’s natural forest home and protect its nests from harmful parasites. In 2026, the brujo flycatcher had its best breeding season ever, with over 57 baby birds born. Its population grew from 30 birds in 2016 to nearly 100 in 2026.\n\n**Impact** – This success shows that protecting and restoring the forest can help save species on the edge of extinction. It also helps keep the Galápagos ecosystem healthy.\n\n**What's next** – Researchers want to help the brujo flycatcher live in more parts of Santa Cruz Island and bring it back to other islands in the archipelago.\n\n**One-sentence takeaway** – With care and science, a tiny bird in the Galápagos is making a hopeful comeback from the brink of extinction.",
+      "presentation_fr": "**Contexte** – Le gobe-mouche brujo, un petit oiseau trouvé uniquement aux îles Galápagos, en Équateur, était presque disparu sur l’île Santa Cruz il y a quelques années.\n\n**Ce qui s’est passé** – Des scientifiques et des écologistes ont travaillé à restaurer la forêt naturelle de l’oiseau et à protéger ses nids contre des parasites dangereux. En 2026, le gobe-mouche brujo a connu sa meilleure saison de reproduction avec plus de 57 oisillons nés. Sa population est passée de 30 oiseaux en 2016 à presque 100 en 2026.\n\n**Impact** – Ce succès montre que protéger et restaurer la forêt peut sauver des espèces au bord de l’extinction. Cela aide aussi à garder l’écosystème des Galápagos en bonne santé.\n\n**Prochaines étapes** – Les chercheurs veulent aider le gobe-mouche brujo à vivre dans plus d’endroits sur l’île Santa Cruz et à revenir sur d’autres îles de l’archipel.\n\n**Résumé en une phrase** – Avec soin et science, un petit oiseau des Galápagos revient avec espoir d’une extinction proche.",
+      "presentation_es": "**Contexto** – El atrapamoscas brujo, un pequeño pájaro que solo vive en las Islas Galápagos, Ecuador, estuvo casi extinto en la isla Santa Cruz hace unos años.\n\n**Qué pasó** – Científicos y conservacionistas trabajaron para restaurar el hábitat natural del ave y proteger sus nidos de parásitos dañinos. En 2026, el atrapamoscas brujo tuvo su mejor temporada de cría con más de 57 polluelos nacidos. Su población creció de 30 aves en 2016 a casi 100 en 2026.\n\n**Impacto** – Este éxito muestra que proteger y restaurar el bosque puede salvar especies al borde de la extinción. También ayuda a mantener saludable el ecosistema de Galápagos.\n\n**Qué sigue** – Los investigadores quieren ayudar al atrapamoscas brujo a vivir en más áreas de la isla Santa Cruz y a regresar a otras islas del archipiélago.\n\n**Frase clave** – Con cuidado y ciencia, un pequeño pájaro en Galápagos está logrando un regreso esperanzador desde el borde de la extinción.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports a significant conservation success with the brujo flycatcher, an endemic bird species in the Galápagos, showing population recovery due to habitat restoration and innovative parasite control. This has tangible positive impact on biodiversity and ecosystem health, involves a clear recent event (best breeding season in 2026), and has meaningful scope beyond a private or anecdotal story.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_How-a-Galápagos-flycatcher-is-winning-the-battle-a.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_technology_7dacbf4858e0",
+      "date": "2026-12-22",
+      "category": "technology",
+      "title": "See the World’s Smallest Christmas Tree Made of Just 56 Atoms, Lighting Up with Quantum Magic",
+      "title_fr": "Découvrez le plus petit sapin de Noël du monde, fait de seulement 56 atomes qui scintillent grâce à la physique quantique",
+      "title_es": "Mira el árbol de Navidad más pequeño del mundo, hecho de solo 56 átomos que brillan gracias a la física cuántica",
+      "hook": "Scientists built a tiny Christmas tree molecule that twinkles with colors thanks to quantum physics—smaller than a single hair!",
+      "hook_fr": "Des scientifiques ont créé une molécule de sapin de Noël minuscule qui scintille en couleurs grâce à la physique quantique—plus petite qu’un cheveu !",
+      "hook_es": "Científicos crearon una molécula de árbol de Navidad diminuta que brilla en colores por la física cuántica—¡más pequeño que un cabello!",
+      "presentation": "**Context** – Scientists created the world’s tiniest Christmas tree, made from a single molecule called Christmascene, with just 56 atoms.\n\n**What happened** – Using special microscopes, researchers at several European labs built this 1.3-nanometer-tall tree and made it glow in colors by changing the voltage, showing its quantum states like twinkling lights.\n\n**Impact** – This tiny tree helps explain complex quantum physics in a fun way and could lead to new technologies using carbon-based quantum systems.\n\n**What’s next** – Scientists will keep exploring quantum properties in molecules like Christmascene to advance future quantum computers and devices.\n\n**One-sentence takeaway** – The world’s smallest Christmas tree glows with quantum colors, turning science into a sparkling holiday story.",
+      "presentation_fr": "**Contexte** – Des scientifiques ont créé le plus petit sapin de Noël du monde, une molécule appelée Christmascene, composée de seulement 56 atomes.\n\n**Ce qui s’est passé** – Avec des microscopes spéciaux, des chercheurs européens ont fabriqué cet arbre de 1,3 nanomètre de haut et l’ont fait briller en changeant la tension, révélant ses états quantiques comme des lumières scintillantes.\n\n**Impact** – Ce petit sapin permet d’expliquer la physique quantique de façon ludique et pourrait ouvrir la voie à de nouvelles technologies quantiques à base de carbone.\n\n**Prochaine étape** – Les scientifiques continueront à étudier les propriétés quantiques de molécules comme Christmascene pour faire avancer les ordinateurs et appareils quantiques.\n\n**Conclusion en une phrase** – Le plus petit sapin de Noël au monde brille de couleurs quantiques, transformant la science en une histoire de fête étincelante.",
+      "presentation_es": "**Contexto** – Científicos crearon el árbol de Navidad más pequeño del mundo, una molécula llamada Christmascene con solo 56 átomos.\n\n**Qué pasó** – Usando microscopios especiales, investigadores europeos construyeron este árbol de 1.3 nanómetros y lo hicieron brillar cambiando el voltaje, mostrando sus estados cuánticos como luces titilantes.\n\n**Impacto** – Este árbol pequeño ayuda a explicar la física cuántica de forma divertida y podría impulsar nuevas tecnologías cuánticas basadas en carbono.\n\n**Qué sigue** – Los científicos seguirán explorando las propiedades cuánticas de moléculas como Christmascene para avanzar en computadoras y dispositivos cuánticos.\n\n**Conclusión en una frase** – El árbol de Navidad más pequeño del mundo brilla con colores cuánticos, convirtiendo la ciencia en una historia festiva brillante.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "This story highlights a recent scientific breakthrough where researchers created the world's smallest Christmas tree molecule, demonstrating advanced quantum physics and nanotechnology. It has tangible significance for future quantum technologies and helps make complex science accessible and engaging to the public.",
+      "read_time_sec": 38,
+      "photo": {
+        "url": "public/images/news_image_See-the-Worlds-Smallest-Christmas-Tree-a-Single-Mo.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_space_c0ab006638fd",
+      "date": "2026-12-22",
+      "category": "space",
+      "title": "SpaceX’s Starship rocket makes historic booster catch on test flight",
+      "title_fr": "Le lanceur Starship de SpaceX réussit un atterrissage historique du booster lors d’un vol d’essai",
+      "title_es": "El cohete Starship de SpaceX realiza un histórico aterrizaje del propulsor en prueba de vuelo",
+      "hook": "SpaceX’s giant Starship rocket launched and caught its booster perfectly, bringing us closer to reusable rockets and moon missions.",
+      "hook_fr": "Le gigantesque lanceur Starship de SpaceX a décollé et attrapé parfaitement son booster, rapprochant les fusées réutilisables et les missions lunaires.",
+      "hook_es": "El enorme cohete Starship de SpaceX despegó y atrapó perfectamente su propulsor, acercándonos a cohetes reutilizables y misiones lunares.",
+      "presentation": "**Context** – SpaceX is testing its huge Starship rocket, aiming to reuse parts to make space travel cheaper and faster. NASA plans to use Starship for moon missions.\n\n**What happened** – On December 21, 2026, Starship launched from Texas on its 16th test flight. It sent 24 satellites into orbit and the first-stage booster flew back to the launch pad. This time, the booster was caught safely by giant mechanical arms, making a perfect landing.\n\n**Impact** – Catching the booster means SpaceX can reuse it, saving money and time. This success is a big step toward NASA’s Artemis program to send astronauts back to the moon and prepare for Mars.\n\n**What's next** – The upper part of Starship will try to return and be caught after orbiting Earth for over 22 hours. If successful, both rocket parts will be recovered for the first time ever.\n\n**One-sentence takeaway** – SpaceX’s Starship rocket just made history by catching its booster, moving us closer to affordable space travel and moon exploration.",
+      "presentation_fr": "**Contexte** – SpaceX teste son énorme lanceur Starship, visant à réutiliser ses parties pour rendre les voyages dans l’espace moins chers et plus rapides. La NASA prévoit d’utiliser Starship pour les missions lunaires.\n\n**Ce qui s’est passé** – Le 21 décembre 2026, Starship a décollé du Texas lors de son 16e vol d’essai. Il a envoyé 24 satellites en orbite et le booster de première étape est revenu au pas de tir. Cette fois, le booster a été attrapé en toute sécurité par de grands bras mécaniques, réalisant un atterrissage parfait.\n\n**Impact** – Attraper le booster signifie que SpaceX peut le réutiliser, économisant temps et argent. Ce succès est une grande avancée pour le programme Artemis de la NASA qui veut renvoyer des astronautes sur la lune et préparer Mars.\n\n**Ce qui suit** – La partie supérieure de Starship tentera de revenir et d’être attrapée après avoir tourné autour de la Terre pendant plus de 22 heures. Si cela réussit, les deux parties de la fusée seront récupérées pour la première fois.\n\n**Conclusion en une phrase** – La fusée Starship de SpaceX a fait l’histoire en attrapant son booster, rapprochant les voyages spatiaux abordables et l’exploration lunaire.",
+      "presentation_es": "**Contexto** – SpaceX está probando su enorme cohete Starship, con la meta de reutilizar partes para hacer los viajes espaciales más baratos y rápidos. La NASA planea usar Starship para misiones a la luna.\n\n**Qué pasó** – El 21 de diciembre de 2026, Starship despegó desde Texas en su vuelo de prueba número 16. Lanzó 24 satélites al espacio y el propulsor de primera etapa volvió al lugar de lanzamiento. Esta vez, el propulsor fue atrapado con éxito por grandes brazos mecánicos, logrando un aterrizaje perfecto.\n\n**Impacto** – Atrapar el propulsor significa que SpaceX puede reutilizarlo, ahorrando tiempo y dinero. Este éxito es un gran paso para el programa Artemis de la NASA, que quiere enviar astronautas de nuevo a la luna y preparar misiones a Marte.\n\n**Qué sigue** – La parte superior de Starship intentará regresar y ser atrapada después de orbitar la Tierra por más de 22 horas. Si tiene éxito, ambas partes del cohete serán recuperadas por primera vez.\n\n**Conclusión en una frase** – El cohete Starship de SpaceX hizo historia al atrapar su propulsor, acercándonos a viajes espaciales más baratos y exploración lunar.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The successful test flight and booster catch of SpaceX's Starship represents a major milestone in reusable rocket technology, enabling more sustainable and cost-effective space exploration. This progress supports NASA's Artemis program to return humans to the moon and eventually Mars, with broad implications for space science and exploration.",
+      "read_time_sec": 56,
+      "photo": {
+        "url": "public/images/news_image_SpaceX-Starship-blasts-off-on-a-test-flight-redo-b.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_culture_c84fcbda685b",
+      "date": "2026-12-22",
+      "category": "culture",
+      "title": "Prague lights up with kindergarten kids’ Christmas drawings in 12 festive displays",
+      "title_fr": "Prague illumine les dessins de Noël des enfants d’école maternelle avec 12 décorations festives",
+      "title_es": "Praga ilumina con 12 luces navideñas hechas de dibujos de niños de jardín de infancia",
+      "hook": "Prague’s streets glow with 12 magical Christmas lights made from kindergarten kids’ own drawings!",
+      "hook_fr": "Les rues de Prague brillent avec 12 lumières de Noël magiques créées à partir des dessins des tout-petits !",
+      "hook_es": "¡Las calles de Praga brillan con 12 luces de Navidad mágicas hechas de dibujos de niños pequeños!",
+      "presentation": "**Context** – In Prague’s third district, a special Christmas tradition has started where children’s drawings are turned into holiday lights.\n\n**What happened** – This year, 12 Christmas light decorations based on drawings by local kindergarten children were installed along two main streets. Seven new designs joined five from last year, including images of Santa, reindeer, angels, and more. The community helped pick the favorites.\n\n**Impact** – This project lets kids see their art brighten the city, making the neighborhood feel more joyful and connected during the holidays.\n\n**What's next** – The lights will shine until January 6th, and the district hopes to keep this festive tradition growing every year.\n\n**One-sentence takeaway** – Prague’s third district turns kids’ Christmas drawings into glowing lights, spreading holiday cheer and creativity through the streets.",
+      "presentation_fr": "**Contexte** – Dans le troisième arrondissement de Prague, une tradition de Noël spéciale a commencé : les dessins des enfants sont transformés en décorations lumineuses.\n\n**Ce qui s’est passé** – Cette année, 12 décorations de Noël basées sur les dessins des enfants des écoles maternelles locales ont été installées le long de deux rues principales. Sept nouveaux dessins ont rejoint cinq de l’année dernière, incluant le Père Noël, un renne, des anges et plus. La communauté a participé au choix.\n\n**Impact** – Ce projet permet aux enfants de voir leur art illuminer la ville, rendant le quartier plus joyeux et uni pendant les fêtes.\n\n**Prochaines étapes** – Les lumières resteront allumées jusqu’au 6 janvier, et le quartier espère faire grandir cette tradition chaque année.\n\n**Résumé en une phrase** – Le troisième arrondissement de Prague transforme les dessins de Noël des enfants en lumières brillantes, diffusant la joie et la créativité dans les rues.",
+      "presentation_es": "**Contexto** – En el tercer distrito de Praga, comenzó una tradición navideña especial donde los dibujos de los niños se convierten en luces festivas.\n\n**Qué pasó** – Este año, 12 decoraciones navideñas basadas en dibujos de niños de jardines de infancia locales se instalaron en dos calles principales. Siete nuevos diseños se unieron a cinco del año pasado, incluyendo a Papá Noel, renos, ángeles y más. La comunidad ayudó a elegir los favoritos.\n\n**Impacto** – Este proyecto permite que los niños vean su arte iluminar la ciudad, haciendo que el barrio se sienta más alegre y unido durante las fiestas.\n\n**Qué sigue** – Las luces permanecerán hasta el 6 de enero, y el distrito espera que esta tradición crezca cada año.\n\n**Conclusión en una frase** – El tercer distrito de Praga convierte dibujos navideños de niños en luces brillantes, difundiendo alegría y creatividad por las calles.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.8,
+      "reasoning": "The project transforms children's original artwork into public festive decorations, fostering community engagement, creativity, and a new local tradition that positively impacts the cultural atmosphere of Prague’s third district.",
+      "read_time_sec": 43,
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1764122755835-b3ba3cc6c82a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY3NDAyfDB8MXxzZWFyY2h8Mnx8Y2hpbGRyZW4lMjdzJTIwaG9saWRheSUyMGFydHdvcmslMjBkaXNwbGF5ZWQlMjBvdXRkb29yc3xlbnwxfDF8fHwxNzk3OTM4NDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "source": "unsplash",
+        "mode": "photo",
+        "credit_name": "Leo Liu (Unsplash)",
+        "credit_url": "https://unsplash.com/@fayflora?utm_source=feelgoodnews&utm_medium=referral"
+      }
+    },
+    {
+      "id": "2026-12-22_everyday_heroes_eb9f2f603dd4",
+      "date": "2026-12-22",
+      "category": "everyday_heroes",
+      "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+      "title_fr": "Un repas partagé a réuni 500 New-Yorkais autour d’une même table. Aujourd’hui, plus de 80 000 voisins ont participé",
+      "title_es": "Una comida compartida reunió a 500 neoyorquinos alrededor de una mesa. Ahora más de 80,000 vecinos han participado",
+      "hook": "From 500 neighbors sharing lunch in NYC to 80,000 across 30 cities, one table is changing communities everywhere.",
+      "hook_fr": "De 500 voisins partageant un repas à New York à 80 000 dans 30 villes, une table transforme les communautés partout.",
+      "hook_es": "De 500 vecinos compartiendo almuerzo en Nueva York a 80,000 en 30 ciudades, una mesa está cambiando comunidades por todas partes.",
+      "presentation": "**Context** – In 2022, during the COVID-19 pandemic, Maryam Banikarim and her husband noticed they didn’t really know their neighbors in New York City. They wanted to change that by bringing people together.\n\n**What happened** – They organized a big potluck called “The Longest Table” on a street in Manhattan. Instead of a few people, 500 neighbors showed up to share a meal. The event got so popular that it spread to over 30 cities, with 210 tables hosting more than 80,000 people.\n\n**Impact** – The Longest Table helped neighbors feel less lonely, meet new friends, and feel happier about their communities. Researchers found most attendees met someone new and wanted to get more involved in their neighborhoods. It also gave people confidence to work together on bigger community projects.\n\n**What’s next** – The organizers want to double the number of tables next year and see even more people hosting events. They hope the idea spreads worldwide, bringing strangers together to become friends and leaders in their communities.\n\n**One-sentence takeaway** – A simple meal on a street turned strangers into friends and sparked a global movement of community and connection.",
+      "presentation_fr": "**Contexte** – En 2022, pendant la pandémie de COVID-19, Maryam Banikarim et son mari ont réalisé qu’ils ne connaissaient pas vraiment leurs voisins à New York. Ils ont voulu changer cela en rassemblant les gens.\n\n**Ce qui s’est passé** – Ils ont organisé un grand repas partagé appelé « La Plus Longue Table » dans une rue de Manhattan. Au lieu de quelques personnes, 500 voisins sont venus partager un repas. L’événement est devenu si populaire qu’il s’est étendu à plus de 30 villes, avec 210 tables accueillant plus de 80 000 personnes.\n\n**Impact** – La Plus Longue Table a aidé les voisins à se sentir moins seuls, à rencontrer de nouveaux amis et à être plus heureux dans leur quartier. Des chercheurs ont constaté que la plupart des participants avaient rencontré quelqu’un de nouveau et voulaient s’impliquer davantage dans leur communauté. Cela a aussi donné confiance aux gens pour travailler ensemble sur des projets plus grands.\n\n**À venir** – Les organisateurs veulent doubler le nombre de tables l’année prochaine et voir encore plus de personnes organiser des événements. Ils espèrent que l’idée se répandra dans le monde entier, transformant des inconnus en amis et leaders dans leurs communautés.\n\n**Résumé en une phrase** – Un simple repas dans la rue a transformé des inconnus en amis et lancé un mouvement mondial de lien et de communauté.",
+      "presentation_es": "**Contexto** – En 2022, durante la pandemia de COVID-19, Maryam Banikarim y su esposo se dieron cuenta de que casi no conocían a sus vecinos en Nueva York. Querían cambiar eso reuniendo a la gente.\n\n**Qué pasó** – Organizaron una gran comida compartida llamada “La Mesa Más Larga” en una calle de Manhattan. En lugar de pocas personas, 500 vecinos asistieron para compartir una comida. El evento se volvió tan popular que se extendió a más de 30 ciudades, con 210 mesas reuniendo a más de 80,000 personas.\n\n**Impacto** – La Mesa Más Larga ayudó a los vecinos a sentirse menos solos, conocer nuevos amigos y sentirse mejor con sus comunidades. Investigadores encontraron que la mayoría de los asistentes conocieron a alguien nuevo y querían involucrarse más en su vecindario. También les dio confianza para trabajar juntos en proyectos comunitarios más grandes.\n\n**Qué sigue** – Los organizadores quieren duplicar el número de mesas el próximo año y que más personas organicen eventos. Esperan que la idea se difunda mundialmente, convirtiendo a extraños en amigos y líderes comunitarios.\n\n**Conclusión en una frase** – Una comida sencilla en la calle convirtió a desconocidos en amigos y encendió un movimiento global de comunidad y conexión.",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+      "published": "2026-12-21",
+      "sentiment_score": 0.9,
+      "reasoning": "The Longest Table initiative has fostered community connection and reduced loneliness by bringing tens of thousands of neighbors together across multiple cities, demonstrating tangible positive social impact and civic engagement beyond a single locality.",
+      "read_time_sec": 63,
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1760783320361-4007b82eb45b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY3NDAyfDB8MXxzZWFyY2h8Mnx8cGVvcGxlJTIwZ2F0aGVyaW5nJTIwZm9yJTIwbmVpZ2hib3Job29kJTIwZXZlbnR8ZW58MXwxfHx8MTc5NzkzODU1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+        "source": "unsplash",
+        "mode": "photo",
+        "credit_name": "Philipp Hubert (Unsplash)",
+        "credit_url": "https://unsplash.com/@philipphubert?utm_source=feelgoodnews&utm_medium=referral"
+      }
+    },
+    {
+      "id": "2026-12-22_health_cb7a2a6641a5",
+      "date": "2026-12-22",
+      "category": "health",
+      "title": "Creating flexible electronic devices to save lives",
+      "title_fr": "Créer des appareils électroniques flexibles pour sauver des vies",
+      "title_es": "Creando dispositivos electrónicos flexibles para salvar vidas",
+      "hook": "A scientist builds stretchy, skin-friendly electronics to help doctors treat and diagnose diseases in new ways.",
+      "hook_fr": "Une scientifique conçoit des appareils électroniques extensibles et adaptés à la peau pour aider les médecins à soigner et diagnostiquer autrement.",
+      "hook_es": "Una científica crea electrónicos elásticos que se adaptan a la piel para ayudar a los médicos a tratar y diagnosticar enfermedades de nuevas formas.",
+      "presentation": "**Context** – Canan Dagdeviren, a scientist from Turkey, studies physics and materials to create electronics that can stretch and fit the human body.\n\n**What happened** – She developed flexible devices like a pacemaker powered by the heart’s movements and wearable sensors that can read body signals. She works at MIT and shares her research openly so anyone can learn.\n\n**Impact** – These devices can help doctors monitor diseases better, deliver medicine through the skin, and even help people who can’t speak communicate.\n\n**What's next** – Dagdeviren plans to start a company to bring her flexible ultrasound devices for breast cancer diagnosis to homes and clinics.\n\n**One-sentence takeaway** – Stretchy electronics that fit the body are opening new paths to save and improve lives.\n",
+      "presentation_fr": "**Contexte** – Canan Dagdeviren, une scientifique turque, étudie la physique et les matériaux pour créer des appareils électroniques qui peuvent s’étirer et s’adapter au corps humain.\n\n**Ce qui s’est passé** – Elle a développé des appareils flexibles comme un pacemaker alimenté par les mouvements du cœur et des capteurs portables qui lisent les signaux du corps. Elle travaille au MIT et partage ses recherches pour que tout le monde puisse apprendre.\n\n**Impact** – Ces appareils aident les médecins à mieux surveiller les maladies, délivrer des médicaments à travers la peau, et même aider les personnes qui ne peuvent plus parler.\n\n**À venir** – Dagdeviren prévoit de lancer une entreprise pour proposer ses appareils à ultrasons flexibles pour le diagnostic du cancer du sein à domicile et en clinique.\n\n**Message clé** – Des appareils électroniques extensibles qui s’adaptent au corps ouvrent de nouvelles voies pour sauver et améliorer des vies.\n",
+      "presentation_es": "**Contexto** – Canan Dagdeviren, una científica turca, estudia física y materiales para crear dispositivos electrónicos que pueden estirarse y ajustarse al cuerpo humano.\n\n**Qué pasó** – Desarrolló dispositivos flexibles como un marcapasos que se alimenta con los movimientos del corazón y sensores portátiles que leen señales del cuerpo. Trabaja en MIT y comparte su investigación para que todos puedan aprender.\n\n**Impacto** – Estos dispositivos ayudan a los médicos a monitorear mejor las enfermedades, administrar medicamentos a través de la piel y hasta ayudar a personas que han perdido la capacidad de hablar.\n\n**Qué sigue** – Dagdeviren planea iniciar una empresa para llevar sus dispositivos flexibles de ultrasonido para diagnosticar cáncer de mama a hogares y clínicas.\n\n**Conclusión en una frase** – Los electrónicos elásticos que se adaptan al cuerpo abren nuevos caminos para salvar y mejorar vidas.\n",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/canan-dagdeviren-creates-flexible-electronic-devices-to-save-lives-1222",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The article describes a concrete recent advancement in flexible electronic devices designed to improve medical diagnosis and treatment, including wearable sensors and implantable devices with potential to save lives and enhance patient care. The story highlights significant real-world impact, broad significance in medical technology, and a clear recent event of research progress and startup plans.",
+      "read_time_sec": 41,
+      "photo": {
+        "url": "public/images/news_image_Creating-flexible-electronic-devices-to-save-lives.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_environment_3216b14f1bf9",
+      "date": "2026-12-22",
+      "category": "environment",
+      "title": "Kyrgyzstan’s village builds ice towers to fight melting glaciers",
+      "title_fr": "Un village kirghize construit des tours de glace pour combattre la fonte des glaciers",
+      "title_es": "Un pueblo de Kirguistán construye torres de hielo para combatir el derretimiento de glaciares",
+      "hook": "A mountain village in Kyrgyzstan makes artificial glaciers to save water and crops as real glaciers disappear.",
+      "hook_fr": "Un village montagneux du Kirghizistan crée des glaciers artificiels pour sauver l'eau et les récoltes alors que les vrais glaciers disparaissent.",
+      "hook_es": "Un pueblo montañoso en Kirguistán crea glaciares artificiales para salvar agua y cultivos mientras los glaciares reales desaparecen.",
+      "presentation": "**Context** – Kyrgyzstan’s natural glaciers have been melting fast due to rising temperatures, causing serious water shortages for people and farms.\n\n**What happened** – In the village of Sumbula, farmers built tall artificial glaciers using water pipes that spray water into freezing air, creating ice towers that slowly melt and supply water in spring and summer.\n\n**Impact** – These man-made glaciers have doubled water flow in spring, helped local farms grow more food, and eased past water conflicts. They are low-cost, use no electricity, and are spreading to many villages.\n\n**What's next** – The local government plans to build more artificial glaciers this winter, and the national government aims to install them in all 40 districts to help thousands of mountain communities.\n\n**One-sentence takeaway** – When nature’s glaciers vanish, Kyrgyzstan’s villages build their own ice towers to keep water flowing and life growing.\n",
+      "presentation_fr": "**Contexte** – Les glaciers naturels du Kirghizistan fondent rapidement à cause de la hausse des températures, provoquant de graves pénuries d'eau pour les habitants et les fermes.\n\n**Ce qui s'est passé** – Dans le village de Sumbula, les agriculteurs ont construit de hauts glaciers artificiels grâce à des tuyaux qui projettent de l'eau dans l'air glacé, formant des tours de glace qui fondent lentement et fournissent de l'eau au printemps et en été.\n\n**Impact** – Ces glaciers fabriqués par l'homme ont doublé le débit d'eau au printemps, aidé les fermes locales à produire plus de nourriture et apaisé les conflits liés à l'eau. Ils sont peu coûteux, ne consomment pas d'électricité et se répandent dans plusieurs villages.\n\n**Et ensuite** – Le gouvernement local prévoit de construire d'autres glaciers artificiels cet hiver, et le gouvernement national veut les installer dans les 40 districts pour aider des milliers de communautés de montagne.\n\n**Conclusion en une phrase** – Quand les glaciers naturels disparaissent, les villages kirghizes construisent leurs propres tours de glace pour garder l'eau et la vie.\n",
+      "presentation_es": "**Contexto** – Los glaciares naturales de Kirguistán se están derritiendo rápidamente debido al aumento de las temperaturas, causando graves escaseces de agua para las personas y las granjas.\n\n**Qué pasó** – En el pueblo de Sumbula, los agricultores construyeron glaciares artificiales altos usando tuberías que rocían agua en el aire helado, creando torres de hielo que se derriten lentamente y suministran agua en primavera y verano.\n\n**Impacto** – Estos glaciares hechos por el hombre han duplicado el flujo de agua en primavera, ayudaron a las granjas locales a producir más alimentos y redujeron los conflictos por el agua. Son de bajo costo, no usan electricidad y se están expandiendo a muchas aldeas.\n\n**Qué sigue** – El gobierno local planea construir más glaciares artificiales este invierno, y el gobierno nacional quiere instalarlos en los 40 distritos para ayudar a miles de comunidades montañosas.\n\n**Conclusión en una frase** – Cuando los glaciares naturales desaparecen, los pueblos de Kirguistán construyen sus propias torres de hielo para mantener el agua y la vida.\n",
+      "source": "Grist",
+      "url": "https://grist.org/solutions/kyrgyzstan-glaciers-melting-water-climate-asia/",
+      "published": "2026-12-22",
+      "sentiment_score": 0.9,
+      "reasoning": "The article describes a concrete, recent environmental innovation—artificial glaciers in Kyrgyzstan—that addresses the critical issue of glacier melt and water scarcity caused by climate change. This initiative has tangible positive impacts on local communities' water security and agriculture, demonstrates scalable potential across many villages, and represents a sustainable, low-cost adaptation strategy with broad environmental and social significance.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_Kyrgyzstans-glaciers-are-melting-This-village-is-m.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_technology_706b74b4c51a",
+      "date": "2026-12-22",
+      "category": "technology",
+      "title": "Scientists discover a worm that deletes 61% of its DNA during development",
+      "title_fr": "Des scientifiques découvrent un ver qui supprime 61 % de son ADN pendant son développement",
+      "title_es": "Científicos descubren un gusano que elimina el 61 % de su ADN durante el desarrollo",
+      "hook": "A tiny worm surprises scientists by cutting away most of its DNA while still an embryo—unlocking clues for future gene editing.",
+      "hook_fr": "Un petit ver surprend les scientifiques en supprimant la majorité de son ADN dès l'embryon, ouvrant la voie à de nouvelles techniques d'édition génétique.",
+      "hook_es": "Un pequeño gusano sorprende a los científicos al cortar la mayor parte de su ADN siendo embrión, abriendo caminos para nuevas técnicas de edición genética.",
+      "presentation": "**Context** – Most animals keep the same DNA in every cell, but a tiny worm called Auanema rhodense does something very different.\n\n**What happened** – Scientists found that this worm deletes about 61% of its DNA early in its development, keeping the full set only in two cells that will make eggs and sperm. This discovery was made by teams from the University of Warwick, the Wellcome Sanger Institute, and Stanford University.\n\n**Impact** – This strange DNA cutting could help scientists learn how to remove or change big parts of DNA in other creatures, possibly leading to new gene-editing tools.\n\n**What's next** – Researchers will continue studying how the worm knows where and how to cut its DNA, hoping to use this knowledge to develop new ways to edit genes.\n\n**One-sentence takeaway** – A tiny worm’s amazing ability to erase most of its DNA might inspire powerful new tools to edit genes in the future.",
+      "presentation_fr": "**Contexte** – La plupart des animaux conservent le même ADN dans chaque cellule, mais un petit ver appelé Auanema rhodense fait quelque chose de très différent.\n\n**Ce qui s’est passé** – Des scientifiques ont découvert que ce ver supprime environ 61 % de son ADN très tôt dans son développement, ne gardant le génome complet que dans deux cellules qui produiront œufs et spermatozoïdes. Cette découverte a été faite par des équipes de l’Université de Warwick, du Wellcome Sanger Institute et de l’Université de Stanford.\n\n**Impact** – Cette étrange coupure d’ADN pourrait aider les chercheurs à apprendre comment enlever ou modifier de grandes parties d’ADN chez d’autres êtres vivants, menant peut-être à de nouveaux outils d’édition génétique.\n\n**Prochaines étapes** – Les chercheurs vont continuer à étudier comment le ver sait où et comment couper son ADN, en espérant utiliser ces connaissances pour développer de nouvelles façons de modifier les gènes.\n\n**Résumé en une phrase** – La capacité étonnante d’un petit ver à effacer la majeure partie de son ADN pourrait inspirer de puissants nouveaux outils pour éditer les gènes à l’avenir.",
+      "presentation_es": "**Contexto** – La mayoría de los animales mantienen el mismo ADN en cada célula, pero un pequeño gusano llamado Auanema rhodense hace algo muy diferente.\n\n**Qué pasó** – Científicos descubrieron que este gusano elimina alrededor del 61 % de su ADN al inicio de su desarrollo, manteniendo el genoma completo solo en dos células que formarán óvulos y esperma. Este hallazgo fue realizado por equipos de la Universidad de Warwick, el Wellcome Sanger Institute y la Universidad de Stanford.\n\n**Impacto** – Esta extraña eliminación de ADN podría ayudar a los investigadores a aprender cómo quitar o cambiar grandes partes del ADN en otros seres, abriendo la posibilidad de nuevas herramientas para editar genes.\n\n**Qué sigue** – Los científicos seguirán estudiando cómo el gusano sabe dónde y cómo cortar su ADN, con la esperanza de usar este conocimiento para crear nuevas formas de editar genes.\n\n**Resumen en una frase** – La increíble habilidad de un pequeño gusano para borrar la mayor parte de su ADN podría inspirar poderosas nuevas herramientas para editar genes en el futuro.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of a worm that deletes 61% of its DNA during development reveals a unique biological process with potential to inspire novel genome-editing technologies. This breakthrough has significant scientific impact beyond basic research, offering a concrete recent advancement with broad implications for genetic engineering and biotechnology.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_Scientists-discover-a-bizarre-worm-that-deletes-61.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_space_904581288627",
+      "date": "2026-12-22",
+      "category": "space",
+      "title": "NASA’s new sun-watching satellites predict solar storm arrival within 30 minutes",
+      "title_fr": "Les nouveaux satellites solaires de la NASA prédisent l’arrivée des tempêtes solaires avec 30 minutes de précision",
+      "title_es": "Los nuevos satélites solares de la NASA predicen la llegada de tormentas solares con 30 minutos de precisión",
+      "hook": "NASA’s PUNCH satellites just got really good at telling when solar storms will hit Earth—down to half an hour!",
+      "hook_fr": "Les satellites PUNCH de la NASA savent maintenant dire quand une tempête solaire frappera la Terre, avec une précision de 30 minutes !",
+      "hook_es": "¡Los satélites PUNCH de la NASA ahora pueden decir cuándo una tormenta solar llegará a la Tierra con solo 30 minutos de diferencia!",
+      "presentation": "**Context** – Solar storms are dangerous blasts from the sun that can harm satellites and power grids on Earth. Until now, predicting exactly when these storms arrive has been very hard because of limited space tools.\n\n**What happened** – NASA’s new mission called PUNCH, made up of four small satellites launched in March 2025, watched a big solar storm coming in May 2025. Using simple but smart models, they predicted the storm’s arrival time to within 30 minutes—eight hours before it actually hit Earth.\n\n**Impact** – This is a big deal because it gives people who run satellites and power grids extra time to prepare and protect important systems from damage.\n\n**What's next** – NASA is working to send storm data faster to Earth with a system called QuickPUNCH. When fully ready, PUNCH will also map storms in 3D to improve predictions even more.\n\n**One-sentence takeaway** – NASA’s tiny PUNCH satellites are helping us watch the sun more closely and warn Earth about solar storms with amazing accuracy.",
+      "presentation_fr": "**Contexte** – Les tempêtes solaires sont des explosions dangereuses venant du soleil qui peuvent endommager les satellites et réseaux électriques sur Terre. Jusqu’à présent, il était très difficile de prédire exactement leur heure d’arrivée à cause de moyens limités dans l’espace.\n\n**Ce qui s’est passé** – La mission PUNCH de la NASA, composée de quatre petits satellites lancés en mars 2025, a observé une grande tempête solaire en mai 2025. Grâce à des modèles simples mais efficaces, ils ont prédit l’arrivée de la tempête avec une précision de 30 minutes, huit heures avant son impact sur Terre.\n\n**Impact** – C’est un grand progrès car cela donne plus de temps aux responsables des satellites et des réseaux électriques pour se préparer et protéger leurs équipements.\n\n**À venir** – La NASA travaille à envoyer les données des tempêtes plus rapidement avec un système appelé QuickPUNCH. Quand il sera prêt, PUNCH pourra aussi cartographier les tempêtes en 3D pour améliorer encore les prévisions.\n\n**Conclusion en une phrase** – Les petits satellites PUNCH de la NASA nous aident à mieux surveiller le soleil et à prévenir la Terre des tempêtes solaires avec une grande précision.",
+      "presentation_es": "**Contexto** – Las tormentas solares son explosiones peligrosas del sol que pueden dañar satélites y redes eléctricas en la Tierra. Hasta ahora, predecir la hora exacta de su llegada era muy difícil por las limitaciones de los instrumentos espaciales.\n\n**Qué pasó** – La misión PUNCH de la NASA, formada por cuatro pequeños satélites lanzados en marzo de 2025, observó una gran tormenta solar en mayo de 2025. Usando modelos simples pero efectivos, predijeron la llegada de la tormenta con una precisión de 30 minutos, ocho horas antes de que llegara a la Tierra.\n\n**Impacto** – Esto es muy importante porque da más tiempo a quienes manejan satélites y redes eléctricas para prepararse y proteger sus equipos.\n\n**Qué sigue** – La NASA está trabajando para enviar los datos de las tormentas más rápido con un sistema llamado QuickPUNCH. Cuando esté listo, PUNCH podrá también mapear las tormentas en 3D para mejorar aún más las predicciones.\n\n**Conclusión en una frase** – Los pequeños satélites PUNCH de la NASA nos ayudan a vigilar mejor el sol y a avisar a la Tierra sobre las tormentas solares con gran precisión.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "NASA's PUNCH mission has achieved a significant breakthrough by accurately predicting solar storm arrival times within 30 minutes, providing crucial advance warning to protect electrical grids and satellites. This advancement has tangible real-world impact on infrastructure resilience and space weather forecasting, with broad significance beyond routine updates or academic theory.",
+      "read_time_sec": 56,
+      "photo": {
+        "url": "public/images/news_image_NASAs-new-sun-watching-quartet-just-nailed-a-solar.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_culture_d370a462b5e1",
+      "date": "2026-12-22",
+      "category": "culture",
+      "title": "Beyond Jane Austen: Rediscovering the forgotten women writers of the 19th century",
+      "title_fr": "Au-delà de Jane Austen : redécouvrir les femmes écrivaines oubliées du XIXe siècle",
+      "title_es": "Más allá de Jane Austen: redescubriendo a las escritoras olvidadas del siglo XIX",
+      "hook": "Meet the amazing 19th-century women writers who vanished from history but are now shining bright again.",
+      "hook_fr": "Rencontrez les incroyables femmes écrivaines du XIXe siècle qui avaient disparu de l’histoire mais brillent à nouveau aujourd’hui.",
+      "hook_es": "Conoce a las increíbles escritoras del siglo XIX que desaparecieron de la historia y ahora vuelven a brillar.",
+      "presentation": "**Context** – Jane Austen is a famous writer from the late 1700s and early 1800s whose books are still loved today. But many other women writers from her time have been forgotten.\n\n**What happened** – A new effort by Mandylion Press is bringing back stories by women like Henrietta Dorothy Everett, who wrote 22 novels including a strange story about weight loss; Elizabeth Stuart Phelps Wood, a feminist who told women to stop wearing corsets long before modern times; and Ettie Stettheimer, a philosopher and artist living between Europe and New York.\n\n**Impact** – This rediscovery helps us see the past in a new way, showing that many women had strong, creative voices that deserve to be heard. It makes our history richer and more exciting.\n\n**What's next** – Mandylion Press will keep finding and publishing these lost books, helping more people learn about these incredible women and their stories.\n\n**One-sentence takeaway** – Forgotten women writers of the 19th century are finally getting the spotlight they deserve, bringing fresh stories back to life.",
+      "presentation_fr": "**Contexte** – Jane Austen est une écrivaine célèbre de la fin des années 1700 et du début des années 1800 dont les livres sont encore très appréciés. Mais beaucoup d’autres femmes écrivaines de son époque ont été oubliées.\n\n**Ce qui s’est passé** – La maison d’édition Mandylion Press redonne vie aux histoires de femmes comme Henrietta Dorothy Everett, qui a écrit 22 romans dont un étrange récit sur la perte de poids ; Elizabeth Stuart Phelps Wood, une féministe qui a demandé aux femmes d’abandonner leurs corsets bien avant notre époque ; et Ettie Stettheimer, philosophe et artiste entre l’Europe et New York.\n\n**Impact** – Cette redécouverte nous aide à voir le passé autrement, montrant que de nombreuses femmes avaient des voix fortes et créatives qui méritent d’être entendues. Cela enrichit notre histoire.\n\n**Prochaines étapes** – Mandylion Press continuera à trouver et publier ces livres oubliés pour faire connaître ces femmes incroyables et leurs histoires.\n\n**Conclusion en une phrase** – Les femmes écrivaines oubliées du XIXe siècle retrouvent enfin la lumière, ramenant des histoires nouvelles à la vie.",
+      "presentation_es": "**Contexto** – Jane Austen es una escritora famosa de finales del siglo XVIII y principios del XIX, cuyos libros aún son muy queridos. Pero muchas otras escritoras de su época han sido olvidadas.\n\n**Qué pasó** – Mandylion Press está rescatando historias de mujeres como Henrietta Dorothy Everett, que escribió 22 novelas, incluyendo una sobre la pérdida de peso; Elizabeth Stuart Phelps Wood, una feminista que pidió a las mujeres dejar los corsés mucho antes de nuestra época; y Ettie Stettheimer, filósofa y artista que vivió entre Europa y Nueva York.\n\n**Impacto** – Este redescubrimiento nos ayuda a ver el pasado de otra forma, mostrando que muchas mujeres tenían voces fuertes y creativas que merecen ser escuchadas. Esto enriquece nuestra historia.\n\n**Qué sigue** – Mandylion Press seguirá encontrando y publicando estos libros perdidos para que más personas conozcan a estas mujeres increíbles y sus historias.\n\n**Frase clave** – Las escritoras olvidadas del siglo XIX finalmente reciben la atención que merecen, trayendo nuevas historias a la vida.",
+      "source": "News and stories on CULTURE, movies, music, literature - France 24",
+      "url": "https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century",
+      "published": "2026-12-21",
+      "sentiment_score": 0.8,
+      "reasoning": "The story highlights the rediscovery and republication of forgotten women writers from the 19th century, promoting cultural heritage preservation and expanding recognition of diverse literary contributions beyond well-known figures like Jane Austen. This has positive cultural impact by enriching literary history and inspiring broader appreciation of women's historical voices.",
+      "read_time_sec": 58,
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1780246032016-6bedd1e7f06b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY3NDAyfDB8MXxzZWFyY2h8NXx8dmludGFnZSUyMHdyaXRpbmclMjBkZXNrJTIwd2l0aCUyMHF1aWxsJTIwYW5kJTIwcGFwZXJ8ZW58MXwxfHx8MTc5NzkzODQ4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+        "source": "unsplash",
+        "mode": "photo",
+        "credit_name": "Magic Fan (Unsplash)",
+        "credit_url": "https://unsplash.com/@magicunsplash?utm_source=feelgoodnews&utm_medium=referral"
+      }
+    },
+    {
+      "id": "2026-12-22_everyday_heroes_4ff66b6023d3",
+      "date": "2026-12-22",
+      "category": "everyday_heroes",
+      "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
+      "title_fr": "Un barbier crée des perruques sur mesure pour redonner confiance à plus de 200 enfants après des blessures",
+      "title_es": "Un barbero crea pelucas personalizadas para que más de 200 niños recuperen la confianza tras lesiones",
+      "hook": "A Brazilian barber crafts free custom hairpieces that help children smile and face the world again after injuries.",
+      "hook_fr": "Un barbier brésilien fabrique gratuitement des perruques personnalisées qui redonnent le sourire aux enfants après leurs blessures.",
+      "hook_es": "Un barbero brasileño fabrica pelucas gratis que ayudan a los niños a sonreír y enfrentar el mundo después de sus lesiones.",
+      "presentation": "**Context** – In São Paulo, Brazil, many children lose their hair due to burns, illness, or accidents, which can make them feel sad and shy.\n\n**What happened** – Francisco Oliveira, a barber with 9 years of experience, started making special hairpieces for these children in 2018. He creates each hairpiece carefully and gives them for free to kids who need them.\n\n**Impact** – Over 200 children have received these custom hairpieces, helping them feel brave and happy again. The hairpieces stop bullying and give kids the courage to go outside and smile.\n\n**What's next** – Francisco plans to keep making hairpieces for more children, using money from his barber shop to pay for materials and work.\n\n**One-sentence takeaway** – A kind barber in Brazil is changing children’s lives one hairpiece at a time, helping them find confidence after tough times.",
+      "presentation_fr": "**Contexte** – À São Paulo, au Brésil, beaucoup d’enfants perdent leurs cheveux à cause de brûlures, de maladies ou d’accidents, ce qui les rend tristes et timides.\n\n**Ce qui s’est passé** – Francisco Oliveira, un barbier avec 9 ans d’expérience, a commencé en 2018 à créer des perruques spéciales pour ces enfants. Il fabrique chaque perruque avec soin et les offre gratuitement.\n\n**Impact** – Plus de 200 enfants ont reçu ces perruques sur mesure, ce qui les aide à se sentir courageux et heureux à nouveau. Les perruques empêchent l’intimidation et donnent aux enfants le courage de sortir et de sourire.\n\n**À venir** – Francisco prévoit de continuer à fabriquer ces perruques pour encore plus d’enfants, en utilisant l’argent de son salon de coiffure pour payer les matériaux et le travail.\n\n**Phrase clé** – Un barbier généreux au Brésil change la vie des enfants, une perruque à la fois, en leur redonnant confiance après des moments difficiles.",
+      "presentation_es": "**Contexto** – En São Paulo, Brasil, muchos niños pierden el cabello por quemaduras, enfermedades o accidentes, lo que los hace sentir tristes y tímidos.\n\n**Qué pasó** – Francisco Oliveira, un barbero con 9 años de experiencia, comenzó en 2018 a crear pelucas especiales para estos niños. Él hace cada peluca con mucho cuidado y las regala gratis.\n\n**Impacto** – Más de 200 niños han recibido estas pelucas personalizadas, ayudándolos a sentirse valientes y felices otra vez. Las pelucas evitan el acoso y les dan valor para salir y sonreír.\n\n**Qué sigue** – Francisco planea seguir haciendo pelucas para más niños, usando el dinero de su barbería para pagar los materiales y el trabajo.\n\n**Frase clave** – Un barbero amable en Brasil está cambiando vidas infantiles una peluca a la vez, ayudándoles a encontrar confianza tras tiempos difíciles.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.9,
+      "reasoning": "A Brazilian barber is providing custom hair prostheses free of charge to children who have suffered burns, alopecia, or injuries, helping them regain confidence and face public life without bullying. This grassroots effort has positively impacted over 200 children and has been recognized by local government, demonstrating significant real-world benefit and emotional uplift beyond a private or viral anecdote.",
+      "read_time_sec": 47,
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1778329404021-67d6128ea28e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY3NDAyfDB8MXxzZWFyY2h8Mnx8YmFyYmVyJTIwZml0dGluZyUyMGN1c3RvbSUyMGhhaXJwaWVjZSUyMG9uJTIwY2hpbGR8ZW58MXwxfHx8MTc5NzkzODU3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+        "source": "unsplash",
+        "mode": "photo",
+        "credit_name": "Breno Fabrício (Unsplash)",
+        "credit_url": "https://unsplash.com/@brenofabricio?utm_source=feelgoodnews&utm_medium=referral"
+      }
+    },
+    {
+      "id": "2026-12-22_health_a9faa627b548",
+      "date": "2026-12-22",
+      "category": "health",
+      "title": "Lifestyle guidance before treatment helps atrial fibrillation patients recover faster",
+      "title_fr": "Un accompagnement personnalisé avant le traitement aide les patients atteints de fibrillation auriculaire à se rétablir plus rapidement",
+      "title_es": "La orientación sobre estilo de vida antes del tratamiento ayuda a pacientes con fibrilación auricular a recuperarse más rápido",
+      "hook": "Personal lifestyle coaching helps heart patients feel better faster and need fewer treatments after atrial fibrillation procedures.",
+      "hook_fr": "Un coaching de vie personnalisé aide les patients cardiaques à se sentir mieux plus vite et à réduire leurs traitements après une fibrillation auriculaire.",
+      "hook_es": "El coaching personalizado ayuda a pacientes cardíacos a sentirse mejor más rápido y a necesitar menos tratamientos tras la fibrilación auricular.",
+      "presentation": "**Context** – Atrial fibrillation is a heart condition where the heart beats irregularly and fast, making everyday activities tiring and stressful.\n\n**What happened** – At Catharina Hospital, about 150 patients getting a heart procedure called ablation were studied. Half got usual care, and half received personal lifestyle coaching on things like exercise, diet, and sleep. After just three months, those who got coaching felt better faster and needed fewer repeat treatments.\n\n**Impact** – The coaching cut the chance of needing more heart procedures in half and lowered healthcare costs within a year. Patients could climb stairs and shop without getting out of breath, showing real improvements in daily life.\n\n**What's next** – Researchers plan to team up with nearby hospitals to bring this lifestyle coaching closer to patients’ homes. They want to make healthy changes easier and more personal for each patient.\n\n**One-sentence takeaway** – Personalized lifestyle help before heart treatment lets atrial fibrillation patients recover faster, feel better, and need fewer follow-up procedures.",
+      "presentation_fr": "**Contexte** – La fibrillation auriculaire est une maladie cardiaque où le cœur bat de façon irrégulière et rapide, rendant les activités quotidiennes fatigantes et stressantes.\n\n**Ce qui s’est passé** – À l’hôpital Catharina, environ 150 patients subissant une procédure appelée ablation ont été étudiés. La moitié a reçu les soins habituels, l’autre moitié un accompagnement personnalisé sur l’exercice, l’alimentation et le sommeil. Après seulement trois mois, ceux qui ont bénéficié de ce coaching se sentaient mieux plus rapidement et avaient moins besoin de traitements supplémentaires.\n\n**Impact** – Le coaching a réduit de moitié la probabilité d’avoir besoin de nouveaux traitements cardiaques et a fait baisser les coûts de santé en un an. Les patients pouvaient monter les escaliers et faire leurs courses sans être essoufflés, montrant de vrais progrès dans leur vie quotidienne.\n\n**Prochaines étapes** – Les chercheurs veulent collaborer avec d’autres hôpitaux proches pour proposer ce coaching de vie plus près des domiciles des patients. Ils souhaitent rendre les changements sains plus faciles et personnalisés.\n\n**Résumé en une phrase** – Un accompagnement personnalisé avant le traitement cardiaque permet aux patients atteints de fibrillation auriculaire de se rétablir plus vite, de mieux se sentir et d’éviter des traitements supplémentaires.",
+      "presentation_es": "**Contexto** – La fibrilación auricular es una enfermedad del corazón donde late de forma irregular y rápida, haciendo que las actividades diarias sean agotadoras y estresantes.\n\n**Qué pasó** – En el Hospital Catharina, unos 150 pacientes que recibieron un procedimiento llamado ablación fueron estudiados. La mitad recibió el cuidado habitual y la otra mitad recibió orientación personalizada sobre ejercicio, dieta y sueño. Tras solo tres meses, quienes recibieron la orientación se sintieron mejor más rápido y necesitaron menos tratamientos adicionales.\n\n**Impacto** – La orientación redujo a la mitad la probabilidad de necesitar más procedimientos cardíacos y bajó los costos de atención médica en un año. Los pacientes pudieron subir escaleras y hacer compras sin quedarse sin aliento, mostrando mejoras reales en su vida diaria.\n\n**Qué sigue** – Los investigadores planean trabajar con hospitales cercanos para llevar esta orientación más cerca de los hogares de los pacientes. Quieren hacer los cambios saludables más fáciles y personales.\n\n**Conclusión en una frase** – La ayuda personalizada sobre estilo de vida antes del tratamiento cardíaco permite que los pacientes con fibrilación auricular se recuperen más rápido, se sientan mejor y necesiten menos procedimientos posteriores.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-lifestyle-guidance-treatment-atrial-fibrillation.html",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "This research demonstrates that personalized lifestyle guidance for atrial fibrillation patients significantly improves quality of life, reduces the need for repeat invasive treatments, and lowers healthcare costs, showing a tangible positive impact on patient outcomes and healthcare efficiency beyond a single institution.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_Lifestyle-guidance-before-treatment-helps-atrial-f.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_environment_bbb05b74984e",
+      "date": "2026-12-22",
+      "category": "environment",
+      "title": "Maasai women in Tanzania restore grasslands to protect their herds from drought",
+      "title_fr": "Des femmes Maasai en Tanzanie restaurent les pâturages pour protéger leurs troupeaux de la sécheresse",
+      "title_es": "Mujeres Maasai en Tanzania restauran pastizales para proteger sus rebaños de la sequía",
+      "hook": "Facing drought losses, Maasai women unite to revive grasslands and secure their livestock’s future near the Serengeti.",
+      "hook_fr": "Face aux pertes dues à la sécheresse, des femmes Maasai s’unissent pour revitaliser les pâturages et assurer l’avenir de leur bétail près du Serengeti.",
+      "hook_es": "Ante pérdidas por sequía, mujeres Maasai se unen para revivir pastizales y asegurar el futuro de su ganado cerca del Serengeti.",
+      "presentation": "**Context** – Climate change is making it harder for Maasai pastoralists in northern Tanzania to keep their livestock healthy. Droughts and shrinking grasslands threaten their food, income, and way of life.\n\n**What happened** – Normeshuki Senge, who lost nearly 50 animals in two years, led a women’s finance group called the Naramat Women’s Group to focus on restoring damaged grasslands. The group, with 150 Maasai women, was given 100 hectares of land near the Serengeti–Mara to grow native grasses and store food for animals during dry times.\n\n**Impact** – This project helps protect livestock feed, supporting families’ income and food security. It also respects Maasai traditions by using local plants and knowledge. The effort offers hope for other communities facing similar climate challenges.\n\n**What's next** – The women are learning how to best grow and store forage. They want to create a center where others can visit and learn these methods. Support from local leaders and the Serengeti Preservation Foundation may help expand this work.\n\n**One-sentence takeaway** – Maasai women are leading a powerful, local effort to restore grasslands and safeguard their herds against worsening droughts.\n",
+      "presentation_fr": "**Contexte** – Le changement climatique rend plus difficile pour les pasteurs Maasai du nord de la Tanzanie de garder leur bétail en bonne santé. Les sécheresses et la diminution des pâturages menacent leur nourriture, leurs revenus et leur mode de vie.\n\n**Ce qui s'est passé** – Normeshuki Senge, qui a perdu près de 50 animaux en deux ans, a dirigé un groupe de femmes appelé le Groupe féminin Naramat pour se concentrer sur la restauration des pâturages dégradés. Le groupe, composé de 150 femmes Maasai, a reçu 100 hectares de terre près du Serengeti–Mara pour cultiver des herbes locales et stocker de la nourriture pour les animaux pendant les périodes sèches.\n\n**Impact** – Ce projet aide à protéger la nourriture pour le bétail, soutenant ainsi les revenus et la sécurité alimentaire des familles. Il respecte aussi les traditions Maasai en utilisant des plantes et des savoirs locaux. Cette initiative apporte de l’espoir à d’autres communautés confrontées aux mêmes défis climatiques.\n\n**Prochaines étapes** – Les femmes apprennent comment mieux cultiver et stocker le fourrage. Elles veulent créer un centre où d’autres pourront venir apprendre ces méthodes. Le soutien des autorités locales et de la Fondation pour la Préservation du Serengeti pourrait aider à étendre ce travail.\n\n**Résumé en une phrase** – Des femmes Maasai mènent un effort local fort pour restaurer les pâturages et protéger leurs troupeaux face à la sécheresse croissante.\n",
+      "presentation_es": "**Contexto** – El cambio climático dificulta que los pastores Maasai del norte de Tanzania mantengan su ganado saludable. Las sequías y la reducción de pastizales amenazan su alimento, ingresos y forma de vida.\n\n**Qué pasó** – Normeshuki Senge, que perdió casi 50 animales en dos años, lideró un grupo de mujeres llamado Grupo de Mujeres Naramat para enfocarse en restaurar pastizales dañados. El grupo, con 150 mujeres Maasai, recibió 100 hectáreas cerca del Serengeti–Mara para cultivar pastos nativos y almacenar alimento para los animales en tiempos secos.\n\n**Impacto** – Este proyecto ayuda a proteger el alimento para el ganado, apoyando los ingresos y la seguridad alimentaria de las familias. También respeta las tradiciones Maasai usando plantas y conocimientos locales. La iniciativa ofrece esperanza para otras comunidades con desafíos climáticos similares.\n\n**Qué sigue** – Las mujeres están aprendiendo cómo cultivar y almacenar forraje de la mejor manera. Quieren crear un centro donde otros puedan visitar y aprender estos métodos. El apoyo de líderes locales y la Fundación para la Preservación del Serengeti puede ayudar a ampliar este trabajo.\n\n**Resumen en una frase** – Mujeres Maasai lideran un esfuerzo local poderoso para restaurar pastizales y proteger sus rebaños contra sequías cada vez peores.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "This story highlights a community-driven environmental restoration effort by Maasai women in Tanzania, addressing climate change impacts on grasslands and pastoral livelihoods. It has tangible positive impacts on ecosystem health, livestock sustainability, and food security, with potential for broader regional application. The initiative integrates indigenous knowledge and empowers women, offering a meaningful, concrete recent event with significant scope and substance.",
+      "read_time_sec": 62,
+      "photo": {
+        "url": "public/images/news_image_How-a-Maasai-womens-finance-group-turned-to-grassl.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_technology_88debfe2eb41",
+      "date": "2026-12-22",
+      "category": "technology",
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "title_fr": "Des scientifiques découvrent une meilleure façon de rendre les matériaux phosphorescents",
+      "title_es": "Científicos descubren una mejor forma de hacer que los materiales brillen en la oscuridad",
+      "hook": "New glowing materials could light our way safely without rare earth metals, thanks to smart molecules!",
+      "hook_fr": "De nouveaux matériaux phosphorescents pourraient nous éclairer sans métaux rares, grâce à des molécules intelligentes !",
+      "hook_es": "¡Nuevos materiales brillantes podrían iluminarnos sin metales raros, gracias a moléculas inteligentes!",
+      "presentation": "**Context** – Glow-in-the-dark signs help people find safety during emergencies, but most use rare earth metals that are costly and harm the environment.\n\n**What happened** – Scientists at Okinawa Institute of Science and Technology found how to make organic materials glow longer and better without rare metals, by carefully designing molecules that store and release light energy.\n\n**Impact** – This discovery could lead to safer, greener glow-in-the-dark signs and devices for emergencies, security, and sensors that last longer and are more customizable.\n\n**What's next** – Researchers will test how far these organic materials can go and try to make them even better than current glow-in-the-dark paints.\n\n**One-sentence takeaway** – New science unlocks smarter, eco-friendly glow-in-the-dark materials that could save lives and protect our planet.",
+      "presentation_fr": "**Contexte** – Les panneaux phosphorescents aident à trouver la sécurité en cas d'urgence, mais la plupart utilisent des métaux rares coûteux et polluants.\n\n**Ce qui s’est passé** – Des chercheurs de l’Institut des sciences et technologies d’Okinawa ont découvert comment fabriquer des matériaux organiques qui brillent plus longtemps et mieux sans métaux rares, en concevant soigneusement des molécules qui stockent et libèrent l’énergie lumineuse.\n\n**Impact** – Cette découverte pourrait permettre des panneaux et dispositifs phosphorescents plus sûrs, écologiques et personnalisables pour la sécurité, la surveillance et les capteurs.\n\n**Prochaines étapes** – Les chercheurs veulent tester les limites de ces matériaux organiques et les améliorer pour surpasser les peintures phosphorescentes actuelles.\n\n**Résumé en une phrase** – Une nouvelle science ouvre la voie à des matériaux phosphorescents plus intelligents et respectueux de l’environnement, pour sauver des vies et protéger la planète.",
+      "presentation_es": "**Contexto** – Los carteles que brillan en la oscuridad ayudan a encontrar seguridad en emergencias, pero la mayoría usa metales raros costosos y dañinos para el medio ambiente.\n\n**Qué pasó** – Científicos del Instituto de Ciencia y Tecnología de Okinawa descubrieron cómo hacer materiales orgánicos que brillan más tiempo y mejor sin metales raros, diseñando moléculas que almacenan y liberan energía luminosa.\n\n**Impacto** – Este descubrimiento podría crear señales y dispositivos más seguros, ecológicos y personalizables para emergencias, seguridad y sensores.\n\n**Qué sigue** – Los investigadores probarán los límites de estos materiales orgánicos y buscarán mejorarlos para superar las pinturas actuales que brillan en la oscuridad.\n\n**Resumen en una frase** – Una nueva ciencia abre el camino a materiales que brillan mejor y cuidan el planeta, para salvar vidas.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "This breakthrough in organic glow-in-the-dark materials offers a sustainable, efficient alternative to rare earth-based inorganic materials, with broad potential impact on safety, security, and sensing technologies. It addresses environmental concerns, advances scientific understanding, and opens pathways for commercial and practical applications with significant real-world benefits.",
+      "read_time_sec": 41,
+      "photo": {
+        "url": "public/images/news_image_Scientists-discover-a-better-way-to-make-materials.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_space_0419087e3161",
+      "date": "2026-12-22",
+      "category": "space",
+      "title": "James Webb’s Little Red Dots might be baby star clusters, not black holes",
+      "title_fr": "Les Petits Points Rouges de James Webb seraient de jeunes amas d’étoiles, pas des trous noirs",
+      "title_es": "Los Pequeños Puntos Rojos de James Webb podrían ser jóvenes cúmulos estelares, no agujeros negros",
+      "hook": "New research suggests James Webb’s mysterious Little Red Dots are ancient star clusters in the making, shining with giant stars.",
+      "hook_fr": "Une nouvelle étude suggère que les mystérieux Petits Points Rouges de James Webb sont d’anciens amas d’étoiles en formation, brillants grâce à des étoiles géantes.",
+      "hook_es": "Nueva investigación sugiere que los misteriosos Pequeños Puntos Rojos de James Webb son antiguos cúmulos estelares en formación, brillando con estrellas gigantes.",
+      "presentation": "**Context** – In 2022, the James Webb Space Telescope found tiny, bright objects called Little Red Dots far away in space. Scientists have been puzzled about what they really are.\n\n**What happened** – Astronomers from the University of Texas at Austin now think these Little Red Dots are actually very young globular clusters. These clusters are groups of stars packed tightly together. The bright glow may come from huge stars at their centers, not black holes as some believed.\n\n**Impact** – This idea could solve two mysteries: what Little Red Dots are and how ancient star clusters formed. It also explains strange chemicals found in the oldest stars, which need supermassive stars to create them.\n\n**What's next** – Researchers will study more Little Red Dots and globular clusters to see if this connection is true. They will also use computer models and new telescope data to learn how these star groups grow and change.\n\n**One-sentence takeaway** – Little Red Dots might be baby star clusters glowing with giant stars, revealing secrets of the early universe’s star formation.",
+      "presentation_fr": "**Contexte** – En 2022, le télescope spatial James Webb a découvert de petits objets brillants appelés Petits Points Rouges très loin dans l’espace. Les scientifiques ne savaient pas ce qu’ils étaient.\n\n**Ce qui s’est passé** – Des astronomes de l’Université du Texas à Austin pensent maintenant que ces Petits Points Rouges sont en fait de très jeunes amas globulaires. Ces amas sont des groupes d’étoiles très serrés. Leur lumière brillante pourrait venir d’étoiles énormes en leur centre, et non de trous noirs comme certains le croyaient.\n\n**Impact** – Cette idée pourrait résoudre deux mystères : l’identité des Petits Points Rouges et la formation des anciens amas d’étoiles. Elle explique aussi des éléments chimiques étranges trouvés dans les étoiles les plus vieilles, qui nécessitent des étoiles supermassives pour se former.\n\n**Prochaines étapes** – Les chercheurs vont étudier plus de Petits Points Rouges et d’amas globulaires pour vérifier cette hypothèse. Ils utiliseront aussi des modèles informatiques et de nouvelles données des télescopes pour comprendre comment ces groupes d’étoiles grandissent et évoluent.\n\n**Une phrase clé** – Les Petits Points Rouges pourraient être des amas d’étoiles bébé illuminés par des géantes, révélant les secrets de la formation des étoiles dans l’univers ancien.",
+      "presentation_es": "**Contexto** – En 2022, el telescopio espacial James Webb descubrió pequeños objetos brillantes llamados Pequeños Puntos Rojos muy lejos en el espacio. Los científicos no estaban seguros de qué eran.\n\n**Qué pasó** – Astrónomos de la Universidad de Texas en Austin ahora creen que estos Pequeños Puntos Rojos son cúmulos globulares muy jóvenes. Estos cúmulos son grupos de estrellas muy juntas. Su brillante luz podría venir de estrellas enormes en su centro, no de agujeros negros como algunos pensaban.\n\n**Impacto** – Esta idea podría resolver dos misterios: qué son los Pequeños Puntos Rojos y cómo se formaron los antiguos cúmulos estelares. También explica químicos extraños encontrados en las estrellas más viejas, que requieren estrellas supermasivas para formarse.\n\n**Qué sigue** – Los investigadores estudiarán más Pequeños Puntos Rojos y cúmulos globulares para ver si esta conexión es cierta. También usarán modelos computacionales y nuevos datos de telescopios para aprender cómo estos grupos de estrellas crecen y cambian.\n\n**Una frase clave** – Los Pequeños Puntos Rojos podrían ser cúmulos estelares bebés que brillan con estrellas gigantes, revelando secretos de la formación estelar en el universo temprano.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "The study proposes a new understanding of the mysterious Little Red Dots detected by JWST, potentially linking them to the formation of ancient globular clusters. This advances knowledge of cosmic evolution and star formation in the early universe, resolving longstanding astronomical mysteries with broad scientific impact.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_James-Webbs-mysterious-Little-Red-Dots-may-not-be-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-22_culture_d1751c4fa38a",
+      "date": "2026-12-22",
+      "category": "culture",
+      "title": "Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident",
+      "title_fr": "Mykonos célèbre l’héritage durable de Petros le Pélican, son résident le plus célèbre",
+      "title_es": "Míkonos celebra el legado duradero de Petros el Pelícano, su residente más famoso",
+      "hook": "Meet Petros the Pelican, the friendly bird who has welcomed visitors to Mykonos for 70 years!",
+      "hook_fr": "Découvrez Petros le Pélican, l’oiseau amical qui accueille les visiteurs à Mykonos depuis 70 ans !",
+      "hook_es": "¡Conoce a Petros el Pelícano, el amigable pájaro que ha recibido visitantes en Míkonos durante 70 años!",
+      "presentation": "**Context** – Petros the Pelican was rescued in the 1950s and became the beloved mascot of Mykonos, a Greek island once a small fishing village that turned into a popular tourist spot.\n\n**What happened** – Since Petros was saved, he and the pelicans that followed him have greeted visitors, posed with celebrities, and become a symbol of the island’s charm.\n\n**Impact** – Petros helped connect people and the island’s culture, making Mykonos special and memorable for millions of visitors each year.\n\n**What's next** – The tradition of caring for Petros and his successors continues, keeping the spirit of Mykonos alive for future tourists and locals.\n\n**One-sentence takeaway** – Petros the Pelican is more than a bird—he’s a warm, welcoming friend and a lasting symbol of Mykonos’ heart and history.",
+      "presentation_fr": "**Contexte** – Petros le Pélican a été sauvé dans les années 1950 et est devenu la mascotte bien-aimée de Mykonos, une île grecque passée d’un petit village de pêcheurs à une destination touristique populaire.\n\n**Ce qui s’est passé** – Depuis que Petros a été sauvé, lui et les pélicans qui ont suivi ont accueilli les visiteurs, posé avec des célébrités, et sont devenus un symbole du charme de l’île.\n\n**Impact** – Petros a aidé à connecter les gens à la culture de l’île, rendant Mykonos spéciale et inoubliable pour des millions de visiteurs chaque année.\n\n**À venir** – La tradition de prendre soin de Petros et de ses successeurs continue, gardant l’esprit de Mykonos vivant pour les touristes et habitants à venir.\n\n**Message clé** – Petros le Pélican est plus qu’un oiseau : c’est un ami chaleureux et un symbole durable du cœur et de l’histoire de Mykonos.",
+      "presentation_es": "**Contexto** – Petros el Pelícano fue rescatado en los años 50 y se convirtió en la querida mascota de Míkonos, una isla griega que pasó de ser un pequeño puerto pesquero a un destino turístico popular.\n\n**Qué pasó** – Desde que Petros fue salvado, él y los pelícanos que le siguieron han recibido a visitantes, posado con celebridades y se han convertido en un símbolo del encanto de la isla.\n\n**Impacto** – Petros ayudó a conectar a las personas con la cultura de la isla, haciendo que Míkonos sea especial e inolvidable para millones de visitantes cada año.\n\n**Qué sigue** – La tradición de cuidar a Petros y sus sucesores continúa, manteniendo vivo el espíritu de Míkonos para futuros turistas y locales.\n\n**Conclusión en una frase** – Petros el Pelícano es más que un ave: es un amigo cálido y un símbolo duradero del corazón e historia de Míkonos.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-mykonos-celebrates-legacy-petros-pelican.html",
+      "published": "2026-12-22",
+      "sentiment_score": 0.75,
+      "reasoning": "The story highlights the enduring cultural legacy of Petros the Pelican as a beloved mascot of Mykonos, symbolizing community identity and continuity across decades. It reflects a meaningful cultural tradition with broad public interest and emotional uplift, emphasizing human-animal connection and local heritage preservation.",
+      "read_time_sec": 43,
+      "photo": {
+        "url": null,
+        "source": "editorial",
+        "mode": "editorial"
+      }
+    },
+    {
+      "id": "2026-12-22_everyday_heroes_89772196ef5f",
+      "date": "2026-12-22",
+      "category": "everyday_heroes",
+      "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+      "title_fr": "Un livreur Amazon chanteur reçoit plus de 5 000 $ après une vidéo virale",
+      "title_es": "Repartidor de Amazon cantante recibe más de 5,000 dólares tras video viral",
+      "hook": "An Amazon driver’s Christmas song went viral, earning him over $5,000 from thankful neighbors and strangers.",
+      "hook_fr": "Le chant de Noël d’un livreur Amazon est devenu viral et lui a rapporté plus de 5 000 $ grâce à des voisins et inconnus reconnaissants.",
+      "hook_es": "La canción navideña de un repartidor de Amazon se volvió viral y le consiguió más de 5,000 dólares de vecinos y extraños agradecidos.",
+      "presentation": "**Context** – A family in Georgia set out snacks and a fun challenge for delivery drivers to sing or dance for their doorbell camera during the holidays.\n\n**What happened** – Amazon driver Amos Jackson sang “Have Yourself a Merry Little Christmas” on the family’s porch. The video touched many hearts and went viral, leading to a GoFundMe that raised over $4,600 in addition to the family’s $500 gift.\n\n**Impact** – Amos received more than $5,170, bringing joy to him and the community. The song also inspired a widow to put up her Christmas decorations again, showing how a simple act of kindness can brighten many lives.\n\n**What's next** – The family and community continue to celebrate the spirit of togetherness, showing how small acts can create big waves of happiness.\n\n**One-sentence takeaway** – A delivery driver’s joyful Christmas song sparked kindness and generosity far beyond a Georgia porch.",
+      "presentation_fr": "**Contexte** – Une famille en Géorgie a disposé des snacks et un défi amusant pour que les livreurs chantent ou dansent devant leur caméra de sonnette pendant les fêtes.\n\n**Ce qui s’est passé** – Le livreur Amazon Amos Jackson a chanté « Have Yourself a Merry Little Christmas » sur le porche de la famille. La vidéo a touché beaucoup de cœurs et est devenue virale, menant à une collecte de fonds qui a récolté plus de 4 600 $ en plus du cadeau de 500 $ de la famille.\n\n**Impact** – Amos a reçu plus de 5 170 $, apportant de la joie à lui et à la communauté. La chanson a aussi inspiré une veuve à remettre ses décorations de Noël, montrant comment un simple geste de gentillesse peut illuminer plusieurs vies.\n\n**Et ensuite** – La famille et la communauté continuent de célébrer l’esprit d’unité, montrant que de petits actes peuvent créer de grandes vagues de bonheur.\n\n**Résumé en une phrase** – La chanson joyeuse d’un livreur a déclenché une vague de gentillesse et de générosité bien au-delà d’un porche en Géorgie.",
+      "presentation_es": "**Contexto** – Una familia en Georgia dejó bocadillos y un divertido reto para que los repartidores cantaran o bailaran frente a su cámara de timbre durante las fiestas.\n\n**Qué pasó** – El repartidor de Amazon, Amos Jackson, cantó “Have Yourself a Merry Little Christmas” en el porche de la familia. El video conmovió a muchas personas y se volvió viral, llevando a una recaudación de fondos que juntó más de 4,600 dólares además del regalo de 500 dólares de la familia.\n\n**Impacto** – Amos recibió más de 5,170 dólares, trayendo alegría a él y a la comunidad. La canción también inspiró a una viuda a volver a poner sus decoraciones navideñas, mostrando cómo un simple acto de bondad puede iluminar muchas vidas.\n\n**Qué sigue** – La familia y la comunidad continúan celebrando el espíritu de unión, demostrando que pequeños actos pueden crear grandes olas de felicidad.\n\n**Resumen en una frase** – La alegre canción navideña de un repartidor desató una ola de bondad y generosidad más allá de un porche en Georgia.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+      "published": "2026-12-21",
+      "sentiment_score": 0.85,
+      "reasoning": "This story highlights a grassroots community effort where an ordinary Amazon delivery driver’s singing brought joy and inspired widespread generosity, positively impacting both the driver and the community. It is a concrete recent event with clear emotional uplift and tangible benefit beyond a private anecdote.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": null,
+        "source": "editorial",
+        "mode": "editorial"
+      }
+    }
+  ]
+}

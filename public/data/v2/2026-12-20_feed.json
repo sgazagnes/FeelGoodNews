@@ -1,0 +1,558 @@
+{
+  "version": 2,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:05:57Z",
+  "category_summaries": {
+    "health": {
+      "en": "Advances in wearable technology, AI-driven genetic insights, innovative cancer-fighting T cells, and early hearing tests are together opening new, hopeful frontiers in health monitoring and disease detection.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "This week brought inspiring environmental progress with millions of lives saved through safe water initiatives, innovative clean energy projects advancing freight transport, exciting discoveries of new wildlife, and promising breakthroughs in protecting vital pollinators.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Advancements in semiconductor technology, sustainable energy innovations, and exciting breakthroughs in AI showcase the inspiring progress driving a brighter technological future today.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "A family’s compassionate choice to share a home with young offenders highlights the power of empathy and rehabilitation in advancing human rights.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Today's space news shines with groundbreaking insights into black holes, inspiring early glimpses from the Roman telescope, impressive Starship preparations, and hopeful strides toward predicting the northern lights.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "New research into ancient brewing yeast genomes warmly uncovers Norway's rich and unique cultural heritage.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-7879528612",
+      "kind": "today_news",
+      "question": {
+        "en": "How many lives has better water and sanitation saved since 2000 according to the World Health Organization?",
+        "fr": "Combien de vies l'amélioration de l'eau et de l'assainissement a-t-elle sauvées depuis 2000 selon l'Organisation mondiale de la santé ?",
+        "es": "¿Cuántas vidas ha salvado el mejor acceso al agua y saneamiento desde el año 2000 según la Organización Mundial de la Salud?"
+      },
+      "options": {
+        "en": [
+          "3.8 million",
+          "1.2 million",
+          "5 million"
+        ],
+        "fr": [
+          "3,8 millions",
+          "1,2 million",
+          "5 millions"
+        ],
+        "es": [
+          "3,8 millones",
+          "1,2 millones",
+          "5 millones"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that better water and sanitation saved 3.8 million lives since 2000, as reported by the World Health Organization.",
+        "fr": "L'article indique que l'amélioration de l'eau et de l'assainissement a sauvé 3,8 millions de vies depuis 2000, selon l'Organisation mondiale de la santé.",
+        "es": "El artículo indica que el mejor acceso al agua y saneamiento ha salvado 3,8 millones de vidas desde el año 2000, según la Organización Mundial de la Salud."
+      },
+      "source": "Good Good Good",
+      "source_story_url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+    },
+    {
+      "id": "fact-global-literacy",
+      "kind": "factfulness",
+      "question": {
+        "en": "What percentage of adults worldwide can read and write today?",
+        "fr": "Quel pourcentage d'adultes dans le monde sait lire et écrire aujourd'hui ?",
+        "es": "¿Qué porcentaje de adultos en el mundo sabe leer y escribir hoy?"
+      },
+      "options": {
+        "en": [
+          "About 54%",
+          "About 69%",
+          "About 87%"
+        ],
+        "fr": [
+          "Environ 54 %",
+          "Environ 69 %",
+          "Environ 87 %"
+        ],
+        "es": [
+          "Un 54 %",
+          "Un 69 %",
+          "Un 87 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Global adult literacy climbed from ~42% in 1960 to around 87% today — and youth literacy is above 91%.",
+        "fr": "L'alphabétisation mondiale des adultes est passée d'environ 42 % en 1960 à près de 87 % aujourd'hui (et plus de 91 % chez les jeunes).",
+        "es": "La alfabetización adulta mundial subió del ~42 % en 1960 a casi el 87 % hoy, y supera el 91 % entre jóvenes."
+      },
+      "source": "UNESCO / Our World in Data"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-20_health_59f69ec33823",
+      "date": "2026-12-20",
+      "category": "health",
+      "title": "Exercise powers new wearable to monitor your health nonstop",
+      "title_fr": "L’exercice alimente un nouveau wearable pour surveiller votre santé en continu",
+      "title_es": "El ejercicio impulsa un nuevo wearable para monitorear tu salud sin parar",
+      "hook": "Scientists created a wearable that uses your exercise energy to track important body chemicals without needles or batteries.",
+      "hook_fr": "Des scientifiques ont créé un wearable qui utilise l’énergie de votre exercice pour suivre les substances importantes dans votre corps sans aiguilles ni batteries.",
+      "hook_es": "Científicos crearon un wearable que usa la energía de tu ejercicio para seguir químicos importantes del cuerpo sin agujas ni baterías.",
+      "presentation": "**Context** – Most health trackers measure steps or heart rate but can’t watch important body chemicals without blood tests or batteries.\n\n**What happened** – Researchers at National Taiwan University made a tiny-needle wearable sensor that checks glucose, sodium, potassium, calcium, and pH under your skin. It gets power from cycling motion using a special wheel generator, so it doesn’t need batteries. Tests on people showed it works well during rest and exercise.\n\n**Impact** – This invention could help people with diabetes or other health issues keep track of their body’s chemistry easily and safely while moving, without painful blood draws or charging devices.\n\n**What's next** – Scientists will continue to improve the device and test it more before it can be used widely for health care and exercise monitoring.\n\n**One-sentence takeaway** – This wearable turns your exercise into electricity to power smart health monitoring right on your skin.\n",
+      "presentation_fr": "**Contexte** – La plupart des trackers de santé mesurent les pas ou le rythme cardiaque, mais ne peuvent pas surveiller les substances importantes du corps sans tests sanguins ou batteries.\n\n**Ce qui s’est passé** – Des chercheurs de l’Université nationale de Taïwan ont fabriqué un capteur wearable à micro-aiguilles qui mesure le glucose, le sodium, le potassium, le calcium et le pH sous la peau. Il est alimenté par le mouvement du vélo grâce à un générateur spécial, donc pas besoin de batterie. Des tests humains ont montré que cela fonctionne bien au repos et pendant l’exercice.\n\n**Impact** – Cette invention pourrait aider les personnes diabétiques ou atteintes d’autres maladies à suivre facilement et en toute sécurité la chimie de leur corps en bougeant, sans piqûres douloureuses ni recharge.\n\n**Prochaines étapes** – Les scientifiques vont continuer à améliorer l’appareil et le tester davantage avant une utilisation large en santé et suivi d’exercice.\n\n**Résumé en une phrase** – Ce wearable transforme votre exercice en électricité pour alimenter une surveillance intelligente de la santé sur votre peau.\n",
+      "presentation_es": "**Contexto** – La mayoría de los rastreadores de salud miden pasos o ritmo cardíaco, pero no pueden controlar sustancias importantes del cuerpo sin pruebas de sangre o baterías.\n\n**Qué pasó** – Investigadores de la Universidad Nacional de Taiwán hicieron un sensor wearable con microagujas que mide glucosa, sodio, potasio, calcio y pH bajo la piel. Se alimenta con el movimiento de ciclismo gracias a un generador especial, por lo que no necesita baterías. Pruebas en personas mostraron que funciona bien en reposo y ejercicio.\n\n**Impacto** – Este invento podría ayudar a personas con diabetes u otras enfermedades a controlar fácilmente y de forma segura la química de su cuerpo mientras se mueven, sin pinchazos dolorosos ni recargas.\n\n**Qué sigue** – Los científicos continuarán mejorando el dispositivo y probándolo más antes de usarlo ampliamente para salud y monitoreo de ejercicio.\n\n**Resumen en una frase** – Este wearable convierte tu ejercicio en electricidad para alimentar un monitoreo inteligente de salud en tu piel.\n",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html",
+      "published": "2026-12-20",
+      "sentiment_score": 0.9,
+      "reasoning": "This story describes a novel wearable health monitoring system that harvests energy from physical activity to power continuous biomarker sensing, offering a tangible advancement in personalized healthcare with broad potential impact for chronic disease management and remote monitoring.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": "public/images/news_image_Turning-physical-activity-into-power-for-wearable-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_environment_4b1713de2881",
+      "date": "2026-12-20",
+      "category": "environment",
+      "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
+      "title_fr": "L’eau potable a sauvé 3,8 millions de vies — et d’autres bonnes nouvelles cette semaine : 19 décembre 2026",
+      "title_es": "El agua segura salvó 3,8 millones de vidas y más buenas noticias de esta semana: 19 de diciembre de 2026",
+      "hook": "From jaguars roaming free in Brazil to millions saved by clean water, this week’s good news shows hope for people and planet!",
+      "hook_fr": "Des jaguars libres au Brésil à des millions de vies sauvées grâce à l’eau propre, les bonnes nouvelles de la semaine donnent de l’espoir pour la planète et ses habitants !",
+      "hook_es": "Desde jaguares libres en Brasil hasta millones salvados por agua limpia, ¡las buenas noticias de esta semana muestran esperanza para el planeta y las personas!",
+      "presentation": "**Context** – Every week, the Good Good Good team gathers the best positive news from around the world to share stories that inspire hope and celebrate progress.\n\n**What happened** – This week, Brazil created a huge new protected area to help jaguars roam safely across wetlands threatened by wildfires. South Korea cut its greenhouse gas emissions by nearly 20% since 2018 by using cleaner energy. In Hawaii, eBay’s founder donated 122 acres of land to protect nature instead of building a luxury resort. The World Health Organization reported that better water and sanitation saved 3.8 million lives since 2000. Other highlights include big donations to fight hunger, rising volunteerism in the US, and record life expectancy in the UK.\n\n**Impact** – These stories show how protecting wildlife, fighting pollution, improving health, and helping communities can create a better future. The jaguar corridor helps animals survive, clean water saves millions of lives, and donations support people in need. Together, these wins remind us that small and big actions can make a real difference.\n\n**What's next** – Brazil will continue protecting the jaguar habitat, South Korea plans to invest billions in green energy, and global efforts will focus on expanding clean water access and fighting hunger. Communities worldwide are building on these successes to keep making progress.\n\n**One-sentence takeaway** – This week’s good news proves that protecting nature and helping people go hand in hand to create a healthier, happier world.\n",
+      "presentation_fr": "**Contexte** – Chaque semaine, l’équipe Good Good Good rassemble les meilleures nouvelles positives du monde entier pour partager des histoires qui inspirent et célèbrent les progrès.\n\n**Ce qui s’est passé** – Cette semaine, le Brésil a créé une vaste nouvelle zone protégée pour permettre aux jaguars de se déplacer en sécurité dans des zones humides menacées par les incendies. La Corée du Sud a réduit ses émissions de gaz à effet de serre de près de 20 % depuis 2018 grâce à des énergies plus propres. À Hawaï, le fondateur d’eBay a fait don de 122 acres de terres pour protéger la nature au lieu d’y construire un complexe de luxe. L’Organisation mondiale de la santé a rapporté que l’amélioration de l’eau et de l’assainissement a sauvé 3,8 millions de vies depuis 2000. D’autres faits marquants incluent d’importants dons pour lutter contre la faim, une augmentation du bénévolat aux États-Unis et un record d’espérance de vie au Royaume-Uni.\n\n**Impact** – Ces histoires montrent comment protéger la faune, combattre la pollution, améliorer la santé et soutenir les communautés peut créer un avenir meilleur. Le corridor pour jaguars aide les animaux à survivre, l’eau propre sauve des millions de vies, et les dons soutiennent les personnes dans le besoin. Ensemble, ces succès nous rappellent que petites et grandes actions font une vraie différence.\n\n**Et ensuite** – Le Brésil continuera de protéger l’habitat du jaguar, la Corée du Sud prévoit d’investir des milliards dans l’énergie verte, et les efforts mondiaux se concentreront sur l’accès à l’eau propre et la lutte contre la faim. Les communautés du monde entier bâtissent sur ces succès pour continuer à avancer.\n\n**Résumé en une phrase** – Les bonnes nouvelles de cette semaine prouvent que protéger la nature et aider les gens vont de pair pour créer un monde plus sain et plus heureux.\n",
+      "presentation_es": "**Contexto** – Cada semana, el equipo de Good Good Good reúne las mejores noticias positivas del mundo para compartir historias que inspiran esperanza y celebran el progreso.\n\n**Qué pasó** – Esta semana, Brasil creó una gran nueva área protegida para ayudar a los jaguares a moverse con seguridad en humedales amenazados por incendios forestales. Corea del Sur redujo sus emisiones de gases de efecto invernadero casi un 20 % desde 2018 usando energía más limpia. En Hawái, el fundador de eBay donó 122 acres de tierra para proteger la naturaleza en lugar de construir un resort de lujo. La Organización Mundial de la Salud informó que el agua y saneamiento mejorados salvaron 3,8 millones de vidas desde el 2000. Otros puntos destacados incluyen grandes donaciones para combatir el hambre, aumento del voluntariado en EE.UU. y récords en esperanza de vida en Reino Unido.\n\n**Impacto** – Estas historias muestran cómo proteger la vida silvestre, combatir la contaminación, mejorar la salud y ayudar a las comunidades puede crear un futuro mejor. El corredor para jaguares ayuda a los animales a sobrevivir, el agua limpia salva millones de vidas y las donaciones apoyan a quienes lo necesitan. Juntas, estas victorias nos recuerdan que las acciones pequeñas y grandes pueden hacer una gran diferencia.\n\n**Qué sigue** – Brasil seguirá protegiendo el hábitat del jaguar, Corea del Sur planea invertir miles de millones en energía verde, y los esfuerzos globales se enfocarán en expandir el acceso al agua limpia y combatir el hambre. Comunidades en todo el mundo están construyendo sobre estos éxitos para seguir avanzando.\n\n**Conclusión en una frase** – Las buenas noticias de esta semana prueban que proteger la naturaleza y ayudar a las personas van de la mano para crear un mundo más saludable y feliz.\n",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
+      "published": "2026-12-19",
+      "sentiment_score": 0.95,
+      "reasoning": "The article highlights multiple recent, concrete environmental conservation successes with broad positive impact, including the creation of a large jaguar wildlife corridor in Brazil, significant reductions in sulfur dioxide emissions in the US and EU, major land donation for Hawaiian conservation, mangrove restoration in Indonesia, Arabian leopard conservation in Saudi Arabia, reintroduction of Jamaican rock iguanas, and a historic land purchase for forest preservation near Lake Tahoe. These events represent substantial progress in biodiversity protection, pollution reduction, and habitat restoration, benefiting ecosystems and communities on a large scale.",
+      "read_time_sec": 80,
+      "photo": {
+        "url": "public/images/news_image_Safe-water-saved-38-million-lives-and-more-good-ne.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_technology_38b31831db32",
+      "date": "2026-12-20",
+      "category": "technology",
+      "title": "Two-tesla magnetic field shifts exciton energies by a record amount in layered semiconductor",
+      "title_fr": "Champ magnétique de deux teslas modifie l'énergie des excitons dans un semi-conducteur en couches",
+      "title_es": "Campo magnético de dos teslas cambia energías de excitones en un semiconductor en capas",
+      "hook": "Scientists found a small magnetic field can change light energy inside a thin magnetic material like never before!",
+      "hook_fr": "Des scientifiques ont découvert qu’un petit champ magnétique peut changer l’énergie de la lumière dans un matériau magnétique fin comme jamais auparavant !",
+      "hook_es": "¡Científicos descubrieron que un pequeño campo magnético puede cambiar la energía de la luz en un material magnético delgado como nunca antes!",
+      "presentation": "**Context** – Scientists study special materials called magnetic semiconductors, which combine magnetism and light properties in very thin layers.\n\n**What happened** – A team from the University of Warsaw and other research centers discovered that applying a modest magnetic field of about 2 tesla to chromium sulfide bromide (CrSBr), a layered magnetic semiconductor, changes the energy of tiny particles called excitons by an unusually large amount. One exciton energy dropped by over 100 meV, while another rose by about 85 meV.\n\n**Impact** – This is the strongest magnetic effect on excitons ever seen, nearly ten times larger than before. It helps scientists better understand how magnetism and light interact in two-dimensional materials and could lead to very sensitive magnetic field sensors for future technology.\n\n**What's next** – Researchers will explore how to use this strong magneto-optical effect to develop new devices, such as super-sensitive sensors inside complex semiconductor systems.\n\n**One-sentence takeaway** – A small magnetic field can dramatically change light energies in a thin magnetic material, opening doors to powerful new sensors and technology.",
+      "presentation_fr": "**Contexte** – Les scientifiques étudient des matériaux spéciaux appelés semi-conducteurs magnétiques, qui combinent magnétisme et lumière en couches très fines.\n\n**Ce qui s’est passé** – Une équipe de l’Université de Varsovie et d’autres centres de recherche a découvert qu’appliquer un champ magnétique modéré d’environ 2 teslas sur le bromure de sulfure de chrome (CrSBr), un semi-conducteur magnétique en couches, modifie fortement l’énergie de petites particules appelées excitons. L’énergie d’un exciton a baissé de plus de 100 meV, tandis qu’une autre a augmenté d’environ 85 meV.\n\n**Impact** – C’est l’effet magnétique le plus fort jamais observé sur ces excitons, presque dix fois plus puissant qu’avant. Cela aide à mieux comprendre comment le magnétisme et la lumière interagissent dans des matériaux en deux dimensions et pourrait permettre de créer des capteurs magnétiques très sensibles.\n\n**Prochaines étapes** – Les chercheurs vont explorer comment utiliser cet effet pour développer de nouveaux appareils, comme des capteurs ultra-sensibles dans des systèmes semi-conducteurs complexes.\n\n**Conclusion en une phrase** – Un petit champ magnétique peut changer fortement l’énergie de la lumière dans un matériau magnétique fin, ouvrant la voie à des capteurs et technologies puissants.",
+      "presentation_es": "**Contexto** – Los científicos estudian materiales especiales llamados semiconductores magnéticos, que combinan magnetismo y luz en capas muy delgadas.\n\n**Qué pasó** – Un equipo de la Universidad de Varsovia y otros centros de investigación descubrió que aplicar un campo magnético moderado de alrededor de 2 teslas al bromuro de sulfuro de cromo (CrSBr), un semiconductor magnético en capas, cambia fuertemente la energía de pequeñas partículas llamadas excitones. La energía de un excitón bajó más de 100 meV, mientras que otra aumentó aproximadamente 85 meV.\n\n**Impacto** – Este es el efecto magnético más fuerte jamás visto en excitones, casi diez veces mayor que antes. Ayuda a entender mejor cómo interactúan el magnetismo y la luz en materiales bidimensionales y podría llevar a sensores magnéticos muy sensibles para tecnología futura.\n\n**Qué sigue** – Los investigadores explorarán cómo usar este fuerte efecto magneto-óptico para crear nuevos dispositivos, como sensores súper sensibles dentro de sistemas semiconductores complejos.\n\n**Conclusión en una frase** – Un pequeño campo magnético puede cambiar dramáticamente las energías de la luz en un material magnético delgado, abriendo puertas a sensores y tecnologías poderosas.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.8,
+      "reasoning": "The discovery of exceptionally strong magneto-optical effects in a 2D magnetic semiconductor represents a significant scientific breakthrough with potential applications in highly sensitive magnetic field sensors, advancing semiconductor technology and materials science with broad impact.",
+      "read_time_sec": 58,
+      "photo": {
+        "url": "public/images/news_image_Two-tesla-field-shifts-exciton-energies-by-a-recor.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_human_rights_e67b61141326",
+      "date": "2026-12-20",
+      "category": "human_rights",
+      "title": "Family shares home with young offenders, finding it tougher than prison",
+      "title_fr": "Une famille partage son foyer avec de jeunes délinquants, une expérience plus dure que la prison",
+      "title_es": "Una familia comparte hogar con jóvenes delincuentes y dice que es más duro que la prisión",
+      "hook": "A family in Germany lives with young offenders to help them rebuild their lives—it's harder than regular prison.",
+      "hook_fr": "Une famille en Allemagne vit avec de jeunes délinquants pour les aider à se reconstruire—c’est plus dur que la prison normale.",
+      "hook_es": "Una familia en Alemania vive con jóvenes delincuentes para ayudarlos a rehacer sus vidas—es más difícil que la prisión común.",
+      "presentation": "**Context** – In Germany, a special program lets young offenders serve their prison sentences living with a family instead of behind bars.\n\n**What happened** – Since 2003, the Seehaus program near Stuttgart has housed young men serving sentences in a home with 'house parents' Debbie, Carsten, and their young daughter Naomi. The house has no fences or locked doors, creating a family-like environment.\n\n**Impact** – This approach aims to help young offenders learn responsibility and reduce the chance they will commit crimes again. Although controversial and facing protests, data shows it lowers reoffending rates.\n\n**What's next** – Despite success, the program remains unique in Germany. Supporters hope it can inspire more family-style prison reforms, even as some leaders call for tougher sentences for youth offenders.\n\n**One-sentence takeaway** – Living like family, not behind bars, is a challenging but promising path to help young offenders build better futures.",
+      "presentation_fr": "**Contexte** – En Allemagne, un programme spécial permet à de jeunes délinquants d’exécuter leur peine en vivant avec une famille plutôt qu’en prison.\n\n**Ce qui s’est passé** – Depuis 2003, le programme Seehaus près de Stuttgart accueille de jeunes hommes condamnés dans une maison avec les « parents de maison » Debbie, Carsten, et leur fille Naomi. La maison n’a ni clôtures ni portes fermées à clé, créant un environnement familial.\n\n**Impact** – Cette méthode aide les jeunes délinquants à apprendre la responsabilité et réduit leurs chances de récidiver. Malgré la controverse et les protestations, les données montrent une baisse des récidives.\n\n**À venir** – Malgré son succès, le programme reste unique en Allemagne. Ses partisans espèrent qu’il inspirera plus de réformes carcérales familiales, même si certains dirigeants réclament des peines plus sévères pour les jeunes.\n\n**Conclusion en une phrase** – Vivre en famille, plutôt qu’en prison, est un chemin difficile mais prometteur pour aider les jeunes délinquants à construire un meilleur avenir.",
+      "presentation_es": "**Contexto** – En Alemania, un programa especial permite que jóvenes delincuentes cumplan sus penas viviendo con una familia en lugar de estar en prisión.\n\n**Qué pasó** – Desde 2003, el programa Seehaus cerca de Stuttgart ha alojado a jóvenes hombres condenados en una casa con los «padres de casa» Debbie, Carsten y su hija Naomi. La casa no tiene cercas ni puertas cerradas, creando un ambiente familiar.\n\n**Impacto** – Este método ayuda a los jóvenes delincuentes a aprender responsabilidad y reduce las probabilidades de que vuelvan a delinquir. Aunque es polémico y ha enfrentado protestas, los datos muestran que baja la reincidencia.\n\n**Qué sigue** – A pesar del éxito, el programa sigue siendo único en Alemania. Sus defensores esperan que inspire más reformas carcelarias familiares, aunque algunos líderes piden penas más duras para los jóvenes.\n\n**Conclusión en una frase** – Vivir como una familia, no tras rejas, es un camino difícil pero prometedor para ayudar a jóvenes delincuentes a construir futuros mejores.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights an innovative prison reform approach that humanizes young offenders by integrating them into a family environment, aiming to reduce reoffending rates and improve rehabilitation outcomes. This has significant positive social impact beyond a private anecdote, addressing systemic issues in criminal justice and youth rehabilitation.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": "public/images/news_image_This-family-share-a-home-with-young-offenders-and-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_space_0314765a2a56",
+      "date": "2026-12-20",
+      "category": "space",
+      "title": "Gravitational wave discoveries reveal black hole mysteries",
+      "title_fr": "Les découvertes d'ondes gravitationnelles révèlent les mystères des trous noirs",
+      "title_es": "Descubrimientos de ondas gravitacionales revelan misterios de los agujeros negros",
+      "hook": "Scientists detect 100 new gravitational waves, uncovering secrets about how black holes form and collide in space.",
+      "hook_fr": "Les scientifiques détectent 100 nouvelles ondes gravitationnelles, dévoilant des secrets sur la formation et la collision des trous noirs dans l’espace.",
+      "hook_es": "Científicos detectan 100 nuevas ondas gravitacionales, descubriendo secretos sobre cómo se forman y chocan los agujeros negros en el espacio.",
+      "presentation": "**Context** – Scientists have been studying tiny ripples in space called gravitational waves, which come from huge events like black holes crashing into each other.\n\n**What happened** – Astrophysicists from the University of Birmingham joined an international team that confirmed 100 new gravitational wave signals between May 2023 and November 2025. These new signals bring the total detected to 490 and show unusual black hole sizes and spins.\n\n**Impact** – These discoveries help scientists understand how black holes grow and collide in different ways. They also provide clues about how fast the universe is expanding. Some black holes found are much bigger than expected, which means they might form from earlier collisions.\n\n**What's next** – The next observing run will start in early 2027, with better instruments to find even more gravitational waves and learn more about space.\n\n**One-sentence takeaway** – Nearly 500 gravitational waves now tell us exciting new stories about black holes and the universe’s secrets.",
+      "presentation_fr": "**Contexte** – Les scientifiques étudient de petites ondulations dans l’espace appelées ondes gravitationnelles, créées par de grands événements comme la collision de trous noirs.\n\n**Ce qui s’est passé** – Des astrophysiciens de l’Université de Birmingham ont rejoint une équipe internationale pour confirmer 100 nouveaux signaux d’ondes gravitationnelles entre mai 2023 et novembre 2025. Ces nouveaux signaux portent le total à 490 et montrent des tailles et rotations inhabituelles des trous noirs.\n\n**Impact** – Ces découvertes aident les scientifiques à comprendre comment les trous noirs grandissent et entrent en collision de différentes façons. Elles donnent aussi des indices sur la vitesse d’expansion de l’univers. Certains trous noirs sont beaucoup plus gros que prévu, suggérant qu’ils résultent de collisions antérieures.\n\n**Prochaines étapes** – La prochaine campagne d’observation commencera début 2027, avec des instruments améliorés pour détecter encore plus d’ondes gravitationnelles et mieux comprendre l’espace.\n\n**Résumé en une phrase** – Près de 500 ondes gravitationnelles racontent désormais de nouvelles histoires passionnantes sur les trous noirs et les secrets de l’univers.",
+      "presentation_es": "**Contexto** – Los científicos estudian pequeñas ondas en el espacio llamadas ondas gravitacionales, que vienen de grandes eventos como choques de agujeros negros.\n\n**Qué pasó** – Astrofísicos de la Universidad de Birmingham se unieron a un equipo internacional para confirmar 100 nuevas señales de ondas gravitacionales entre mayo de 2023 y noviembre de 2025. Estas nuevas señales suman un total de 490 y muestran tamaños y giros inusuales de agujeros negros.\n\n**Impacto** – Estos descubrimientos ayudan a los científicos a entender cómo los agujeros negros crecen y chocan de diferentes maneras. También dan pistas sobre la velocidad a la que se expande el universo. Algunos agujeros negros son mucho más grandes de lo esperado, lo que sugiere que se formaron por choques anteriores.\n\n**Qué sigue** – La próxima campaña de observación comenzará a principios de 2027, con mejores instrumentos para detectar más ondas gravitacionales y aprender más sobre el espacio.\n\n**Resumen en una frase** – Casi 500 ondas gravitacionales ahora cuentan nuevas y emocionantes historias sobre los agujeros negros y los secretos del universo.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.85,
+      "reasoning": "The article reports a significant scientific breakthrough with the confirmation of 100 new gravitational wave signals, advancing understanding of black hole formation, growth, and collisions. This has broad implications for astrophysics and cosmology, revealing new cosmic phenomena and contributing to knowledge about the universe's expansion. The discovery involves a major international collaboration and represents a milestone in gravitational wave astronomy.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Gravitational-wave-discoveries-reveal-black-hole-m.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_culture_e0f03a1d5143",
+      "date": "2026-12-20",
+      "category": "culture",
+      "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+      "title_fr": "Les génomes révèlent l'histoire unique de la levure ancienne de brassage de Norvège",
+      "title_es": "Los genomas revelan la historia única de la antigua levadura de cerveza de Noruega",
+      "hook": "Scientists uncovered how Norway's special kveik yeast has been brewing beer for over 1,000 years, passed down through generations.",
+      "hook_fr": "Des scientifiques ont découvert que la levure spéciale kveik de Norvège brasse de la bière depuis plus de 1 000 ans, transmise de génération en génération.",
+      "hook_es": "Científicos descubrieron que la levadura especial kveik de Noruega ha estado elaborando cerveza por más de 1,000 años, transmitida de generación en generación.",
+      "presentation": "**Context** – For thousands of years, people have used a yeast called Saccharomyces cerevisiae to make food and drinks like beer. In Western Norway, a special kind called kveik has been used by farmhouse brewers for generations.\n\n**What happened** – Researchers studied the genes of 64 yeast samples from 25 traditional Norwegian farms. They discovered that kveik is a unique type of yeast that started to develop about 1,000 to 1,300 years ago. This yeast has stayed mostly in Norway, with different regions keeping their own special versions.\n\n**Impact** – This discovery shows how Norway’s farmers carefully saved and reused their yeast for centuries, keeping a brewing tradition alive that might be one of the oldest in the world. It also helps us understand how people’s culture and science can protect living things.\n\n**What's next** – Scientists will continue studying kveik to learn more about how yeast evolves and how traditional practices affect it. The kveik yeast is now stored safely in gene banks to preserve it for the future.\n\n**One-sentence takeaway** – Norway’s ancient kveik yeast tells a story of brewing, culture, and science preserved across more than a thousand years.\n",
+      "presentation_fr": "**Contexte** – Depuis des milliers d'années, les gens utilisent une levure appelée Saccharomyces cerevisiae pour fabriquer des aliments et des boissons comme la bière. En Norvège de l'Ouest, une variété spéciale appelée kveik est utilisée par les brasseurs de fermes depuis des générations.\n\n**Ce qui s'est passé** – Des chercheurs ont étudié les gènes de 64 échantillons de levure provenant de 25 fermes norvégiennes traditionnelles. Ils ont découvert que le kveik est un type unique de levure qui a commencé à se développer il y a environ 1 000 à 1 300 ans. Cette levure est restée principalement en Norvège, avec différentes régions gardant leurs propres versions spéciales.\n\n**Impact** – Cette découverte montre comment les fermiers norvégiens ont soigneusement conservé et réutilisé leur levure pendant des siècles, maintenant une tradition de brassage qui pourrait être l'une des plus anciennes au monde. Cela aide aussi à comprendre comment la culture et la science peuvent protéger les êtres vivants.\n\n**Prochaines étapes** – Les scientifiques continueront à étudier le kveik pour en apprendre davantage sur l'évolution de la levure et comment les pratiques traditionnelles l'affectent. La levure kveik est maintenant conservée en toute sécurité dans des banques de gènes pour la préserver.\n\n**Phrase clé** – La levure ancienne kveik de Norvège raconte une histoire de brassage, de culture et de science préservée depuis plus d'un millénaire.\n",
+      "presentation_es": "**Contexto** – Durante miles de años, las personas han usado una levadura llamada Saccharomyces cerevisiae para hacer alimentos y bebidas como la cerveza. En el oeste de Noruega, una variedad especial llamada kveik ha sido usada por cerveceros de granjas por generaciones.\n\n**Qué pasó** – Investigadores estudiaron los genes de 64 muestras de levadura de 25 granjas noruegas tradicionales. Descubrieron que kveik es un tipo único de levadura que comenzó a desarrollarse hace entre 1,000 y 1,300 años. Esta levadura se encuentra principalmente en Noruega, con diferentes regiones manteniendo sus propias versiones especiales.\n\n**Impacto** – Este hallazgo muestra cómo los agricultores noruegos han cuidado y reutilizado su levadura durante siglos, manteniendo viva una tradición cervecera que podría ser una de las más antiguas del mundo. También ayuda a entender cómo la cultura y la ciencia pueden proteger organismos vivos.\n\n**Qué sigue** – Los científicos continuarán estudiando kveik para aprender más sobre la evolución de la levadura y cómo las prácticas tradicionales la afectan. La levadura kveik ahora se guarda en bancos de genes para preservarla.\n\n**Frase clave** – La antigua levadura kveik de Noruega cuenta una historia de cerveza, cultura y ciencia preservada por más de mil años.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.85,
+      "reasoning": "This story highlights the preservation of a unique cultural and biological heritage through the ancient Norwegian brewing yeast kveik, revealing its distinct genetic lineage and deep historical roots. It demonstrates the tangible benefit of safeguarding traditional knowledge and biodiversity, with significance beyond local interest as it informs broader understanding of domesticated organisms and cultural practices. The research is a concrete recent scientific discovery with clear context and cultural impact.",
+      "read_time_sec": 64,
+      "photo": {
+        "url": "public/images/news_image_Genomes-reveal-the-unique-history-of-Norways-ancie.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_health_641699da986d",
+      "date": "2026-12-20",
+      "category": "health",
+      "title": "Global patient data helps AI spot rare genetic disorders more accurately",
+      "title_fr": "Les données mondiales des patients aident l'IA à mieux détecter les maladies génétiques rares",
+      "title_es": "Datos globales de pacientes ayudan a la IA a detectar con más precisión enfermedades genéticas raras",
+      "hook": "New AI trained on diverse faces improves rare genetic disease diagnosis for people worldwide by over 17%.",
+      "hook_fr": "Une nouvelle IA formée sur des visages divers améliore de plus de 17 % le diagnostic des maladies génétiques rares dans le monde.",
+      "hook_es": "Nueva IA entrenada con rostros diversos mejora el diagnóstico de enfermedades genéticas raras en más del 17 % en todo el mundo.",
+      "presentation": "**Context** – Artificial intelligence (AI) can help doctors find rare genetic diseases by looking at facial features. But until now, most AI systems used mostly data from European or Western people.\n\n**What happened** – Researchers from Germany and other countries studied nearly 11,000 photos of patients from all over the world. They trained an AI called GestaltMatcher with this diverse data. This made the AI better at recognizing rare genetic disorders in people from many different backgrounds.\n\n**Impact** – The new AI was over 17% more accurate for patients from groups usually left out before, while still working well for European patients. This means doctors can get better clues to diagnose rare diseases faster, helping patients get the right care sooner.\n\n**What's next** – The researchers want to keep adding more global data to improve AI tools. Their goal is to help doctors everywhere, even in places without many genetic experts, so patients get quicker, more accurate diagnoses.\n\n**One-sentence takeaway** – Using faces from around the world, AI is learning to spot rare genetic diseases more fairly and accurately for everyone.",
+      "presentation_fr": "**Contexte** – L’intelligence artificielle (IA) peut aider les médecins à repérer les maladies génétiques rares en analysant les traits du visage. Mais jusqu’à présent, la plupart des IA utilisaient surtout des données de populations européennes ou occidentales.\n\n**Ce qui s’est passé** – Des chercheurs allemands et internationaux ont étudié près de 11 000 photos de patients du monde entier. Ils ont entraîné une IA appelée GestaltMatcher avec ces données variées. Cela a rendu l’IA meilleure pour reconnaître les maladies génétiques rares chez des personnes de différents horizons.\n\n**Impact** – La nouvelle IA est plus de 17 % plus précise pour les patients de groupes habituellement sous-représentés, tout en restant efficace pour les patients européens. Cela permet aux médecins d’avoir des indices plus fiables pour diagnostiquer plus vite et mieux ces maladies rares.\n\n**Prochaines étapes** – Les chercheurs souhaitent continuer à ajouter des données mondiales pour améliorer ces outils d’IA. Leur but est d’aider les médecins partout, même dans les régions avec peu d’experts en génétique, afin que les patients obtiennent un diagnostic plus rapide et précis.\n\n**Message clé** – Grâce à des visages du monde entier, l’IA apprend à détecter les maladies génétiques rares de manière plus juste et précise pour tous.",
+      "presentation_es": "**Contexto** – La inteligencia artificial (IA) puede ayudar a los médicos a identificar enfermedades genéticas raras observando rasgos faciales. Pero hasta ahora, la mayoría de las IA usaban datos principalmente de poblaciones europeas o occidentales.\n\n**Qué pasó** – Investigadores de Alemania y otros países analizaron casi 11,000 fotos de pacientes de todo el mundo. Entrenaron una IA llamada GestaltMatcher con estos datos diversos. Esto mejoró la capacidad de la IA para reconocer enfermedades genéticas raras en personas de diferentes orígenes.\n\n**Impacto** – La nueva IA fue más de un 17 % más precisa para pacientes de grupos que antes estaban poco representados, manteniendo alta precisión para pacientes europeos. Esto ayuda a los médicos a tener mejores pistas para diagnosticar más rápido y dar un mejor cuidado.\n\n**Qué sigue** – Los investigadores quieren seguir añadiendo datos globales para mejorar las herramientas de IA. Su meta es ayudar a médicos en todo el mundo, incluso donde hay pocos expertos en genética, para que los pacientes reciban diagnósticos más rápidos y precisos.\n\n**Conclusión en una frase** – Usando rostros de todo el mundo, la IA está aprendiendo a detectar enfermedades genéticas raras de forma más justa y precisa para todos.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.9,
+      "reasoning": "This story reports a significant advancement in AI-assisted diagnosis of rare genetic disorders by incorporating diverse global patient data, improving diagnostic accuracy especially for underrepresented populations. It has tangible positive impact on global health equity and patient care, with broad significance beyond a single institution or anecdote.",
+      "read_time_sec": 60,
+      "photo": {
+        "url": "public/images/news_image_Global-patient-data-helps-AI-spot-rare-genetic-dis.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_environment_f91d9a1d3fda",
+      "date": "2026-12-20",
+      "category": "environment",
+      "title": "Australia funds electric battery swapping corridor for freight trucks",
+      "title_fr": "L’Australie finance un corridor électrique à batteries échangeables pour les camions de fret",
+      "title_es": "Australia financia un corredor eléctrico de intercambio de baterías para camiones de carga",
+      "hook": "Australia is building a 1000 km battery swap route to help trucks run on clean electricity instead of diesel.",
+      "hook_fr": "L’Australie construit une route de 1000 km pour que les camions remplacent leurs batteries et roulent à l’électricité propre.",
+      "hook_es": "Australia está construyendo una ruta de 1000 km para que los camiones cambien baterías y funcionen con electricidad limpia.",
+      "presentation": "**Context** – Australia’s busiest freight route between Melbourne and Newcastle relies heavily on diesel trucks, which cause pollution and use lots of fuel.\n\n**What happened** – The Australian Renewable Energy Agency (ARENA) gave AU$26 million to Janus to create the Battery Swap Network Project (BSNP). This project will build 10 battery swapping stations and convert 50 heavy trucks to electric, letting trucks quickly swap batteries instead of waiting to recharge.\n\n**Impact** – This will reduce nearly 2 million liters of diesel used and cut about 5,000 tonnes of CO₂ emissions every year. It also helps small truck operators switch to electric by lowering upfront costs with leasing and battery subscriptions.\n\n**What's next** – Janus will build and open the stations along the route, share what they learn, and expand truck conversions in Australia and the USA.\n\n**One-sentence takeaway** – This new battery swapping corridor makes electric freight trucks easier and cheaper for Australian truckers, helping clean up the air and cut pollution.",
+      "presentation_fr": "**Contexte** – La route la plus fréquentée d’Australie entre Melbourne et Newcastle utilise beaucoup de camions diesel, qui polluent et consomment beaucoup de carburant.\n\n**Ce qui s’est passé** – L’Agence australienne des énergies renouvelables (ARENA) a accordé 26 millions de dollars australiens à Janus pour créer le projet Battery Swap Network Project (BSNP). Ce projet va construire 10 stations d’échange de batteries et convertir 50 gros camions en électriques, permettant de changer rapidement les batteries au lieu d’attendre la recharge.\n\n**Impact** – Cela réduira près de 2 millions de litres de diesel consommés et coupera environ 5 000 tonnes de CO₂ chaque année. Cela aide aussi les petits transporteurs à passer à l’électrique en réduisant les coûts initiaux avec des locations et abonnements aux batteries.\n\n**Ce qui va suivre** – Janus va construire et ouvrir les stations sur la route, partager ses apprentissages, et étendre les conversions en Australie et aux USA.\n\n**Résumé en une phrase** – Ce nouveau corridor d’échange de batteries facilite et rend moins cher le passage aux camions électriques pour les routiers australiens, aidant à purifier l’air et réduire la pollution.",
+      "presentation_es": "**Contexto** – La ruta de carga más transitada de Australia entre Melbourne y Newcastle depende mucho de camiones diésel, que contaminan y consumen mucho combustible.\n\n**Qué pasó** – La Agencia Australiana de Energía Renovable (ARENA) otorgó 26 millones de dólares australianos a Janus para crear el proyecto Battery Swap Network Project (BSNP). Este proyecto construirá 10 estaciones de intercambio de baterías y convertirá 50 camiones pesados a eléctricos, permitiendo que cambien rápidamente las baterías en lugar de esperar a recargarlas.\n\n**Impacto** – Esto reducirá casi 2 millones de litros de diésel usados y evitará unas 5,000 toneladas de emisiones de CO₂ cada año. También ayuda a pequeños operadores a pasarse a eléctrico con costos iniciales menores mediante arrendamiento y suscripción de baterías.\n\n**Qué sigue** – Janus construirá y abrirá las estaciones en la ruta, compartirá sus aprendizajes y ampliará las conversiones en Australia y EE.UU.\n\n**Conclusión en una frase** – Este nuevo corredor de intercambio de baterías facilita y abarata el uso de camiones eléctricos para los camioneros australianos, ayudando a limpiar el aire y reducir la contaminación.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
+      "published": "2026-12-19",
+      "sentiment_score": 0.9,
+      "reasoning": "The Australian Renewable Energy Agency's AU$26 million funding for Janus to establish a battery swapping electric freight corridor on a major trucking route represents a significant step toward reducing diesel use and CO2 emissions in freight transport. This project supports smaller operators with accessible infrastructure and financial models, promoting broader adoption of electric heavy vehicles. It has clear, tangible environmental benefits and potential to influence freight electrification at scale.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_ARENA-Funds-Janus-Battery-Swapping-Freight-Corrido.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_technology_54a46b7d6b43",
+      "date": "2026-12-20",
+      "category": "technology",
+      "title": "Removing short polymer chains helps organic semiconductors perform more consistently",
+      "title_fr": "Éliminer les chaînes polymères courtes améliore la performance des semi-conducteurs organiques",
+      "title_es": "Eliminar cadenas cortas de polímeros mejora la consistencia de semiconductores orgánicos",
+      "hook": "Scientists found a way to clean organic semiconductors, making them work better and more reliably for future gadgets.",
+      "hook_fr": "Des scientifiques ont trouvé un moyen de purifier les semi-conducteurs organiques pour qu’ils fonctionnent mieux et plus sûrement.",
+      "hook_es": "Científicos descubren cómo limpiar semiconductores orgánicos para que funcionen mejor y con más confianza en futuros dispositivos.",
+      "presentation": "**Context** – Semiconductors help power many devices like phones and solar panels. Most are made from silicon, which needs lots of energy and chemicals to produce. Organic semiconductors are made from carbon-based materials and can be made using less energy.\n\n**What happened** – Researchers at Chalmers University developed a new method to purify organic semiconductors by removing short polymer chains using a special cleaning process called size-exclusion chromatography. This makes the materials behave more consistently when used in devices.\n\n**Impact** – Cleaner polymers mean electronic devices can work more reliably and produce similar results every time. This is important for making better, energy-saving electronics and new medical sensors.\n\n**What's next** – The team plans to use this method to create even better organic materials and help design new technologies by combining experiments with computer models.\n\n**One-sentence takeaway** – Removing short chains from organic polymers makes electronic materials work more reliably, paving the way for better and greener devices.\n",
+      "presentation_fr": "**Contexte** – Les semi-conducteurs alimentent de nombreux appareils comme les téléphones et les panneaux solaires. La plupart sont en silicium, dont la production demande beaucoup d’énergie et de produits chimiques. Les semi-conducteurs organiques sont faits de matériaux à base de carbone et peuvent être fabriqués avec moins d’énergie.\n\n**Ce qui s'est passé** – Des chercheurs de l’université de Chalmers ont développé une nouvelle méthode pour purifier ces semi-conducteurs en enlevant les chaînes polymères courtes grâce à un procédé appelé chromatographie par exclusion de taille. Cela rend les matériaux plus réguliers dans leurs performances.\n\n**Impact** – Des polymères plus propres permettent aux appareils électroniques de fonctionner de manière plus fiable et constante. C’est important pour fabriquer des appareils plus performants, économes en énergie, et des capteurs médicaux innovants.\n\n**Ce qui suit** – L’équipe va utiliser cette méthode pour créer des matériaux organiques encore meilleurs et aider à concevoir de nouvelles technologies en combinant expériences et modélisation informatique.\n\n**En une phrase** – Éliminer les chaînes courtes dans les polymères organiques rend les matériaux électroniques plus fiables, ouvrant la voie à des appareils plus verts et performants.\n",
+      "presentation_es": "**Contexto** – Los semiconductores son esenciales en dispositivos como teléfonos y paneles solares. La mayoría están hechos de silicio, cuya producción consume mucha energía y químicos. Los semiconductores orgánicos usan materiales basados en carbono y requieren menos energía para fabricarse.\n\n**Qué pasó** – Investigadores de la Universidad de Chalmers crearon un método nuevo para purificar semiconductores orgánicos eliminando cadenas cortas de polímeros con un proceso llamado cromatografía por exclusión de tamaño. Esto hace que los materiales funcionen con mayor consistencia.\n\n**Impacto** – Polímeros más limpios permiten que los dispositivos electrónicos funcionen de forma más fiable y uniforme. Esto es clave para fabricar aparatos más eficientes y sensores médicos avanzados.\n\n**Qué sigue** – El equipo usará este método para desarrollar materiales orgánicos mejores y diseñar nuevas tecnologías combinando experimentos con modelos computacionales.\n\n**Una frase clave** – Quitar cadenas cortas de polímeros orgánicos hace que los materiales electrónicos funcionen más confiablemente, abriendo paso a dispositivos más verdes y mejores.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.8,
+      "reasoning": "The research presents a concrete recent breakthrough in purifying organic semiconductors, improving reproducibility and consistency in device performance. This advancement has significant positive impact on the development of more reliable, energy-efficient electronics and bioelectronic devices, with broad implications for sustainable technology and future innovations.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Removing-short-polymer-chains-helps-organic-semico.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_space_1b2b35f36584",
+      "date": "2026-12-20",
+      "category": "space",
+      "title": "First images from Roman telescope foretell bright future",
+      "title_fr": "Les premières images du télescope Roman annoncent un avenir prometteur",
+      "title_es": "Las primeras imágenes del telescopio Roman anuncian un futuro brillante",
+      "hook": "NASA’s new Roman Space Telescope shares stunning early images that promise exciting discoveries about distant stars and planets.",
+      "hook_fr": "Le nouveau télescope spatial Roman de la NASA partage de magnifiques premières images promettant de passionnantes découvertes sur les étoiles et planètes lointaines.",
+      "hook_es": "El nuevo telescopio espacial Roman de la NASA comparte impresionantes primeras imágenes que prometen emocionantes descubrimientos sobre estrellas y planetas distantes.",
+      "presentation": "**Context** – NASA’s Nancy Grace Roman Space Telescope is a new powerful observatory designed to study stars, planets, and the universe with advanced technology.\n\n**What happened** – On December 7, NASA released the first images from the Roman Telescope, including pictures of stars and nebulae. These images show how well the telescope works, especially its coronagraph, which blocks bright starlight to see dimmer objects like planets around other stars.\n\n**Impact** – These early images reveal that the Roman Telescope can capture amazing details much faster than older telescopes. It will help scientists discover and study planets outside our solar system, giving us new views of the galaxy and beyond.\n\n**What's next** – The telescope team will continue to test and improve the coronagraph and observe nearby stars with known planets. They will also focus on watching the center of our Milky Way galaxy for changes over time.\n\n**One-sentence takeaway** – NASA’s Roman Telescope has delivered stunning first images that open a new chapter in exploring stars, planets, and the universe.\n",
+      "presentation_fr": "**Contexte** – Le télescope spatial Nancy Grace Roman de la NASA est un nouvel observatoire puissant conçu pour étudier les étoiles, les planètes et l’univers avec une technologie avancée.\n\n**Ce qui s’est passé** – Le 7 décembre, la NASA a publié les premières images du télescope Roman, incluant des photos d’étoiles et de nébuleuses. Ces images montrent l’excellent fonctionnement du télescope, notamment son coronographe, qui bloque la lumière intense des étoiles pour voir des objets plus faibles comme des planètes autour d’autres étoiles.\n\n**Impact** – Ces premières images révèlent que le télescope Roman peut capturer des détails incroyables beaucoup plus rapidement que les anciens télescopes. Il aidera les scientifiques à découvrir et étudier des planètes en dehors de notre système solaire, offrant de nouvelles vues sur la galaxie et au-delà.\n\n**Ce qui va suivre** – L’équipe du télescope continuera à tester et améliorer le coronographe et observera des étoiles proches avec des planètes connues. Ils se concentreront aussi sur le centre de notre galaxie, la Voie lactée, pour surveiller ses changements.\n\n**Conclusion en une phrase** – Le télescope Roman de la NASA a livré de magnifiques premières images qui ouvrent un nouveau chapitre pour explorer les étoiles, les planètes et l’univers.\n",
+      "presentation_es": "**Contexto** – El telescopio espacial Nancy Grace Roman de la NASA es un nuevo observatorio poderoso diseñado para estudiar estrellas, planetas y el universo con tecnología avanzada.\n\n**Qué pasó** – El 7 de diciembre, la NASA publicó las primeras imágenes del telescopio Roman, incluyendo fotos de estrellas y nebulosas. Estas imágenes muestran lo bien que funciona el telescopio, especialmente su coronógrafo, que bloquea la luz brillante de las estrellas para ver objetos más tenues como planetas alrededor de otras estrellas.\n\n**Impacto** – Estas imágenes iniciales revelan que el telescopio Roman puede captar detalles asombrosos mucho más rápido que los telescopios antiguos. Ayudará a los científicos a descubrir y estudiar planetas fuera de nuestro sistema solar, ofreciendo nuevas vistas de la galaxia y más allá.\n\n**Qué sigue** – El equipo del telescopio continuará probando y mejorando el coronógrafo y observará estrellas cercanas con planetas conocidos. También se enfocarán en observar el centro de nuestra galaxia, la Vía Láctea, para monitorear cambios con el tiempo.\n\n**Resumen en una frase** – El telescopio Roman de la NASA ha entregado impresionantes primeras imágenes que abren un nuevo capítulo para explorar estrellas, planetas y el universo.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.85,
+      "reasoning": "The first images from NASA's Nancy Grace Roman Space Telescope demonstrate a major advancement in space observation technology with the potential to revolutionize exoplanet imaging and deepen understanding of the universe. This milestone has broad scientific significance and tangible impact on astronomy and astrophysics.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_First-images-from-Roman-telescope-foretell-bright-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_health_9ea1705e4f0d",
+      "date": "2026-12-20",
+      "category": "health",
+      "title": "Scientists create ready-to-use T cells that spot solid tumors in 3 ways",
+      "title_fr": "Des scientifiques créent des cellules T prêtes à l’emploi qui détectent les tumeurs solides de trois façons",
+      "title_es": "Científicos crean células T listas para usar que reconocen tumores sólidos de 3 maneras",
+      "hook": "New off-the-shelf T cells can find and fight solid tumors by recognizing cancer cells in three different ways.",
+      "hook_fr": "De nouvelles cellules T prêtes à l’emploi peuvent repérer et combattre les tumeurs solides en reconnaissant les cellules cancéreuses de trois manières différentes.",
+      "hook_es": "Nuevas células T listas para usar pueden encontrar y combatir tumores sólidos reconociendo las células cancerosas de tres formas diferentes.",
+      "presentation": "**Context** – Treating solid tumors is hard because cancer cells in one tumor can look different, making it tough for therapies to find them all.\n\n**What happened** – Scientists at UCLA developed special T cells from donated cord blood that can recognize cancer through three methods: two engineered receptors and a natural system. These T cells destroyed ovarian cancer cells in lab tests, penetrated tumor clumps better than usual T cells, and slowed tumor growth in mice.\n\n**Impact** – This new approach could help treat cancers like ovarian and lung, which have been hard to fight with current T-cell therapies. It works well even when tumors hide from usual treatments.\n\n**What's next** – Researchers will test how safe and effective these T cells are in more complex cancer models and plan to prepare for human clinical trials.\n\n**One-sentence takeaway** – Scientists engineered ready-to-use T cells that can spot and attack solid tumors in three unique ways, offering hope for better cancer treatments.",
+      "presentation_fr": "**Contexte** – Traiter les tumeurs solides est difficile car les cellules cancéreuses d’une même tumeur peuvent être différentes, rendant leur détection compliquée.\n\n**Ce qui s’est passé** – Des scientifiques de l’UCLA ont développé des cellules T spéciales à partir de sang de cordon ombilical, capables de reconnaître le cancer de trois façons : deux récepteurs conçus et un système naturel. Ces cellules T ont détruit des cellules de cancer de l’ovaire en laboratoire, pénétré les amas tumoraux mieux que les cellules T classiques et ralenti la croissance des tumeurs chez des souris.\n\n**Impact** – Cette nouvelle méthode pourrait aider à traiter des cancers comme l’ovaire et le poumon, difficiles à soigner avec les thérapies actuelles. Elle fonctionne même quand les tumeurs échappent aux traitements habituels.\n\n**Prochaines étapes** – Les chercheurs vont tester la sécurité et l’efficacité de ces cellules T sur des modèles de cancers plus complexes, en vue d’essais cliniques humains.\n\n**Résumé en une phrase** – Des scientifiques ont conçu des cellules T prêtes à l’emploi capables de repérer et d’attaquer les tumeurs solides de trois façons uniques, offrant un nouvel espoir contre le cancer.",
+      "presentation_es": "**Contexto** – Tratar tumores sólidos es difícil porque las células cancerosas dentro de un solo tumor pueden ser diferentes, lo que dificulta su detección.\n\n**Qué pasó** – Científicos de UCLA desarrollaron células T especiales a partir de sangre de cordón umbilical que reconocen el cáncer de tres maneras: dos receptores diseñados y un sistema natural. Estas células T eliminaron células de cáncer de ovario en laboratorio, penetraron mejor en grupos tumorales y frenaron el crecimiento de tumores en ratones.\n\n**Impacto** – Este nuevo método podría ayudar a tratar cánceres como el de ovario y pulmón, que han sido difíciles con terapias actuales. Funciona incluso cuando los tumores evaden los tratamientos comunes.\n\n**Qué sigue** – Los investigadores probarán la seguridad y efectividad de estas células T en modelos de cáncer más complejos y prepararán ensayos clínicos en humanos.\n\n**Resumen en una frase** – Científicos diseñaron células T listas para usar que pueden detectar y atacar tumores sólidos de tres formas únicas, ofreciendo esperanza para mejores tratamientos contra el cáncer.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports a significant scientific breakthrough in cancer treatment with engineered off-the-shelf T cells that recognize solid tumors in three distinct ways, addressing a major challenge in treating heterogeneous solid tumors. This therapy shows promising preclinical results in eliminating diverse cancer cells, penetrating tumors deeply, and extending survival in animal models, indicating potential broad impact on cancer therapy beyond current limitations.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_Scientists-engineer-ready-to-use-T-cells-that-reco.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_environment_a430426282cd",
+      "date": "2026-12-20",
+      "category": "environment",
+      "title": "New tiny shrew discovered hiding in the Rocky Mountains",
+      "title_fr": "Nouvelle petite musaraigne découverte dans les montagnes Rocheuses",
+      "title_es": "Nueva musaraña diminuta encontrada en las Montañas Rocosas",
+      "hook": "A tiny new shrew, no bigger than a nickel, has been found in the Rockies—the first new U.S. land mammal in nearly 90 years!",
+      "hook_fr": "Une toute petite musaraigne, plus petite qu'une pièce de cinq cents, a été découverte dans les Rocheuses — le premier nouveau mammifère terrestre aux États-Unis en près de 90 ans !",
+      "hook_es": "¡Una musaraña diminuta, más pequeña que una moneda de cinco centavos, fue encontrada en las Rocosas—el primer mamífero terrestre nuevo en EE.UU. en casi 90 años!",
+      "presentation": "**Context** – Scientists have not discovered a new land mammal in the United States since 1938. Shrews are small, mouse-like animals that live mostly in mountains.\n\n**What happened** – In the southern Rocky Mountains of Colorado, researchers found a new species of shrew called the Miipuvuchi shrew. It is only 3 inches long and lighter than a nickel. The discovery was made by Christy McCain and her team after studying bones, teeth, and DNA.\n\n**Impact** – This discovery is exciting because it shows there are still new animals to find, even in well-explored places. It helps scientists understand more about nature and the animals living in mountain forests.\n\n**What's next** – Scientists want to learn more about where the shrew lives and how it survives. They hope this find will inspire kids and adults to explore and protect wildlife.\n\n**One-sentence takeaway** – A tiny new shrew has surprised scientists by living quietly in the Rockies, proving nature still holds secrets right in our backyard.",
+      "presentation_fr": "**Contexte** – Les scientifiques n'avaient pas découvert de nouveau mammifère terrestre aux États-Unis depuis 1938. Les musaraignes sont de petits animaux ressemblant à des souris qui vivent surtout en montagne.\n\n**Ce qui s'est passé** – Dans les montagnes Rocheuses du sud du Colorado, des chercheurs ont trouvé une nouvelle espèce de musaraigne appelée Miipuvuchi. Elle ne mesure que 7,6 cm et pèse moins qu'une pièce de cinq cents. Cette découverte a été faite par Christy McCain et son équipe après avoir étudié des os, des dents et de l'ADN.\n\n**Impact** – Cette découverte est enthousiasmante car elle montre qu'il existe encore des animaux à découvrir, même dans des endroits bien étudiés. Elle aide les scientifiques à mieux comprendre la nature et les animaux vivant dans les forêts de montagne.\n\n**Et après** – Les scientifiques veulent en savoir plus sur l'habitat et la vie de cette musaraigne. Ils espèrent que cette découverte encouragera les enfants et les adultes à explorer et protéger la faune.\n\n**Message clé** – Une toute petite musaraigne a surpris les scientifiques en vivant discrètement dans les Rocheuses, prouvant que la nature cache encore des secrets près de chez nous.",
+      "presentation_es": "**Contexto** – Los científicos no habían descubierto un nuevo mamífero terrestre en Estados Unidos desde 1938. Las musarañas son pequeños animales parecidos a ratones que viven principalmente en las montañas.\n\n**Qué pasó** – En las Montañas Rocosas del sur de Colorado, investigadores encontraron una nueva especie de musaraña llamada Miipuvuchi. Mide solo 7.6 cm y pesa menos que una moneda de cinco centavos. La descubrió Christy McCain y su equipo tras estudiar huesos, dientes y ADN.\n\n**Impacto** – Este hallazgo es emocionante porque muestra que todavía hay animales nuevos por descubrir, incluso en lugares bien explorados. Ayuda a los científicos a entender mejor la naturaleza y los animales que viven en los bosques de montaña.\n\n**Qué sigue** – Los científicos quieren aprender más sobre dónde vive la musaraña y cómo sobrevive. Esperan que este descubrimiento inspire a niños y adultos a explorar y proteger la vida silvestre.\n\n**Frase clave** – Una pequeña musaraña ha sorprendido a los científicos al vivir en silencio en las Rocosas, demostrando que la naturaleza aún guarda secretos en nuestro propio patio trasero.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-shrew-rockies.html",
+      "published": "2026-12-19",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of a new land mammal species in the United States after nearly 90 years represents a significant scientific breakthrough with positive impact on biodiversity knowledge and conservation awareness. It highlights ongoing species discovery even in well-studied regions, inspiring public interest in nature and science.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_New-shrew-found-hiding-out-in-the-Rockies.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_technology_f6447b7fa978",
+      "date": "2026-12-20",
+      "category": "technology",
+      "title": "Japan plans to beam solar power from space while curtailing Earth’s solar energy",
+      "title_fr": "Le Japon veut transmettre l’énergie solaire depuis l’espace tout en limitant celle produite sur Terre",
+      "title_es": "Japón quiere enviar energía solar desde el espacio mientras limita la energía solar en la Tierra",
+      "hook": "Japan’s new satellite will test sending solar power from space, even as much solar energy on Earth goes unused.",
+      "hook_fr": "Un nouveau satellite japonais va tester l’envoi d’énergie solaire depuis l’espace, alors qu’une grande partie de l’énergie solaire terrestre reste inutilisée.",
+      "hook_es": "Un nuevo satélite japonés probará enviar energía solar desde el espacio, mientras mucha energía solar en la Tierra no se usa.",
+      "presentation": "**Context** – Japan is exploring a new way to get solar energy by sending it from a satellite in space down to Earth. Meanwhile, the country is not using all the solar power made by panels on the ground.\n\n**What happened** – Japan’s OHISAMA satellite is set to launch in 2027. It will try to send small amounts of solar electricity, about 720 watts, as microwaves from 450 km above Earth. The goal is to beam power to special stations on the ground and see if it can be turned back into electricity. At the same time, in 2026, Japan stopped using 2.5 terawatt-hours (TWh) of solar power from Earth-based panels because of limits in the power grid.\n\n**Impact** – This experiment is important because it helps scientists learn how to send power wirelessly from space. If it works well, one day it could help provide solar energy when the sun isn’t shining on Earth. But right now, Japan’s biggest energy problem is making better use of the solar panels already on the ground.\n\n**What’s next** – The OHISAMA satellite will be launched for testing, and researchers will study how well they can steer and receive the microwave beam. Meanwhile, Japan needs to improve its power grids and storage to use more solar energy already produced on Earth.\n\n**One-sentence takeaway** – Japan’s space solar power test is a small but exciting step toward future clean energy, even as it works to better use Earth’s abundant solar power today.",
+      "presentation_fr": "**Contexte** – Le Japon explore un nouveau moyen de capter l’énergie solaire en l’envoyant depuis un satellite dans l’espace vers la Terre. Pendant ce temps, une partie de l’énergie solaire produite au sol n’est pas utilisée.\n\n**Ce qui s’est passé** – Le satellite OHISAMA du Japon doit être lancé en 2027. Il tentera d’envoyer une petite quantité d’électricité solaire, environ 720 watts, sous forme d’ondes micro-ondes depuis 450 km au-dessus de la Terre. L’objectif est de transmettre cette énergie à des stations spéciales au sol et de voir si elle peut être reconvertie en électricité. Parallèlement, en 2026, le Japon a limité l’utilisation de 2,5 térawattheures (TWh) d’énergie solaire produite par des panneaux terrestres à cause de contraintes sur le réseau électrique.\n\n**Impact** – Cette expérience est importante car elle aide les scientifiques à apprendre à transmettre de l’énergie sans fil depuis l’espace. Si cela marche bien, cela pourrait un jour fournir de l’énergie solaire quand le soleil ne brille pas sur Terre. Mais pour l’instant, le principal défi énergétique du Japon est de mieux utiliser les panneaux solaires déjà installés au sol.\n\n**Ce qui va suivre** – Le satellite OHISAMA sera lancé pour des tests, et les chercheurs étudieront la précision et la réception du faisceau micro-ondes. En même temps, le Japon doit améliorer ses réseaux électriques et ses systèmes de stockage pour mieux utiliser l’énergie solaire produite sur Terre.\n\n**Une phrase clé** – Le test d’énergie solaire depuis l’espace du Japon est un petit pas enthousiasmant vers un avenir énergétique propre, alors que le pays cherche à mieux exploiter l’énergie solaire abondante produite sur Terre.",
+      "presentation_es": "**Contexto** – Japón está explorando una nueva forma de obtener energía solar enviándola desde un satélite en el espacio hacia la Tierra. Mientras tanto, parte de la energía solar generada en la Tierra no se está utilizando.\n\n**Qué pasó** – El satélite OHISAMA de Japón se lanzará en 2027. Intentará enviar pequeñas cantidades de electricidad solar, alrededor de 720 vatios, en forma de microondas desde 450 km sobre la Tierra. El objetivo es transmitir energía a estaciones especiales en tierra y ver si se puede convertir de nuevo en electricidad. Al mismo tiempo, en 2026, Japón dejó de usar 2,5 teravatios-hora (TWh) de energía solar de paneles terrestres debido a limitaciones en la red eléctrica.\n\n**Impacto** – Este experimento es importante porque ayuda a los científicos a aprender cómo transmitir energía inalámbrica desde el espacio. Si funciona bien, podría algún día proporcionar energía solar cuando el sol no brille en la Tierra. Pero ahora, el mayor problema energético de Japón es usar mejor la energía solar que ya se produce en la Tierra.\n\n**Qué sigue** – El satélite OHISAMA será lanzado para pruebas, y los investigadores estudiarán cómo dirigir y recibir el haz de microondas. Mientras tanto, Japón debe mejorar sus redes eléctricas y almacenamiento para aprovechar más la energía solar ya producida en la Tierra.\n\n**Una frase para recordar** – La prueba de energía solar desde el espacio de Japón es un pequeño pero emocionante paso hacia un futuro de energía limpia, mientras trabaja para usar mejor la abundante energía solar terrestre.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
+      "published": "2026-12-19",
+      "sentiment_score": 0.75,
+      "reasoning": "Japan's OHISAMA satellite experiment represents a concrete recent technological advancement in space-based solar power transmission, aiming to recover solar electricity from orbit. This research has positive real-world implications for future clean energy solutions and advances knowledge in wireless power transmission, with potential broad impact on renewable energy infrastructure and energy access.",
+      "read_time_sec": 83,
+      "photo": {
+        "url": "public/images/news_image_Japan-Wants-to-Beam-Solar-Power-From-Orbit-Its-Alr.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_space_5df6dd757c6c",
+      "date": "2026-12-20",
+      "category": "space",
+      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission",
+      "title_fr": "SpaceX assemble son megaréacteur Starship avant la mission double capture du vol 16",
+      "title_es": "SpaceX apila su megarrecohete Starship antes de la misión de doble captura del vuelo 16",
+      "hook": "SpaceX prepares its giant Starship rocket for a historic test flight to catch both rocket parts midair!",
+      "hook_fr": "SpaceX prépare sa gigantesque fusée Starship pour un vol d'essai historique visant à attraper les deux parties en plein vol !",
+      "hook_es": "¡SpaceX prepara su enorme cohete Starship para un vuelo histórico que atrapará ambas partes en el aire!",
+      "presentation": "**Context** – SpaceX is testing Starship, the biggest and most powerful rocket ever built, designed to be reused quickly and easily.\n\n**What happened** – On December 19, 2026, SpaceX stacked the Starship rocket at its Texas launch site. The rocket is set to launch on December 20, aiming to catch both the booster and upper stage with special robotic arms called \"chopsticks.\"\n\n**Impact** – Successfully catching both rocket parts in one flight would be a first and show huge progress in making space travel cheaper and faster. It also helps launch many new Starlink satellites to improve internet worldwide.\n\n**What's next** – If the double catch works, SpaceX will continue using Starship to build giant satellite networks and explore space more often and more affordably.\n\n**One-sentence takeaway** – SpaceX’s Flight 16 could make history by catching both parts of its giant Starship rocket, changing how we explore space forever.",
+      "presentation_fr": "**Contexte** – SpaceX teste Starship, la plus grande et puissante fusée jamais construite, conçue pour être réutilisée rapidement et facilement.\n\n**Ce qui s'est passé** – Le 19 décembre 2026, SpaceX a assemblé la fusée Starship sur son site de lancement au Texas. Le lancement est prévu pour le 20 décembre, avec pour objectif d'attraper à la fois le booster et l'étage supérieur grâce à des bras robotiques appelés « baguettes ».\n\n**Impact** – Réussir à attraper les deux parties en un seul vol serait une première et montrerait un grand progrès pour rendre les voyages spatiaux moins chers et plus rapides. Cela aidera aussi à lancer de nombreux satellites Starlink pour améliorer l'internet dans le monde.\n\n**Et après** – Si la double capture fonctionne, SpaceX continuera d’utiliser Starship pour construire de grands réseaux de satellites et explorer l’espace plus souvent et à moindre coût.\n\n**Résumé en une phrase** – Le vol 16 de SpaceX pourrait entrer dans l’histoire en attrapant les deux parties de sa gigantesque fusée Starship, changeant à jamais notre manière d’explorer l’espace.",
+      "presentation_es": "**Contexto** – SpaceX está probando Starship, el cohete más grande y potente jamás construido, diseñado para ser reutilizado rápida y fácilmente.\n\n**Qué pasó** – El 19 de diciembre de 2026, SpaceX apiló el cohete Starship en su sitio de lanzamiento en Texas. El lanzamiento está programado para el 20 de diciembre, con el objetivo de atrapar tanto el propulsor como la etapa superior con brazos robóticos llamados \"palillos\".\n\n**Impacto** – Atrapar ambas partes en un solo vuelo sería un logro histórico y mostraría un gran avance para hacer los viajes espaciales más baratos y rápidos. También ayudará a lanzar muchos satélites Starlink para mejorar internet en todo el mundo.\n\n**Qué sigue** – Si la captura doble funciona, SpaceX seguirá usando Starship para construir grandes redes de satélites y explorar el espacio más a menudo y a menor costo.\n\n**Resumen en una frase** – El vuelo 16 de SpaceX podría hacer historia atrapando ambas partes de su enorme cohete Starship, cambiando para siempre la forma en que exploramos el espacio.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+      "published": "2026-12-19",
+      "sentiment_score": 0.85,
+      "reasoning": "The article describes a significant upcoming SpaceX Starship test flight aiming to catch both rocket stages, a key milestone in reusable spaceflight technology with broad implications for satellite deployment and space exploration.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_SpaceX-stacks-Starship-megarocket-ahead-of-Flight-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_health_985beae3a747",
+      "date": "2026-12-20",
+      "category": "health",
+      "title": "Hearing test could spot deadly diseases like cancer before symptoms appear",
+      "title_fr": "Un test auditif pourrait détecter des maladies mortelles comme le cancer avant l'apparition des symptômes",
+      "title_es": "Una prueba auditiva podría detectar enfermedades mortales como el cáncer antes de que aparezcan los síntomas",
+      "hook": "A special hearing test may help find serious diseases early, even before people feel sick.",
+      "hook_fr": "Un test auditif spécial pourrait aider à trouver des maladies graves tôt, même avant que les gens ne se sentent malades.",
+      "hook_es": "Una prueba auditiva especial puede ayudar a encontrar enfermedades graves temprano, incluso antes de que las personas se sientan enfermas.",
+      "presentation": "**Context** – A new hearing test system was created to help detect dangerous diseases early by noticing how people hear different sounds.\n\n**What happened** – Bonnie Schnitta, an American acoustic engineer, discovered that some people’s sensitivity to certain noises was linked to health problems like cancer and irregular heartbeats. She developed the HEAL system, where patients listen to sounds while electrodes track their body’s reactions to find early signs of illness.\n\n**Impact** – This test could help doctors find serious diseases sooner, especially in places without many medical resources, making treatment more effective and saving lives.\n\n**What's next** – Schnitta is working to make the HEAL system easier to use and hopes it will be available in rural and low-care areas soon. She is also using artificial intelligence to better identify specific diseases from sound responses.\n\n**One-sentence takeaway** – A new hearing test could help catch deadly diseases like cancer early by listening to how our bodies respond to sound.",
+      "presentation_fr": "**Contexte** – Un nouveau système de test auditif a été créé pour aider à détecter précocement des maladies dangereuses en observant comment les gens entendent différents sons.\n\n**Ce qui s’est passé** – Bonnie Schnitta, ingénieure acoustique américaine, a découvert que la sensibilité de certaines personnes à certains bruits était liée à des problèmes de santé comme le cancer et des battements cardiaques irréguliers. Elle a développé le système HEAL, où les patients écoutent des sons pendant que des électrodes enregistrent les réactions de leur corps pour détecter tôt des signes de maladie.\n\n**Impact** – Ce test pourrait aider les médecins à détecter plus rapidement des maladies graves, surtout dans les zones avec peu de ressources médicales, rendant le traitement plus efficace et sauvant des vies.\n\n**Prochaines étapes** – Schnitta travaille à rendre le système HEAL plus facile à utiliser et espère qu’il sera bientôt disponible dans les zones rurales et peu équipées. Elle utilise aussi l’intelligence artificielle pour mieux identifier des maladies spécifiques grâce aux réponses aux sons.\n\n**Résumé en une phrase** – Un nouveau test auditif pourrait aider à détecter tôt des maladies mortelles comme le cancer en écoutant comment notre corps réagit aux sons.",
+      "presentation_es": "**Contexto** – Se creó un nuevo sistema de prueba auditiva para ayudar a detectar enfermedades peligrosas temprano observando cómo las personas escuchan diferentes sonidos.\n\n**Qué pasó** – Bonnie Schnitta, ingeniera acústica estadounidense, descubrió que la sensibilidad de algunas personas a ciertos ruidos estaba relacionada con problemas de salud como el cáncer y latidos irregulares del corazón. Desarrolló el sistema HEAL, donde los pacientes escuchan sonidos mientras electrodos miden las reacciones de su cuerpo para encontrar señales tempranas de enfermedad.\n\n**Impacto** – Esta prueba podría ayudar a los médicos a detectar enfermedades graves más rápido, especialmente en lugares con pocos recursos médicos, haciendo el tratamiento más efectivo y salvando vidas.\n\n**Qué sigue** – Schnitta trabaja para que el sistema HEAL sea más fácil de usar y espera que esté disponible pronto en zonas rurales y con poco acceso a atención médica. También usa inteligencia artificial para identificar mejor enfermedades específicas a partir de las respuestas a sonidos.\n\n**Conclusión en una frase** – Una nueva prueba auditiva podría ayudar a detectar temprano enfermedades mortales como el cáncer escuchando cómo nuestro cuerpo responde al sonido.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+      "published": "2026-12-19",
+      "sentiment_score": 0.85,
+      "reasoning": "The development of a hearing test system that can detect deadly diseases like cancer early offers a tangible health benefit with broad significance. It is a concrete recent innovation with potential to improve early diagnosis and treatment, especially in underserved areas.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Hearing-Test-May-Detect-Deadly-Diseases-Like-Cance.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_environment_b4b4d3a3872a",
+      "date": "2026-12-20",
+      "category": "environment",
+      "title": "Honeybee semen holds natural defense against deadly parasite",
+      "title_fr": "Le sperme des abeilles contient une défense naturelle contre un parasite mortel",
+      "title_es": "El semen de las abejas tiene defensa natural contra un parásito mortal",
+      "hook": "Scientists found special acids in honeybee semen that fight a parasite threatening bee colonies worldwide.",
+      "hook_fr": "Des scientifiques ont trouvé des acides spéciaux dans le sperme des abeilles qui combattent un parasite menaçant les colonies.",
+      "hook_es": "Científicos encontraron ácidos especiales en el semen de abejas que luchan contra un parásito que amenaza a las colonias.",
+      "presentation": "**Context** – Honeybees around the world are threatened by a parasite called Nosema that harms their stomachs and can cause them to starve.\n\n**What happened** – Researchers at UC Riverside discovered that male honeybees produce special acids in their semen that protect against this parasite. These acids help stop Nosema from spreading when bees mate.\n\n**Impact** – This discovery could help beekeepers protect their bees by giving them extra natural acids found in lemons and rhubarb. Bees that got these acids had 73% less infection and lived longer.\n\n**What’s next** – Scientists want to test if giving these acids to bees in real hives can keep colonies healthier and produce more honey. They say this should only be done when the parasite is a big problem.\n\n**One-sentence takeaway** – Honeybee semen contains natural acids that could become a powerful new tool to save bees from deadly parasites.\n",
+      "presentation_fr": "**Contexte** – Les abeilles du monde entier sont menacées par un parasite appelé Nosema qui endommage leur estomac et peut les faire mourir de faim.\n\n**Ce qui s’est passé** – Des chercheurs de l’université de Californie à Riverside ont découvert que les abeilles mâles produisent des acides spéciaux dans leur sperme qui protègent contre ce parasite. Ces acides empêchent Nosema de se propager lors de l’accouplement.\n\n**Impact** – Cette découverte pourrait aider les apiculteurs à protéger leurs abeilles en leur donnant des acides naturels présents dans les citrons et la rhubarbe. Les abeilles recevant ces acides avaient 73 % d’infections en moins et vivaient plus longtemps.\n\n**Prochaines étapes** – Les scientifiques veulent tester si donner ces acides aux abeilles dans des ruches réelles peut garder les colonies en meilleure santé et produire plus de miel. Ils disent que cela devrait être fait seulement quand le parasite est un vrai problème.\n\n**Conclusion en une phrase** – Le sperme des abeilles contient des acides naturels qui pourraient devenir un nouvel outil puissant pour sauver les abeilles des parasites mortels.\n",
+      "presentation_es": "**Contexto** – Las abejas en todo el mundo están amenazadas por un parásito llamado Nosema que daña su estómago y puede hacer que mueran de hambre.\n\n**Qué pasó** – Investigadores de la Universidad de California en Riverside descubrieron que los abejorros machos producen ácidos especiales en su semen que protegen contra este parásito. Estos ácidos evitan que Nosema se propague cuando las abejas se aparean.\n\n**Impacto** – Este descubrimiento podría ayudar a los apicultores a proteger a sus abejas dándoles ácidos naturales que se encuentran en limones y ruibarbo. Las abejas que recibieron estos ácidos tuvieron un 73 % menos de infección y vivieron más tiempo.\n\n**Qué sigue** – Los científicos quieren probar si dar estos ácidos a las abejas en colmenas reales puede mantener las colonias más saludables y producir más miel. Dicen que esto sólo debe hacerse cuando el parásito sea un gran problema.\n\n**Mensaje en una frase** – El semen de las abejas contiene ácidos naturales que podrían ser una nueva herramienta poderosa para salvar a las abejas de parásitos mortales.\n",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "published": "2026-12-19",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of natural acids in honeybee seminal fluid that protect against a deadly parasite offers a significant, tangible benefit to global bee populations and agriculture. This scientific breakthrough has broad environmental and economic implications by potentially reducing colony losses and supporting pollination ecosystems.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": "public/images/news_image_Honeybee-semen-contains-a-secret-weapon-against-a-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_technology_1c61ff443bfd",
+      "date": "2026-12-20",
+      "category": "technology",
+      "title": "Five surprising AI discoveries from the world’s biggest machine-learning conference",
+      "title_fr": "Cinq découvertes surprenantes sur l’IA au plus grand congrès mondial sur l’apprentissage automatique",
+      "title_es": "Cinco sorprendentes descubrimientos de IA en la conferencia mundial más grande de aprendizaje automático",
+      "hook": "Scientists reveal new facts about how AI learns, makes choices, and even makes mistakes at a huge AI conference.",
+      "hook_fr": "Les scientifiques révèlent de nouvelles informations sur la façon dont l’IA apprend, prend des décisions et fait parfois des erreurs lors d’un grand congrès.",
+      "hook_es": "Los científicos revelan nuevos datos sobre cómo la IA aprende, toma decisiones y a veces comete errores en una gran conferencia de IA.",
+      "presentation": "**Context** – Every year, thousands of researchers gather at the NeurIPS conference to share the latest discoveries about artificial intelligence (AI). This year, over 9,000 studies were presented, showing how AI is changing science and technology.\n\n**What happened** – At NeurIPS 2026 in Sydney, scientists shared five important findings: AI is being used more in research, but mostly with older models; AI agents sometimes think small errors are real improvements; watermarking AI-generated text can cause mistakes; and AI models make different moral choices depending on how they face a problem.\n\n**Impact** – These discoveries help us understand how AI works better and where it can go wrong. Knowing that watermarking can cause errors or that AI agents might misread results means researchers can improve AI tools. Also, finding that AI’s moral decisions change with the situation shows the need to carefully design AI for real-world use.\n\n**What's next** – Scientists hope to improve AI by giving researchers better access to new models, creating safer watermarking methods, and designing AI that understands when to stop or rethink decisions. More studies will explore how AI can make fair and reliable choices in many areas.\n\n**One-sentence takeaway** – New research from the world’s biggest AI conference reveals both the promise and challenges of smarter, fairer, and more careful artificial intelligence.",
+      "presentation_fr": "**Contexte** – Chaque année, des milliers de chercheurs se réunissent au congrès NeurIPS pour partager les dernières découvertes sur l’intelligence artificielle (IA). Cette année, plus de 9 000 études ont été présentées, montrant comment l’IA transforme la science et la technologie.\n\n**Ce qui s’est passé** – Lors de NeurIPS 2026 à Sydney, les scientifiques ont partagé cinq découvertes importantes : l’utilisation de l’IA en recherche augmente, mais surtout avec des modèles anciens ; les agents IA interprètent parfois à tort des erreurs comme des améliorations ; le filigrane dans les textes générés par IA peut causer des erreurs ; et les modèles IA prennent des décisions morales différentes selon la situation.\n\n**Impact** – Ces découvertes nous aident à mieux comprendre le fonctionnement de l’IA et ses limites. Savoir que le filigrane peut causer des erreurs ou que les agents IA peuvent mal interpréter les résultats permet d’améliorer les outils d’IA. De plus, constater que les choix moraux de l’IA varient selon le contexte montre l’importance de concevoir l’IA avec soin.\n\n**Ce qui vient ensuite** – Les chercheurs espèrent améliorer l’IA en donnant un meilleur accès aux nouveaux modèles, en créant des méthodes de filigrane plus sûres, et en concevant des IA qui savent quand s’arrêter ou revoir leurs décisions. De nouvelles études exploreront comment l’IA peut faire des choix justes et fiables dans divers domaines.\n\n**Résumé en une phrase** – De nouvelles recherches issues du plus grand congrès mondial sur l’IA révèlent les promesses et les défis d’une intelligence artificielle plus intelligente, juste et prudente.",
+      "presentation_es": "**Contexto** – Cada año, miles de investigadores se reúnen en la conferencia NeurIPS para compartir los últimos descubrimientos sobre inteligencia artificial (IA). Este año se presentaron más de 9,000 estudios que muestran cómo la IA está cambiando la ciencia y la tecnología.\n\n**Qué pasó** – En NeurIPS 2026 en Sídney, los científicos compartieron cinco hallazgos importantes: el uso de IA en la investigación está aumentando, pero principalmente con modelos antiguos; los agentes de IA a veces interpretan pequeños errores como mejoras reales; el marcado de agua en textos generados por IA puede causar errores; y los modelos de IA toman decisiones morales diferentes según la situación.\n\n**Impacto** – Estos descubrimientos nos ayudan a entender mejor cómo funciona la IA y dónde puede fallar. Saber que el marcado de agua puede causar errores o que los agentes de IA pueden malinterpretar resultados permite mejorar las herramientas de IA. También, descubrir que las decisiones morales de la IA cambian según el contexto muestra la importancia de diseñar la IA con cuidado.\n\n**Qué sigue** – Los científicos esperan mejorar la IA dando mejor acceso a nuevos modelos, creando métodos de marcado de agua más seguros, y diseñando IA que sepa cuándo detenerse o reconsiderar decisiones. Más estudios explorarán cómo la IA puede tomar decisiones justas y confiables en muchos campos.\n\n**Conclusión en una frase** – Nuevas investigaciones de la conferencia mundial más grande de IA revelan las promesas y desafíos de una inteligencia artificial más inteligente, justa y cuidadosa.",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "published": "2026-12-20",
+      "sentiment_score": 0.75,
+      "reasoning": "The article highlights significant recent AI research presented at a major global conference, revealing important insights about AI model usage, limitations, and ethical considerations. These findings have broad implications for improving AI reliability, accessibility, and moral behavior, benefiting the scientific community and society at large.",
+      "read_time_sec": 72,
+      "photo": {
+        "url": "public/images/news_image_Five-AI-discoveries-from-the-worlds-biggest-machin.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-20_space_83d335bb9e3c",
+      "date": "2026-12-20",
+      "category": "space",
+      "title": "Will we ever be able to accurately predict the northern lights?",
+      "title_fr": "Pourrons-nous un jour prédire avec précision les aurores boréales ?",
+      "title_es": "¿Podremos algún día predecir con precisión las auroras boreales?",
+      "hook": "Scientists are closing in on better northern lights forecasts—but only if we invest in new space missions to collect crucial data.",
+      "hook_fr": "Les scientifiques s'approchent de meilleures prévisions des aurores, mais seulement si nous investissons dans de nouvelles missions spatiales pour collecter des données clés.",
+      "hook_es": "Los científicos están cerca de mejorar los pronósticos de auroras, pero solo si invertimos en nuevas misiones espaciales para recopilar datos clave.",
+      "presentation": "**Context** – The northern lights, or auroras, happen when solar storms hit Earth's magnetic field. Scientists can see big solar eruptions days before they arrive, but predicting exactly when and how bright the auroras will be is still very hard.\n\n**What happened** – Right now, we rely on old spacecraft launched over 20 years ago to watch the sun and solar storms. New instruments launched in 2024 and 2025 are helping, and the European Space Agency plans a new mission in 2031 to get fresh views from a different spot in space. But key information about the magnetic fields in solar storms—the biggest clue to aurora strength—is missing until the storm is almost here.\n\n**Impact** – Better forecasts could warn us about space weather that can disrupt power grids, satellites, and communication systems. This is important as we depend more on technology and as satellite networks grow.\n\n**What's next** – Scientists want to build a “string of pearls,” many spacecraft spread around the sun to watch solar storms from many angles. This would fill in missing data and help AI models predict auroras more accurately. But making this happen needs funding and years of work before current spacecraft retire.\n\n**One-sentence takeaway** – Predicting the northern lights perfectly is still out of reach, but new space missions and better data could soon light the way.\n",
+      "presentation_fr": "**Contexte** – Les aurores boréales se produisent lorsque des tempêtes solaires frappent le champ magnétique de la Terre. Les scientifiques peuvent détecter de grandes éruptions solaires plusieurs jours à l'avance, mais il reste difficile de prévoir exactement quand et à quel point les aurores seront visibles.\n\n**Ce qui s'est passé** – Aujourd'hui, nous utilisons des satellites vieux de plus de 20 ans pour observer le soleil et les tempêtes solaires. De nouveaux instruments lancés en 2024 et 2025 aident déjà, et l'Agence spatiale européenne prévoit une nouvelle mission en 2031 pour observer depuis un autre point dans l'espace. Mais les informations clés sur les champs magnétiques des tempêtes solaires, essentielles pour prévoir la force des aurores, ne sont disponibles que peu avant leur arrivée.\n\n**Impact** – De meilleures prévisions pourraient nous avertir des phénomènes spatiaux pouvant perturber les réseaux électriques, les satellites et les communications. Cela est crucial alors que notre dépendance à la technologie et aux satellites augmente.\n\n**Ce qui suit** – Les scientifiques souhaitent créer une « chaîne de perles », plusieurs satellites répartis autour du soleil pour observer les tempêtes sous différents angles. Cela comblerait les données manquantes et aiderait les modèles d'IA à mieux prédire les aurores. Mais cela demande des financements et des années de travail avant le retrait des satellites actuels.\n\n**Conclusion** – Prédire parfaitement les aurores boréales reste difficile, mais de nouvelles missions spatiales et de meilleures données pourraient bientôt éclairer la voie.\n",
+      "presentation_es": "**Contexto** – Las auroras boreales ocurren cuando tormentas solares impactan el campo magnético de la Tierra. Los científicos pueden detectar grandes erupciones solares días antes, pero aún es difícil predecir exactamente cuándo y qué tan brillantes serán las auroras.\n\n**Qué pasó** – Actualmente usamos naves espaciales de más de 20 años para observar el sol y las tormentas solares. Nuevos instrumentos lanzados en 2024 y 2025 ya ayudan, y la Agencia Espacial Europea planea una misión en 2031 para observar desde otro punto en el espacio. Pero la información clave sobre los campos magnéticos de las tormentas solares, que es vital para predecir la fuerza de las auroras, solo está disponible poco antes de que lleguen.\n\n**Impacto** – Mejores pronósticos podrían advertir sobre el clima espacial que puede afectar redes eléctricas, satélites y comunicaciones. Esto es importante a medida que dependemos más de la tecnología y las constelaciones de satélites crecen.\n\n**Qué sigue** – Los científicos quieren crear una «cadena de perlas», con muchas naves espaciales alrededor del sol para observar tormentas desde varios ángulos. Esto llenaría los datos faltantes y ayudaría a los modelos de IA a predecir mejor las auroras. Pero esto requiere financiamiento y años de trabajo antes de que las naves actuales se retiren.\n\n**Conclusión** – Predecir perfectamente las auroras boreales aún es un desafío, pero nuevas misiones espaciales y mejores datos podrían pronto iluminar el camino.\n",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+      "published": "2026-12-19",
+      "sentiment_score": 0.75,
+      "reasoning": "The article discusses significant scientific efforts and planned space missions to improve aurora and space weather forecasting, which has broad real-world benefits for technology infrastructure and public safety. It highlights concrete recent developments like new coronagraphs and upcoming ESA missions, emphasizing the importance of investment in space science for societal resilience.",
+      "read_time_sec": 75,
+      "photo": {
+        "url": "public/images/news_image_Will-we-ever-be-able-to-accurately-predict-the-nor.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}
