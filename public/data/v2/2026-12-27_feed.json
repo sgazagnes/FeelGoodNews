@@ -1,0 +1,328 @@
+{
+  "version": 2,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:22:14Z",
+  "category_summaries": {
+    "health": {
+      "en": "Exciting health discoveries are emerging, from a highly accurate non-invasive colorectal cancer test and heart benefits of hard cheeses to new insights into the womb’s environment, offering hope and deeper understanding for well-being.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Beavers nurturing new wetlands, resilient honeybees keeping their colonies cool, and the enduring strength of the US wind industry all showcase nature’s vitality and sustainable progress.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Today's technology news brings exciting breakthroughs as AI advances to solve profound mathematical mysteries, showcasing the incredible potential of machine intelligence to expand human knowledge in ways previously unimaginable.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Wisconsin’s new initiative warmly opens doors to higher education by offering tuition-free university access to families earning $100k or less, fostering greater opportunity and inclusion.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Today’s uplifting story celebrates the dedication and resilience of seasoned humanitarian workers who tirelessly provide vital emergency aid, embodying compassion and unwavering commitment in the face of crisis.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-7c67037bf7",
+      "kind": "today_news",
+      "question": {
+        "en": "How many new turbines replaced the old ones at California's Gonzaga Ridge Wind Farm to increase its power output?",
+        "fr": "Combien de nouvelles turbines ont remplacé les anciennes à la ferme éolienne Gonzaga Ridge en Californie pour augmenter sa production d'énergie ?",
+        "es": "¿Cuántas turbinas nuevas reemplazaron a las antiguas en el parque eólico Gonzaga Ridge de California para aumentar su producción de energía?"
+      },
+      "options": {
+        "en": [
+          "25",
+          "161",
+          "50"
+        ],
+        "fr": [
+          "25",
+          "161",
+          "50"
+        ],
+        "es": [
+          "25",
+          "161",
+          "50"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that 161 old turbines were replaced by just 25 new turbines at the Gonzaga Ridge Wind Farm.",
+        "fr": "L'article indique que 161 anciennes turbines ont été remplacées par seulement 25 nouvelles turbines à la ferme éolienne Gonzaga Ridge.",
+        "es": "El artículo indica que 161 turbinas antiguas fueron reemplazadas por solo 25 turbinas nuevas en el parque eólico Gonzaga Ridge."
+      },
+      "source": "CleanTechnica",
+      "source_story_url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/"
+    },
+    {
+      "id": "fact-life-expectancy",
+      "kind": "factfulness",
+      "question": {
+        "en": "Global average life expectancy was around 46 years in 1950. Roughly where is it today?",
+        "fr": "L'espérance de vie mondiale était d'environ 46 ans en 1950. Où se situe-t-elle aujourd'hui ?",
+        "es": "La esperanza de vida mundial rondaba los 46 años en 1950. ¿Dónde está hoy aproximadamente?"
+      },
+      "options": {
+        "en": [
+          "Around 58 years",
+          "Around 65 years",
+          "Over 72 years"
+        ],
+        "fr": [
+          "Environ 58 ans",
+          "Environ 65 ans",
+          "Plus de 72 ans"
+        ],
+        "es": [
+          "Unos 58 años",
+          "Unos 65 años",
+          "Más de 72 años"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Average global life expectancy rose by more than 26 years in a single human lifetime, reaching over 72 years worldwide.",
+        "fr": "L'espérance de vie mondiale a gagné plus de 26 ans en une seule génération, dépassant aujourd'hui 72 ans.",
+        "es": "La esperanza de vida global aumentó más de 26 años en una sola vida humana, superando los 72 años."
+      },
+      "source": "UN Population Division / Our World in Data"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-27_health_ffb89d57c9c8",
+      "date": "2026-12-27",
+      "category": "health",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "title_fr": "Pas besoin de coloscopie ? Un nouveau test de selles détecte 90 % des cas de cancer colorectal",
+      "title_es": "¿Sin colonoscopia? Nuevo test de heces detecta el 90 % de casos de cáncer colorrectal",
+      "hook": "A simple stool test uses gut bacteria and AI to spot 90% of colorectal cancers—offering a painless way to catch cancer early.",
+      "hook_fr": "Un simple test de selles utilise les bactéries intestinales et l’IA pour repérer 90 % des cancers colorectaux, offrant une détection précoce sans douleur.",
+      "hook_es": "Un simple test de heces usa bacterias intestinales y IA para detectar el 90 % de los cánceres colorrectales, ofreciendo una detección temprana sin dolor.",
+      "presentation": "**Context** – Colorectal cancer is a serious disease that grows in the colon or rectum and is the second leading cause of cancer deaths worldwide. Early detection is key, but colonoscopies can be uncomfortable and expensive.\n\n**What happened** – Scientists at the University of Geneva created a new test that looks at tiny differences in gut bacteria found in stool samples. Using machine learning, this test can find 90% of colorectal cancer cases, almost as well as colonoscopies.\n\n**Impact** – This breakthrough means many people could get screened for colorectal cancer more easily, cheaply, and without pain. Early detection can save lives by catching cancer when treatment is most effective.\n\n**What's next** – The researchers are planning clinical trials with hospitals to see how well the test works in real patients and to improve it further. It might also help detect other diseases in the future.\n\n**One-sentence takeaway** – A new AI-powered stool test could make cancer screening easier and save more lives by spotting colorectal cancer early without needing a colonoscopy.",
+      "presentation_fr": "**Contexte** – Le cancer colorectal est une maladie grave qui se développe dans le côlon ou le rectum et est la deuxième cause de décès par cancer dans le monde. La détection précoce est essentielle, mais la coloscopie peut être inconfortable et coûteuse.\n\n**Ce qui s’est passé** – Des scientifiques de l’Université de Genève ont créé un nouveau test qui analyse de petites différences dans les bactéries intestinales présentes dans les échantillons de selles. Grâce à l’apprentissage automatique, ce test détecte 90 % des cas de cancer colorectal, presque aussi bien que la coloscopie.\n\n**Impact** – Cette avancée signifie que beaucoup de personnes pourraient se faire dépister plus facilement, à moindre coût et sans douleur. La détection précoce peut sauver des vies en repérant le cancer quand le traitement est le plus efficace.\n\n**Prochaines étapes** – Les chercheurs prévoient des essais cliniques avec des hôpitaux pour tester la méthode chez de vrais patients et l’améliorer. Ce test pourrait aussi aider à détecter d’autres maladies.\n\n**Conclusion en une phrase** – Un nouveau test de selles utilisant l’IA pourrait faciliter le dépistage du cancer et sauver plus de vies en détectant tôt le cancer colorectal sans coloscopie.",
+      "presentation_es": "**Contexto** – El cáncer colorrectal es una enfermedad grave que se desarrolla en el colon o recto y es la segunda causa principal de muerte por cáncer en el mundo. Detectarlo temprano es clave, pero las colonoscopias pueden ser incómodas y caras.\n\n**Qué pasó** – Científicos de la Universidad de Ginebra crearon un nuevo test que analiza pequeñas diferencias en las bacterias del intestino encontradas en muestras de heces. Usando aprendizaje automático, este test puede detectar el 90 % de los casos de cáncer colorrectal, casi tan bien como una colonoscopia.\n\n**Impacto** – Este avance significa que muchas personas podrían hacerse pruebas de cáncer más fácilmente, a menor costo y sin dolor. Detectarlo temprano puede salvar vidas al tratar el cáncer cuando es más efectivo.\n\n**Qué sigue** – Los investigadores están organizando ensayos clínicos con hospitales para ver qué tan bien funciona el test en pacientes reales y mejorar la prueba. También podría ayudar a detectar otras enfermedades.\n\n**Conclusión en una frase** – Un nuevo test de heces con IA podría facilitar el cribado del cáncer y salvar más vidas al detectar temprano el cáncer colorrectal sin necesidad de colonoscopia.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "published": "2026-12-26",
+      "sentiment_score": 0.9,
+      "reasoning": "This story reports a significant medical breakthrough where a new stool test using machine learning detects 90% of colorectal cancer cases, nearly matching colonoscopy accuracy. It offers a less invasive, more accessible, and affordable screening method with potential to improve early detection and save lives globally. The research is concrete, recent, and has broad public health implications beyond individual anecdotes.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_No-colonoscopy-needed-New-stool-test-detects-90-of.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_environment_a0dc7a94c5e1",
+      "date": "2026-12-27",
+      "category": "environment",
+      "title": "Beavers and their baby create new wetland habitat",
+      "title_fr": "Les castors et leur bébé créent un nouvel habitat humide",
+      "title_es": "Castores y su cría crean un nuevo hábitat de humedales",
+      "hook": "A family of beavers is changing a river in Lincolnshire, building dams and making new homes for wildlife.",
+      "hook_fr": "Une famille de castors transforme une rivière dans le Lincolnshire, construisant des barrages et créant de nouveaux habitats pour la faune.",
+      "hook_es": "Una familia de castores está cambiando un río en Lincolnshire, construyendo presas y creando nuevos hogares para la vida silvestre.",
+      "presentation": "**Context** – Ten months ago, four beavers were released into the West Glen River in Lincolnshire, England’s largest beaver enclosure.\n\n**What happened** – Since then, the beavers have had a baby and built two dams using mud and branches. These dams are changing how water flows in the river.\n\n**Impact** – The dams create pools and spread water, helping to protect the area from floods and drought. They also make new wetland homes for animals and plants.\n\n**What's next** – Conservationists hope the beavers will keep building more dams, improving the land and helping to slow down floods downstream.\n\n**One-sentence takeaway** – Beavers and their new baby are transforming a river into a safer, livelier wetland full of life.",
+      "presentation_fr": "**Contexte** – Il y a dix mois, quatre castors ont été relâchés dans la rivière West Glen, la plus grande réserve de castors en Angleterre.\n\n**Ce qui s'est passé** – Depuis, les castors ont eu un bébé et construit deux barrages avec de la boue et des branches. Ces barrages modifient le cours de l'eau.\n\n**Impact** – Les barrages créent des bassins et étendent l'eau, aidant à protéger la région contre les inondations et la sécheresse. Ils créent aussi de nouveaux habitats pour les animaux et les plantes.\n\n**Prochaines étapes** – Les écologistes espèrent que les castors continueront à construire plus de barrages, améliorant le paysage et ralentissant les inondations en aval.\n\n**Résumé en une phrase** – Les castors et leur bébé transforment une rivière en un habitat humide plus sûr et plein de vie.",
+      "presentation_es": "**Contexto** – Hace diez meses, cuatro castores fueron liberados en el río West Glen, el mayor recinto de castores en Inglaterra.\n\n**Qué pasó** – Desde entonces, los castores tuvieron una cría y construyeron dos presas con barro y ramas. Estas presas están cambiando el flujo del agua.\n\n**Impacto** – Las presas crean charcos y extienden el agua, ayudando a proteger la zona de inundaciones y sequías. También crean nuevos hábitats para animales y plantas.\n\n**Qué sigue** – Los conservacionistas esperan que los castores sigan construyendo más presas, mejorando el paisaje y ayudando a disminuir las inundaciones río abajo.\n\n**Conclusión en una frase** – Los castores y su cría están transformando un río en un humedal más seguro y lleno de vida.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27",
+      "sentiment_score": 0.9,
+      "reasoning": "The reintroduction of beavers is creating new wetland habitats that improve local biodiversity, enhance resilience to floods and drought, and have a tangible positive environmental impact beyond a private or anecdotal level.",
+      "read_time_sec": 40,
+      "photo": {
+        "url": "public/images/news_image_Beavers-and-their-baby-create-new-wetland-habitat.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_technology_66efb6f618cb",
+      "date": "2026-12-27",
+      "category": "technology",
+      "title": "AI claims to solve 165-year-old math mystery, but no human fully understands the proof",
+      "title_fr": "L’IA prétend résoudre une énigme mathématique vieille de 165 ans, mais aucun humain ne comprend encore la preuve",
+      "title_es": "La IA afirma haber resuelto un misterio matemático de 165 años, pero ningún humano comprende la prueba",
+      "hook": "An AI helped solve a famous math puzzle, but the proof is so huge that no one can yet explain it fully.",
+      "hook_fr": "Une IA a aidé à résoudre un célèbre problème mathématique, mais la preuve est si énorme que personne ne peut encore l’expliquer complètement.",
+      "hook_es": "Una IA ayudó a resolver un famoso problema matemático, pero la prueba es tan enorme que nadie puede explicarla completamente aún.",
+      "presentation": "**Context** – The Riemann hypothesis is a famous math problem about prime numbers, first asked over 165 years ago. It has puzzled mathematicians for generations.\n\n**What happened** – On November 20, Levent Alpöge, a mathematician working with AI, announced he used artificial intelligence to create a proof of the generalized Riemann hypothesis. The proof is written as 17 million lines of computer code, too long for humans to read or understand yet.\n\n**Impact** – Experts believe the proof is very likely correct, which could change how math discoveries happen. AI might now help solve other big math problems faster than ever before.\n\n**What's next** – Mathematicians will study the AI-made proof to understand and verify it. Alpöge plans to explain the ideas more clearly and make the proof easier for humans to follow.\n\n**One-sentence takeaway** – AI has created a giant, likely correct math proof that no human can yet fully understand, opening a new chapter in mathematical discovery.",
+      "presentation_fr": "**Contexte** – L’hypothèse de Riemann est un célèbre problème mathématique sur les nombres premiers, posé il y a plus de 165 ans. Il a intrigué les mathématiciens pendant des générations.\n\n**Ce qui s’est passé** – Le 20 novembre, Levent Alpöge, un mathématicien travaillant avec l’IA, a annoncé avoir utilisé l’intelligence artificielle pour créer une preuve de l’hypothèse de Riemann généralisée. La preuve est écrite en 17 millions de lignes de code informatique, trop longue pour être lue ou comprise par des humains.\n\n**Impact** – Les experts pensent que la preuve est très probablement correcte, ce qui pourrait changer la façon dont les découvertes mathématiques sont faites. L’IA pourrait désormais aider à résoudre d’autres grands problèmes mathématiques plus rapidement que jamais.\n\n**Prochaines étapes** – Les mathématiciens vont étudier la preuve créée par l’IA pour la comprendre et la vérifier. Alpöge prévoit d’expliquer les idées plus clairement et de rendre la preuve plus accessible aux humains.\n\n**Conclusion en une phrase** – L’IA a créé une preuve mathématique gigantesque et probablement correcte que personne ne comprend encore totalement, ouvrant un nouveau chapitre dans la découverte mathématique.",
+      "presentation_es": "**Contexto** – La hipótesis de Riemann es un famoso problema matemático sobre números primos, planteado hace más de 165 años. Ha desconcertado a los matemáticos durante generaciones.\n\n**Qué pasó** – El 20 de noviembre, Levent Alpöge, un matemático que trabaja con IA, anunció que usó inteligencia artificial para crear una prueba de la hipótesis de Riemann generalizada. La prueba está escrita en 17 millones de líneas de código, demasiado larga para que los humanos la lean o entiendan aún.\n\n**Impacto** – Los expertos creen que la prueba es muy probablemente correcta, lo que podría cambiar cómo se hacen los descubrimientos matemáticos. La IA podría ayudar a resolver otros grandes problemas matemáticos más rápido que nunca.\n\n**Qué sigue** – Los matemáticos estudiarán la prueba creada por la IA para entenderla y verificarla. Alpöge planea explicar las ideas más claramente y hacer la prueba más accesible para humanos.\n\n**Resumen en una frase** – La IA ha creado una prueba matemática enorme y probablemente correcta que ningún humano comprende completamente, abriendo un nuevo capítulo en el descubrimiento matemático.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "published": "2026-12-26",
+      "sentiment_score": 0.85,
+      "reasoning": "The AI-assisted claimed proof of the generalized Riemann hypothesis represents a landmark breakthrough in mathematics, demonstrating the transformative potential of AI in solving longstanding intellectual challenges. This achievement has broad significance for science and technology, as it may usher in a new era of AI-driven mathematical discovery with tangible benefits for number theory and related fields. The story focuses on a concrete recent event with clear context and positive real-world impact beyond private or corporate PR.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_AI-may-have-solved-one-of-maths-greatest-mysteries.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_human_rights_2430b48b4322",
+      "date": "2026-12-27",
+      "category": "human_rights",
+      "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+      "title_fr": "Les familles du Wisconsin gagnant 100 000 $ ou moins peuvent envoyer leurs enfants à l’université de Madison sans payer les frais de scolarité",
+      "title_es": "Familias de Wisconsin que ganan $100,000 o menos pueden enviar a sus hijos a la universidad en Madison sin pagar matrícula",
+      "hook": "UW–Madison now offers free tuition for families earning up to $100,000, opening doors for more Wisconsin students.",
+      "hook_fr": "L’université UW–Madison offre désormais la gratuité des frais de scolarité aux familles gagnant jusqu’à 100 000 $, ouvrant de nouvelles portes aux étudiants du Wisconsin.",
+      "hook_es": "UW–Madison ofrece matrícula gratis para familias que ganan hasta $100,000, abriendo puertas para más estudiantes de Wisconsin.",
+      "presentation": "**Context** – Since 2018, the University of Wisconsin–Madison has helped families with lower incomes by covering student tuition through a program called Bucky’s Tuition Promise.\n\n**What happened** – The university announced an expansion of this program to include families earning up to $100,000 a year. This change starts next fall and means even more Wisconsin students can attend college without paying tuition.\n\n**Impact** – This helps thousands of students who might not have been able to afford college before. It makes education easier to access, especially with rising costs, and supports families across the state.\n\n**What's next** – Students who live in Wisconsin and qualify should apply by January 15. They need to fill out a financial aid form called FAFSA to see if they can get help. The university hopes this encourages more students to apply and stay in Wisconsin.\n\n**One-sentence takeaway** – UW–Madison’s Bucky’s Tuition Promise now makes college tuition-free for families earning up to $100,000, helping more Wisconsin students chase their dreams.",
+      "presentation_fr": "**Contexte** – Depuis 2018, l’université du Wisconsin–Madison aide les familles à faibles revenus en couvrant les frais de scolarité grâce à un programme appelé Bucky’s Tuition Promise.\n\n**Ce qui s’est passé** – L’université a annoncé l’extension de ce programme aux familles gagnant jusqu’à 100 000 $ par an. Ce changement commencera l’automne prochain et permettra à encore plus d’étudiants du Wisconsin d’étudier sans payer de frais.\n\n**Impact** – Cela aide des milliers d’étudiants qui n’auraient peut-être pas pu payer leurs études avant. Cela rend l’éducation plus accessible, surtout avec la hausse des coûts, et soutient les familles dans tout l’État.\n\n**Ce qui vient ensuite** – Les étudiants résidant au Wisconsin et éligibles doivent postuler avant le 15 janvier. Ils doivent remplir un formulaire d’aide financière appelé FAFSA pour savoir s’ils peuvent obtenir de l’aide. L’université espère que cela encouragera plus d’étudiants à postuler et à rester dans le Wisconsin.\n\n**Résumé en une phrase** – La Bucky’s Tuition Promise de l’UW–Madison rend désormais les frais de scolarité gratuits pour les familles gagnant jusqu’à 100 000 $, aidant ainsi plus d’étudiants du Wisconsin à réaliser leurs rêves.",
+      "presentation_es": "**Contexto** – Desde 2018, la Universidad de Wisconsin–Madison ha ayudado a familias con ingresos bajos a cubrir la matrícula de los estudiantes a través de un programa llamado Bucky’s Tuition Promise.\n\n**Qué pasó** – La universidad anunció una expansión de este programa para incluir a familias que ganan hasta $100,000 al año. Este cambio comienza el próximo otoño y permitirá que más estudiantes de Wisconsin asistan a la universidad sin pagar matrícula.\n\n**Impacto** – Esto ayuda a miles de estudiantes que quizás no podrían pagar la universidad antes. Facilita el acceso a la educación, especialmente con el aumento de costos, y apoya a las familias en todo el estado.\n\n**Qué sigue** – Los estudiantes que vivan en Wisconsin y califiquen deben postular antes del 15 de enero. Deben completar un formulario de ayuda financiera llamado FAFSA para ver si pueden obtener ayuda. La universidad espera que esto anime a más estudiantes a postular y quedarse en Wisconsin.\n\n**Resumen en una frase** – La Bucky’s Tuition Promise de UW–Madison ahora hace que la matrícula universitaria sea gratuita para familias que ganan hasta $100,000, ayudando a más estudiantes de Wisconsin a alcanzar sus sueños.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+      "published": "2026-12-26",
+      "sentiment_score": 0.9,
+      "reasoning": "The expansion of UW–Madison's Bucky’s Tuition Promise program to cover tuition for families earning up to $100,000 annually significantly increases access to higher education for Wisconsin residents, reducing financial barriers and promoting educational equity. This has a broad positive impact on the community by enabling more students to pursue college without the burden of tuition costs, fostering social mobility and inclusion.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_Wisconsin-Families-Earning-100k-or-Less-Can-Send-S.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_everyday_heroes_1e92adf81455",
+      "date": "2026-12-27",
+      "category": "everyday_heroes",
+      "title": "Meet the veterans powering the UN’s biggest emergency aid hub in Dubai",
+      "title_fr": "Rencontrez les vétérans qui animent le plus grand centre d’aide d’urgence de l’ONU à Dubaï",
+      "title_es": "Conoce a los veteranos que impulsan el mayor centro de ayuda de emergencia de la ONU en Dubái",
+      "hook": "From Dubai’s desert hub, a team of experienced aid workers rush lifesaving supplies to the world’s toughest crises.",
+      "hook_fr": "Depuis le désert de Dubaï, une équipe d’experts en aide humanitaire envoie rapidement des secours vitaux dans les crises les plus difficiles.",
+      "hook_es": "Desde el desierto de Dubái, un equipo de expertos en ayuda lleva rápidamente suministros vitales a las crisis más difíciles del mundo.",
+      "presentation": "**Context** – The United Nations runs five emergency aid depots worldwide. The largest one is in Dubai, staffed by people with years of experience working in crisis zones around the globe.\n\n**What happened** – This team of 22 veterans manages a huge warehouse filled with tents, medicines, and other supplies worth up to $30 million. When emergencies happen, like floods in Sri Lanka or conflicts in Gaza, they quickly send aid by trucks and planes. Their work never repeats because every crisis is different.\n\n**Impact** – Thanks to their frontline knowledge and quick action, aid reaches families in need fast—sometimes within hours. The Dubai hub supports two-thirds of all UN emergency responses worldwide and helps save lives during wars, natural disasters, and health emergencies.\n\n**What’s next** – The team continues to find new ways to deliver aid, even when ports close or roads are blocked. They rely on strong partnerships and hope for more funding to keep helping vulnerable people.\n\n**One-sentence takeaway** – Experienced hands in Dubai turn urgent aid requests into lifesaving deliveries every day, proving that in emergencies, speed and heart matter most.",
+      "presentation_fr": "**Contexte** – Les Nations Unies gèrent cinq dépôts d’aide d’urgence dans le monde. Le plus grand se trouve à Dubaï, où travaille une équipe ayant une longue expérience sur le terrain dans les zones de crise.\n\n**Ce qui s’est passé** – Cette équipe de 22 vétérans gère un immense entrepôt rempli de tentes, médicaments et autres fournitures d’une valeur pouvant atteindre 30 millions de dollars. Lorsqu’une urgence survient, comme des inondations au Sri Lanka ou un conflit à Gaza, ils envoient rapidement de l’aide par camion et avion. Leur travail est toujours différent car chaque crise est unique.\n\n**Impact** – Grâce à leur connaissance du terrain et leur rapidité, l’aide arrive vite aux familles dans le besoin, parfois en quelques heures seulement. Le centre de Dubaï soutient les deux tiers des réponses d’urgence de l’ONU dans le monde et aide à sauver des vies lors de guerres, catastrophes naturelles et urgences sanitaires.\n\n**Ce qui suit** – L’équipe continue de trouver de nouvelles façons de livrer l’aide, même lorsque les ports ferment ou que les routes sont bloquées. Ils comptent sur de solides partenariats et espèrent plus de financements pour continuer à aider les populations vulnérables.\n\n**En une phrase** – À Dubaï, des mains expérimentées transforment chaque demande urgente en livraisons vitales, prouvant que dans les urgences, la rapidité et le cœur comptent le plus.",
+      "presentation_es": "**Contexto** – Las Naciones Unidas tienen cinco depósitos de ayuda de emergencia en todo el mundo. El más grande está en Dubái, donde trabaja un equipo con años de experiencia en zonas de crisis.\n\n**Qué pasó** – Este equipo de 22 veteranos administra un enorme almacén lleno de tiendas de campaña, medicinas y otros suministros por un valor de hasta 30 millones de dólares. Cuando ocurren emergencias, como inundaciones en Sri Lanka o conflictos en Gaza, envían ayuda rápidamente por camiones y aviones. Su trabajo nunca es igual porque cada crisis es diferente.\n\n**Impacto** – Gracias a su conocimiento de primera mano y rapidez, la ayuda llega rápido a las familias necesitadas, a veces en cuestión de horas. El centro de Dubái apoya dos tercios de todas las respuestas de emergencia de la ONU y ayuda a salvar vidas durante guerras, desastres naturales y emergencias sanitarias.\n\n**Qué sigue** – El equipo sigue buscando nuevas formas de entregar ayuda, incluso cuando los puertos se cierran o las carreteras están bloqueadas. Dependen de fuertes alianzas y esperan más fondos para seguir ayudando a las personas vulnerables.\n\n**Resumen en una frase** – En Dubái, manos expertas convierten cada pedido urgente en entregas que salvan vidas, demostrando que en emergencias, la rapidez y el corazón son lo más importante.",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "published": "2026-12-26",
+      "sentiment_score": 0.85,
+      "reasoning": "The article highlights the vital, experienced humanitarian team at the UN's largest emergency aid hub in Dubai, whose frontline expertise and rapid logistics enable lifesaving aid to reach crisis zones worldwide, including conflict-affected regions like Gaza and disaster-hit countries like Sri Lanka. Their work has a tangible positive impact on vulnerable populations, demonstrating resilience and innovation amid global challenges such as conflict, funding cuts, and logistical barriers.",
+      "read_time_sec": 62,
+      "photo": {
+        "url": "public/images/news_image_It-is-never-the-same-work-The-field-veterans-behin.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_health_89a5e3566982",
+      "date": "2026-12-27",
+      "category": "health",
+      "title": "Eating Hard Cheeses Can Be Good for Your Heart, New Study Says",
+      "title_fr": "Manger des fromages à pâte dure peut être bon pour votre cœur, selon une nouvelle étude",
+      "title_es": "Comer quesos duros puede ser bueno para tu corazón, dice nuevo estudio",
+      "hook": "New research shows eating moderate amounts of hard cheese can actually help keep your heart healthy!",
+      "hook_fr": "Une nouvelle recherche montre que manger une quantité modérée de fromage à pâte dure peut en fait aider à garder votre cœur en bonne santé !",
+      "hook_es": "¡Nueva investigación muestra que comer cantidades moderadas de queso duro puede ayudar a mantener tu corazón saludable!",
+      "presentation": "**Context** – Many people avoid hard cheeses because they think the fat and salt in them might harm their hearts.\n\n**What happened** – A team from Pennsylvania State University looked at over 50 studies and found that eating small amounts of hard cheese made from cow’s milk does not increase heart disease or diabetes risk.\n\n**Impact** – This means that enjoying about 1 ounce (40 grams) of hard cheese daily can be part of a heart-healthy diet because cheese has special nutrients and fats that help blood vessels and lower blood pressure.\n\n**What's next** – Researchers hope this new information will change how people think about cheese and encourage healthier eating habits without fear of cheese harming the heart.\n\n**One-sentence takeaway** – Eating a little hard cheese every day can be good for your heart and is not something to worry about.\n",
+      "presentation_fr": "**Contexte** – Beaucoup de gens évitent les fromages à pâte dure car ils pensent que les graisses et le sel qu’ils contiennent pourraient nuire à leur cœur.\n\n**Ce qui s’est passé** – Une équipe de l’Université d’État de Pennsylvanie a analysé plus de 50 études et a découvert que manger de petites quantités de fromage à pâte dure fait à partir de lait de vache n’augmente pas le risque de maladies cardiaques ou de diabète.\n\n**Impact** – Cela signifie que déguster environ 40 grammes de fromage à pâte dure par jour peut faire partie d’une alimentation bonne pour le cœur, car le fromage contient des nutriments et des graisses spéciales qui aident les vaisseaux sanguins et abaissent la pression artérielle.\n\n**Prochaines étapes** – Les chercheurs espèrent que cette nouvelle information changera la façon dont les gens pensent au fromage et encouragera des habitudes alimentaires plus saines sans craindre que le fromage nuise au cœur.\n\n**Conclusion en une phrase** – Manger un peu de fromage à pâte dure chaque jour peut être bon pour votre cœur et ne doit pas vous inquiéter.\n",
+      "presentation_es": "**Contexto** – Muchas personas evitan los quesos duros porque creen que la grasa y la sal en ellos podrían dañar su corazón.\n\n**Qué pasó** – Un equipo de la Universidad Estatal de Pensilvania revisó más de 50 estudios y descubrió que comer pequeñas cantidades de queso duro hecho con leche de vaca no aumenta el riesgo de enfermedades cardíacas o diabetes.\n\n**Impacto** – Esto significa que disfrutar unos 40 gramos de queso duro al día puede ser parte de una dieta saludable para el corazón, porque el queso tiene nutrientes y grasas especiales que ayudan a los vasos sanguíneos y reducen la presión arterial.\n\n**Qué sigue** – Los investigadores esperan que esta información cambie la forma en que la gente piensa sobre el queso y fomente hábitos alimenticios más saludables sin miedo a que el queso dañe el corazón.\n\n**Resumen en una frase** – Comer un poco de queso duro cada día puede ser bueno para tu corazón y no es algo por lo que debas preocuparte.\n",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+      "published": "2026-12-26",
+      "sentiment_score": 0.8,
+      "reasoning": "The new research provides a positive, evidence-based update on nutrition, showing that moderate consumption of hard cheese can be part of a heart-healthy diet. This has broad public health implications by potentially improving dietary guidelines and reducing unwarranted fear of cheese, benefiting cardiovascular health on a population scale.",
+      "read_time_sec": 47,
+      "photo": {
+        "url": "public/images/news_image_Eating-Hard-Cheeses-Can-be-Good-for-Your-heart-New.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_environment_68626ae68231",
+      "date": "2026-12-27",
+      "category": "environment",
+      "title": "New powerful turbines boost California wind farm’s clean energy by 9 times",
+      "title_fr": "De nouvelles turbines puissantes multiplient par 9 l’énergie propre du parc éolien californien",
+      "title_es": "Nuevas turbinas potentes multiplican por 9 la energía limpia del parque eólico de California",
+      "hook": "California’s Gonzaga Ridge Wind Farm swaps 161 old turbines for 25 strong ones, powering 120,000 homes with less land.",
+      "hook_fr": "Le parc éolien Gonzaga Ridge en Californie remplace 161 vieilles turbines par 25 puissantes, alimentant 120 000 foyers avec moins d’espace.",
+      "hook_es": "El parque eólico Gonzaga Ridge en California reemplaza 161 turbinas viejas por 25 potentes, alimentando 120,000 hogares con menos espacio.",
+      "presentation": "**Context** – The US wind industry has many old wind turbines from decades ago that produce only small amounts of power. Replacing these old turbines with new, stronger ones is called repowering and can create much more clean energy without needing more land.\n\n**What happened** – In California, the Gonzaga Ridge Wind Farm recently replaced 161 old turbines with just 25 new, powerful turbines. This upgrade increased the farm’s power from 16.5 megawatts to 144 megawatts, enough to power about 120,000 homes. The new turbines also take up less space and include a 50-megawatt energy storage system.\n\n**Impact** – This project shows how repowering can greatly increase clean energy while using less land. It also helps keep wind energy growing in the US even when federal support is uncertain. Using fewer turbines reduces costs and speeds up approval, helping communities and the environment.\n\n**What’s next** – More wind farms could follow this example to upgrade old turbines and add storage. Experts hope new government policies will support these projects so the US can get more clean energy quickly and meet climate goals.\n\n**One-sentence takeaway** – Powerful new turbines at Gonzaga Ridge prove that smarter wind energy can grow fast and clean, using less land to power more homes.\n",
+      "presentation_fr": "**Contexte** – L’industrie éolienne américaine compte de nombreuses vieilles turbines qui produisent peu d’énergie. Remplacer ces anciennes turbines par des modèles plus puissants, appelé « repowering », permet de produire beaucoup plus d’énergie propre sans utiliser plus de terrain.\n\n**Ce qui s’est passé** – En Californie, le parc éolien Gonzaga Ridge a récemment remplacé 161 vieilles turbines par seulement 25 nouvelles turbines puissantes. Cette amélioration a augmenté la puissance de 16,5 mégawatts à 144 mégawatts, assez pour alimenter environ 120 000 foyers. Les nouvelles turbines occupent aussi moins d’espace et incluent un système de stockage d’énergie de 50 mégawatts.\n\n**Impact** – Ce projet montre que le repowering peut augmenter fortement l’énergie propre tout en utilisant moins de terrain. Il aide aussi à faire grandir l’éolien aux États-Unis malgré les incertitudes politiques. Moins de turbines réduit les coûts et accélère les autorisations, aidant les communautés et la nature.\n\n**Ce qui vient** – D’autres parcs éoliens pourraient suivre cet exemple pour moderniser leurs turbines et ajouter du stockage. Les experts espèrent que les nouvelles politiques gouvernementales soutiendront ces projets afin que les États-Unis obtiennent plus d’énergie propre rapidement et atteignent leurs objectifs climatiques.\n\n**Conclusion en une phrase** – Les nouvelles turbines puissantes de Gonzaga Ridge prouvent qu’une énergie éolienne plus intelligente peut grandir vite et proprement, utilisant moins de terrain pour alimenter plus de foyers.\n",
+      "presentation_es": "**Contexto** – La industria eólica de Estados Unidos tiene muchas turbinas antiguas que producen poca energía. Reemplazar estas turbinas viejas por otras nuevas y más potentes, llamado repowering, puede generar mucha más energía limpia sin usar más tierra.\n\n**Qué pasó** – En California, el parque eólico Gonzaga Ridge reemplazó recientemente 161 turbinas viejas por solo 25 turbinas nuevas y potentes. Esta mejora aumentó la capacidad de 16.5 megavatios a 144 megavatios, suficiente para alimentar a unas 120,000 casas. Las nuevas turbinas también ocupan menos espacio e incluyen un sistema de almacenamiento de energía de 50 megavatios.\n\n**Impacto** – Este proyecto muestra que el repowering puede aumentar mucho la energía limpia mientras usa menos tierra. También ayuda a que la energía eólica crezca en Estados Unidos a pesar de la incertidumbre política. Menos turbinas reduce costos y acelera permisos, beneficiando a las comunidades y al medio ambiente.\n\n**Qué sigue** – Más parques eólicos podrían seguir este ejemplo para actualizar turbinas viejas y añadir almacenamiento. Los expertos esperan que nuevas políticas gubernamentales apoyen estos proyectos para que Estados Unidos obtenga más energía limpia rápidamente y cumpla sus metas climáticas.\n\n**Conclusión en una frase** – Las nuevas turbinas potentes de Gonzaga Ridge demuestran que una energía eólica más inteligente puede crecer rápido y limpia, usando menos tierra para alimentar más hogares.\n",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
+      "published": "2026-12-26",
+      "sentiment_score": 0.85,
+      "reasoning": "The article reports a significant recent wind energy project in California that replaced many old turbines with fewer, more powerful ones, greatly increasing clean energy output while using less land. This has a tangible positive environmental impact by boosting renewable energy capacity and efficiency. The story highlights a concrete recent event with broader implications for US wind energy growth and climate action.",
+      "read_time_sec": 69,
+      "photo": {
+        "url": "public/images/news_image_Dont-Count-The-US-Wind-Industry-Out-Yet.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_health_4aa34734ad37",
+      "date": "2026-12-27",
+      "category": "health",
+      "title": "Computer simulations show some light reaches the womb, challenging the idea it's completely dark",
+      "title_fr": "Des simulations montrent que la lumière atteint l’utérus, défiant l’idée qu’il est complètement sombre",
+      "title_es": "Simulaciones muestran que la luz llega al útero, desafiando la idea de que está completamente oscuro",
+      "hook": "New computer models reveal that soft red light can sneak through the belly to reach a developing baby.",
+      "hook_fr": "De nouveaux modèles informatiques révèlent que la lumière rouge douce peut traverser le ventre pour atteindre un bébé en développement.",
+      "hook_es": "Nuevos modelos por computadora revelan que la luz roja suave puede atravesar el vientre y llegar a un bebé en desarrollo.",
+      "presentation": "**Context** – People thought the womb was totally dark because skin, fat, and muscle block light.\n\n**What happened** – Scientists at the University of Waikato used computer simulations to see if light can get through a pregnant woman’s belly to the womb. They found red light can pass through, especially under bright sunlight.\n\n**Impact** – This discovery changes what we know about the womb’s environment and might help us understand how babies develop their senses before birth.\n\n**What's next** – Researchers want to learn if and how the fetus actually notices this light and how it might affect growth.\n\n**One-sentence takeaway** – Bright red light can quietly shine through a mother’s belly, reaching the womb and opening new questions about life before birth.",
+      "presentation_fr": "**Contexte** – On pensait que l’utérus était totalement sombre car la peau, la graisse et les muscles bloquent la lumière.\n\n**Ce qui s’est passé** – Des scientifiques de l’Université de Waikato ont utilisé des simulations informatiques pour voir si la lumière peut traverser le ventre d’une femme enceinte jusqu’à l’utérus. Ils ont découvert que la lumière rouge peut passer, surtout en plein soleil.\n\n**Impact** – Cette découverte change ce que nous savons sur l’environnement de l’utérus et pourrait aider à mieux comprendre comment les bébés développent leurs sens avant la naissance.\n\n**Prochaines étapes** – Les chercheurs veulent savoir si et comment le fœtus perçoit cette lumière et comment cela pourrait influencer sa croissance.\n\n**Résumé en une phrase** – Une lumière rouge brillante peut discrètement traverser le ventre d’une mère, atteindre l’utérus et poser de nouvelles questions sur la vie avant la naissance.",
+      "presentation_es": "**Contexto** – Se pensaba que el útero estaba completamente oscuro porque la piel, la grasa y los músculos bloquean la luz.\n\n**Qué pasó** – Científicos de la Universidad de Waikato usaron simulaciones por computadora para ver si la luz puede atravesar el vientre de una mujer embarazada hasta el útero. Encontraron que la luz roja puede pasar, especialmente bajo la luz solar intensa.\n\n**Impacto** – Este descubrimiento cambia lo que sabemos sobre el ambiente del útero y podría ayudar a entender mejor cómo se desarrollan los sentidos del bebé antes de nacer.\n\n**Qué sigue** – Los investigadores quieren saber si y cómo el feto realmente percibe esta luz y cómo podría afectar su crecimiento.\n\n**Resumen en una frase** – La luz roja brillante puede pasar silenciosamente por el vientre de la madre, llegar al útero y abrir nuevas preguntas sobre la vida antes del nacimiento.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+      "published": "2026-12-26",
+      "sentiment_score": 0.75,
+      "reasoning": "This research provides new scientific insight into fetal development by demonstrating that some visible light, especially red wavelengths, can penetrate the maternal abdomen and reach the womb. This challenges prior assumptions about the fetal environment being completely dark and could have meaningful implications for understanding fetal sensory development and prenatal health.",
+      "read_time_sec": 41,
+      "photo": {
+        "url": "public/images/news_image_Computer-simulations-challenge-the-idea-that-the-w.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-27_environment_0f148521fc28",
+      "date": "2026-12-27",
+      "category": "environment",
+      "title": "Honeybees keep cool together even when some are sick",
+      "title_fr": "Les abeilles restent au frais ensemble même quand certaines sont malades",
+      "title_es": "Las abejas se mantienen frescas juntas incluso cuando algunas están enfermas",
+      "hook": "Honeybees team up to cool their hive, helping each other even when some are weakened by medicine.",
+      "hook_fr": "Les abeilles s'entraident pour rafraîchir leur ruche, même lorsque certaines sont affaiblies par des médicaments.",
+      "hook_es": "Las abejas trabajan en equipo para enfriar la colmena, ayudándose aunque algunas estén debilitadas por medicinas.",
+      "presentation": "**Context** – Honeybees live in busy groups where they work together to keep their hive safe and comfortable, especially by controlling the temperature.\n\n**What happened** – Scientists studied how honeybees fan their wings to cool their hive, even when some bees were given antibiotics that made them weaker. They found that healthy bees helped the weaker ones fan more, so the whole group kept the hive cool.\n\n**Impact** – This shows that honeybees can work as a team to handle problems, keeping their home safe even when some bees are not at their best. It helps us understand how important teamwork is for these important pollinators.\n\n**What's next** – Researchers want to see how other chemicals, like pesticides, affect this teamwork and how bees cope with different challenges in nature.\n\n**One-sentence takeaway** – Honeybee teamwork keeps the hive cool, showing how social insects help each other survive tough times.",
+      "presentation_fr": "**Contexte** – Les abeilles vivent en groupes actifs où elles travaillent ensemble pour garder leur ruche sûre et confortable, notamment en contrôlant la température.\n\n**Ce qui s'est passé** – Des scientifiques ont étudié comment les abeilles ventilent avec leurs ailes pour refroidir la ruche, même quand certaines ont reçu des antibiotiques qui les affaiblissent. Ils ont découvert que les abeilles en bonne santé aidaient les plus faibles à mieux ventiler, maintenant ainsi la fraîcheur de la ruche.\n\n**Impact** – Cela montre que les abeilles peuvent travailler en équipe pour résoudre les problèmes et protéger leur maison, même quand certaines ne sont pas au mieux de leur forme. Cela souligne l'importance du travail collectif pour ces pollinisateurs essentiels.\n\n**Et après** – Les chercheurs veulent étudier comment d'autres produits, comme les pesticides, influencent cette collaboration et comment les abeilles font face à d'autres défis dans la nature.\n\n**Résumé en une phrase** – La coopération des abeilles maintient la ruche fraîche, montrant comment ces insectes sociaux s'entraident pour survivre aux moments difficiles.",
+      "presentation_es": "**Contexto** – Las abejas viven en grupos organizados donde trabajan juntas para mantener su colmena segura y cómoda, especialmente controlando la temperatura.\n\n**Qué pasó** – Científicos estudiaron cómo las abejas abanican sus alas para enfriar la colmena, incluso cuando algunas recibieron antibióticos que las debilitan. Descubrieron que las abejas sanas ayudaban a las débiles a abanicar más, manteniendo fresca la colmena.\n\n**Impacto** – Esto muestra que las abejas pueden trabajar en equipo para enfrentar problemas y proteger su hogar, aunque algunas no estén en su mejor estado. Ayuda a entender la importancia del trabajo en grupo para estos importantes polinizadores.\n\n**Qué sigue** – Los investigadores quieren ver cómo otros químicos, como pesticidas, afectan este trabajo en equipo y cómo las abejas enfrentan diferentes desafíos en la naturaleza.\n\n**Resumen en una frase** – El trabajo en equipo de las abejas mantiene la colmena fresca, mostrando cómo estos insectos sociales se ayudan para sobrevivir tiempos difíciles.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+      "published": "2026-12-26",
+      "sentiment_score": 0.85,
+      "reasoning": "This study reveals how honeybee colonies maintain critical cooling behavior despite some individuals being impaired by antibiotics, demonstrating collective resilience in an ecologically vital pollinator species. The findings have broad implications for understanding social insect adaptability and could inform conservation strategies amid environmental stressors.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Honeybees-maintain-cooling-behavior-even-when-some.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

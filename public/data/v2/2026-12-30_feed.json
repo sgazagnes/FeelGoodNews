@@ -1,0 +1,538 @@
+{
+  "version": 2,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:08:04Z",
+  "category_summaries": {
+    "health": {
+      "en": "Advancements in affordable healthcare technology and growing awareness around mental health are creating hopeful strides in saving lives and improving well-being worldwide.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Innovative efforts around the world are transforming waste into opportunity, empowering communities to protect nature, and reviving ancient trees to nurture greener futures.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Today’s technology news celebrates remarkable breakthroughs in LED innovation, AI-driven agricultural health detection, and groundbreaking Earth science discoveries, showcasing inspiring advances that promise to transform our world.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Yale’s commitment to accessibility shines as it announces free tuition for families earning under $200,000 starting in 2026, promoting educational equity and opportunity.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Today's uplifting space news celebrates groundbreaking discoveries, successful teamwork on the ISS, and stunning cosmic beauty, inspiring wonder and progress in our exploration of the universe.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "Celebrating the joy of creativity and heritage, beloved classic characters like Frankenstein and Dracula will soon enter the public domain, opening exciting new possibilities for art and storytelling.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Everyday Heroes today shine through their heartfelt support for children, courageous lifesaving actions, and heartfelt gratitude bridging generations and cultures.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-b779e2ba61",
+      "kind": "today_news",
+      "question": {
+        "en": "Since 2017, how many IncuNest incubators have been sent to hospitals worldwide?",
+        "fr": "Depuis 2017, combien d'incubateurs IncuNest ont été envoyés dans les hôpitaux du monde entier ?",
+        "es": "Desde 2017, ¿cuántos incubadores IncuNest se han enviado a hospitales en todo el mundo?"
+      },
+      "options": {
+        "en": [
+          "Over 300",
+          "Over 3,000",
+          "Over 30"
+        ],
+        "fr": [
+          "Plus de 300",
+          "Plus de 3 000",
+          "Plus de 30"
+        ],
+        "es": [
+          "Más de 300",
+          "Más de 3,000",
+          "Más de 30"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that over 300 IncuNest incubators have been sent to hospitals in 37 countries since 2017.",
+        "fr": "L'article indique que plus de 300 incubateurs IncuNest ont été envoyés dans des hôpitaux de 37 pays depuis 2017.",
+        "es": "El artículo indica que más de 300 incubadoras IncuNest se han enviado a hospitales en 37 países desde 2017."
+      },
+      "source": "Good News Network",
+      "source_story_url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/"
+    },
+    {
+      "id": "fact-polio-drop",
+      "kind": "factfulness",
+      "question": {
+        "en": "Since the global polio eradication effort began in 1988, wild polio cases have declined by how much?",
+        "fr": "Depuis le lancement de l'éradication mondiale de la polio en 1988, de combien les cas de polio sauvage ont-ils diminué ?",
+        "es": "Desde que comenzó la campaña mundial contra la polio en 1988, ¿cuánto han disminuido los casos salvajes?"
+      },
+      "options": {
+        "en": [
+          "About 50%",
+          "About 80%",
+          "Over 99.9%"
+        ],
+        "fr": [
+          "Environ 50 %",
+          "Environ 80 %",
+          "Plus de 99,9 %"
+        ],
+        "es": [
+          "Un 50 %",
+          "Un 80 %",
+          "Más del 99,9 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Wild polio fell from ~350,000 paralyzed children per year in 1988 to fewer than 100 cases annually — preventing more than 20 million cases of paralysis.",
+        "fr": "La polio sauvage est passée de ~350 000 enfants touchés par an en 1988 à moins de 100 cas, évitant plus de 20 millions de paralysies.",
+        "es": "La polio bajó de ~350.000 casos anuales en 1988 a menos de 100, evitando más de 20 millones de parálisis."
+      },
+      "source": "WHO / Global Polio Eradication Initiative"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-30_health_e6d890900a23",
+      "date": "2026-12-30",
+      "category": "health",
+      "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+      "title_fr": "De nouveaux incubateurs peu coûteux ont sauvé des milliers de nouveau-nés dans 37 pays",
+      "title_es": "Nuevos incubadoras de bajo costo han salvado a miles de recién nacidos en 37 países",
+      "hook": "A simple, low-cost incubator is now saving thousands of tiny babies in hospitals across 37 countries.",
+      "hook_fr": "Un incubateur simple et peu coûteux sauve maintenant des milliers de tout-petits dans des hôpitaux de 37 pays.",
+      "hook_es": "Un incubadora simple y económica está salvando a miles de bebés pequeñitos en hospitales de 37 países.",
+      "presentation": "**Context** – Many premature babies need special help to stay warm and healthy, but hospitals in poorer countries often can’t afford expensive incubators.\n\n**What happened** – A new, portable incubator called the IncuNest was created to be cheap, use little energy, and easy to move. Since 2017, over 300 IncuNests have been sent to hospitals in 37 countries like India and Senegal.\n\n**Impact** – These incubators have helped more than 5,000 premature babies survive by keeping them warm and safe, where before they might have had no proper care.\n\n**What's next** – The team behind IncuNest will keep making and sending more incubators to save even more newborns around the world.\n\n**One-sentence takeaway** – A smart, affordable incubator is giving thousands of tiny babies a stronger start in life across many countries.",
+      "presentation_fr": "**Contexte** – Beaucoup de bébés prématurés ont besoin d’aide spéciale pour rester au chaud et en bonne santé, mais les hôpitaux des pays pauvres ne peuvent souvent pas se permettre des incubateurs coûteux.\n\n**Ce qui s'est passé** – Un nouvel incubateur portable appelé IncuNest a été créé pour être bon marché, consommer peu d’énergie et facile à transporter. Depuis 2017, plus de 300 IncuNest ont été envoyés dans des hôpitaux de 37 pays comme l’Inde et le Sénégal.\n\n**Impact** – Ces incubateurs ont aidé plus de 5 000 bébés prématurés à survivre en les gardant au chaud et en sécurité, alors qu’avant ils n’avaient pas de soins adaptés.\n\n**Prochaines étapes** – L’équipe derrière IncuNest continuera à fabriquer et à distribuer plus d’incubateurs pour sauver encore plus de nouveau-nés dans le monde.\n\n**Résumé en une phrase** – Un incubateur intelligent et abordable offre à des milliers de bébés prématurés un meilleur départ dans la vie dans de nombreux pays.",
+      "presentation_es": "**Contexto** – Muchos bebés prematuros necesitan ayuda especial para mantenerse calientes y saludables, pero los hospitales en países pobres a menudo no pueden pagar incubadoras caras.\n\n**Qué pasó** – Se creó una nueva incubadora portátil llamada IncuNest, que es barata, consume poca energía y es fácil de transportar. Desde 2017, más de 300 IncuNest se han enviado a hospitales en 37 países como India y Senegal.\n\n**Impacto** – Estas incubadoras han ayudado a más de 5,000 bebés prematuros a sobrevivir al mantenerlos calientes y seguros, donde antes no tenían cuidado adecuado.\n\n**Qué sigue** – El equipo detrás de IncuNest seguirá fabricando y enviando más incubadoras para salvar a más recién nacidos en todo el mundo.\n\n**Resumen en una frase** – Una incubadora inteligente y asequible está dando a miles de bebés prematuros un mejor comienzo en la vida en muchos países.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a tangible medical innovation—a low-cost, portable incubator—that has saved thousands of premature infants across 37 countries, addressing critical healthcare challenges in low and middle-income regions with significant real-world impact.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_New-Low-Cost-Incubators-Have-Saved-Thousands-of-Ne.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_environment_5fba11724401",
+      "date": "2026-12-30",
+      "category": "environment",
+      "title": "WasteBar turns cigarette butts into tasty treats in the Netherlands",
+      "title_fr": "WasteBar transforme les mégots de cigarette en délicieuses friandises aux Pays-Bas",
+      "title_es": "WasteBar convierte colillas de cigarrillos en deliciosos bocados en los Países Bajos",
+      "hook": "In the Netherlands, collecting cigarette butts can now earn you delicious mini pancakes called poffertjes!",
+      "hook_fr": "Aux Pays-Bas, ramasser des mégots de cigarette vous rapporte maintenant de mini crêpes savoureuses appelées poffertjes !",
+      "hook_es": "En los Países Bajos, recoger colillas de cigarrillos ahora te puede ganar mini panqueques llamados poffertjes.",
+      "presentation": "**Context** – The Netherlands throws away billions of cigarette butts every year, which harm the environment because they take a long time to break down and pollute soil and water.\n\n**What happened** – WasteBar, a small mobile cart, started giving out food and drinks like poffertjes (mini Dutch pancakes) in exchange for cigarette butts and cans. This project began in 2026 and works with artists and recycling groups to turn collected waste into new products.\n\n**Impact** – This idea makes cleaning up litter feel rewarding instead of thankless. People pick up cigarette butts to get snacks, which helps keep streets cleaner and educates them about recycling and pollution.\n\n**What's next** – WasteBar plans to collect one million cigarette butts to create recycled benches or garden sets, continuing to encourage people to clean up and recycle.\n\n**One-sentence takeaway** – A tasty swap turns harmful cigarette trash into cleaner streets and new recycled creations in the Netherlands.",
+      "presentation_fr": "**Contexte** – Les Pays-Bas jettent chaque année des milliards de mégots de cigarette, qui polluent l’environnement car ils mettent longtemps à se décomposer et contaminent le sol et l'eau.\n\n**Ce qui s’est passé** – WasteBar, un petit chariot mobile, donne de la nourriture et des boissons comme des poffertjes (mini crêpes hollandaises) en échange de mégots de cigarette et de canettes. Ce projet a commencé en 2026 et travaille avec des artistes et des groupes de recyclage pour transformer les déchets collectés en nouveaux objets.\n\n**Impact** – Cette idée rend le nettoyage des déchets gratifiant plutôt que sans récompense. Les gens ramassent les mégots pour obtenir des snacks, ce qui aide à garder les rues plus propres et les sensibilise au recyclage et à la pollution.\n\n**À venir** – WasteBar prévoit de collecter un million de mégots pour fabriquer des bancs ou des ensembles de jardin recyclés, continuant à encourager le nettoyage et le recyclage.\n\n**Résumé en une phrase** – Un échange gourmand transforme les mégots de cigarette en rues plus propres et en créations recyclées aux Pays-Bas.",
+      "presentation_es": "**Contexto** – Los Países Bajos desechan miles de millones de colillas cada año, que dañan el ambiente porque tardan mucho en descomponerse y contaminan el suelo y el agua.\n\n**Qué pasó** – WasteBar, un pequeño carrito móvil, ofrece comida y bebida como poffertjes (mini panqueques holandeses) a cambio de colillas y latas. Este proyecto comenzó en 2026 y trabaja con artistas y grupos de reciclaje para transformar los desechos recogidos en nuevos productos.\n\n**Impacto** – Esta idea hace que limpiar basura sea gratificante en lugar de ingrato. La gente recoge colillas para obtener snacks, ayudando a mantener las calles más limpias y aprendiendo sobre reciclaje y contaminación.\n\n**Qué sigue** – WasteBar planea recoger un millón de colillas para crear bancos o juegos de jardín reciclados, continuando con la motivación para limpiar y reciclar.\n\n**Conclusión en una frase** – Un intercambio sabroso convierte la basura dañina de colillas en calles más limpias y nuevas creaciones recicladas en los Países Bajos.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "This story describes a concrete, recent initiative in the Netherlands that incentivizes litter cleanup by exchanging cigarette butts—an environmentally harmful waste—for food, thereby reducing pollution and educating the public. It has tangible positive environmental impact, meaningful scope beyond a private or viral anecdote, and substance with clear context and measurable outcomes.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_WasteBar-turns-cigarette-butt-waste-into-food-curr.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_technology_d437d2a1af64",
+      "date": "2026-12-30",
+      "category": "technology",
+      "title": "Scientists create 'impossible' LED that shines pure light from tiny particles",
+      "title_fr": "Les scientifiques créent une LED « impossible » qui émet une lumière pure à partir de minuscules particules",
+      "title_es": "Científicos crean un LED “imposible” que emite luz pura desde diminutas partículas",
+      "hook": "A new LED breakthrough uses tiny antennas to power light from particles once thought unusable, promising better cancer detection and faster data.",
+      "hook_fr": "Une nouvelle avancée LED utilise de petites antennes pour alimenter la lumière de particules autrefois inutilisables, promettant un meilleur dépistage du cancer et des données plus rapides.",
+      "hook_es": "Un nuevo avance en LEDs usa antenas diminutas para activar luz en partículas antes inutilizables, prometiendo mejor detección de cáncer y datos más rápidos.",
+      "presentation": "**Context** – Scientists at the University of Cambridge have worked on tiny particles called lanthanide-doped nanoparticles that give off very pure light but couldn’t be powered by electricity before.\n\n**What happened** – Using special molecular antennas, researchers made these particles emit light when electricity is applied, creating the world’s first LEDs from these materials. This discovery was announced in 2024 by Cambridge’s Cavendish Laboratory.\n\n**Impact** – The new LEDs produce very pure near-infrared light that can shine deep inside the body, helping doctors detect cancer or see tissues better. They also could improve how we send information quickly using light.\n\n**What's next** – Scientists plan to improve the LED’s efficiency and explore using other insulating particles with this antenna method to create new types of light-based devices.\n\n**One-sentence takeaway** – Tiny molecular antennas have unlocked a way to power impossible particles, opening a new world of clearer medical images and faster data using pure light.",
+      "presentation_fr": "**Contexte** – Des scientifiques de l’Université de Cambridge ont étudié de minuscules particules appelées nanoparticules dopées aux lanthanides qui émettent une lumière très pure mais ne pouvaient pas être alimentées par électricité auparavant.\n\n**Ce qui s'est passé** – Grâce à des antennes moléculaires spéciales, les chercheurs ont fait émettre de la lumière à ces particules quand on leur applique de l’électricité, créant ainsi les toutes premières LED à base de ces matériaux. Cette découverte a été annoncée en 2024 par le laboratoire Cavendish de Cambridge.\n\n**Impact** – Ces nouvelles LED produisent une lumière proche infrarouge très pure capable de pénétrer profondément dans le corps, aidant les médecins à détecter le cancer ou à mieux voir les tissus. Elles pourraient aussi améliorer la rapidité de transmission des informations par la lumière.\n\n**Prochaines étapes** – Les scientifiques veulent augmenter l’efficacité des LED et explorer l’utilisation d’autres particules isolantes avec cette méthode d’antenne pour créer de nouveaux appareils optiques.\n\n**Résumé en une phrase** – De minuscules antennes moléculaires ont permis d’alimenter des particules « impossibles », ouvrant un nouveau monde d’images médicales plus nettes et de données plus rapides grâce à une lumière pure.",
+      "presentation_es": "**Contexto** – Científicos de la Universidad de Cambridge trabajaron con partículas diminutas llamadas nanopartículas dopadas con lantánidos que emiten luz muy pura pero antes no podían ser alimentadas con electricidad.\n\n**Qué pasó** – Usando antenas moleculares especiales, los investigadores lograron que estas partículas emitieran luz al aplicar electricidad, creando los primeros LEDs del mundo con estos materiales. El anuncio fue en 2024 por el Laboratorio Cavendish de Cambridge.\n\n**Impacto** – Los nuevos LEDs producen luz infrarroja cercana muy pura que puede penetrar profundo en el cuerpo, ayudando a los médicos a detectar cáncer o ver tejidos mejor. También podrían mejorar la velocidad de transmisión de datos usando luz.\n\n**Qué sigue** – Los científicos planean mejorar la eficiencia del LED y explorar el uso de otras partículas aislantes con este método de antenas para crear nuevos dispositivos ópticos.\n\n**Conclusión en una frase** – Pequeñas antenas moleculares han desbloqueado la forma de alimentar partículas “imposibles”, abriendo un mundo nuevo de imágenes médicas más claras y datos más rápidos con luz pura.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "published": "2026-12-29",
+      "sentiment_score": 0.9,
+      "reasoning": "This breakthrough enables electrically powering previously unusable nanoparticles to emit exceptionally pure near-infrared light, unlocking new possibilities in medical imaging, cancer detection, and high-speed optical communications. The discovery has broad real-world impact beyond academia, offering tangible benefits in healthcare and data transmission, and represents a significant advancement in optoelectronics technology.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_The-impossible-LED-breakthrough-that-could-change-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_human_rights_8b7370ccb90c",
+      "date": "2026-12-30",
+      "category": "human_rights",
+      "title": "Yale to offer free tuition to families earning under $200,000 starting in 2026",
+      "title_fr": "Yale offrira la gratuité des frais de scolarité aux familles gagnant moins de 200 000 $ à partir de 2026",
+      "title_es": "Yale ofrecerá matrícula gratuita a familias con ingresos inferiores a 200,000 dólares a partir de 2026",
+      "hook": "Starting in 2026, Yale will make college free for many families, opening doors for thousands of students to follow their dreams.",
+      "hook_fr": "À partir de 2026, Yale rendra l'université gratuite pour de nombreuses familles, ouvrant la voie à des milliers d'étudiants pour réaliser leurs rêves.",
+      "hook_es": "Desde 2026, Yale hará la universidad gratis para muchas familias, abriendo puertas a miles de estudiantes para seguir sus sueños.",
+      "presentation": "**Context** – Yale University is one of the top schools in the United States, but tuition has been very expensive, making it hard for many families to afford.\n\n**What happened** – Beginning in the 2026-2027 school year, Yale will no longer charge tuition for families earning less than $200,000 a year. For families making under $100,000, Yale will also pay for housing, meals, and other costs.\n\n**Impact** – This change means about half of American families with school-aged children could send their kids to Yale without paying tuition. It removes a big money barrier so more students can access a top education based on their talent, not their family’s income.\n\n**What's next** – Other top universities like Harvard and MIT have made similar moves, so this could encourage more schools to make college more affordable. Students and families will have more choices and hope for the future.\n\n**One-sentence takeaway** – Yale’s new free tuition plan is a big step toward making elite college education fair and possible for many more families.\n",
+      "presentation_fr": "**Contexte** – L'université de Yale est l'une des meilleures écoles des États-Unis, mais les frais de scolarité étaient très élevés, ce qui rendait difficile l'accès pour beaucoup de familles.\n\n**Ce qui s'est passé** – À partir de l'année scolaire 2026-2027, Yale ne facturera plus les frais de scolarité aux familles gagnant moins de 200 000 $ par an. Pour les familles gagnant moins de 100 000 $, Yale couvrira aussi le logement, les repas et d'autres coûts.\n\n**Impact** – Ce changement signifie qu'environ la moitié des familles américaines avec des enfants en âge d'aller à l'école pourraient envoyer leurs enfants à Yale sans payer de frais. Cela enlève un grand obstacle financier pour que plus d'étudiants puissent accéder à une éducation de qualité basée sur leur talent, pas sur le revenu de leur famille.\n\n**À venir** – D'autres universités prestigieuses comme Harvard et MIT ont fait des démarches similaires, ce qui pourrait encourager plus d'écoles à rendre l'université plus abordable. Les étudiants et les familles auront plus de choix et d'espoir pour l'avenir.\n\n**Résumé en une phrase** – Le nouveau plan de Yale pour la gratuité des frais de scolarité est un grand pas vers une éducation universitaire équitable et accessible à beaucoup plus de familles.\n",
+      "presentation_es": "**Contexto** – La Universidad de Yale es una de las mejores escuelas en Estados Unidos, pero la matrícula ha sido muy cara, dificultando el acceso para muchas familias.\n\n**Qué pasó** – A partir del año académico 2026-2027, Yale no cobrará matrícula a familias que ganen menos de 200,000 dólares al año. Para familias con ingresos menores a 100,000 dólares, Yale cubrirá también la vivienda, las comidas y otros gastos.\n\n**Impacto** – Este cambio significa que aproximadamente la mitad de las familias estadounidenses con hijos en edad escolar podrían enviar a sus hijos a Yale sin pagar matrícula. Esto elimina una gran barrera financiera para que más estudiantes puedan acceder a una educación de primera basada en su talento, no en los ingresos familiares.\n\n**Qué sigue** – Otras universidades prestigiosas como Harvard y MIT han hecho movimientos similares, lo que podría animar a más escuelas a hacer la universidad más accesible. Los estudiantes y familias tendrán más opciones y esperanza para el futuro.\n\n**Conclusión en una frase** – El nuevo plan de Yale para matrícula gratuita es un gran paso para hacer la educación universitaria de élite justa y posible para muchas más familias.\n",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "Yale's decision to offer free tuition and cover full costs for families earning under $200,000 significantly improves accessibility to elite higher education, promoting equity and opportunity for a large portion of American families. This concrete policy change has broad societal impact by reducing financial barriers and advancing educational justice.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Yale-will-offer-free-tuition-to-families-earning-u.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_space_941c890cf22d",
+      "date": "2026-12-30",
+      "category": "space",
+      "title": "The top 10 astronomical discoveries of 2026",
+      "title_fr": "Les 10 plus grandes découvertes astronomiques de 2026",
+      "title_es": "Los 10 mayores descubrimientos astronómicos de 2026",
+      "hook": "From record-breaking galaxies to star-speed records, 2026 unveiled the universe’s most amazing secrets yet.",
+      "hook_fr": "De galaxies record aux étoiles ultra-rapides, 2026 a dévoilé les secrets les plus étonnants de l’univers.",
+      "hook_es": "De galaxias récord a estrellas veloces, 2026 reveló los secretos más asombrosos del universo.",
+      "presentation": "**Context** – In 2026, astronomers used powerful new telescopes and space missions to explore the universe like never before.\n\n**What happened** – The Vera C. Rubin Observatory discovered tens of thousands of new asteroids and a possible dwarf planet far beyond Pluto. The James Webb Space Telescope found the most distant galaxy ever seen and studied mysterious 'little red dots' that might be newborn black holes. Scientists also uncovered a star moving faster than any other near our galaxy’s center, and found sugar molecules in space for the first time. Other discoveries included unusual galaxies missing stars or dark matter, and a possible exomoon that turned out to be a planet.\n\n**Impact** – These discoveries help us understand how galaxies and stars formed, how black holes grow, and even how the building blocks of life might exist throughout space. They challenge old ideas and open new mysteries about our cosmic past and future.\n\n**What's next** – In 2027, new missions like the ESA’s PLATO telescope will search for smaller moons around other planets. Scientists will continue studying the universe’s earliest galaxies and black holes, and explore how our Milky Way grew by merging with other galaxies.\n\n**One-sentence takeaway** – 2026 was a landmark year that revealed the universe’s vast wonders, from tiny sugar molecules in space to the fastest star zooming around a black hole.",
+      "presentation_fr": "**Contexte** – En 2026, les astronomes ont utilisé de puissants télescopes et missions spatiales pour explorer l’univers comme jamais auparavant.\n\n**Ce qui s’est passé** – L’Observatoire Vera C. Rubin a découvert des dizaines de milliers de nouveaux astéroïdes et une possible planète naine au-delà de Pluton. Le télescope spatial James Webb a trouvé la galaxie la plus lointaine jamais vue et étudié des « petits points rouges » mystérieux qui pourraient être des trous noirs en formation. Les scientifiques ont aussi découvert une étoile se déplaçant plus vite que toutes les autres près du centre de notre galaxie, et trouvé pour la première fois des molécules de sucre dans l’espace. D’autres découvertes ont révélé des galaxies étranges sans étoiles ni matière noire, ainsi qu’une exolune probable qui s’est avérée être une planète.\n\n**Impact** – Ces découvertes nous aident à comprendre comment les galaxies et les étoiles se sont formées, comment les trous noirs grandissent, et même comment les bases de la vie pourraient exister dans tout l’espace. Elles remettent en cause les anciennes idées et ouvrent de nouveaux mystères sur notre passé et futur cosmiques.\n\n**Et ensuite** – En 2027, de nouvelles missions comme le télescope PLATO de l’ESA chercheront des lunes plus petites autour d’autres planètes. Les scientifiques continueront d’étudier les premières galaxies et trous noirs, et comment notre Voie lactée a grandi en fusionnant avec d’autres galaxies.\n\n**Message clé** – 2026 fut une année marquante qui a révélé les merveilles de l’univers, des petites molécules de sucre dans l’espace à l’étoile la plus rapide tournant autour d’un trou noir.",
+      "presentation_es": "**Contexto** – En 2026, los astrónomos usaron telescopios y misiones espaciales poderosas para explorar el universo como nunca antes.\n\n**Qué pasó** – El Observatorio Vera C. Rubin descubrió decenas de miles de asteroides nuevos y un posible planeta enano más allá de Plutón. El telescopio espacial James Webb encontró la galaxia más distante vista hasta ahora y estudió los misteriosos 'puntos rojos' que podrían ser agujeros negros recién formados. También descubrieron una estrella que se mueve más rápido que ninguna otra cerca del centro de nuestra galaxia, y encontraron azúcar en el espacio por primera vez. Otras sorpresas incluyeron galaxias inusuales sin estrellas o materia oscura, y una posible exoluna que resultó ser un planeta.\n\n**Impacto** – Estos descubrimientos nos ayudan a entender cómo se formaron las galaxias y estrellas, cómo crecen los agujeros negros, e incluso cómo los ingredientes básicos de la vida podrían estar en todo el espacio. Rompen ideas antiguas y abren nuevos misterios sobre nuestro pasado y futuro cósmicos.\n\n**Qué sigue** – En 2027, nuevas misiones como el telescopio PLATO de la ESA buscarán lunas más pequeñas en otros planetas. Los científicos seguirán estudiando las galaxias y agujeros negros más antiguos, y cómo la Vía Láctea creció al fusionarse con otras galaxias.\n\n**Conclusión en una frase** – 2026 fue un año clave que mostró las maravillas del universo, desde pequeñas moléculas de azúcar en el espacio hasta la estrella más rápida orbitando un agujero negro.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "published": "2026-12-29",
+      "sentiment_score": 0.9,
+      "reasoning": "The article details multiple groundbreaking astronomical discoveries in 2026 with significant scientific impact, including new celestial objects, insights into galaxy formation, and clues about the origins of life, all based on recent concrete events and observations from major telescopes and missions.",
+      "read_time_sec": 75,
+      "photo": {
+        "url": "public/images/news_image_The-top-10-astronomical-discoveries-of-2026.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_culture_e63a7d50da8a",
+      "date": "2026-12-30",
+      "category": "culture",
+      "title": "Happy Public Domain Day! Classic Monsters Like Frankenstein and Dracula Become Free to Use in 2027",
+      "title_fr": "Joyeuse Journée du Domaine Public ! Les Monstres Classiques Comme Frankenstein et Dracula Libérés en 2027",
+      "title_es": "¡Feliz Día del Dominio Público! Clásicos Como Frankenstein y Drácula Serán Libres en 2027",
+      "hook": "Starting 2027, iconic 1931 films like Frankenstein and Dracula will be free for everyone to enjoy and create from!",
+      "hook_fr": "À partir de 2027, les films emblématiques de 1931 comme Frankenstein et Dracula seront libres à utiliser pour tous !",
+      "hook_es": "Desde 2027, películas icónicas de 1931 como Frankenstein y Drácula serán libres para que todos las disfruten y creen a partir de ellas.",
+      "presentation": "**Context** – Every year, copyrights on old films, books, songs, and artworks expire, allowing the public to use them freely. In 2027, works from 1931 and sound recordings from 1926 will enter the public domain.\n\n**What happened** – On January 1, 2027, famous 1931 films such as Universal Pictures’ Frankenstein and Dracula will become free for anyone to use. These films helped create the horror movie genre and starred Boris Karloff and Béla Lugosi as the monsters. Other works like jazz songs, cookbooks, paintings, and statues will also become public domain.\n\n**Impact** – This means people can now watch, share, remake, or even build new stories based on these classic works without asking permission. It opens doors to creativity and helps us connect with history, especially the fears and hopes of people during the Great Depression.\n\n**What's next** – Artists, filmmakers, writers, and musicians can start using these stories and images freely. We might see new movies, books, art, or music inspired by these famous characters and works.\n\n**One-sentence takeaway** – In 2027, the spooky legends of Frankenstein and Dracula will be free for everyone to bring back to life in new and exciting ways!",
+      "presentation_fr": "**Contexte** – Chaque année, les droits d’auteur sur d’anciens films, livres, chansons et œuvres d’art expirent, permettant au public de les utiliser librement. En 2027, les œuvres de 1931 et les enregistrements sonores de 1926 entreront dans le domaine public.\n\n**Ce qui s’est passé** – Le 1er janvier 2027, des films célèbres de 1931 comme Frankenstein et Dracula de Universal Pictures deviendront libres d’utilisation. Ces films ont aidé à créer le genre du film d’horreur et ont mis en vedette Boris Karloff et Béla Lugosi en monstres. D’autres œuvres comme des chansons de jazz, des livres de cuisine, des peintures et des statues seront aussi dans le domaine public.\n\n**Impact** – Cela signifie que les gens peuvent désormais regarder, partager, refaire ou même créer de nouvelles histoires à partir de ces œuvres classiques sans demander de permission. Cela ouvre des portes à la créativité et nous aide à nous connecter avec l’histoire, surtout les peurs et espoirs des gens pendant la Grande Dépression.\n\n**Prochaines étapes** – Artistes, cinéastes, écrivains et musiciens peuvent commencer à utiliser librement ces histoires et images. Nous pourrions voir de nouveaux films, livres, arts ou musiques inspirés par ces personnages et œuvres célèbres.\n\n**Résumé en une phrase** – En 2027, les légendes effrayantes de Frankenstein et Dracula seront libres pour que tous puissent les faire revivre de manière nouvelle et passionnante !",
+      "presentation_es": "**Contexto** – Cada año, los derechos de autor sobre películas, libros, canciones y obras de arte antiguas expiran, permitiendo que el público las use libremente. En 2027, las obras de 1931 y las grabaciones sonoras de 1926 entrarán en el dominio público.\n\n**Qué pasó** – El 1 de enero de 2027, películas famosas de 1931 como Frankenstein y Drácula de Universal Pictures se volverán libres para que cualquiera las use. Estas películas ayudaron a crear el género de horror y protagonizaron Boris Karloff y Béla Lugosi como los monstruos. Otras obras como canciones de jazz, libros de cocina, pinturas y estatuas también serán de dominio público.\n\n**Impacto** – Esto significa que la gente podrá ver, compartir, rehacer o incluso crear nuevas historias basadas en estas obras clásicas sin pedir permiso. Abre puertas a la creatividad y nos conecta con la historia, especialmente los miedos y esperanzas de las personas durante la Gran Depresión.\n\n**Qué sigue** – Artistas, cineastas, escritores y músicos pueden comenzar a usar libremente estas historias e imágenes. Podríamos ver nuevas películas, libros, arte o música inspirados en estos personajes y obras famosas.\n\n**Conclusión en una frase** – En 2027, las leyendas espeluznantes de Frankenstein y Drácula estarán libres para que todos las revivan de formas nuevas y emocionantes.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.85,
+      "reasoning": "The expiration of copyrights on culturally significant works from 1931 enables free public access and creative reuse, enriching cultural heritage and fostering new artistic expression on a broad scale.",
+      "read_time_sec": 65,
+      "photo": {
+        "url": null,
+        "source": "editorial",
+        "mode": "editorial"
+      }
+    },
+    {
+      "id": "2026-12-30_everyday_heroes_7a588a33e110",
+      "date": "2026-12-30",
+      "category": "everyday_heroes",
+      "title": "San Francisco Giants’ Jung Hoo Lee turns 149 hits into $18,600 for kids with disabilities",
+      "title_fr": "Jung Hoo Lee des Giants de San Francisco transforme 149 coups sûrs en 18 600 $ pour les enfants handicapés",
+      "title_es": "Jung Hoo Lee de los Giants de San Francisco convierte 149 hits en $18,600 para niños con discapacidades",
+      "hook": "Every hit by Giants’ Jung Hoo Lee helped raise thousands for children’s rehab programs in South Korea.",
+      "hook_fr": "Chaque coup sûr de Jung Hoo Lee des Giants a aidé à récolter des milliers pour les programmes de rééducation pour enfants en Corée du Sud.",
+      "hook_es": "Cada hit de Jung Hoo Lee ayudó a recaudar miles para programas de rehabilitación infantil en Corea del Sur.",
+      "presentation": "**Context** – Jung Hoo Lee is an outfielder for the San Francisco Giants baseball team. He promised to donate money for each hit he made during the 2023 season to support children with disabilities.\n\n**What happened** – Last season, Lee had 149 hits, including 10 home runs. He donated about $75 for each hit and an extra amount for home runs. Altogether, he gave more than $18,600 to a rehabilitation hospital in Seoul that helps kids with disabilities.\n\n**Impact** – Lee’s donations help the Purme Foundation Nexon Children’s Rehabilitation Hospital provide special therapies like robotic treatment to children. His support encourages others to donate too, making a big difference in many young lives.\n\n**What's next** – Lee will keep supporting the hospital and hopes to inspire more fans and companies to join the cause. He plans to work even harder next season to help children achieve their dreams.\n\n**One-sentence takeaway** – Jung Hoo Lee’s baseball hits have become a powerful way to support children’s health and hope in South Korea.",
+      "presentation_fr": "**Contexte** – Jung Hoo Lee est un voltigeur des Giants de San Francisco. Il a promis de faire un don pour chaque coup sûr réalisé lors de la saison 2023 afin de soutenir les enfants handicapés.\n\n**Ce qui s'est passé** – La saison dernière, Lee a réalisé 149 coups sûrs, dont 10 coups de circuit. Il a donné environ 75 $ pour chaque coup sûr et un montant supplémentaire pour les coups de circuit. Au total, il a offert plus de 18 600 $ à un hôpital de rééducation à Séoul qui aide les enfants handicapés.\n\n**Impact** – Les dons de Lee aident l'hôpital Purme Foundation Nexon à offrir des thérapies spéciales comme le traitement robotique aux enfants. Son soutien encourage d'autres personnes à faire des dons, ce qui change la vie de nombreux jeunes.\n\n**À venir** – Lee continuera à soutenir l'hôpital et espère inspirer plus de fans et d'entreprises à rejoindre la cause. Il prévoit de travailler encore plus dur la saison prochaine pour aider les enfants à réaliser leurs rêves.\n\n**Une phrase clé** – Les coups sûrs de Jung Hoo Lee sont devenus un moyen puissant de soutenir la santé et l’espoir des enfants en Corée du Sud.",
+      "presentation_es": "**Contexto** – Jung Hoo Lee es jardinero de los Giants de San Francisco. Prometió donar dinero por cada hit que hiciera durante la temporada 2023 para apoyar a niños con discapacidades.\n\n**Qué pasó** – La temporada pasada, Lee conectó 149 hits, incluyendo 10 jonrones. Donó alrededor de $75 por cada hit y una cantidad extra por jonrones. En total, regaló más de $18,600 a un hospital de rehabilitación en Seúl que ayuda a niños con discapacidades.\n\n**Impacto** – Las donaciones de Lee ayudan al hospital Purme Foundation Nexon a ofrecer terapias especiales como tratamientos robóticos a los niños. Su apoyo inspira a otros a donar, cambiando la vida de muchos niños.\n\n**Qué sigue** – Lee seguirá apoyando el hospital y espera motivar a más fanáticos y empresas a unirse a la causa. Planea esforzarse aún más la próxima temporada para ayudar a los niños a cumplir sus sueños.\n\n**Una frase clave** – Los hits de Jung Hoo Lee se han convertido en una poderosa forma de apoyar la salud y esperanza de los niños en Corea del Sur.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.9,
+      "reasoning": "A professional athlete's sustained charitable commitment generates significant funding and awareness for a rehabilitation center supporting children with disabilities, demonstrating impactful community solidarity and inspiring broader public and corporate support.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_San-Francisco-Giants-Outfielder-Turns-2026-Hits-In.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_health_df4dbcf760e6",
+      "date": "2026-12-30",
+      "category": "health",
+      "title": "Living with OCD: The truth behind intrusive thoughts and why we need to talk about them",
+      "title_fr": "Vivre avec le TOC : La vérité sur les pensées intrusives et pourquoi il faut en parler",
+      "title_es": "Vivir con TOC: La verdad sobre los pensamientos intrusivos y por qué debemos hablar de ellos",
+      "hook": "OCD isn’t just neatness—it’s a daily battle with scary thoughts that need understanding and kindness.",
+      "hook_fr": "Le TOC n’est pas qu’une question d’ordre, c’est un combat quotidien contre des pensées effrayantes qui demandent compréhension et bienveillance.",
+      "hook_es": "El TOC no es solo orden, es una lucha diaria contra pensamientos aterradores que necesitan comprensión y cariño.",
+      "presentation": "**Context** – Many people think OCD is just about being neat, but it actually means having upsetting, repeated thoughts called intrusive thoughts that feel very real and scary.\n\n**What happened** – Meghan Cook, diagnosed with Checking and Harm OCD at 21, shares how these thoughts affect her daily life, making her check locks and appliances over and over and causing big worries about being a bad person.\n\n**Impact** – Meghan’s story helps us see that OCD is more than a stereotype—it’s a serious struggle that many face, often misunderstood, which can stop people from asking for help or talking openly.\n\n**What's next** – By sharing real stories like Meghan’s, we can break the silence and stigma around OCD, encouraging more people to understand it and seek support.\n\n**One-sentence takeaway** – Living with OCD means facing frightening thoughts every day, but talking about them helps make life a little easier and kinder.",
+      "presentation_fr": "**Contexte** – Beaucoup pensent que le TOC concerne seulement la propreté, mais c’est en réalité des pensées répétées et gênantes, appelées pensées intrusives, qui paraissent très réelles et effrayantes.\n\n**Ce qui s’est passé** – Meghan Cook, diagnostiquée avec un TOC de vérification et de peur de faire du mal à 21 ans, raconte comment ces pensées affectent sa vie quotidienne, la poussant à vérifier serrures et appareils encore et encore, avec la peur d’être une mauvaise personne.\n\n**Impact** – L’histoire de Meghan montre que le TOC est plus qu’un stéréotype – c’est une lutte sérieuse que beaucoup vivent, souvent mal comprise, ce qui empêche de demander de l’aide ou d’en parler ouvertement.\n\n**À venir** – En partageant des histoires vraies comme celle de Meghan, on peut briser le silence et la stigmatisation autour du TOC, encourageant plus de compréhension et de soutien.\n\n**Une phrase clé** – Vivre avec le TOC, c’est affronter chaque jour des pensées effrayantes, mais en parler rend la vie un peu plus facile et plus douce.",
+      "presentation_es": "**Contexto** – Muchas personas creen que el TOC solo trata sobre ser ordenado, pero en realidad son pensamientos repetidos y molestos llamados pensamientos intrusivos que se sienten muy reales y aterradores.\n\n**Qué pasó** – Meghan Cook, diagnosticada con TOC de comprobación y miedo a hacer daño a los 21 años, comparte cómo estos pensamientos afectan su vida diaria, haciéndola revisar cerraduras y aparatos una y otra vez, con miedo a ser una mala persona.\n\n**Impacto** – La historia de Meghan nos ayuda a ver que el TOC es más que un estereotipo: es una lucha seria que muchos enfrentan, a menudo mal entendida, lo que detiene a las personas de pedir ayuda o hablar abiertamente.\n\n**Qué sigue** – Al compartir historias reales como la de Meghan, podemos romper el silencio y el estigma sobre el TOC, animando a más personas a entenderlo y buscar apoyo.\n\n**Una frase clave** – Vivir con TOC significa enfrentar pensamientos aterradores todos los días, pero hablar de ellos ayuda a que la vida sea un poco más fácil y amable.",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+      "published": "2026-12-29",
+      "sentiment_score": 0.85,
+      "reasoning": "The article sheds light on the real challenges of living with OCD, promoting understanding and reducing stigma around mental health. It offers a personal, concrete account that can inspire empathy and encourage more open conversations about OCD, which has broad societal relevance and positive impact on mental wellbeing.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_The-reality-of-living-with-OCD-and-why-we-should-t.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_environment_2d907315dff7",
+      "date": "2026-12-30",
+      "category": "environment",
+      "title": "Paying islanders to protect rainforest is changing history on a tiny African island",
+      "title_fr": "Payer les habitants pour protéger la forêt change l’histoire sur une petite île africaine",
+      "title_es": "Pagar a isleños para proteger la selva cambia la historia en una pequeña isla africana",
+      "hook": "On Príncipe island, people get paid to protect a rare rainforest, turning a painful past into a hopeful future.",
+      "hook_fr": "Sur l’île de Príncipe, les habitants sont payés pour protéger une forêt rare, transformant un passé douloureux en avenir plein d’espoir.",
+      "hook_es": "En la isla Príncipe, la gente recibe dinero para cuidar una selva rara, transformando un pasado difícil en un futuro esperanzador.",
+      "presentation": "**Context** – Príncipe is a small island in West Africa once hurt by colonial rule and forest damage. Its rare rainforest is home to unique animals and plants.\n\n**What happened** – In 2026, the Faya Foundation began paying nearly 3,000 islanders a quarterly money reward to protect the forest. People agree to follow rules that stop tree cutting, and the first payment was about €816.\n\n**Impact** – This money helps families improve their homes and lives, while saving the forest. It also supports schools and local farming, giving people new jobs and hope.\n\n**What's next** – The project must keep working to stay alive and might inspire other places to try paying people for protecting nature. Leaders want to see if this new way can last and grow.\n\n**One-sentence takeaway** – On Príncipe, paying people to care for the rainforest is creating a new story where nature and people both thrive.",
+      "presentation_fr": "**Contexte** – Príncipe est une petite île d’Afrique de l’Ouest autrefois marquée par la colonisation et la déforestation. Sa forêt tropicale abrite des animaux et plantes uniques.\n\n**Ce qui s’est passé** – En 2026, la Fondation Faya a commencé à verser une récompense trimestrielle à près de 3 000 habitants qui protègent la forêt. Ils acceptent des règles pour arrêter la coupe d’arbres, et le premier paiement était d’environ 816 €.\n\n**Impact** – Cet argent aide les familles à améliorer leur maison et leur vie, tout en sauvant la forêt. Il soutient aussi les écoles et l’agriculture locale, offrant de nouveaux emplois et de l’espoir.\n\n**À venir** – Le projet doit continuer pour durer et pourrait inspirer d’autres régions à payer les gens pour protéger la nature. Les dirigeants veulent voir si cette nouvelle approche peut grandir.\n\n**Message clé en une phrase** – À Príncipe, payer les habitants pour protéger la forêt crée une nouvelle histoire où la nature et les gens prospèrent ensemble.",
+      "presentation_es": "**Contexto** – Príncipe es una isla pequeña en África Occidental que sufrió por la colonización y la destrucción de bosques. Su selva es hogar de animales y plantas únicas.\n\n**Qué pasó** – En 2026, la Fundación Faya comenzó a pagar cada tres meses a casi 3,000 isleños para que protejan la selva. Las personas aceptan reglas para no cortar árboles, y el primer pago fue de unos 816 €.\n\n**Impacto** – Este dinero ayuda a las familias a mejorar sus casas y vidas, mientras salvan la selva. También apoya escuelas y agricultura local, dando nuevos trabajos y esperanza.\n\n**Qué sigue** – El proyecto debe continuar para mantenerse y podría inspirar a otros lugares a pagar por cuidar la naturaleza. Los líderes quieren ver si esta idea puede crecer.\n\n**Mensaje en una frase** – En Príncipe, pagar a la gente para cuidar la selva crea una nueva historia donde la naturaleza y las personas prosperan juntas.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "This story reports a concrete recent initiative on Príncipe island where local residents are paid directly to protect a unique rainforest ecosystem, combining economic benefit with conservation. It has broad significance as a novel model addressing historical exploitation and environmental degradation, with tangible positive impacts on both community livelihoods and biodiversity preservation.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_How-paying-people-to-protect-a-rainforest-is-rewri.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_technology_e3455d8bb6d3",
+      "date": "2026-12-30",
+      "category": "technology",
+      "title": "AI model spots maize leaf diseases and pests from field photos",
+      "title_fr": "Un modèle d'IA détecte les maladies et les parasites des feuilles de maïs à partir de photos de terrain",
+      "title_es": "Modelo de IA detecta enfermedades y plagas de hojas de maíz a partir de fotos de campo",
+      "hook": "A smart AI named PlantDefender can now spot maize leaf diseases and pests from field photos with amazing accuracy.",
+      "hook_fr": "Une IA intelligente nommée PlantDefender peut désormais repérer les maladies et parasites des feuilles de maïs sur des photos de terrain avec une grande précision.",
+      "hook_es": "Una IA llamada PlantDefender ahora puede identificar enfermedades y plagas en hojas de maíz con gran precisión usando fotos de campo.",
+      "presentation": "**Context** – Maize leaves can get sick or have pests that are hard to see because the spots and bugs look very similar.\n\n**What happened** – Researchers from Qassim University and two Pakistani universities created an AI called PlantDefender. They tested it on photos of maize leaves taken in real fields. The AI found three diseases with 98.44% accuracy and identified 13 types of pests with 78.67% accuracy.\n\n**Impact** – PlantDefender can help farmers quickly find diseases and pests on their crops by showing exactly where the problem is on the leaf. This can save crops and improve food production.\n\n**What's next** – The researchers want to test PlantDefender on more kinds of diseases, check it on photos from other farms, and try it on different crops.\n\n**One-sentence takeaway** – PlantDefender is a clever AI that helps spot maize leaf diseases and pests from photos, promising healthier crops and better farming.",
+      "presentation_fr": "**Contexte** – Les feuilles de maïs peuvent être malades ou avoir des parasites difficiles à voir car les taches et les insectes se ressemblent beaucoup.\n\n**Ce qui s'est passé** – Des chercheurs de l'université de Qassim et de deux universités pakistanaises ont créé une IA appelée PlantDefender. Ils l'ont testée sur des photos de feuilles de maïs prises en plein champ. L'IA a détecté trois maladies avec une précision de 98,44 % et 13 types de parasites avec 78,67 % de précision.\n\n**Impact** – PlantDefender peut aider les agriculteurs à repérer rapidement maladies et parasites sur leurs cultures en montrant exactement où se trouve le problème sur la feuille. Cela peut sauver les récoltes et améliorer la production alimentaire.\n\n**À venir** – Les chercheurs veulent tester PlantDefender sur plus de maladies, vérifier ses performances sur des photos d'autres fermes et l'adapter à d'autres cultures.\n\n**Résumé en une phrase** – PlantDefender est une IA intelligente qui aide à détecter les maladies et parasites des feuilles de maïs à partir de photos, promettant des cultures plus saines et une meilleure agriculture.",
+      "presentation_es": "**Contexto** – Las hojas de maíz pueden enfermarse o tener plagas difíciles de ver porque las manchas y los insectos se parecen mucho.\n\n**Qué pasó** – Investigadores de la Universidad de Qassim y dos universidades en Pakistán crearon una IA llamada PlantDefender. La probaron con fotos de hojas de maíz tomadas en el campo. La IA identificó tres enfermedades con un 98.44% de precisión y 13 tipos de plagas con 78.67% de precisión.\n\n**Impacto** – PlantDefender puede ayudar a los agricultores a encontrar rápidamente enfermedades y plagas en sus cultivos mostrando exactamente dónde está el problema en la hoja. Esto puede salvar cultivos y mejorar la producción de alimentos.\n\n**Qué sigue** – Los investigadores planean probar PlantDefender con más tipos de enfermedades, verificarlo en fotos de otras granjas y adaptarlo a otros cultivos.\n\n**Resumen en una frase** – PlantDefender es una IA inteligente que ayuda a detectar enfermedades y plagas en hojas de maíz a partir de fotos, prometiendo cultivos más saludables y mejor agricultura.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
+      "published": "2026-12-29",
+      "sentiment_score": 0.85,
+      "reasoning": "The development of PlantDefender, an AI model that accurately detects maize leaf diseases and pests from field photos, represents a significant technological advancement with tangible benefits for agriculture. It can help farmers identify crop problems early, potentially improving crop yields and food security. The research is concrete, recent, and has meaningful real-world impact beyond a small or private context.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_AI-model-spots-maize-leaf-diseases-and-pests-from-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_space_c944ef7ce4c9",
+      "date": "2026-12-30",
+      "category": "space",
+      "title": "Astronauts finish cooling system fix on third ISS spacewalk",
+      "title_fr": "Les astronautes terminent la réparation du système de refroidissement lors de la troisième sortie dans l'espace à l'ISS",
+      "title_es": "Astronautas completan reparación del sistema de enfriamiento en la tercera caminata espacial de la ISS",
+      "hook": "Two astronauts braved space to fix a vital cooling system on the International Space Station after three tough spacewalks.",
+      "hook_fr": "Deux astronautes ont bravé l’espace pour réparer un système de refroidissement vital à la Station spatiale internationale après trois sorties difficiles.",
+      "hook_es": "Dos astronautas enfrentaron el espacio para reparar un sistema vital de enfriamiento en la Estación Espacial Internacional tras tres caminatas difíciles.",
+      "presentation": "**Context** – The International Space Station (ISS) relies on a cooling system to keep its equipment safe and working well. A pump in this system stopped working after more than 21 years.\n\n**What happened** – On December 29, 2026, NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk completed the third of three spacewalks to replace the broken coolant pump. They connected fluid lines and made sure the new pump worked perfectly.\n\n**Impact** – Fixing the cooling system means the ISS can continue running safely and scientists can keep doing important experiments in space. It also shows how teamwork and skill keep the space station in great shape.\n\n**What's next** – Menon and Kutryk will get ready for future spacewalks and missions, possibly even on the Moon, while the ISS continues its work in orbit.\n\n**One-sentence takeaway** – Astronauts Menon and Kutryk’s spacewalks brought the ISS cooling system back to life, keeping our space home safe and ready for discovery.",
+      "presentation_fr": "**Contexte** – La Station spatiale internationale (ISS) dépend d’un système de refroidissement pour protéger ses équipements et assurer leur bon fonctionnement. Une pompe de ce système est tombée en panne après plus de 21 ans.\n\n**Ce qui s’est passé** – Le 29 décembre 2026, l’astronaute de la NASA Anil Menon et l’astronaute canadien Joshua Kutryk ont terminé la troisième de trois sorties dans l’espace pour remplacer la pompe défaillante. Ils ont connecté les lignes de fluide et vérifié que la nouvelle pompe fonctionnait parfaitement.\n\n**Impact** – La réparation du système de refroidissement permet à l’ISS de continuer à fonctionner en toute sécurité et aux scientifiques de poursuivre leurs expériences importantes dans l’espace. Cela montre aussi comment le travail d’équipe et le savoir-faire maintiennent la station en bon état.\n\n**À venir** – Menon et Kutryk se prépareront pour de futures sorties dans l’espace et missions, peut-être même sur la Lune, tandis que l’ISS poursuit son travail en orbite.\n\n**Résumé en une phrase** – Les sorties dans l’espace de Menon et Kutryk ont redonné vie au système de refroidissement de l’ISS, maintenant notre maison spatiale sûre et prête pour la découverte.",
+      "presentation_es": "**Contexto** – La Estación Espacial Internacional (ISS) depende de un sistema de enfriamiento para mantener sus equipos seguros y funcionando bien. Una bomba de este sistema dejó de funcionar después de más de 21 años.\n\n**Qué pasó** – El 29 de diciembre de 2026, el astronauta de la NASA Anil Menon y el astronauta canadiense Joshua Kutryk completaron la tercera de tres caminatas espaciales para reemplazar la bomba de enfriamiento rota. Conectaron las líneas de fluido y aseguraron que la nueva bomba funcionara perfectamente.\n\n**Impacto** – Reparar el sistema de enfriamiento significa que la ISS puede seguir operando de forma segura y que los científicos pueden continuar con importantes experimentos en el espacio. También muestra cómo el trabajo en equipo y la habilidad mantienen la estación en buen estado.\n\n**Qué sigue** – Menon y Kutryk se prepararán para futuras caminatas espaciales y misiones, posiblemente incluso en la Luna, mientras la ISS continúa su trabajo en órbita.\n\n**Resumen en una frase** – Las caminatas espaciales de Menon y Kutryk devolvieron la vida al sistema de enfriamiento de la ISS, manteniendo nuestro hogar espacial seguro y listo para el descubrimiento.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+      "published": "2026-12-29",
+      "sentiment_score": 0.85,
+      "reasoning": "The successful repair of the ISS cooling system by astronauts during a complex series of spacewalks ensures the continued operation and safety of the space station, representing a significant achievement in space maintenance and international cooperation with tangible benefits for ongoing scientific research in orbit.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Astronauts-successfully-finish-cooling-system-fix-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_everyday_heroes_ed1d570839fc",
+      "date": "2026-12-30",
+      "category": "everyday_heroes",
+      "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+      "title_fr": "Ils ont sauvé des centaines de vies lors du naufrage d'un ferry et ont été les derniers à être secourus",
+      "title_es": "Ayudaron a salvar cientos de vidas en un ferry que se hundía y fueron los últimos en ser rescatados",
+      "hook": "Two brave coast guard heroes stayed calm and saved over 300 people when their ferry started sinking at night.",
+      "hook_fr": "Deux héros courageux de la garde côtière sont restés calmes et ont sauvé plus de 300 personnes lorsque leur ferry a commencé à couler la nuit.",
+      "hook_es": "Dos valientes guardacostas mantuvieron la calma y salvaron a más de 300 personas cuando su ferry comenzó a hundirse de noche.",
+      "presentation": "**Context** – In January 2026, a ferry called the MV Trisha Kerstin 3 sank near a small island in the southern Philippines. \n\n**What happened** – Two coast guard members, Nick-Nick Udasan and Ian Glenn Morfe, quickly woke passengers, gave out life jackets, and helped everyone get to lifeboats after the ferry started tilting and taking on water just after midnight. They stayed in the water for two hours, helping others and sending their location to rescuers before being saved last. \n\n**Impact** – Thanks to their brave actions, 316 people survived the sinking. Their leadership and courage helped avoid a much bigger tragedy. \n\n**What's next** – The two men were honored in London with an award for exceptional bravery at sea, inspiring others with their selfless courage. Rescue efforts for missing passengers continued after the event. \n\n**One-sentence takeaway** – Two coast guard heroes risked their own lives to save hundreds during a terrifying ferry sinking and were the last to be rescued.",
+      "presentation_fr": "**Contexte** – En janvier 2026, un ferry appelé MV Trisha Kerstin 3 a coulé près d'une petite île dans le sud des Philippines.\n\n**Ce qui s'est passé** – Deux membres de la garde côtière, Nick-Nick Udasan et Ian Glenn Morfe, ont rapidement réveillé les passagers, distribué des gilets de sauvetage et aidé tout le monde à monter dans les canots de sauvetage après que le ferry a commencé à pencher et à prendre l'eau juste après minuit. Ils sont restés dans l'eau pendant deux heures, aidant les autres et envoyant leur position aux sauveteurs avant d'être les derniers sauvés.\n\n**Impact** – Grâce à leur action courageuse, 316 personnes ont survécu au naufrage. Leur leadership et leur bravoure ont évité une tragédie bien plus grande.\n\n**Prochaines étapes** – Les deux hommes ont été honorés à Londres avec une récompense pour bravoure exceptionnelle en mer, inspirant les autres par leur courage désintéressé. Les recherches pour les passagers disparus ont continué après l'événement.\n\n**Conclusion en une phrase** – Deux héros de la garde côtière ont risqué leur vie pour sauver des centaines de personnes lors d'un naufrage terrifiant et ont été les derniers à être secourus.",
+      "presentation_es": "**Contexto** – En enero de 2026, un ferry llamado MV Trisha Kerstin 3 se hundió cerca de una pequeña isla en el sur de Filipinas.\n\n**Qué pasó** – Dos miembros de la guardia costera, Nick-Nick Udasan e Ian Glenn Morfe, despertaron rápidamente a los pasajeros, repartieron chalecos salvavidas y ayudaron a todos a subir a los botes salvavidas después de que el ferry empezó a inclinarse y a llenarse de agua justo después de la medianoche. Estuvieron en el agua durante dos horas, ayudando a otros y enviando su ubicación a los rescatistas antes de ser los últimos en ser salvados.\n\n**Impacto** – Gracias a sus valientes acciones, 316 personas sobrevivieron al hundimiento. Su liderazgo y coraje ayudaron a evitar una tragedia mucho mayor.\n\n**Qué sigue** – Los dos hombres fueron premiados en Londres por su valentía excepcional en el mar, inspirando a otros con su coraje desinteresado. Las labores de rescate para los pasajeros desaparecidos continuaron después del evento.\n\n**Conclusión en una frase** – Dos héroes de la guardia costera arriesgaron sus vidas para salvar a cientos durante un aterrador hundimiento de ferry y fueron los últimos en ser rescatados.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights the courageous and selfless actions of two coast guard members who led the evacuation and rescue efforts during a ferry sinking, saving hundreds of lives. Their bravery had a significant real-world impact on a large group of people, demonstrating extraordinary leadership and community service in a life-threatening situation.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_They-Helped-Save-Hundreds-of-Lives-on-Sinking-Ferr.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_health_7d26e708e4a3",
+      "date": "2026-12-30",
+      "category": "health",
+      "title": "AI uses smartwatch signals to spot high blood pressure as well as doctor’s cuff",
+      "title_fr": "L’IA utilise les signaux des montres connectées pour détecter l’hypertension aussi bien que le brassard médical",
+      "title_es": "La IA usa señales de relojes inteligentes para detectar hipertensión con precisión médica",
+      "hook": "A new AI can detect high blood pressure using everyday smartwatch sensors, matching the accuracy of doctor’s office tests.",
+      "hook_fr": "Une nouvelle IA peut détecter l’hypertension grâce aux capteurs des montres connectées, avec une précision égale aux tests en cabinet médical.",
+      "hook_es": "Una nueva IA detecta la hipertensión usando sensores de relojes inteligentes, igualando la precisión de las pruebas médicas tradicionales.",
+      "presentation": "**Context** – High blood pressure is a common health risk that many people don’t know they have. Smartwatches can track health signals but haven’t been able to reliably spot high blood pressure until now.\n\n**What happened** – Researchers created an AI system that uses light and movement sensors in smartwatches to detect high blood pressure. They tested it on nearly 200 adults and found it was just as good as traditional cuff measurements done in a doctor’s office.\n\n**Impact** – This means people could monitor their blood pressure easily at home or on the go without uncomfortable cuffs. Early detection helps prevent heart problems by encouraging faster treatment.\n\n**What's next** – Scientists want to test the AI system over longer periods and in real-life situations to see how well it tracks changes in blood pressure and helps manage health.\n\n**One-sentence takeaway** – Smartwatches with AI might soon catch high blood pressure early, making heart health monitoring simple and everyday.\n",
+      "presentation_fr": "**Contexte** – L’hypertension est un risque de santé courant que beaucoup ignorent. Les montres connectées suivent la santé, mais ne pouvaient pas encore détecter l’hypertension de façon fiable.\n\n**Ce qui s’est passé** – Des chercheurs ont créé une IA qui utilise les capteurs de lumière et de mouvement des montres pour repérer l’hypertension. Testée sur près de 200 adultes, elle est aussi précise que les mesures avec brassard faites par un médecin.\n\n**Impact** – Cela permettrait de surveiller la pression artérielle facilement, sans brassard inconfortable. Une détection précoce aide à prévenir les problèmes cardiaques.\n\n**Prochaines étapes** – Les scientifiques veulent tester l’IA sur de plus longues périodes et en conditions réelles pour suivre la pression et aider à mieux gérer la santé.\n\n**Résumé en une phrase** – Les montres connectées avec IA pourraient bientôt détecter l’hypertension tôt, rendant le suivi du cœur simple et quotidien.\n",
+      "presentation_es": "**Contexto** – La hipertensión es un riesgo común de salud que muchas personas desconocen. Los relojes inteligentes pueden medir señales de salud, pero no detectaban bien la hipertensión hasta ahora.\n\n**Qué pasó** – Investigadores crearon una IA que usa sensores de luz y movimiento en relojes inteligentes para detectar hipertensión. La probaron en casi 200 adultos y fue tan precisa como las mediciones con manguito en el consultorio médico.\n\n**Impacto** – Esto permitiría controlar la presión arterial fácilmente sin usar manguitos incómodos. Detectar la hipertensión temprano ayuda a prevenir problemas del corazón.\n\n**Qué sigue** – Los científicos quieren probar la IA durante más tiempo y en situaciones reales para ver cómo sigue los cambios y ayuda en el cuidado.\n\n**Conclusión en una frase** – Los relojes inteligentes con IA podrían detectar la hipertensión temprano, facilitando el cuidado del corazón cada día.\n",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "published": "2026-12-30",
+      "sentiment_score": 0.85,
+      "reasoning": "The development of an AI system that detects hypertension using consumer smartwatches represents a significant medical breakthrough with broad public health implications. It offers a non-invasive, accessible, and accurate method for early detection of high blood pressure, a major modifiable risk factor for cardiovascular disease. The study is recent, involves a diverse population, and shows comparable accuracy to clinical cuff-based measurements, indicating tangible benefits beyond anecdotal or limited contexts.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_AI-can-use-smartwatch-signals-to-detect-high-blood.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_environment_43a9d0b0593a",
+      "date": "2026-12-30",
+      "category": "environment",
+      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
+      "title_fr": "Des clones de séquoias géants vieux de 3 000 ans prennent racine à Detroit",
+      "title_es": "Clones de secuoyas gigantes de árboles de 3,000 años están echando raíces en Detroit",
+      "hook": "Ancient giant sequoia clones are growing in Detroit, turning empty city lots into living history and hope for the future.",
+      "hook_fr": "Des clones de séquoias anciens poussent à Detroit, transformant des terrains vides en histoire vivante et espoir pour l’avenir.",
+      "hook_es": "Clones de antiguas secuoyas crecen en Detroit, convirtiendo terrenos vacíos en historia viva y esperanza para el futuro.",
+      "presentation": "**Context** – Giant sequoias are huge, ancient trees from California that can live over 3,000 years. Recently, wildfires have destroyed many of these old trees.\n\n**What happened** – Volunteers in Detroit began planting hundreds of sequoia saplings cloned from cuttings of these ancient trees. Instead of seeds, scientists made exact genetic copies to protect the trees’ special traits.\n\n**Impact** – These clones will help save the sequoia’s unique genetics from being lost forever. Plus, as the trees grow, they will clean the air, provide shade, and add green life to Detroit’s empty spaces.\n\n**What's next** – The project will watch the saplings grow to see how well they survive in Detroit’s different climate. If successful, more clones might be planted in other cities.\n\n**One-sentence takeaway** – Cloning ancient giant sequoias and planting them in Detroit turns empty city land into a living legacy that protects nature’s giants for the future.",
+      "presentation_fr": "**Contexte** – Les séquoias géants sont d’énormes arbres anciens de Californie qui peuvent vivre plus de 3 000 ans. Récemment, des incendies ont détruit beaucoup de ces vieux arbres.\n\n**Ce qui s’est passé** – Des bénévoles à Detroit ont commencé à planter des centaines de jeunes séquoias clonés à partir de boutures de ces arbres anciens. Au lieu de graines, les scientifiques ont créé des copies génétiques exactes pour protéger leurs traits spéciaux.\n\n**Impact** – Ces clones aideront à sauver la génétique unique du séquoia pour qu’elle ne disparaisse pas. De plus, en grandissant, ces arbres purifieront l’air, offriront de l’ombre et ajouteront de la verdure aux espaces vides de Detroit.\n\n**À venir** – Le projet surveillera la croissance des jeunes arbres pour voir s’ils survivent bien au climat différent de Detroit. Si ça marche, d’autres clones pourraient être plantés dans d’autres villes.\n\n**Résumé en une phrase** – Cloner des séquoias géants anciens et les planter à Detroit transforme des terrains vides en un héritage vivant qui protège ces géants de la nature pour l’avenir.",
+      "presentation_es": "**Contexto** – Las secuoyas gigantes son árboles enormes y antiguos de California que pueden vivir más de 3,000 años. Recientemente, incendios han destruido muchos de estos árboles viejos.\n\n**Qué pasó** – Voluntarios en Detroit comenzaron a plantar cientos de retoños clonados a partir de esquejes de estos árboles antiguos. En lugar de semillas, los científicos hicieron copias genéticas exactas para proteger sus rasgos especiales.\n\n**Impacto** – Estos clones ayudarán a salvar la genética única de la secuoya para que no se pierda para siempre. Además, al crecer, estos árboles limpiarán el aire, darán sombra y agregarán vida verde a los espacios vacíos de Detroit.\n\n**Qué sigue** – El proyecto observará cómo crecen los retoños para ver qué tan bien sobreviven en el clima diferente de Detroit. Si tiene éxito, podrían plantar más clones en otras ciudades.\n\n**Resumen en una frase** – Clonar secuoyas gigantes antiguas y plantarlas en Detroit convierte terrenos vacíos en un legado vivo que protege a los gigantes de la naturaleza para el futuro.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.9,
+      "reasoning": "This story highlights a concrete conservation effort with broad environmental impact: cloning ancient giant sequoias to preserve their genetics and planting them in an urban area with vacant land. It addresses climate resilience, biodiversity preservation, urban greening, and carbon sequestration, making it a significant and hopeful environmental breakthrough.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Giant-sequoia-clones-from-3000-year-old-trees-are-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_technology_e9525ad68900",
+      "date": "2026-12-30",
+      "category": "technology",
+      "title": "Earthquake in Myanmar shows the ground curved, not just cracked — caught on camera",
+      "title_fr": "Le tremblement de terre au Myanmar montre que le sol s’est courbé, pas seulement fissuré — filmé en direct",
+      "title_es": "El terremoto en Myanmar mostró que el suelo se curvó, no solo se rompió — captado en cámara",
+      "hook": "A powerful earthquake in Myanmar revealed the ground moving in a curved path for the first time ever, caught on security camera.",
+      "hook_fr": "Un puissant tremblement de terre au Myanmar a révélé pour la première fois le sol se déplaçant en courbe, capturé par une caméra de sécurité.",
+      "hook_es": "Un poderoso terremoto en Myanmar reveló por primera vez que el suelo se movió en una curva, captado por una cámara de seguridad.",
+      "presentation": "**Context** – Scientists have long thought earthquake faults can slip in curved paths, but no one had ever seen it happen live. \n\n**What happened** – In March 2025, a big earthquake struck Myanmar. A security camera near the fault recorded the ground shifting, and researchers found the ground moved along a curved path, not a straight line. \n\n**Impact** – This is the first visual proof of curved fault movement, confirming a theory about how earthquakes work. It helps scientists build better models to predict earthquakes and understand risks. \n\n**What's next** – Researchers will use this new evidence to study past earthquakes and improve safety plans for future ones. \n\n**One-sentence takeaway** – For the first time, a camera caught the Earth’s ground curving during an earthquake, changing how we understand these powerful events.",
+      "presentation_fr": "**Contexte** – Les scientifiques pensent depuis longtemps que les failles sismiques peuvent glisser en suivant des trajectoires courbes, mais personne ne l’avait jamais vu en direct.\n\n**Ce qui s’est passé** – En mars 2025, un fort tremblement de terre a frappé le Myanmar. Une caméra de sécurité près de la faille a filmé le sol bouger, et les chercheurs ont découvert que le sol se déplaçait en courbe, pas en ligne droite.\n\n**Impact** – C’est la première preuve visuelle d’un mouvement courbe de la faille, confirmant une théorie sur le fonctionnement des tremblements de terre. Cela aide les scientifiques à créer de meilleurs modèles pour prédire les séismes et comprendre les risques.\n\n**À venir** – Les chercheurs utiliseront cette nouvelle preuve pour étudier les anciens tremblements de terre et améliorer les plans de sécurité pour l’avenir.\n\n**Résumé en une phrase** – Pour la première fois, une caméra a filmé le sol de la Terre se courber lors d’un tremblement de terre, changeant notre compréhension de ces événements puissants.",
+      "presentation_es": "**Contexto** – Los científicos han pensado durante mucho tiempo que las fallas sísmicas pueden deslizarse en trayectorias curvas, pero nunca se había visto en vivo.\n\n**Qué pasó** – En marzo de 2025, un gran terremoto sacudió Myanmar. Una cámara de seguridad cerca de la falla grabó el movimiento del suelo, y los investigadores descubrieron que el suelo se movió en una curva, no en línea recta.\n\n**Impacto** – Esta es la primera prueba visual del movimiento curvo de una falla, confirmando una teoría sobre cómo funcionan los terremotos. Ayuda a los científicos a crear mejores modelos para predecir terremotos y entender riesgos.\n\n**Qué sigue** – Los investigadores usarán esta nueva evidencia para estudiar terremotos pasados y mejorar planes de seguridad para el futuro.\n\n**Resumen en una frase** – Por primera vez, una cámara captó cómo el suelo de la Tierra se curvó durante un terremoto, cambiando nuestra forma de entender estos poderosos eventos.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "published": "2026-12-29",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of curved fault slip captured on camera provides the first direct visual evidence confirming a long-standing geological theory. This breakthrough enhances scientific understanding of earthquake mechanics and can improve seismic risk models, offering tangible benefits for earthquake preparedness and safety worldwide.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_The-Earth-didnt-just-crack-it-curved-And-it-was-ca.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_space_e3737e9e1c62",
+      "date": "2026-12-30",
+      "category": "space",
+      "title": "Dramatic, colorful scene reveals young stars in Orion A",
+      "title_fr": "Scène dramatique et colorée révèle de jeunes étoiles dans Orion A",
+      "title_es": "Escena dramática y colorida revela jóvenes estrellas en Orión A",
+      "hook": "A giant cosmic cloud lights up with young stars bursting in a colorful space dance.",
+      "hook_fr": "Un immense nuage cosmique s’illumine avec de jeunes étoiles dans une danse colorée de l’espace.",
+      "hook_es": "Una enorme nube cósmica brilla con jóvenes estrellas en un colorido baile espacial.",
+      "presentation": "**Context** – Orion A is a huge cloud of gas and dust in space where new stars are born.\n\n**What happened** – On December 16, 2026, NASA and the European Space Agency released a stunning image of Orion A. It shows bright colors from X-ray and infrared telescopes revealing young stars sending out bursts of energy and strong winds.\n\n**Impact** – This picture helps scientists understand how stars form and grow. It also shows the beautiful and complex structure of the cloud that creates new stars.\n\n**What's next** – Researchers will study these images to learn more about star birth and how the universe changes over time.\n\n**One-sentence takeaway** – A breathtaking view of Orion A reveals the powerful energy of young stars shaping our galaxy’s future.",
+      "presentation_fr": "**Contexte** – Orion A est un immense nuage de gaz et de poussière dans l’espace où naissent de nouvelles étoiles.\n\n**Ce qui s’est passé** – Le 16 décembre 2026, la NASA et l’Agence spatiale européenne ont publié une image impressionnante d’Orion A. Elle montre des couleurs vives grâce aux télescopes à rayons X et infrarouges révélant de jeunes étoiles envoyant des éclats d’énergie et de forts vents.\n\n**Impact** – Cette image aide les scientifiques à comprendre comment les étoiles se forment et grandissent. Elle montre aussi la structure belle et complexe du nuage qui crée ces étoiles.\n\n**Ce qui suit** – Les chercheurs étudieront ces images pour mieux comprendre la naissance des étoiles et l’évolution de l’univers.\n\n**Message en une phrase** – Une vue spectaculaire d’Orion A révèle l’énergie puissante des jeunes étoiles qui façonnent l’avenir de notre galaxie.",
+      "presentation_es": "**Contexto** – Orión A es una enorme nube de gas y polvo en el espacio donde nacen nuevas estrellas.\n\n**Qué pasó** – El 16 de diciembre de 2026, la NASA y la Agencia Espacial Europea publicaron una impresionante imagen de Orión A. Muestra colores brillantes gracias a telescopios de rayos X e infrarrojos que revelan jóvenes estrellas enviando ráfagas de energía y fuertes vientos.\n\n**Impacto** – Esta imagen ayuda a los científicos a entender cómo se forman y crecen las estrellas. También muestra la hermosa y compleja estructura de la nube que crea estas estrellas.\n\n**Qué sigue** – Los investigadores estudiarán estas imágenes para aprender más sobre el nacimiento de estrellas y cómo cambia el universo.\n\n**Resumen en una frase** – Una vista impresionante de Orión A revela la poderosa energía de jóvenes estrellas que moldean el futuro de nuestra galaxia.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.8,
+      "reasoning": "The release of detailed images from multiple space observatories of the Orion A star-forming region provides significant scientific insight into star formation processes, inspiring curiosity and expanding human knowledge about the universe.",
+      "read_time_sec": 42,
+      "photo": {
+        "url": "public/images/news_image_Dramatic-Colorful-Scene-in-Orion-A.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-30_everyday_heroes_e4dd5b575165",
+      "date": "2026-12-30",
+      "category": "everyday_heroes",
+      "title": "Man Seeks to Thank Vietnamese Kids Who Sent Wartime Christmas Cards to His Father",
+      "title_fr": "Un homme cherche à remercier les enfants vietnamiens qui ont envoyé des cartes de Noël à son père pendant la guerre",
+      "title_es": "Hombre busca agradecer a niños vietnamitas que enviaron tarjetas navideñas a su padre durante la guerra",
+      "hook": "A son searches 60 years later to thank Vietnamese schoolgirls who cheered his wounded father with Christmas cards during the Vietnam War.",
+      "hook_fr": "Un fils cherche 60 ans plus tard à remercier des écolières vietnamiennes qui ont réconforté son père blessé avec des cartes de Noël durant la guerre du Vietnam.",
+      "hook_es": "Un hijo busca 60 años después agradecer a escolares vietnamitas que animaron a su padre herido con tarjetas navideñas durante la guerra de Vietnam.",
+      "presentation": "**Context** – In 1966, Vietnamese schoolgirls from a Christian girls’ school in Huế sent Christmas cards to a U.S. Navy corpsman wounded in the Vietnam War. \n\n**What happened** – Decades later, Dave Jacobson, the veteran’s son, is trying to find these girls to thank them for their kindness. Despite language barriers and the passage of time, he discovered the school and connected with communities in the U.S. linked to the girls.\n\n**Impact** – The cards helped heal his father, who was struggling physically and emotionally from the war. Finding the card senders is a way to honor their compassion and remind us how small acts of kindness can cross oceans and decades.\n\n**What's next** – Jacobson continues to reach out through Vietnamese communities and newspapers in the U.S. to find the former students and their principal, hoping to reconnect and express gratitude.\n\n**One-sentence takeaway** – After 60 years, a son’s heartfelt search brings hope to thank the Vietnamese schoolgirls whose Christmas cards helped heal a war-wounded father.",
+      "presentation_fr": "**Contexte** – En 1966, des écolières vietnamiennes d'une école chrétienne de Huế ont envoyé des cartes de Noël à un infirmier de la marine américaine blessé pendant la guerre du Vietnam.\n\n**Ce qui s’est passé** – Des décennies plus tard, Dave Jacobson, le fils du vétéran, cherche à retrouver ces filles pour les remercier de leur gentillesse. Malgré la barrière de la langue et le temps écoulé, il a découvert l’école et établi des liens avec des communautés vietnamiennes aux États-Unis.\n\n**Impact** – Ces cartes ont aidé à guérir son père, qui souffrait physiquement et moralement à cause de la guerre. Retrouver les expéditrices est une manière d’honorer leur compassion et de rappeler que de petits gestes de gentillesse peuvent traverser les océans et les années.\n\n**Ce qui va suivre** – Jacobson continue ses recherches via les communautés vietnamiennes et les journaux aux États-Unis pour retrouver les anciennes élèves et leur directrice, dans l’espoir de renouer le contact et d’exprimer sa gratitude.\n\n**Une phrase clé** – Après 60 ans, la recherche pleine d’émotion d’un fils redonne espoir pour remercier les écolières vietnamiennes dont les cartes de Noël ont aidé à guérir un père blessé par la guerre.",
+      "presentation_es": "**Contexto** – En 1966, escolares vietnamitas de una escuela cristiana en Huế enviaron tarjetas de Navidad a un enfermero de la Marina de EE. UU. herido en la guerra de Vietnam.\n\n**Qué pasó** – Décadas después, Dave Jacobson, el hijo del veterano, intenta encontrar a estas niñas para agradecerles por su bondad. A pesar de la barrera del idioma y el tiempo transcurrido, descubrió la escuela y conectó con comunidades vietnamitas en EE. UU.\n\n**Impacto** – Las tarjetas ayudaron a sanar a su padre, quien sufría física y emocionalmente por la guerra. Encontrar a las remitentes es una forma de honrar su compasión y recordar cómo pequeños gestos pueden cruzar océanos y décadas.\n\n**Qué sigue** – Jacobson continúa contactando a comunidades vietnamitas y periódicos en EE. UU. para encontrar a las antiguas alumnas y a la directora, con la esperanza de reconectarse y expresar su gratitud.\n\n**Una frase para recordar** – Tras 60 años, la emotiva búsqueda de un hijo trae esperanza para agradecer a las escolares vietnamitas cuyas tarjetas navideñas ayudaron a sanar a un padre herido por la guerra.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights a meaningful act of kindness from Vietnamese schoolgirls during wartime that had a lasting positive impact on a wounded veteran, and the son's heartfelt effort to reconnect and thank them decades later fosters empathy, healing, and cross-cultural understanding.",
+      "read_time_sec": 56,
+      "photo": {
+        "url": "public/images/news_image_Man-Seeks-to-Thank-the-Vietnamese-Kids-Who-Mailed-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

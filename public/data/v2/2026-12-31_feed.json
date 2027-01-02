@@ -1,0 +1,613 @@
+{
+  "version": 2,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:10:04Z",
+  "category_summaries": {
+    "health": {
+      "en": "Advances in medical technology and culturally inspired approaches are improving early diagnosis, expanding surgical care globally, and promoting heart health with respect and innovation.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Efforts to restore wildlife, reduce deforestation, and empower local communities are bringing hopeful progress to ecosystems across the globe.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Innovative engineering marvels, sustainable bioluminescent fashion, and new insights into plant growth are inspiring exciting advances in technology and nature.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Today’s human rights progress shines through inclusive celebrations embracing sensory needs, respectful recognition of Indigenous contributions in preserving heritage, and judicial protection of communities and the environment over development projects.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Exciting discoveries and breathtaking celestial events are inspiring wonder and hope as humanity explores Mars, captures unforgettable spaceflight moments, and looks forward to the marvels of our solar system and beyond.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "Today’s Culture & Arts news celebrates remarkable discoveries and recoveries that deepen our connection to history, from unveiling Rome’s hidden ancient tunnels to rescuing priceless masterpieces with renewed appreciation.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Everyday Heroes inspire with their unwavering dedication to charity, community care, and giving second chances to those in need.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-c9fdc8661b",
+      "kind": "today_news",
+      "question": {
+        "en": "What percentage of Alzheimer's diagnostic errors did the new blood test PrecivityAD2 help correct?",
+        "fr": "Quel pourcentage des erreurs de diagnostic de la maladie d'Alzheimer le nouveau test sanguin PrecivityAD2 a-t-il aidé à corriger ?",
+        "es": "¿Qué porcentaje de errores en el diagnóstico del Alzheimer ayudó a corregir el nuevo análisis de sangre PrecivityAD2?"
+      },
+      "options": {
+        "en": [
+          "75%",
+          "50%",
+          "90%"
+        ],
+        "fr": [
+          "75%",
+          "50%",
+          "90%"
+        ],
+        "es": [
+          "75%",
+          "50%",
+          "90%"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The study showed that the PrecivityAD2 blood test helped doctors find the right diagnosis in about 75% of cases they had originally gotten wrong.",
+        "fr": "L'étude a montré que le test sanguin PrecivityAD2 a aidé les médecins à trouver le bon diagnostic dans environ 75 % des cas qu'ils avaient initialement mal diagnostiqués.",
+        "es": "El estudio mostró que el análisis de sangre PrecivityAD2 ayudó a los médicos a encontrar el diagnóstico correcto en aproximadamente el 75 % de los casos que originalmente habían diagnosticado mal."
+      },
+      "source": "Latest Science News -- ScienceDaily",
+      "source_story_url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+    },
+    {
+      "id": "fact-battery-cost",
+      "kind": "factfulness",
+      "question": {
+        "en": "Between 2010 and today, lithium-ion battery pack prices fell by roughly how much?",
+        "fr": "Depuis 2010, le prix des batteries lithium-ion a baissé d'environ combien ?",
+        "es": "Desde 2010, ¿cuánto ha caído aproximadamente el precio de las baterías de iones de litio?"
+      },
+      "options": {
+        "en": [
+          "About 25%",
+          "About 55%",
+          "Around 90%"
+        ],
+        "fr": [
+          "Environ 25 %",
+          "Environ 55 %",
+          "Environ 90 %"
+        ],
+        "es": [
+          "Un 25 %",
+          "Un 55 %",
+          "Alrededor del 90 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Battery pack prices fell ~90% from over $1,100/kWh in 2010 to near $115/kWh, unlocking affordable electric buses, cars, and grid storage.",
+        "fr": "Le prix des batteries a chuté d'environ 90 % depuis 2010, rendant accessibles les bus électriques et le stockage solaire.",
+        "es": "El precio de las baterías cayó cerca de un 90 % desde 2010, impulsando el transporte eléctrico y el almacenamiento renovable."
+      },
+      "source": "BloombergNEF / IEA"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-31_health_a36cde3ebeb4",
+      "date": "2026-12-31",
+      "category": "health",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "title_fr": "Un simple test sanguin corrige 3 erreurs de diagnostic sur 4 de la maladie d’Alzheimer",
+      "title_es": "Un simple análisis de sangre detecta 3 de cada 4 errores en el diagnóstico de Alzheimer",
+      "hook": "A new blood test helps doctors spot Alzheimer’s correctly in 3 out of 4 tough cases, giving patients hope for earlier treatment.",
+      "hook_fr": "Un nouveau test sanguin aide les médecins à détecter Alzheimer correctement dans 3 cas sur 4, offrant un espoir de traitement plus rapide.",
+      "hook_es": "Un nuevo análisis de sangre ayuda a los médicos a detectar correctamente el Alzheimer en 3 de cada 4 casos difíciles, dando esperanza para un tratamiento temprano.",
+      "presentation": "**Context** – Alzheimer’s disease is hard to diagnose early because symptoms like memory loss can have many causes. Doctors sometimes make mistakes when deciding if Alzheimer’s is the cause.\n\n**What happened** – A large international study tested a new blood test called PrecivityAD2. This test looks for proteins linked to Alzheimer’s in the blood. It helped doctors find the right diagnosis in about 75% of cases they had originally gotten wrong. Over 3,300 people from the US, Sweden, Taiwan, and South Korea took part.\n\n**Impact** – This blood test is easier and cheaper than brain scans or spinal taps. It gives patients quicker answers about their memory problems. Early and accurate diagnosis means patients can start treatments that slow Alzheimer’s when they work best.\n\n**What’s next** – Doctors will use this blood test alongside regular check-ups to improve diagnosis. More studies will test it in diverse groups to make sure it works for everyone.\n\n**One-sentence takeaway** – A simple blood test is changing how doctors catch Alzheimer’s early, helping patients get the right care sooner.",
+      "presentation_fr": "**Contexte** – La maladie d’Alzheimer est difficile à diagnostiquer tôt car les symptômes comme la perte de mémoire ont plusieurs causes. Les médecins se trompent parfois.\n\n**Ce qui s’est passé** – Une grande étude internationale a testé un nouveau test sanguin appelé PrecivityAD2. Ce test détecte des protéines liées à Alzheimer dans le sang. Il a aidé les médecins à trouver le bon diagnostic dans environ 75 % des cas initialement erronés. Plus de 3 300 personnes des États-Unis, de Suède, de Taïwan et de Corée du Sud ont participé.\n\n**Impact** – Ce test sanguin est plus simple et moins cher que les scanners cérébraux ou les ponctions lombaires. Il donne des réponses plus rapides aux patients. Un diagnostic précoce et précis permet de commencer des traitements qui ralentissent Alzheimer quand ils sont les plus efficaces.\n\n**Et ensuite** – Les médecins utiliseront ce test sanguin avec les examens habituels pour améliorer les diagnostics. D’autres études testeront son efficacité dans des groupes plus diversifiés.\n\n**En résumé** – Un simple test sanguin change la façon dont les médecins détectent Alzheimer tôt, aidant les patients à recevoir les bons soins plus vite.",
+      "presentation_es": "**Contexto** – La enfermedad de Alzheimer es difícil de diagnosticar temprano porque síntomas como la pérdida de memoria pueden tener muchas causas. Los médicos a veces se equivocan.\n\n**Qué pasó** – Un gran estudio internacional probó un nuevo análisis de sangre llamado PrecivityAD2. Este test busca proteínas relacionadas con Alzheimer en la sangre. Ayudó a los médicos a encontrar el diagnóstico correcto en cerca del 75 % de los casos que inicialmente habían diagnosticado mal. Más de 3,300 personas de EE. UU., Suecia, Taiwán y Corea del Sur participaron.\n\n**Impacto** – Este análisis de sangre es más fácil y barato que los escáneres cerebrales o punciones lumbares. Da respuestas más rápidas a los pacientes. Un diagnóstico temprano y correcto permite comenzar tratamientos que ralentizan el Alzheimer cuando son más efectivos.\n\n**Qué sigue** – Los médicos usarán este análisis junto con las revisiones normales para mejorar el diagnóstico. Se harán más estudios para probarlo en grupos más diversos.\n\n**Conclusión en una frase** – Un simple análisis de sangre está cambiando cómo los médicos detectan el Alzheimer a tiempo, ayudando a los pacientes a recibir cuidado adecuado más pronto.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "This article reports on a large international study validating a simple blood test that significantly improves early and accurate diagnosis of Alzheimer's disease, enabling timely treatment and better patient outcomes. The test's FDA clearance and broad evaluation across diverse clinical settings demonstrate substantial real-world impact beyond anecdotal evidence. The story focuses on a concrete recent advancement with clear benefits for patients and healthcare providers.",
+      "read_time_sec": 58,
+      "photo": {
+        "url": "public/images/news_image_A-simple-blood-test-catches-3-out-of-4-Alzheimers-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_environment_90d3851738ba",
+      "date": "2026-12-31",
+      "category": "environment",
+      "title": "ReWilding program brings rare caracal wildcat back to Saudi desert",
+      "title_fr": "Le programme ReWilding ramène le rare caracal dans le désert saoudien",
+      "title_es": "El programa ReWilding reintroduce al raro caracal en el desierto de Arabia Saudita",
+      "hook": "Two rare Arabian caracals have returned to the Saudi desert after decades, sparking hope for wild nature’s comeback.",
+      "hook_fr": "Deux rares caracals arabes sont revenus dans le désert saoudien après des décennies, ravivant l’espoir du retour de la nature sauvage.",
+      "hook_es": "Dos raros caracales árabes han vuelto al desierto saudí tras décadas, despertando esperanza para el regreso de la naturaleza salvaje.",
+      "presentation": "**Context** – The Arabian caracal, a medium-sized wildcat, disappeared from northwest Saudi Arabia in the 1990s due to hunting and habitat loss. Saudi Arabia’s ReWild Arabia program aims to bring back 23 large wild animals to restore the desert’s natural balance.\n\n**What happened** – Conservationists recently reintroduced two caracals, a male named Ater and a female named Aziza, into the Prince Mohammed Bin Salman Royal Reserve. Aziza was born in a breeding program started in 2022, while Ater was captured from the wild to join the effort. They are carefully monitored in special enclosures to prepare them for life in the wild.\n\n**Impact** – Bringing back the caracal helps restore the desert’s food chain by controlling populations of smaller animals like rodents and hares. This is the first predator returned through the program and is a big step toward reintroducing bigger cats like leopards and lions. It also shows that conservation efforts can succeed in harsh desert environments.\n\n**What’s next** – The caracals will be gradually taught to hunt live prey and then moved to a soft-release area where they can get used to the wild safely. If they do well, they will be fully released. If not, they will stay in breeding programs to help future generations.\n\n**One-sentence takeaway** – After decades away, the rare Arabian caracal is leaping back into the Saudi desert, bringing hope for a wilder future.\n",
+      "presentation_fr": "**Contexte** – Le caracal arabe, un félin de taille moyenne, a disparu du nord-ouest de l’Arabie saoudite dans les années 1990 à cause de la chasse et de la perte d’habitat. Le programme ReWild Arabia vise à réintroduire 23 grands animaux pour restaurer l’équilibre naturel du désert.\n\n**Ce qui s’est passé** – Les conservationnistes ont récemment réintroduit deux caracals, un mâle nommé Ater et une femelle nommée Aziza, dans la réserve royale Prince Mohammed Bin Salman. Aziza est née d’un programme d’élevage lancé en 2022, tandis qu’Ater a été capturé dans la nature pour rejoindre l’effort. Ils sont surveillés dans des enclos spéciaux pour les préparer à la vie sauvage.\n\n**Impact** – Le retour du caracal aide à restaurer la chaîne alimentaire du désert en contrôlant les populations de petits animaux comme les rongeurs et les lièvres. C’est le premier prédateur réintroduit par le programme et une étape importante avant le retour de grands félins comme le léopard et le lion. Cela montre aussi que la conservation peut réussir dans des environnements désertiques difficiles.\n\n**À venir** – Les caracals apprendront progressivement à chasser des proies vivantes, puis seront déplacés dans une zone de relâcher douce pour s’habituer à la nature en toute sécurité. S’ils réussissent, ils seront relâchés complètement. Sinon, ils resteront dans des programmes d’élevage pour aider les futures générations.\n\n**Résumé en une phrase** – Après des décennies d’absence, le rare caracal arabe revient bondir dans le désert saoudien, apportant l’espoir d’un avenir plus sauvage.\n",
+      "presentation_es": "**Contexto** – El caracal árabe, un gato salvaje de tamaño medio, desapareció del noroeste de Arabia Saudita en los años 90 debido a la caza y la pérdida de hábitat. El programa ReWild Arabia busca devolver 23 grandes animales para restaurar el equilibrio natural del desierto.\n\n**Qué pasó** – Los conservacionistas reintrodujeron recientemente dos caracales, un macho llamado Ater y una hembra llamada Aziza, en la Reserva Real Príncipe Mohammed Bin Salman. Aziza nació en un programa de cría iniciado en 2022, y Ater fue capturado en la naturaleza para unirse al esfuerzo. Están siendo monitoreados en recintos especiales para prepararlos para la vida salvaje.\n\n**Impacto** – El regreso del caracal ayuda a restaurar la cadena alimentaria del desierto al controlar poblaciones de animales pequeños como roedores y liebres. Es el primer depredador reintroducido y un paso importante antes de traer grandes felinos como leopardos y leones. También demuestra que la conservación puede tener éxito en ambientes desérticos difíciles.\n\n**Qué sigue** – Los caracales aprenderán a cazar presas vivas y luego serán trasladados a un área de liberación suave para adaptarse a la naturaleza de forma segura. Si tienen éxito, serán liberados completamente; si no, permanecerán en programas de cría para futuras generaciones.\n\n**Resumen en una frase** – Después de décadas ausente, el raro caracal árabe vuelve a saltar en el desierto saudí, trayendo esperanza para un futuro más salvaje.\n",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports on the successful reintroduction of the rare Arabian caracal to Saudi Arabia's desert as part of a large-scale rewilding program. This has significant positive environmental impact by restoring a locally extinct predator, which helps rebalance the ecosystem and biodiversity. The story is concrete, recent, and part of a broader conservation effort with tangible benefits for wildlife and habitat restoration.",
+      "read_time_sec": 77,
+      "photo": {
+        "url": "public/images/news_image_ReWilding-Program-Reintroduces-Rare-Caracal-Wildca.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_technology_8be960545757",
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Top 5 Amazing Engineering Feats of 2026: From Moving Temples to Building Islands",
+      "title_fr": "Les 5 exploits d’ingénierie incroyables de 2026 : déplacer des temples et construire des îles",
+      "title_es": "Las 5 hazañas de ingeniería más asombrosas de 2026: mover templos y construir islas",
+      "hook": "In 2026, engineers lifted stadium roofs, built new islands, and moved historic temples—showing what humans can create and move!",
+      "hook_fr": "En 2026, les ingénieurs ont soulevé des toits, construit des îles et déplacé des temples historiques – une prouesse humaine incroyable !",
+      "hook_es": "En 2026, ingenieros levantaron techos, construyeron islas y movieron templos históricos, ¡demostrando lo que podemos crear y mover!",
+      "presentation": "**Context** – In 2026, engineers faced huge challenges like building new islands and moving massive buildings, pushing the limits of what’s possible.\n\n**What happened** – This year saw five incredible projects: Montreal’s stadium roof was lifted 180 feet high; Belgium built a brand new island to support offshore wind energy; Pittsburgh slid a whole bridge into place; Utah’s Salt Lake Temple was moved onto a special earthquake-safe system; and Seattle opened the world’s first floating railway bridge.\n\n**Impact** – These projects improve how we live by making buildings safer, boosting clean energy, speeding up construction, and connecting cities better.\n\n**What's next** – Work continues on the stadium until 2028, and these engineering ideas will inspire even bolder projects worldwide.\n\n**One-sentence takeaway** – 2026 proved that with smart engineering, even the biggest challenges can become amazing achievements.\n",
+      "presentation_fr": "**Contexte** – En 2026, les ingénieurs ont relevé de grands défis comme construire des îles et déplacer des bâtiments énormes, repoussant les limites du possible.\n\n**Ce qui s'est passé** – Cette année, cinq projets incroyables : le toit du stade de Montréal a été soulevé à 55 mètres de hauteur ; la Belgique a construit une île artificielle pour l’énergie éolienne en mer ; Pittsburgh a glissé un pont entier en place ; le temple de Salt Lake a été déplacé sur un système anti-sismique spécial ; et Seattle a inauguré le premier pont ferroviaire flottant au monde.\n\n**Impact** – Ces projets améliorent notre vie en rendant les bâtiments plus sûrs, en développant l’énergie propre, en accélérant la construction et en reliant mieux les villes.\n\n**À venir** – Les travaux du stade continueront jusqu’en 2028, et ces idées d’ingénierie inspireront des projets encore plus audacieux.\n\n**En résumé** – En 2026, grâce à l’ingénierie intelligente, les plus grands défis sont devenus des exploits incroyables.\n",
+      "presentation_es": "**Contexto** – En 2026, los ingenieros enfrentaron grandes retos como construir islas y mover edificios enormes, llevando al límite lo que es posible.\n\n**Qué pasó** – Este año hubo cinco proyectos increíbles: el techo del estadio de Montreal fue levantado 55 metros; Bélgica construyó una isla para energía eólica marina; Pittsburgh deslizó un puente completo en su lugar; el Templo de Salt Lake fue movido a un sistema especial contra terremotos; y Seattle abrió el primer puente ferroviario flotante del mundo.\n\n**Impacto** – Estos proyectos mejoran nuestra vida haciendo edificios más seguros, aumentando energía limpia, acelerando construcciones y conectando mejor las ciudades.\n\n**Qué sigue** – El trabajo en el estadio continuará hasta 2028, y estas ideas de ingeniería inspirarán proyectos aún más audaces.\n\n**Resumen en una frase** – En 2026, con ingeniería inteligente, los mayores retos se convirtieron en logros asombrosos.\n",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "The article highlights multiple groundbreaking engineering achievements in 2026 with tangible benefits including improved infrastructure resilience, renewable energy expansion, and innovative construction techniques with broad societal impact.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "public/images/news_image_Moving-the-Mormon-Temple-and-Building-a-Brand-New-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_human_rights_3c2bf4aba3e8",
+      "date": "2026-12-31",
+      "category": "human_rights",
+      "title": "Sensory-friendly New Year’s events replace fireworks with bubbles and confetti",
+      "title_fr": "Des célébrations du Nouvel An adaptées aux sens remplacent les feux d’artifice par des bulles et des confettis",
+      "title_es": "Celebraciones sensoriales de Año Nuevo reemplazan fuegos artificiales con burbujas y confeti",
+      "hook": "Families can now celebrate New Year’s with quiet countdowns and calm fun instead of loud fireworks.",
+      "hook_fr": "Les familles peuvent désormais fêter le Nouvel An avec des comptes à rebours calmes au lieu de feux d’artifice bruyants.",
+      "hook_es": "Las familias ahora pueden celebrar el Año Nuevo con cuentas regresivas tranquilas y diversión calmada en lugar de fuegos artificiales ruidosos.",
+      "presentation": "**Context** – Many autistic children find loud noises and bright lights overwhelming, especially on New Year’s Eve.\n\n**What happened** – AutismCertified, a free website started by a parent of an autistic child, created a directory listing over 2,300 sensory-friendly places and events across the U.S. On December 22, they launched a special New Year’s page with quiet countdowns and calm celebrations in 22 states.\n\n**Impact** – These events help autistic children and their families enjoy New Year’s together without stress. Instead of fireworks, there are bubbles, hand-tossed confetti, and calm hours, making celebrations welcoming for everyone.\n\n**What’s next** – More businesses and community centers are encouraged to share clear information about noisy or quiet parts of their events to make spaces more inclusive. AutismCertified will keep adding events and places to support families nationwide.\n\n**One-sentence takeaway** – Quiet New Year’s celebrations let autistic children join the fun without fear, turning midnight into a moment everyone can enjoy.\n",
+      "presentation_fr": "**Contexte** – Beaucoup d’enfants autistes trouvent les bruits forts et les lumières vives difficiles, surtout à la Saint-Sylvestre.\n\n**Ce qui s’est passé** – AutismCertified, un site gratuit créé par un parent d’enfant autiste, a listé plus de 2 300 lieux et événements adaptés aux besoins sensoriels aux États-Unis. Le 22 décembre, ils ont lancé une page spéciale Nouvel An avec des comptes à rebours calmes dans 22 États.\n\n**Impact** – Ces événements aident les enfants autistes et leurs familles à célébrer ensemble sans stress. Au lieu des feux d’artifice, il y a des bulles, des confettis lancés à la main et des heures calmes, pour rendre les fêtes accessibles à tous.\n\n**Prochaines étapes** – Plus de commerces et lieux publics sont invités à expliquer clairement quand il y aura du bruit ou du calme pour rendre leurs espaces inclusifs. AutismCertified continuera d’ajouter des événements et lieux pour soutenir les familles.\n\n**Message clé** – Des célébrations calmes du Nouvel An permettent aux enfants autistes de profiter de la fête sans peur, rendant minuit joyeux pour tous.\n",
+      "presentation_es": "**Contexto** – Muchos niños autistas encuentran que los ruidos fuertes y las luces brillantes son difíciles, especialmente en la víspera de Año Nuevo.\n\n**Qué pasó** – AutismCertified, un sitio web gratuito creado por un padre de un niño autista, creó un directorio con más de 2,300 lugares y eventos amigables con las necesidades sensoriales en EE.UU. El 22 de diciembre lanzaron una página especial de Año Nuevo con cuentas regresivas tranquilas en 22 estados.\n\n**Impacto** – Estos eventos ayudan a los niños autistas y sus familias a disfrutar juntos sin estrés. En lugar de fuegos artificiales, hay burbujas, confeti lanzado a mano y horas tranquilas, haciendo las celebraciones accesibles para todos.\n\n**Qué sigue** – Se anima a más negocios y centros comunitarios a compartir información clara sobre las partes ruidosas o tranquilas de sus eventos para hacer los espacios más inclusivos. AutismCertified seguirá agregando eventos y lugares para apoyar a las familias.\n\n**Conclusión en una frase** – Celebraciones tranquilas de Año Nuevo permiten que los niños autistas disfruten sin miedo, haciendo que la medianoche sea un momento para todos.\n",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "The creation of AutismCertified, a free nationwide directory of sensory-friendly places and events, significantly improves accessibility and inclusion for autistic individuals and their families. This initiative addresses a widespread need for accommodating environments, especially during challenging events like New Year's Eve, promoting empathy and community support on a broad scale.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_Instead-of-fireworks-sensory-friendly-New-Years-ce.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_space_a8e85c1f4862",
+      "date": "2026-12-31",
+      "category": "space",
+      "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+      "title_fr": "Meilleures photos de vols spatiaux de 2026 : 12 moments inoubliables d’Artemis II à Mars et au-delà",
+      "title_es": "Las mejores fotos de vuelos espaciales de 2026: 12 momentos inolvidables desde Artemis II hasta Marte y más allá",
+      "hook": "Discover 12 stunning space photos from 2026 that show historic journeys, rocket milestones, and breathtaking views of Earth and other worlds.",
+      "hook_fr": "Découvrez 12 photos spatiales époustouflantes de 2026 montrant des voyages historiques, des étapes de fusées et des vues à couper le souffle de la Terre et d’autres mondes.",
+      "hook_es": "Descubre 12 impresionantes fotos espaciales de 2026 que muestran viajes históricos, hitos de cohetes y vistas impresionantes de la Tierra y otros mundos.",
+      "presentation": "**Context** – In 2026, space exploration reached exciting new heights with historic missions and amazing photos capturing our planet and beyond.\n\n**What happened** – NASA’s Artemis II mission sent astronauts around the moon for the first time in over 50 years. SpaceX caught and reused parts of its huge Starship rocket, while China successfully recovered a rocket booster at sea. Private companies in India and Europe launched rockets to orbit for the first time. Robots on Mars and spacecraft near asteroids sent back incredible pictures.\n\n**Impact** – These achievements show big steps forward in space travel, making rockets reusable and opening new paths for exploring the moon, Mars, and deep space. The photos inspire people worldwide and help scientists learn more about our solar system.\n\n**What’s next** – Plans include returning humans to the lunar surface, expanding space internet through Starlink satellites, more private space launches, and continued robotic missions to Mars and asteroids.\n\n**One-sentence takeaway** – In 2026, space exploration soared with historic missions and unforgettable photos that bring the wonders of the cosmos closer to Earth.",
+      "presentation_fr": "**Contexte** – En 2026, l’exploration spatiale a atteint de nouveaux sommets avec des missions historiques et des photos incroyables de notre planète et au-delà.\n\n**Ce qui s’est passé** – La mission Artemis II de la NASA a envoyé des astronautes autour de la Lune pour la première fois depuis plus de 50 ans. SpaceX a attrapé et réutilisé des parties de sa grande fusée Starship, tandis que la Chine a récupéré avec succès un booster de fusée en mer. Des entreprises privées en Inde et en Europe ont lancé des fusées en orbite pour la première fois. Des robots sur Mars et des engins spatiaux près d’astéroïdes ont envoyé des images incroyables.\n\n**Impact** – Ces réussites montrent de grands progrès dans les voyages spatiaux, rendant les fusées réutilisables et ouvrant de nouvelles voies pour explorer la Lune, Mars et l’espace lointain. Les photos inspirent le monde entier et aident les scientifiques à mieux comprendre notre système solaire.\n\n**Ce qui suit** – Les projets incluent le retour des humains sur la surface lunaire, l’expansion d’internet spatial via les satellites Starlink, plus de lancements privés et la poursuite des missions robotiques vers Mars et les astéroïdes.\n\n**En une phrase** – En 2026, l’exploration spatiale a décollé avec des missions historiques et des photos inoubliables qui rapprochent les merveilles du cosmos de la Terre.",
+      "presentation_es": "**Contexto** – En 2026, la exploración espacial alcanzó nuevas alturas con misiones históricas y fotos increíbles que capturan nuestro planeta y más allá.\n\n**Qué pasó** – La misión Artemis II de la NASA envió astronautas alrededor de la luna por primera vez en más de 50 años. SpaceX atrapó y reutilizó partes de su enorme cohete Starship, mientras que China recuperó con éxito un propulsor de cohete en el mar. Empresas privadas en India y Europa lanzaron cohetes en órbita por primera vez. Robots en Marte y naves cerca de asteroides enviaron fotos impresionantes.\n\n**Impacto** – Estos logros muestran grandes avances en los viajes espaciales, haciendo los cohetes reutilizables y abriendo nuevos caminos para explorar la luna, Marte y el espacio profundo. Las fotos inspiran a personas en todo el mundo y ayudan a los científicos a aprender más sobre nuestro sistema solar.\n\n**Qué sigue** – Los planes incluyen regresar humanos a la superficie lunar, expandir internet espacial con satélites Starlink, más lanzamientos privados y continuar misiones robóticas a Marte y asteroides.\n\n**Resumen en una frase** – En 2026, la exploración espacial despegó con misiones históricas y fotos inolvidables que acercan las maravillas del cosmos a la Tierra.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "The article highlights multiple historic spaceflight milestones in 2026, including the first crewed lunar mission in over 50 years, major advances in reusable rocket technology by SpaceX and China, significant achievements by private space companies in India and Europe, and remarkable scientific exploration on Mars and near-Earth asteroids. These events have broad significance for humanity's exploration of space, scientific discovery, and technological progress, offering inspiring and hopeful perspectives on our future beyond Earth.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_Best-spaceflight-photos-of-2026-12-unforgettable-m.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_culture_e0bba809008c",
+      "date": "2026-12-31",
+      "category": "culture",
+      "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+      "title_fr": "Pour la première fois, les visiteurs peuvent explorer les tunnels souterrains centenaires sous la colline du Capitole à Rome",
+      "title_es": "Por primera vez, los visitantes pueden explorar los túneles subterráneos centenarios bajo la Colina Capitolina de Roma",
+      "hook": "Step beneath Rome’s Capitoline Hill to explore ancient tunnels opened to the public for the very first time!",
+      "hook_fr": "Descendez sous la colline du Capitole à Rome pour découvrir des tunnels anciens ouverts au public pour la toute première fois !",
+      "hook_es": "¡Adéntrate bajo la Colina Capitolina en Roma para explorar túneles antiguos abiertos al público por primera vez!",
+      "presentation": "**Context** – Beneath Rome’s famous Capitoline Hill lies a hidden world of ancient tunnels and chambers carved from volcanic rock. For many years, these underground spaces were closed off and used to store old artifacts.\n\n**What happened** – On December 26, the Grottoni del Campidoglio, or Capitoline Grottoes, opened to visitors for the first time. Small guided groups can now explore seven rooms beneath Villa Caffarelli’s garden, seeing ancient stone foundations, old metal rings once used to tie animals, and more.\n\n**Impact** – This opening reveals over 2,000 years of Rome’s history underground, showing how the city grew and changed. Visitors can see parts of an ancient temple and pieces from buildings destroyed in the 1920s and 1930s. The tunnels give a new way to understand everyday life in ancient Rome and preserve important archaeological treasures.\n\n**What's next** – Tours will continue with special lighting, videos, and displays to help visitors learn about the tunnels’ story. Experts will keep working to protect and study the site, sharing Rome’s hidden past with the world.\n\n**One-sentence takeaway** – Rome’s secret underground tunnels beneath Capitoline Hill are now open, unlocking centuries of history for everyone to explore.",
+      "presentation_fr": "**Contexte** – Sous la célèbre colline du Capitole à Rome se cache un monde souterrain de tunnels et de chambres anciennes creusés dans la roche volcanique. Pendant de nombreuses années, ces espaces étaient fermés et utilisés pour stocker de vieux artefacts.\n\n**Ce qui s’est passé** – Le 26 décembre, les Grottoni del Campidoglio, ou grottes capitolines, ont été ouvertes au public pour la première fois. De petits groupes guidés peuvent maintenant explorer sept salles sous le jardin de la Villa Caffarelli, voir des fondations en pierre anciennes, d’anciens anneaux en métal utilisés pour attacher des animaux, et plus encore.\n\n**Impact** – Cette ouverture révèle plus de 2 000 ans d’histoire de Rome sous terre, montrant comment la ville a grandi et changé. Les visiteurs peuvent voir des parties d’un temple ancien et des morceaux de bâtiments détruits dans les années 1920 et 1930. Les tunnels offrent une nouvelle façon de comprendre la vie quotidienne dans la Rome antique et préservent des trésors archéologiques importants.\n\n**Et ensuite** – Les visites continueront avec un éclairage spécial, des vidéos et des expositions pour aider les visiteurs à apprendre l’histoire des tunnels. Les experts continueront à protéger et étudier le site, partageant le passé caché de Rome avec le monde.\n\n**En résumé** – Les tunnels secrets sous la colline du Capitole à Rome sont désormais ouverts, dévoilant des siècles d’histoire à explorer pour tous.",
+      "presentation_es": "**Contexto** – Bajo la famosa Colina Capitolina de Roma se encuentra un mundo oculto de túneles y cámaras antiguas talladas en roca volcánica. Durante muchos años, estos espacios subterráneos estuvieron cerrados y se usaron para almacenar artefactos antiguos.\n\n**Qué pasó** – El 26 de diciembre, los Grottoni del Campidoglio, o Grutas Capitolinas, se abrieron al público por primera vez. Pequeños grupos guiados ahora pueden explorar siete salas bajo el jardín de la Villa Caffarelli, viendo antiguas bases de piedra, anillos de metal usados para amarrar animales, y más.\n\n**Impacto** – Esta apertura revela más de 2,000 años de historia de Roma bajo tierra, mostrando cómo la ciudad creció y cambió. Los visitantes pueden ver partes de un templo antiguo y fragmentos de edificios destruidos en las décadas de 1920 y 1930. Los túneles ofrecen una nueva forma de entender la vida diaria en la antigua Roma y preservan importantes tesoros arqueológicos.\n\n**Qué sigue** – Las visitas continuarán con iluminación especial, videos y exhibiciones para ayudar a los visitantes a aprender la historia de los túneles. Los expertos seguirán trabajando para proteger y estudiar el sitio, compartiendo el pasado oculto de Roma con el mundo.\n\n**Resumen en una frase** – Los túneles secretos bajo la Colina Capitolina en Roma están abiertos, revelando siglos de historia para que todos los exploren.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.85,
+      "reasoning": "The opening of the Grottoni del Campidoglio tunnels to the public for the first time provides significant cultural and historical value by preserving and sharing centuries of Rome's underground heritage. This event has broad public impact beyond a private or niche audience, offering educational and emotional enrichment through access to ancient urban history and archaeological restoration.",
+      "read_time_sec": 65,
+      "photo": {
+        "url": "public/images/news_image_For-the-First-Time-Visitors-Can-Explore-the-Centur.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_everyday_heroes_4166945a39a1",
+      "date": "2026-12-31",
+      "category": "everyday_heroes",
+      "title": "Runner prepares for 365th charity half marathon on New Year’s Eve",
+      "title_fr": "Un coureur se prépare pour son 365e semi-marathon caritatif la veille du Nouvel An",
+      "title_es": "Corredor se prepara para su 365º medio maratón benéfico en la víspera de Año Nuevo",
+      "hook": "Mark Allison runs a half marathon every day this year to raise money for hospice care in memory of his family.",
+      "hook_fr": "Mark Allison court un semi-marathon chaque jour cette année pour collecter des fonds pour un hospice en mémoire de sa famille.",
+      "hook_es": "Mark Allison corre un medio maratón cada día este año para recaudar fondos para un hospicio en memoria de su familia.",
+      "presentation": "**Context** – Mark Allison, an endurance runner from Bedlington, England, has been running half marathons for decades to honor his late family members.\n\n**What happened** – Since January 1, 2023, Allison has run a half marathon (13.1 miles) every single day, raising about $10,300 for St Benedict’s Hospice, where his mother received care. He plans to finish his 365th run on New Year’s Eve.\n\n**Impact** – His dedication has brought attention and funds to hospice care, helping families who are going through tough times with loved ones. Allison’s runs show how personal loss can inspire kindness and support for others.\n\n**What’s next** – On December 31, Allison will complete his final run of the year, marking nearly 4,800 miles covered. He hopes to finish with a smile and inspire others to keep giving and caring.\n\n**One-sentence takeaway** – One man’s daily half marathon journey turns grief into hope for families facing loss.",
+      "presentation_fr": "**Contexte** – Mark Allison, un coureur d'endurance de Bedlington, en Angleterre, court des semi-marathons depuis des années pour honorer ses proches décédés.\n\n**Ce qui s’est passé** – Depuis le 1er janvier 2023, Allison court un semi-marathon (21 km) chaque jour, ayant récolté environ 10 300 $ pour l’hospice St Benedict, où sa mère a été soignée. Il prévoit de terminer sa 365e course la veille du Nouvel An.\n\n**Impact** – Son engagement a permis de sensibiliser et de collecter des fonds pour les soins en fin de vie, aidant les familles dans des moments difficiles. Ses courses transforment une douleur personnelle en soutien pour les autres.\n\n**À venir** – Le 31 décembre, Allison terminera sa dernière course de l’année, après près de 7 700 km parcourus. Il espère finir avec le sourire et encourager la générosité.\n\n**En une phrase** – Le parcours quotidien d’un homme transforme son chagrin en espoir pour les familles confrontées à la perte.",
+      "presentation_es": "**Contexto** – Mark Allison, un corredor de resistencia de Bedlington, Inglaterra, ha estado corriendo medios maratones durante años para honrar a sus familiares fallecidos.\n\n**Qué pasó** – Desde el 1 de enero de 2023, Allison ha corrido un medio maratón (21.1 km) cada día, recaudando cerca de 10,300 dólares para el Hospicio St Benedict, donde su madre recibió cuidados. Planea completar su 365º carrera en la víspera de Año Nuevo.\n\n**Impacto** – Su dedicación ha atraído atención y fondos para el cuidado en el final de la vida, ayudando a familias en momentos difíciles. Sus carreras muestran cómo el dolor personal puede inspirar apoyo a otros.\n\n**Qué sigue** – El 31 de diciembre, Allison completará su última carrera del año, habiendo recorrido casi 4,800 millas. Espera terminar con una sonrisa e inspirar a otros a seguir dando y cuidando.\n\n**Una frase clave** – El viaje diario de medio maratón de un hombre convierte el duelo en esperanza para familias que enfrentan pérdidas.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "Mark Allison's year-long daily half marathon fundraising effort raises significant funds for hospice care, providing tangible support to grieving families, demonstrating inspiring personal dedication and community impact beyond a private story.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_Runner-Prepares-for-365th-Charity-Half-Marathon-on.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_health_afe23a7cb62c",
+      "date": "2026-12-31",
+      "category": "health",
+      "title": "Robotic telesurgery connects surgeons across continents to save lives",
+      "title_fr": "La téléchirurgie robotique relie les chirurgiens à travers les continents pour sauver des vies",
+      "title_es": "La telescirugía robótica conecta cirujanos a través de continentes para salvar vidas",
+      "hook": "Robots in Angola performed prostate surgery controlled live from the US, opening a new era in global healthcare.",
+      "hook_fr": "Des robots en Angola ont réalisé une chirurgie de la prostate contrôlée en direct depuis les États-Unis, ouvrant une nouvelle ère en santé mondiale.",
+      "hook_es": "Robots en Angola realizaron cirugía de próstata controlada en vivo desde EE.UU., abriendo una nueva era en la salud global.",
+      "presentation": "**Context** – Doctors need special skills and tools to perform surgeries, but these are not always available everywhere in the world.\n\n**What happened** – In December 2026, ten prostate surgeries were done in Angola using robots controlled remotely by surgeons in the United States. This was part of a clinical trial approved by the US Food and Drug Administration. All surgeries went smoothly without any problems.\n\n**Impact** – This shows that surgery can be safely done from far away using robots, helping patients in places without expert doctors nearby. It can bring better healthcare to many regions that lack specialists.\n\n**What's next** – More studies will expand this technology to other surgeries and countries, making remote surgery more common and accessible worldwide.\n\n**One-sentence takeaway** – Robots controlled from thousands of miles away can safely perform complex surgeries, bridging gaps in global healthcare.",
+      "presentation_fr": "**Contexte** – Les médecins ont besoin de compétences et d’outils spéciaux pour opérer, mais ils ne sont pas toujours disponibles partout dans le monde.\n\n**Ce qui s’est passé** – En décembre 2026, dix chirurgies de la prostate ont été réalisées en Angola avec des robots contrôlés à distance par des chirurgiens aux États-Unis. Cela faisait partie d’un essai clinique approuvé par la FDA américaine. Toutes les opérations se sont bien déroulées sans problème.\n\n**Impact** – Cela montre que la chirurgie peut être faite en toute sécurité à distance grâce aux robots, aidant les patients dans les régions sans spécialistes. Cela peut améliorer les soins de santé dans de nombreux endroits.\n\n**Et ensuite** – D’autres études étendront cette technologie à d’autres opérations et pays, rendant la chirurgie à distance plus courante et accessible dans le monde.\n\n**Résumé en une phrase** – Des robots contrôlés à des milliers de kilomètres peuvent réaliser des chirurgies complexes en toute sécurité, rapprochant les soins de santé dans le monde.",
+      "presentation_es": "**Contexto** – Los médicos necesitan habilidades y herramientas especiales para operar, pero no siempre están disponibles en todo el mundo.\n\n**Qué pasó** – En diciembre de 2026, se realizaron diez cirugías de próstata en Angola usando robots controlados a distancia por cirujanos en Estados Unidos. Esto fue parte de un ensayo clínico aprobado por la FDA. Todas las cirugías se hicieron sin problemas.\n\n**Impacto** – Esto demuestra que la cirugía puede realizarse de forma segura desde lejos usando robots, ayudando a pacientes en lugares sin especialistas. Puede mejorar la atención médica en muchas regiones.\n\n**Qué sigue** – Se harán más estudios para ampliar esta tecnología a otras cirugías y países, haciendo la cirugía remota más común y accesible.\n\n**Frase clave** – Robots controlados a miles de kilómetros pueden realizar cirugías complejas de forma segura, uniendo la atención médica global.",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03946-8",
+      "published": "2026-12-31",
+      "sentiment_score": 0.9,
+      "reasoning": "The successful completion of transcontinental robotic telesurgery demonstrates a significant medical breakthrough with tangible benefits by expanding access to specialized surgical care in underserved regions, showing feasibility and safety in a clinical trial setting.",
+      "read_time_sec": 47,
+      "photo": {
+        "url": "public/images/news_image_Robotic-telesurgery-brings-surgical-expertise-acro.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_environment_302227ff5227",
+      "date": "2026-12-31",
+      "category": "environment",
+      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+      "title_fr": "La déforestation dans deux écosystèmes clés du Brésil ralentit à son plus bas niveau jamais enregistré en 2026",
+      "title_es": "La deforestación en dos ecosistemas clave de Brasil se ralentiza al nivel más bajo registrado en 2026",
+      "hook": "Brazil’s Amazon and Cerrado forests saw the slowest deforestation ever recorded, bringing hope for nature and wildlife.",
+      "hook_fr": "L’Amazonie et le Cerrado du Brésil ont connu la déforestation la plus faible jamais enregistrée, apportant de l’espoir pour la nature et la faune.",
+      "hook_es": "La Amazonía y el Cerrado de Brasil registraron la deforestación más baja de la historia, trayendo esperanza para la naturaleza y la vida silvestre.",
+      "presentation": "**Context** – Brazil’s Amazon rainforest and Cerrado savannah are two very important natural places full of plants, animals, and trees. For many years, these areas have been losing trees because of deforestation.\n\n**What happened** – Between July 2025 and July 2026, Brazil recorded the smallest amount of forest loss ever since they started watching. The Amazon lost 1,288 square miles of forest, which is 42% less than the year before. The Cerrado lost 2,130 square miles, 24% less than before. These numbers come from satellites that watch the forests from space.\n\n**Impact** – This is great news because fewer trees being cut down means animals and plants have a better chance to live and grow. It also helps fight climate change by keeping more trees that clean the air. Plus, Brazil is not just stopping deforestation but also planting and growing more trees, which helps nature heal.\n\n**What’s next** – Scientists are watching closely because a weather pattern called El Niño might bring hotter and drier weather next year, which could cause more forest fires. For now, Brazil can celebrate this big success in protecting its forests.\n\n**One-sentence takeaway** – For the first time since 1988, Brazil’s Amazon and Cerrado forests are losing fewer trees than ever, showing hope for the planet’s future.",
+      "presentation_fr": "**Contexte** – La forêt amazonienne et la savane du Cerrado au Brésil sont deux endroits naturels très importants, riches en plantes, animaux et arbres. Pendant de nombreuses années, ces zones ont perdu des arbres à cause de la déforestation.\n\n**Ce qui s’est passé** – Entre juillet 2025 et juillet 2026, le Brésil a enregistré la plus faible perte de forêt jamais observée. L’Amazonie a perdu 1 288 miles carrés de forêt, soit 42 % de moins que l’année précédente. Le Cerrado a perdu 2 130 miles carrés, soit 24 % de moins. Ces chiffres viennent de satellites qui surveillent les forêts depuis l’espace.\n\n**Impact** – C’est une excellente nouvelle car moins d’arbres coupés signifie que les animaux et les plantes ont plus de chances de vivre et de grandir. Cela aide aussi à lutter contre le changement climatique en gardant plus d’arbres qui purifient l’air. De plus, le Brésil ne se contente pas d’arrêter la déforestation, il plante et fait pousser plus d’arbres pour aider la nature à guérir.\n\n**Et ensuite** – Les scientifiques surveillent de près car un phénomène météo appelé El Niño pourrait apporter un temps plus chaud et sec l’année prochaine, ce qui pourrait causer plus d’incendies de forêt. Pour l’instant, le Brésil peut célébrer ce grand succès dans la protection de ses forêts.\n\n**Message clé** – Pour la première fois depuis 1988, les forêts amazoniennes et du Cerrado au Brésil perdent moins d’arbres que jamais, montrant de l’espoir pour l’avenir de la planète.",
+      "presentation_es": "**Contexto** – La selva amazónica y la sabana del Cerrado en Brasil son dos lugares naturales muy importantes llenos de plantas, animales y árboles. Durante muchos años, estas áreas han perdido árboles debido a la deforestación.\n\n**Qué pasó** – Entre julio de 2025 y julio de 2026, Brasil registró la menor pérdida de bosques desde que comenzaron a monitorear. La Amazonía perdió 1,288 millas cuadradas de bosque, un 42% menos que el año anterior. El Cerrado perdió 2,130 millas cuadradas, un 24% menos. Estos números provienen de satélites que vigilan los bosques desde el espacio.\n\n**Impacto** – Esto es una gran noticia porque menos árboles talados significa que los animales y plantas tienen más oportunidad de vivir y crecer. También ayuda a combatir el cambio climático al mantener más árboles que limpian el aire. Además, Brasil no solo está deteniendo la deforestación, sino que también está plantando y haciendo crecer más árboles para ayudar a la naturaleza a sanar.\n\n**Qué sigue** – Los científicos están atentos porque un fenómeno climático llamado El Niño podría traer un clima más cálido y seco el próximo año, lo que podría causar más incendios forestales. Por ahora, Brasil puede celebrar este gran éxito en la protección de sus bosques.\n\n**Mensaje clave** – Por primera vez desde 1988, los bosques del Amazonas y el Cerrado en Brasil están perdiendo menos árboles que nunca, mostrando esperanza para el futuro del planeta.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports a significant and recent reduction in deforestation in two critical Brazilian ecosystems, the Amazon rainforest and the Cerrado savannah, marking the lowest levels on record. This represents a tangible positive environmental impact with broad significance for biodiversity, climate, and global conservation efforts. Additionally, the article highlights substantial reforestation progress, further amplifying the positive environmental outcomes. The story is focused on concrete recent data and initiatives, not a generic or routine report.",
+      "read_time_sec": 71,
+      "photo": {
+        "url": "public/images/news_image_Deforestation-in-Two-of-Brazils-Critical-Ecosystem.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_technology_c42bd5bf2c01",
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Wearable Wooden Jewelry That Glows Using Bioluminescent Fungus Could Light Up Your Night",
+      "title_fr": "Des bijoux en bois lumineux grâce à un champignon bioluminescent pourraient illuminer vos soirées",
+      "title_es": "Joyas de madera que brillan con un hongo bioluminiscente podrían iluminar tus noches",
+      "hook": "Scientists have created glowing wooden jewelry using a special fungus that lights up like magical green fire.",
+      "hook_fr": "Des scientifiques ont créé des bijoux en bois qui brillent comme un feu vert magique grâce à un champignon spécial.",
+      "hook_es": "Científicos crearon joyas de madera que brillan como fuego verde mágico gracias a un hongo especial.",
+      "presentation": "**Context** – More than 2,000 years ago, the Greek philosopher Aristotle noticed a strange green glow in forests, calling it “cold fire.” This glow, known as foxfire, comes from certain fungi that grow on rotting wood and produce light.\n\n**What happened** – Recently, scientists discovered how to recreate and control this glowing effect using a fungus called Desarmillaria tabescens on different types of wood. They soaked wood blocks in a special mixture and let the fungus grow for months, making the wood shine with a soft green light. They even made a glowing wooden necklace as a demonstration.\n\n**Impact** – This glowing wood could lead to new, eco-friendly lighting options like glowing jewelry or light-up decorations for homes. It uses natural, renewable materials and living organisms, which might help reduce electricity use and create beautiful designs.\n\n**What's next** – Researchers want to improve how long the glow lasts and find ways to keep the wood healthy and moist so it doesn’t dry out or decay too quickly. They hope one day people might wear glowing jewelry and recharge it by soaking it in water.\n\n**One-sentence takeaway** – A glowing wooden necklace powered by living fungus shows how nature’s magic can brighten our lives in new, sustainable ways.",
+      "presentation_fr": "**Contexte** – Il y a plus de 2 000 ans, le philosophe grec Aristote a remarqué une étrange lueur verte dans les forêts qu’il appelait « feu froid ». Cette lumière, appelée foxfire, vient de certains champignons qui poussent sur le bois en décomposition.\n\n**Ce qui s’est passé** – Récemment, des scientifiques ont découvert comment recréer et contrôler cet effet lumineux avec un champignon nommé Desarmillaria tabescens sur différents types de bois. Ils ont trempé des morceaux de bois dans un mélange spécial et laissé le champignon grandir pendant des mois, faisant briller le bois d’une douce lumière verte. Ils ont même fabriqué un collier en bois lumineux.\n\n**Impact** – Ce bois lumineux pourrait mener à de nouvelles options d’éclairage écologiques comme des bijoux brillants ou des décorations lumineuses pour la maison. Il utilise des matériaux naturels et renouvelables, ce qui pourrait réduire la consommation d’électricité et créer de beaux objets.\n\n**Prochaines étapes** – Les chercheurs veulent améliorer la durée de la lumière et trouver comment garder le bois humide pour qu’il ne sèche pas ou ne pourrisse pas trop vite. Ils espèrent qu’un jour les gens pourront porter ces bijoux lumineux et les recharger en les trempant dans l’eau.\n\n**Résumé en une phrase** – Un collier en bois lumineux alimenté par un champignon vivant montre comment la magie de la nature peut éclairer nos vies de façon durable.",
+      "presentation_es": "**Contexto** – Hace más de 2,000 años, el filósofo griego Aristóteles notó un extraño brillo verde en los bosques, al que llamó “fuego frío”. Este resplandor, llamado foxfire, proviene de ciertos hongos que crecen en madera en descomposición.\n\n**Qué pasó** – Recientemente, científicos descubrieron cómo recrear y controlar este efecto luminoso usando un hongo llamado Desarmillaria tabescens en diferentes tipos de madera. Empaparon bloques de madera en una mezcla especial y dejaron crecer el hongo durante meses, haciendo que la madera brillara con una suave luz verde. Incluso hicieron un collar de madera luminosa como demostración.\n\n**Impacto** – Esta madera luminosa podría llevar a nuevas opciones de iluminación ecológicas, como joyas brillantes o decoraciones para el hogar que se iluminan. Usa materiales naturales y renovables, lo que podría reducir el uso de electricidad y crear diseños hermosos.\n\n**Qué sigue** – Los investigadores quieren mejorar cuánto dura el brillo y encontrar formas de mantener la madera húmeda para que no se seque o se descomponga rápido. Esperan que algún día las personas puedan usar joyas que brillan y recargarlas sumergiéndolas en agua.\n\n**Resumen en una frase** – Un collar de madera luminosa impulsado por un hongo vivo muestra cómo la magia de la naturaleza puede iluminar nuestras vidas de manera sostenible.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.85,
+      "reasoning": "The article describes a recent scientific breakthrough in creating long-lasting bioluminescent wood using fungi, which has potential applications in sustainable lighting, design, and renewable materials. This innovation offers a positive environmental impact by integrating living organisms with renewable resources, and it represents a meaningful advancement beyond anecdotal or purely commercial developments.",
+      "read_time_sec": 69,
+      "photo": {
+        "url": "public/images/news_image_You-Could-One-Day-Light-Up-a-Room-by-Wearing-Woode.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_human_rights_356dac6c7d4e",
+      "date": "2026-12-31",
+      "category": "human_rights",
+      "title": "Museum in England credits Indigenous Australians for animal specimens",
+      "title_fr": "Un musée en Angleterre reconnaît les Australiens autochtones pour les spécimens d’animaux",
+      "title_es": "Museo en Inglaterra reconoce a indígenas australianos por especímenes animales",
+      "hook": "A museum now honors Indigenous experts who helped collect rare Australian animals over 100 years ago.",
+      "hook_fr": "Un musée rend hommage aux experts autochtones qui ont aidé à collecter des animaux rares d’Australie il y a plus de 100 ans.",
+      "hook_es": "Un museo ahora honra a expertos indígenas que ayudaron a recolectar animales raros de Australia hace más de 100 años.",
+      "presentation": "**Context** – The University of Cambridge’s Museum of Zoology holds rare Australian animal specimens collected more than a century ago, originally credited to European researchers.\n\n**What happened** – A new study shows that Indigenous people, especially the Southern Arrernte, played a major role in collecting these animals, but their contributions were not recognized until now. The museum has updated its records to credit Indigenous collectors.\n\n**Impact** – This change corrects historical records, honors Indigenous knowledge, and highlights the important role Indigenous communities played in scientific discoveries.\n\n**What's next** – The museum plans to work with other institutions to update their records and properly credit Indigenous Australians for their work.\n\n**One-sentence takeaway** – After 100 years, Indigenous Australians finally receive credit for their vital role in collecting rare animal specimens for science.",
+      "presentation_fr": "**Contexte** – Le Musée de zoologie de l’Université de Cambridge conserve des spécimens rares d’animaux australiens collectés il y a plus d’un siècle, initialement attribués à des chercheurs européens.\n\n**Ce qui s’est passé** – Une nouvelle étude montre que les peuples autochtones, notamment les Southern Arrernte, ont joué un rôle majeur dans la collecte de ces animaux, sans que leurs contributions soient reconnues jusqu’à présent. Le musée a mis à jour ses archives pour créditer ces collecteurs.\n\n**Impact** – Ce changement corrige les archives historiques, honore le savoir autochtone et souligne l’importance des communautés autochtones dans les découvertes scientifiques.\n\n**Prochaines étapes** – Le musée prévoit de collaborer avec d’autres institutions pour mettre à jour leurs archives et reconnaître correctement le travail des Australiens autochtones.\n\n**Résumé en une phrase** – Après 100 ans, les Australiens autochtones sont enfin reconnus pour leur rôle essentiel dans la collecte de spécimens rares pour la science.",
+      "presentation_es": "**Contexto** – El Museo de Zoología de la Universidad de Cambridge tiene especímenes raros de animales australianos recolectados hace más de un siglo, atribuidos originalmente a investigadores europeos.\n\n**Qué pasó** – Un nuevo estudio muestra que los pueblos indígenas, especialmente los Southern Arrernte, tuvieron un papel clave en la recolección de estos animales, pero no recibieron crédito hasta ahora. El museo actualizó sus registros para reconocer a estos recolectores.\n\n**Impacto** – Este cambio corrige los registros históricos, honra el conocimiento indígena y destaca la importancia de las comunidades indígenas en los descubrimientos científicos.\n\n**Qué sigue** – El museo planea colaborar con otras instituciones para actualizar sus registros y acreditar correctamente a los indígenas australianos por su trabajo.\n\n**Una frase clave** – Después de 100 años, los indígenas australianos finalmente reciben crédito por su papel vital en la recolección de especímenes raros para la ciencia.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.85,
+      "reasoning": "The museum's revision of archival records to credit Indigenous Australian collectors corrects historical omissions, acknowledges Indigenous expertise, and promotes justice and recognition for marginalized communities. This has broad cultural and ethical significance beyond a private or academic context.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_Museum-in-England-Revises-Archival-Records-to-Cred.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_space_4cd14dbeb71e",
+      "date": "2026-12-31",
+      "category": "space",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "title_fr": "La vie sur Mars pourrait se cacher à quelques millimètres sous la surface",
+      "title_es": "La vida en Marte podría esconderse a solo milímetros bajo la superficie",
+      "hook": "Tiny life might live just under Mars’ salty crust, waking up only for a few hours each year to drink water from the air.",
+      "hook_fr": "Une vie minuscule pourrait vivre juste sous la croûte salée de Mars, s’éveillant seulement quelques heures par an pour boire l’eau de l’air.",
+      "hook_es": "Una vida diminuta podría vivir justo bajo la corteza salada de Marte, despertándose solo unas horas al año para beber agua del aire.",
+      "presentation": "**Context** – Scientists wonder if life still exists on Mars after finding organic compounds there, but Mars is a very harsh place for living things.\n\n**What happened** – Researchers Dirk Schulze-Makuch and Kai Waldemar Finster suggested that tiny microbes could survive just one or two millimeters beneath Mars’ salty surface by using five special survival tricks.\n\n**Impact** – This idea helps scientists know where and how to look for life on Mars, especially in salty areas, lava tubes, or deep underground.\n\n**What's next** – Future Mars missions might explore these places to find signs of life that could be hiding and waking up briefly each Martian year.\n\n**One-sentence takeaway** – Life on Mars might be quietly surviving just beneath the surface, waiting for the right moment to come alive.\n",
+      "presentation_fr": "**Contexte** – Les scientifiques se demandent si la vie existe encore sur Mars après avoir trouvé des composés organiques, mais Mars est un endroit très difficile pour les êtres vivants.\n\n**Ce qui s’est passé** – Les chercheurs Dirk Schulze-Makuch et Kai Waldemar Finster ont suggéré que de minuscules microbes pourraient survivre à un ou deux millimètres sous la surface salée de Mars en utilisant cinq astuces spéciales.\n\n**Impact** – Cette idée aide les scientifiques à savoir où et comment chercher la vie sur Mars, surtout dans les zones salées, les tubes de lave ou profondément sous terre.\n\n**Et après** – Les futures missions martiennes pourraient explorer ces endroits pour trouver des signes de vie qui se cachent et s’éveillent brièvement chaque année martienne.\n\n**En une phrase** – La vie sur Mars pourrait survivre tranquillement juste sous la surface, attendant le bon moment pour s’animer.\n",
+      "presentation_es": "**Contexto** – Los científicos se preguntan si todavía hay vida en Marte tras encontrar compuestos orgánicos, pero Marte es un lugar muy difícil para los seres vivos.\n\n**Qué pasó** – Los investigadores Dirk Schulze-Makuch y Kai Waldemar Finster sugirieron que microbios diminutos podrían sobrevivir a uno o dos milímetros bajo la superficie salada de Marte usando cinco trucos especiales.\n\n**Impacto** – Esta idea ayuda a los científicos a saber dónde y cómo buscar vida en Marte, especialmente en zonas saladas, tubos de lava o muy profundo bajo tierra.\n\n**Qué sigue** – Las próximas misiones a Marte podrían explorar estos lugares para encontrar señales de vida que se esconde y despierta brevemente cada año marciano.\n\n**Resumen en una frase** – La vida en Marte podría estar sobreviviendo tranquilamente justo bajo la superficie, esperando el momento adecuado para despertar.\n",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "published": "2026-12-30",
+      "sentiment_score": 0.8,
+      "reasoning": "The article presents a significant scientific perspective on the potential for extant life on Mars, outlining concrete survival strategies for Martian microbes. This advances our understanding of astrobiology and guides future exploration missions, offering hopeful and inspiring insights into the search for extraterrestrial life.",
+      "read_time_sec": 43,
+      "photo": {
+        "url": "public/images/news_image_Life-on-Mars-could-be-hiding-just-millimeters-bene.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_culture_1f83024edc62",
+      "date": "2026-12-31",
+      "category": "culture",
+      "title": "Two Nazi-Looted 14th-Century Masterpieces Almost Sold for $214 Each — Now Worth Up to $600,000",
+      "title_fr": "Deux chefs-d'œuvre du XIVe siècle volés par les nazis presque vendus 214 $ chacun — désormais évalués jusqu’à 600 000 $",
+      "title_es": "Dos obras maestras del siglo XIV robadas por los nazis casi se venden por 214 $ cada una — ahora valen hasta 600,000 $",
+      "hook": "Two beautiful 14th-century paintings stolen by Nazis were nearly sold for just $214 each — now they could be worth $600,000 apiece!",
+      "hook_fr": "Deux magnifiques peintures du XIVe siècle volées par les nazis ont failli être vendues 214 $ chacune — elles valent maintenant jusqu’à 600 000 $ !",
+      "hook_es": "Dos hermosas pinturas del siglo XIV robadas por los nazis casi se vendieron por solo 214 $ cada una — ¡ahora podrían valer 600,000 $ cada una!",
+      "presentation": "**Context** – During World War II, the Nazis stole many valuable artworks from Jewish families. These pieces often disappeared or were sold without people knowing their true value.\n\n**What happened** – In June, two wooden panels showing scenes of Christ carrying the cross were about to be sold in Germany as cheap 19th-century paintings for $214 each. But a Christie’s expert spotted them online and realized they were actually rare 14th-century masterpieces by Andrea Vanni, a famous Italian artist. Researchers traced the panels back to a Jewish family whose collection was taken by the Nazis.\n\n**Impact** – Thanks to this discovery, the paintings were returned to the rightful heirs and will be sold at a major auction in New York in 2027, where each could fetch between $400,000 and $600,000. Part of the money will also help a charity connected to the family. This story shows how experts work to bring justice and preserve important art history.\n\n**What's next** – The paintings will be officially auctioned in New York, and experts continue searching for about 100 other stolen items that remain missing from the same collection.\n\n**One-sentence takeaway** – Two priceless 14th-century paintings stolen by Nazis were almost sold for pocket change but will soon shine again at a high-profile auction.\n",
+      "presentation_fr": "**Contexte** – Pendant la Seconde Guerre mondiale, les nazis ont volé de nombreuses œuvres d’art précieuses à des familles juives. Ces pièces ont souvent disparu ou été vendues sans que leur vraie valeur soit connue.\n\n**Ce qui s’est passé** – En juin, deux panneaux de bois montrant le Christ portant la croix allaient être vendus en Allemagne comme des peintures bon marché du XIXe siècle pour 214 $ chacun. Mais un expert de Christie’s les a repérés en ligne et a réalisé qu’il s’agissait en réalité de chefs-d’œuvre rares du XIVe siècle signés Andrea Vanni, un célèbre artiste italien. Les chercheurs ont retracé les panneaux jusqu’à une famille juive dont la collection avait été saisie par les nazis.\n\n**Impact** – Grâce à cette découverte, les peintures ont été rendues aux héritiers légitimes et seront vendues aux enchères à New York en 2027, où chacune pourrait atteindre entre 400 000 $ et 600 000 $. Une partie de l’argent aidera aussi une association liée à la famille. Cette histoire montre comment les experts travaillent pour rendre justice et préserver l’histoire de l’art.\n\n**À venir** – Les peintures seront officiellement mises aux enchères à New York, et les experts continuent de chercher environ 100 autres objets volés toujours manquants de la même collection.\n\n**Résumé en une phrase** – Deux peintures inestimables du XIVe siècle volées par les nazis ont failli être bradées, mais elles seront bientôt mises en lumière lors d’une vente aux enchères prestigieuse.\n",
+      "presentation_es": "**Contexto** – Durante la Segunda Guerra Mundial, los nazis robaron muchas obras de arte valiosas de familias judías. Estas piezas a menudo desaparecieron o se vendieron sin que se conociera su verdadero valor.\n\n**Qué pasó** – En junio, dos paneles de madera que mostraban escenas de Cristo cargando la cruz estaban a punto de venderse en Alemania como pinturas baratas del siglo XIX por 214 $ cada uno. Pero un experto de Christie’s los vio en línea y se dio cuenta de que en realidad eran raras obras maestras del siglo XIV del artista italiano Andrea Vanni. Los investigadores rastrearon los paneles hasta una familia judía cuya colección fue confiscada por los nazis.\n\n**Impacto** – Gracias a este hallazgo, las pinturas fueron devueltas a sus legítimos herederos y serán subastadas en Nueva York en 2027, donde cada una podría alcanzar entre 400,000 y 600,000 dólares. Parte del dinero también ayudará a una organización benéfica vinculada a la familia. Esta historia muestra cómo los expertos trabajan para hacer justicia y preservar la historia del arte.\n\n**Qué sigue** – Las pinturas se subastarán oficialmente en Nueva York y los expertos continúan buscando unas 100 piezas robadas más que aún faltan de la misma colección.\n\n**Resumen en una frase** – Dos pinturas invaluables del siglo XIV robadas por los nazis casi se vendieron por poco dinero, pero pronto brillarán en una subasta importante.\n",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/almost-auctioned-for-214-each-two-nazi-looted-14th-century-masterpieces-could-now-fetch-up-to-600000-apiece-180990126/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.85,
+      "reasoning": "The story reveals the rediscovery and restitution of historically significant 14th-century artworks looted by Nazis, restoring cultural heritage and justice to the rightful heirs and benefiting a charitable cause. It highlights expert dedication, historical justice, and preservation of rare art with broad cultural impact.",
+      "read_time_sec": 70,
+      "photo": {
+        "url": "public/images/news_image_Two-Nazi-Looted-14th-Century-Masterpieces-Were-Alm.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_everyday_heroes_8a261dd7d5ac",
+      "date": "2026-12-31",
+      "category": "everyday_heroes",
+      "title": "Magic Potty food drive celebrates 10 years of helping neighbors",
+      "title_fr": "Le Magic Potty fête 10 ans d’aide alimentaire aux voisins",
+      "title_es": "El Magic Potty celebra 10 años alimentando a la comunidad",
+      "hook": "An old portable toilet in Missouri lights up Christmas and feeds thousands every year—now celebrating a decade of kindness!",
+      "hook_fr": "Un vieux toilette portable du Missouri s’illumine à Noël et nourrit des milliers de personnes chaque année – une décennie de générosité !",
+      "hook_es": "Un viejo baño portátil en Missouri se ilumina en Navidad y alimenta a miles cada año: ¡una década de bondad!",
+      "presentation": "**Context** – In Lee’s Summit, Missouri, a forgotten portable toilet turned into a bright holiday decoration and a place to collect food donations.\n\n**What happened** – Starting in 2017 as a fun father-daughter project, Troy and Parker Jackson decorated the abandoned 'Magic Potty' with Christmas lights. Over 10 years, it grew into a huge display with 40,000 lights and a food drive.\n\n**Impact** – The Magic Potty has collected over 5 tons of groceries, helping local families in need. Most donations go to Coldwater’s No Hungry Kids! program, feeding about 300 children on weekends.\n\n**What’s next** – The display will continue lighting up the season and collecting food through New Year’s Day. Volunteers and a company called Outdoor Restrooms Inc. keep it fresh by replacing the potty every year.\n\n**One-sentence takeaway** – A glowing, once-forgotten potty has become a shining symbol of community care and holiday joy in Missouri.",
+      "presentation_fr": "**Contexte** – À Lee’s Summit, Missouri, un toilette portable abandonné est devenu une décoration de Noël lumineuse et un lieu de collecte de nourriture.\n\n**Ce qui s’est passé** – En 2017, Troy et sa fille Parker Jackson ont décoré pour s’amuser ce « Magic Potty ». En 10 ans, il est devenu un grand spectacle lumineux avec 40 000 lumières et une collecte de nourriture.\n\n**Impact** – Le Magic Potty a recueilli plus de 5 tonnes de nourriture, aidant les familles locales. La plupart des dons vont au programme No Hungry Kids!, qui nourrit environ 300 enfants le week-end.\n\n**À venir** – La décoration continuera d’éclairer la saison et de collecter de la nourriture jusqu’après le Nouvel An. Des bénévoles et la société Outdoor Restrooms Inc. remplacent le toilette chaque année.\n\n**En une phrase** – Un toilette oublié, devenu un symbole lumineux de solidarité et de joie de Noël dans le Missouri.",
+      "presentation_es": "**Contexto** – En Lee’s Summit, Missouri, un baño portátil abandonado se convirtió en una decoración navideña brillante y un lugar para donar alimentos.\n\n**Qué pasó** – En 2017, Troy y su hija Parker Jackson decoraron por diversión el \"Magic Potty\". En 10 años, creció hasta tener 40,000 luces y una colecta de alimentos.\n\n**Impacto** – El Magic Potty ha recogido más de 5 toneladas de comida, ayudando a familias locales. La mayoría de las donaciones van al programa No Hungry Kids!, que alimenta a unos 300 niños los fines de semana.\n\n**Qué sigue** – La exhibición seguirá iluminando la temporada y recolectando alimentos hasta después del Año Nuevo. Voluntarios y la empresa Outdoor Restrooms Inc. reemplazan el baño cada año.\n\n**Frase clave** – Un baño olvidado se ha convertido en un símbolo brillante de cuidado comunitario y alegría navideña en Missouri.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.85,
+      "reasoning": "This story highlights a grassroots community effort that has grown over ten years to provide substantial food aid to local families in need, demonstrating sustained positive real-world impact and community solidarity beyond a private or viral anecdote.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Food-Drive-Started-at-Abandoned-Port-a-Potty-Celeb.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_health_177e24c1cc96",
+      "date": "2026-12-31",
+      "category": "health",
+      "title": "Indigenous cultural practices shape new approach to heart health",
+      "title_fr": "Les pratiques culturelles autochtones façonnent une nouvelle approche de la santé cardiaque",
+      "title_es": "Las prácticas culturales indígenas moldean un nuevo enfoque para la salud del corazón",
+      "hook": "Discover how Indigenous traditions are helping improve heart health and lower blood pressure in communities.",
+      "hook_fr": "Découvrez comment les traditions autochtones améliorent la santé du cœur et abaissent la tension artérielle dans les communautés.",
+      "hook_es": "Descubre cómo las tradiciones indígenas ayudan a mejorar la salud del corazón y a bajar la presión arterial en las comunidades.",
+      "presentation": "**Context** – Many Indigenous communities face higher risks of heart problems, and finding ways to improve health is very important.\n\n**What happened** – A researcher from the University of Hawaiʻi at Mānoa helped lead a study that showed using Indigenous languages, cultural lessons, and mindfulness can lower blood pressure and boost heart health.\n\n**Impact** – This study offers real proof that honoring Indigenous culture can bring important health benefits, helping communities live healthier lives.\n\n**What's next** – Researchers hope to continue exploring and sharing these cultural health methods to support more Indigenous people.\n\n**One-sentence takeaway** – Embracing Indigenous culture is opening a new, healthy path for strong hearts in Indigenous communities.",
+      "presentation_fr": "**Contexte** – De nombreuses communautés autochtones sont plus exposées aux problèmes cardiaques, et trouver des solutions est très important.\n\n**Ce qui s'est passé** – Un chercheur de l'Université de Hawaiʻi à Mānoa a co-dirigé une étude montrant que l'utilisation des langues autochtones, des enseignements culturels et de la pleine conscience peut faire baisser la tension artérielle et améliorer la santé du cœur.\n\n**Impact** – Cette étude apporte une preuve concrète que respecter la culture autochtone peut apporter des bienfaits importants pour la santé, aidant les communautés à mieux vivre.\n\n**Et ensuite** – Les chercheurs espèrent continuer à explorer et partager ces méthodes culturelles pour soutenir davantage de personnes autochtones.\n\n**Résumé en une phrase** – Intégrer la culture autochtone ouvre une nouvelle voie saine pour renforcer le cœur des communautés autochtones.",
+      "presentation_es": "**Contexto** – Muchas comunidades indígenas tienen más riesgo de problemas cardíacos, y encontrar soluciones es muy importante.\n\n**Qué pasó** – Un investigador de la Universidad de Hawaiʻi en Mānoa co-lideró un estudio que mostró que usar idiomas indígenas, enseñanzas culturales y prácticas de atención plena puede bajar la presión arterial y mejorar la salud del corazón.\n\n**Impacto** – Este estudio ofrece pruebas reales de que respetar la cultura indígena trae beneficios importantes para la salud, ayudando a las comunidades a vivir mejor.\n\n**Qué sigue** – Los investigadores esperan seguir explorando y compartiendo estos métodos culturales para apoyar a más personas indígenas.\n\n**Una frase clave** – Abrazar la cultura indígena está abriendo un camino nuevo y saludable para corazones fuertes en las comunidades indígenas.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
+      "published": "2026-12-30",
+      "sentiment_score": 0.85,
+      "reasoning": "The study demonstrates a culturally grounded approach with tangible health benefits for Indigenous communities, showing positive impact beyond anecdotal evidence.",
+      "read_time_sec": 37,
+      "photo": {
+        "url": "public/images/news_image_Indigenous-cultural-practices-shape-new-approach-t.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_environment_c3e2b2bbfd73",
+      "date": "2026-12-31",
+      "category": "environment",
+      "title": "Maasai women clean Kenya’s Sekenani River but face bigger threats beyond reach",
+      "title_fr": "Les femmes Maasai nettoient la rivière Sekenani au Kenya, mais les plus grandes menaces restent hors de portée",
+      "title_es": "Mujeres Maasai limpian el río Sekenani en Kenia pero enfrentan amenazas mayores fuera de su alcance",
+      "hook": "Maasai women are fighting to save their river from trash, but pollution from nearby towns still puts their water at risk.",
+      "hook_fr": "Des femmes Maasai luttent pour sauver leur rivière de la pollution, mais les déchets des villages voisins mettent toujours leur eau en danger.",
+      "hook_es": "Mujeres Maasai luchan por salvar su río de la basura, pero la contaminación de pueblos cercanos sigue poniendo en riesgo el agua.",
+      "presentation": "**Context** – The Sekenani River in Kenya, part of the famous Serengeti-Mara ecosystem, is vital for Maasai villages who rely on it for drinking, washing, and watering livestock. Since 2020, Maasai women have led cleanups and tree planting to protect this important water source.\n\n**What happened** – Indigenous Maasai women began organizing river cleanups in 2020, removing trash like used diapers, clothes, and even dead animals. They also planted thousands of trees to restore riverbanks. The work is done by groups of women from four villages, paid small stipends for their efforts.\n\n**Impact** – Their efforts have reduced visible rubbish and helped some plants grow back along the river. This has improved the environment for local people and animals, though no official water tests have been done yet. The cleanups empower women and show how community action can help nature.\n\n**What's next** – Challenges remain because pollution and sand harvesting happen upstream and beyond where the women can reach. Local officials say rules exist to protect rivers, but enforcement and waste management are weak. The women and conservancy hope to expand restoration if they get more support and funding.\n\n**One-sentence takeaway** – Maasai women’s hard work is cleaning their river, but lasting protection needs wider action beyond their reach.\n",
+      "presentation_fr": "**Contexte** – La rivière Sekenani au Kenya, partie de l’écosystème célèbre du Serengeti-Mara, est vitale pour les villages Maasai qui dépendent d’elle pour boire, laver et abreuver le bétail. Depuis 2020, des femmes Maasai dirigent des nettoyages et plantent des arbres pour protéger cette source d’eau importante.\n\n**Ce qui s’est passé** – Depuis 2020, des femmes Maasai autochtones ont organisé des nettoyages de la rivière, retirant des déchets comme des couches usagées, des vêtements et même des animaux morts. Elles ont aussi planté des milliers d’arbres pour restaurer les berges. Le travail est réalisé par des groupes de femmes de quatre villages, rémunérées par de petites indemnités.\n\n**Impact** – Leurs efforts ont réduit les déchets visibles et aidé certaines plantes à repousser le long de la rivière. Cela a amélioré l’environnement pour les habitants et les animaux, même si aucun test officiel de la qualité de l’eau n’a encore été réalisé. Ces nettoyages renforcent le pouvoir des femmes et montrent comment l’action communautaire peut aider la nature.\n\n**Prochaines étapes** – Les défis restent car la pollution et l’extraction de sable se produisent en amont et au-delà de leur portée. Les autorités locales disent que des règles existent pour protéger les rivières, mais l’application est faible. Les femmes et la conservatoire espèrent étendre la restauration si elles obtiennent plus de soutien et de financement.\n\n**Conclusion en une phrase** – Le travail acharné des femmes Maasai nettoie leur rivière, mais une protection durable nécessite une action plus large.\n",
+      "presentation_es": "**Contexto** – El río Sekenani en Kenia, parte del famoso ecosistema Serengeti-Mara, es vital para las aldeas Maasai que dependen de él para beber, lavar y dar agua al ganado. Desde 2020, mujeres Maasai lideran limpiezas y plantaciones para proteger esta fuente importante de agua.\n\n**Qué pasó** – Las mujeres Maasai indígenas comenzaron a organizar limpiezas del río en 2020, quitando basura como pañales usados, ropa y hasta animales muertos. También plantaron miles de árboles para restaurar las orillas. El trabajo es realizado por grupos de mujeres de cuatro aldeas, que reciben pequeños pagos por su esfuerzo.\n\n**Impacto** – Sus esfuerzos han reducido la basura visible y ayudado a que algunas plantas vuelvan a crecer junto al río. Esto ha mejorado el ambiente para las personas y los animales locales, aunque no se han hecho pruebas oficiales del agua. Las limpiezas empoderan a las mujeres y muestran cómo la acción comunitaria puede ayudar a la naturaleza.\n\n**Qué sigue** – Los retos continúan porque la contaminación y la extracción de arena ocurren río arriba y fuera del alcance de las mujeres. Las autoridades locales dicen que hay reglas para proteger los ríos, pero la aplicación es débil. Las mujeres y la conservancia esperan ampliar la restauración con más apoyo y fondos.\n\n**Conclusión en una frase** – El trabajo de las mujeres Maasai está limpiando su río, pero la protección duradera necesita acción más amplia.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.8,
+      "reasoning": "Indigenous Maasai women have organized ongoing river cleanups and tree planting to restore the Sekenani River, improving local water quality and ecosystem health despite challenges. This community-led conservation effort has tangible environmental and social benefits, empowering women and addressing pollution in a critical water source for multiple villages. The story highlights grassroots environmental action with meaningful scope beyond private or anecdotal impact.",
+      "read_time_sec": 70,
+      "photo": {
+        "url": "public/images/news_image_Maasai-women-are-cleaning-up-a-Kenyan-river-but-th.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_technology_4c08750bbf8c",
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "A simple model could explain why some plant roots grow in waves",
+      "title_fr": "Un modèle simple pourrait expliquer pourquoi certaines racines de plantes poussent en vagues",
+      "title_es": "Un modelo simple podría explicar por qué algunas raíces de plantas crecen en ondas",
+      "hook": "Scientists found a simple way to explain why some plant roots wiggle as they grow instead of growing straight down.",
+      "hook_fr": "Des scientifiques ont trouvé une façon simple d’expliquer pourquoi certaines racines de plantes ondulent au lieu de pousser tout droit.",
+      "hook_es": "Científicos encontraron una manera sencilla de explicar por qué algunas raíces de plantas se mueven en ondas mientras crecen en lugar de crecer rectas.",
+      "presentation": "**Context** – Plant roots usually grow downward, but sometimes they grow in wavy, zigzag paths. Scientists didn’t fully understand why this happens.\n\n**What happened** – Researchers from Denmark and Japan created a simple math model that shows a delay in how roots sense gravity can make roots grow in waves. They tested their model with real roots from a plant called Arabidopsis thaliana and found it matched what they saw.\n\n**Impact** – This discovery helps us understand how roots grow and respond to their environment. It could help farmers and scientists better predict how plants grow and improve plant care.\n\n**What’s next** – The scientists want to test their model with more types of plants and in soil to see if it still works outside the lab. They also want to study how roots react to obstacles and find nutrients.\n\n**One-sentence takeaway** – A simple delay in how roots sense gravity can cause them to grow in beautiful waves instead of straight lines.\n",
+      "presentation_fr": "**Contexte** – Les racines des plantes poussent généralement vers le bas, mais parfois elles suivent des chemins ondulés. Les raisons n’étaient pas bien claires.\n\n**Ce qui s’est passé** – Des chercheurs du Danemark et du Japon ont créé un modèle mathématique simple montrant qu’un délai dans la perception de la gravité par les racines peut provoquer ces ondulations. Ils ont testé ce modèle avec des racines d’Arabidopsis thaliana et les résultats correspondaient.\n\n**Impact** – Cette découverte aide à mieux comprendre la croissance des racines et leur réponse à l’environnement. Cela pourrait aider les agriculteurs et les scientifiques à mieux prévoir la croissance des plantes.\n\n**Prochaines étapes** – Les chercheurs veulent tester leur modèle avec d’autres plantes et dans le sol, ainsi que voir comment les racines réagissent aux obstacles et cherchent les nutriments.\n\n**Résumé en une phrase** – Un simple retard dans la perception de la gravité par les racines peut les faire pousser en vagues magnifiques plutôt qu’en lignes droites.\n",
+      "presentation_es": "**Contexto** – Las raíces de las plantas normalmente crecen hacia abajo, pero a veces siguen caminos ondulados. No se entendía bien por qué ocurría esto.\n\n**Qué pasó** – Investigadores de Dinamarca y Japón crearon un modelo matemático simple que muestra que un retraso en cómo las raíces detectan la gravedad puede hacer que crezcan en ondas. Probaron el modelo con raíces de Arabidopsis thaliana y coincidió con lo observado.\n\n**Impacto** – Este descubrimiento ayuda a entender mejor cómo crecen las raíces y responden al entorno. Puede ayudar a agricultores y científicos a predecir y mejorar el crecimiento de las plantas.\n\n**Qué sigue** – Los científicos quieren probar el modelo con más plantas y en suelo para ver si funciona fuera del laboratorio. También quieren estudiar cómo las raíces reaccionan a obstáculos y buscan nutrientes.\n\n**Conclusión en una frase** – Un simple retraso en la detección de la gravedad puede hacer que las raíces crezcan en ondas hermosas en vez de líneas rectas.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-simple-roots.html",
+      "published": "2026-12-30",
+      "sentiment_score": 0.75,
+      "reasoning": "The article presents a recent scientific breakthrough with a simple mathematical model explaining wavy root growth, which enhances understanding of plant development and could impact agriculture and biology. It has clear real-world significance beyond anecdote, focusing on a concrete new research finding with potential broad applications.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_A-simple-model-could-explain-why-some-plant-roots-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_human_rights_a3309ccb9fc7",
+      "date": "2026-12-31",
+      "category": "human_rights",
+      "title": "Indonesia court limits fast-track projects to protect environment and communities",
+      "title_fr": "La cour indonésienne limite les projets accélérés pour protéger l’environnement et les communautés",
+      "title_es": "Tribunal de Indonesia limita proyectos acelerados para proteger ambiente y comunidades",
+      "hook": "Indonesia’s top court says development must respect nature and local people, not just speed and profits.",
+      "hook_fr": "La plus haute cour d’Indonésie affirme que le développement doit respecter la nature et les habitants, pas seulement la rapidité et les profits.",
+      "hook_es": "La máxima corte de Indonesia dice que el desarrollo debe respetar la naturaleza y a la gente, no solo la rapidez y las ganancias.",
+      "presentation": "**Context** – Indonesia’s government had a fast-track process for big projects called PSN, meant to boost the economy quickly.\n\n**What happened** – On December 22, 2024, Indonesia’s Constitutional Court ruled that these projects cannot ignore environmental rules, public input, or the rights of local communities. The court stopped private companies from forcing land sales and said farming land must be properly replaced if used.\n\n**Impact** – This protects tens of thousands of farming families and their lands, ensures communities have a say before projects start, and helps keep nature safe. It challenges some ongoing projects and demands better planning and fairness.\n\n**What's next** – Projects already running must follow the court’s rules, with reviews and adjustments. The government and companies will need to involve people more and protect the environment better.\n\n**One-sentence takeaway** – Indonesia’s court puts people and the planet first, slowing fast projects to protect communities and nature.\n",
+      "presentation_fr": "**Contexte** – Le gouvernement indonésien disposait d’un processus accéléré pour les grands projets appelés PSN, destinés à stimuler rapidement l’économie.\n\n**Ce qui s’est passé** – Le 22 décembre 2024, la Cour constitutionnelle d’Indonésie a statué que ces projets ne peuvent pas ignorer les règles environnementales, la participation du public ni les droits des communautés locales. La cour a interdit aux entreprises privées de forcer la vente des terres et a exigé que les terres agricoles soient correctement remplacées si utilisées.\n\n**Impact** – Cela protège des dizaines de milliers de familles agricoles et leurs terres, assure que les communautés aient leur mot à dire avant le début des projets, et aide à préserver la nature. Cela remet en cause certains projets en cours et demande une meilleure planification et équité.\n\n**Prochaines étapes** – Les projets déjà en cours doivent respecter les règles de la cour, avec des révisions et ajustements. Le gouvernement et les entreprises devront davantage impliquer les populations et mieux protéger l’environnement.\n\n**Résumé en une phrase** – La cour d’Indonésie place les habitants et la planète au premier plan, ralentissant les projets rapides pour protéger les communautés et la nature.\n",
+      "presentation_es": "**Contexto** – El gobierno de Indonesia tenía un proceso rápido para grandes proyectos llamados PSN, para impulsar la economía rápidamente.\n\n**Qué pasó** – El 22 de diciembre de 2024, la Corte Constitucional de Indonesia dictaminó que estos proyectos no pueden ignorar las normas ambientales, la participación pública ni los derechos de las comunidades locales. La corte prohibió que empresas privadas obliguen a vender tierras y dijo que las tierras agrícolas deben ser reemplazadas adecuadamente si se usan.\n\n**Impacto** – Esto protege a decenas de miles de familias agricultoras y sus tierras, asegura que las comunidades tengan voz antes de que comiencen los proyectos, y ayuda a cuidar la naturaleza. Cuestiona algunos proyectos en marcha y exige mejor planificación y justicia.\n\n**Qué sigue** – Los proyectos actuales deben cumplir las reglas de la corte, con revisiones y ajustes. El gobierno y las empresas deberán involucrar más a la gente y proteger mejor el ambiente.\n\n**Resumen en una frase** – La corte de Indonesia pone primero a las personas y al planeta, frenando proyectos rápidos para proteger comunidades y la naturaleza.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.85,
+      "reasoning": "The Indonesian Constitutional Court ruling strengthens environmental protections, public participation, and community rights against fast-tracked development projects, providing legal safeguards for affected communities and promoting sustainable development. This has broad significance for human rights, environmental justice, and governance in Indonesia, impacting tens of thousands of farming families and setting a precedent for balancing development with constitutional protections.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Indonesia-court-rules-strategic-projects-cannot-ov.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_space_e0743d230bbe",
+      "date": "2026-12-31",
+      "category": "space",
+      "title": "Marvel at 11 Stunning Space Events Lighting Up 2027",
+      "title_fr": "Admirez 11 événements célestes époustouflants en 2027",
+      "title_es": "Admira 11 asombrosos eventos celestes en 2027",
+      "hook": "Get ready for 11 amazing sky shows in 2027, from bright supermoons to the solar eclipse of the century!",
+      "hook_fr": "Préparez-vous à 11 spectacles célestes incroyables en 2027, de la superlune brillante à l’éclipse solaire du siècle !",
+      "hook_es": "¡Prepárate para 11 increíbles espectáculos en el cielo en 2027, desde superlunas brillantes hasta el eclipse solar del siglo!",
+      "presentation": "**Context** – Every year, the sky treats us to special events like eclipses, meteor showers, and planets shining bright. These moments help scientists study space and give everyone a chance to enjoy the night sky.\n\n**What happened** – In 2027, there will be 11 incredible celestial events. Highlights include a bright “wolf” supermoon in January, a rare “ring of fire” solar eclipse in February visible from parts of South America and Africa, and the “eclipse of the century” in August with over six minutes of total darkness seen in Egypt and nearby regions. Other events are meteor showers like the Eta Aquariids in May and the Geminids in December, plus close views of Mars, Jupiter, and Saturn.\n\n**Impact** – These events offer a unique chance for people worldwide to look up and connect with space. They inspire curiosity about our solar system and help scientists learn more about the sun, moon, and planets. Watching these shows can bring families and communities together under the night sky.\n\n**What's next** – Mark your calendars for these dates in 2027! Use binoculars or telescopes when possible, especially for planet views. Check local viewing guides and weather to catch the best moments. Amateur astronomers and beginners alike can prepare to enjoy these spectacular sights.\n\n**One-sentence takeaway** – In 2027, the night sky will dazzle with 11 unforgettable celestial events that invite everyone to explore the wonders of our solar system.",
+      "presentation_fr": "**Contexte** – Chaque année, le ciel nous offre des événements spéciaux comme des éclipses, des pluies de météores et des planètes brillantes. Ces moments aident les scientifiques à étudier l’espace et donnent à tous la chance d’admirer le ciel nocturne.\n\n**Ce qui s’est passé** – En 2027, 11 événements célestes incroyables se produiront. Parmi les temps forts, une superlune « loup » lumineuse en janvier, une rare éclipse solaire « anneau de feu » en février visible en Amérique du Sud et en Afrique, et « l’éclipse du siècle » en août avec plus de six minutes d’obscurité totale visible en Égypte et dans les régions voisines. D’autres événements incluent des pluies de météores comme les Éta-Aquarides en mai et les Géminides en décembre, ainsi que des vues rapprochées de Mars, Jupiter et Saturne.\n\n**Impact** – Ces événements offrent une chance unique aux gens du monde entier de lever les yeux et de se connecter à l’espace. Ils inspirent la curiosité sur notre système solaire et aident les scientifiques à en apprendre plus sur le soleil, la lune et les planètes. Observer ces spectacles peut rassembler familles et communautés sous le ciel nocturne.\n\n**À venir** – Notez ces dates en 2027 ! Utilisez des jumelles ou un télescope quand c’est possible, surtout pour voir les planètes. Consultez les guides locaux et la météo pour profiter des meilleurs moments. Les astronomes amateurs et les débutants peuvent se préparer à admirer ces vues spectaculaires.\n\n**Résumé en une phrase** – En 2027, le ciel nocturne brillera de 11 événements célestes inoubliables qui invitent tout le monde à explorer les merveilles de notre système solaire.",
+      "presentation_es": "**Contexto** – Cada año, el cielo nos regala eventos especiales como eclipses, lluvias de meteoros y planetas brillando con fuerza. Estos momentos ayudan a los científicos a estudiar el espacio y dan a todos la oportunidad de disfrutar del cielo nocturno.\n\n**Qué pasó** – En 2027, habrá 11 increíbles eventos celestes. Destacan una brillante superluna “lobo” en enero, un raro eclipse solar “anillo de fuego” en febrero visible en partes de Sudamérica y África, y el “eclipse del siglo” en agosto con más de seis minutos de oscuridad total visto en Egipto y regiones cercanas. Otros eventos incluyen lluvias de meteoros como las Eta Acuáridas en mayo y las Gemínidas en diciembre, además de vistas cercanas de Marte, Júpiter y Saturno.\n\n**Impacto** – Estos eventos ofrecen una oportunidad única para que personas en todo el mundo miren hacia arriba y se conecten con el espacio. Inspiran curiosidad sobre nuestro sistema solar y ayudan a los científicos a aprender más sobre el sol, la luna y los planetas. Ver estos espectáculos puede unir a familias y comunidades bajo el cielo nocturno.\n\n**Qué sigue** – Marca estas fechas en tu calendario para 2027. Usa binoculares o telescopios cuando sea posible, especialmente para ver los planetas. Consulta guías locales y el clima para disfrutar de los mejores momentos. Tanto astrónomos aficionados como principiantes pueden prepararse para disfrutar de estas vistas espectaculares.\n\n**Resumen en una frase** – En 2027, el cielo nocturno brillará con 11 eventos celestes inolvidables que invitan a todos a explorar las maravillas de nuestro sistema solar.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/science-nature/marvel-at-the-wonder-of-our-solar-system-and-beyond-with-these-11-stunning-celestial-events-in-2027-180990124/",
+      "published": "2026-12-30",
+      "sentiment_score": 0.8,
+      "reasoning": "The article highlights a series of significant upcoming celestial events in 2027 that offer broad public engagement with astronomy, inspiring curiosity and wonder about our solar system and beyond. These events have tangible educational and cultural value, fostering appreciation for space science and natural phenomena on a global scale.",
+      "read_time_sec": 79,
+      "photo": {
+        "url": "public/images/news_image_Marvel-at-the-Wonder-of-Our-Solar-System-and-Beyon.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-31_everyday_heroes_c60f09065ccb",
+      "date": "2026-12-31",
+      "category": "everyday_heroes",
+      "title": "The dogs that survived a house of 'horror' and found loving homes",
+      "title_fr": "Les chiens qui ont survécu à une maison d’« horreur » et ont trouvé des foyers aimants",
+      "title_es": "Los perros que sobrevivieron a una casa de 'terror' y encontraron hogares amorosos",
+      "hook": "Ten dogs rescued from a terrible farmhouse reunited for a joyful play date with their new families.",
+      "hook_fr": "Dix chiens sauvés d’une ferme terrible se sont retrouvés pour une journée joyeuse avec leurs nouvelles familles.",
+      "hook_es": "Diez perros rescatados de una granja terrible se reunieron para un día alegre con sus nuevas familias.",
+      "presentation": "**Context** – In 2025, 83 dogs were rescued from a farmhouse in Tickhill where they lived in very bad conditions.\n\n**What happened** – This month, ten of those dogs met again for a special play date at the RSPCA Rescue Centre near Doncaster.\n\n**Impact** – The reunion showed how the dogs have healed and found loving homes, bringing happiness to their new owners who remember their tough past.\n\n**What's next** – The RSPCA will keep caring for more animals in need and help them find safe, happy families.\n\n**One-sentence takeaway** – From a house of horror to happy homes, these dogs are now loved and safe.",
+      "presentation_fr": "**Contexte** – En 2025, 83 chiens ont été sauvés d’une ferme à Tickhill où ils vivaient dans des conditions très mauvaises.\n\n**Ce qui s’est passé** – Ce mois-ci, dix de ces chiens se sont retrouvés pour une journée spéciale au centre de secours RSPCA près de Doncaster.\n\n**Impact** – Cette réunion a montré comment les chiens ont guéri et trouvé des foyers aimants, apportant du bonheur à leurs nouveaux propriétaires qui se souviennent de leur passé difficile.\n\n**La suite** – La RSPCA continuera à s’occuper des animaux dans le besoin et à les aider à trouver des familles sûres et heureuses.\n\n**Conclusion en une phrase** – D’une maison d’horreur à des foyers heureux, ces chiens sont désormais aimés et en sécurité.",
+      "presentation_es": "**Contexto** – En 2025, 83 perros fueron rescatados de una granja en Tickhill donde vivían en condiciones muy malas.\n\n**Qué pasó** – Este mes, diez de esos perros se reunieron para un día especial en el Centro de Rescate RSPCA cerca de Doncaster.\n\n**Impacto** – La reunión mostró cómo los perros han sanado y encontrado hogares amorosos, trayendo felicidad a sus nuevos dueños que recuerdan su difícil pasado.\n\n**Qué sigue** – La RSPCA seguirá cuidando a más animales necesitados y ayudándolos a encontrar familias seguras y felices.\n\n**Resumen en una frase** – De una casa de terror a hogares felices, estos perros ahora son amados y están seguros.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights the rescue and rehabilitation of 83 dogs from severe neglect, showcasing the positive impact of animal welfare efforts and community support. The reunion event and successful rehoming reflect tangible benefits to animal wellbeing and human-animal bonds, with emotional resonance beyond a private anecdote.",
+      "read_time_sec": 35,
+      "photo": {
+        "url": "public/images/news_image_The-dogs-that-survived-a-house-of-horror-and-found.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

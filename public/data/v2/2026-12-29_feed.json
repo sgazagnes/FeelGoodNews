@@ -1,0 +1,538 @@
+{
+  "version": 2,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:32:59Z",
+  "category_summaries": {
+    "health": {
+      "en": "Advancements in innovative treatments are bringing new hope for vision restoration, cancer therapy, and gut health, showcasing the remarkable progress in improving lives through science.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Local communities’ dedication, innovative restoration efforts, and nature’s resilience are inspiring hopeful progress in conservation and environmental renewal across Asia and beyond.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Today’s technology highlights celebrate innovative breakthroughs in weather prediction, advanced materials, and fundamental physics, showcasing inspiring progress that promises to deepen our understanding and improve our world.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Today brings hope as global leaders call for enhanced safeguards to protect children affected by armed conflict, emphasizing a renewed commitment to their rights and well-being.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Exciting discoveries and stunning celestial events are on the horizon, as breakthroughs in cosmic research and powerful telescopes reveal hidden wonders of our universe.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "A cherished community landmark has been lovingly transformed, preserving its spirit by bringing people together in a vibrant new way.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Everyday Heroes shine through inspiring acts of kindness, resilience, and community spirit as volunteering soars to record highs, a remarkable WWII veteran achieves a lifelong dream, and a brave rescue brings hope and safety.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-fbaa3a716d",
+      "kind": "today_news",
+      "question": {
+        "en": "What percentage of patients with macular degeneration regained important central vision after receiving the new wireless eye implant?",
+        "fr": "Quel pourcentage de patients atteints de dégénérescence maculaire a retrouvé une vision centrale importante après avoir reçu le nouvel implant oculaire sans fil ?",
+        "es": "¿Qué porcentaje de pacientes con degeneración macular recuperó una visión central importante después de recibir el nuevo implante ocular inalámbrico?"
+      },
+      "options": {
+        "en": [
+          "81%",
+          "65%",
+          "90%"
+        ],
+        "fr": [
+          "81%",
+          "65%",
+          "90%"
+        ],
+        "es": [
+          "81%",
+          "65%",
+          "90%"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that 81% of patients regained important central vision after the implant.",
+        "fr": "L'article indique que 81 % des patients ont retrouvé une vision centrale importante après l'implant.",
+        "es": "El artículo indica que el 81 % de los pacientes recuperaron una visión central importante después del implante."
+      },
+      "source": "The Optimist Daily: Making Solutions the News",
+      "source_story_url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/"
+    },
+    {
+      "id": "fact-electricity-access",
+      "kind": "factfulness",
+      "question": {
+        "en": "Roughly what percentage of the world's population has access to electricity today?",
+        "fr": "Quel pourcentage de la population mondiale a aujourd'hui accès à l'électricité ?",
+        "es": "¿Qué porcentaje de la población mundial tiene hoy acceso a la electricidad?"
+      },
+      "options": {
+        "en": [
+          "Around 62%",
+          "Around 76%",
+          "Over 91%"
+        ],
+        "fr": [
+          "Environ 62 %",
+          "Environ 76 %",
+          "Plus de 91 %"
+        ],
+        "es": [
+          "Un 62 %",
+          "Un 76 %",
+          "Más del 91 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "More than 91% of people worldwide now have electricity, up from ~78% in 2000 — transforming clinics, schools, and small businesses.",
+        "fr": "Plus de 91 % de la population mondiale a accès à l'électricité (contre ~78 % en 2000), transformant écoles et dispensaires.",
+        "es": "Más del 91 % de la población mundial cuenta con electricidad, frente al ~78 % en el año 2000."
+      },
+      "source": "World Bank / IEA"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-29_health_64aed8ed5e8a",
+      "date": "2026-12-29",
+      "category": "health",
+      "title": "Wireless eye implant helps people with macular degeneration read again",
+      "title_fr": "Une puce oculaire sans fil aide les malvoyants à lire de nouveau",
+      "title_es": "Un implante ocular inalámbrico ayuda a personas con degeneración macular a leer de nuevo",
+      "hook": "A tiny wireless eye implant is restoring reading vision for people with advanced macular degeneration.",
+      "hook_fr": "Une petite puce oculaire sans fil redonne la vue aux personnes atteintes de dégénérescence maculaire avancée.",
+      "hook_es": "Un pequeño implante ocular inalámbrico está devolviendo la visión para leer a personas con degeneración macular avanzada.",
+      "presentation": "**Context** – Macular degeneration is an eye disease that makes it hard to see the center of your vision, so reading and recognizing faces become very difficult. For millions with its worst form, this vision loss was permanent.\n\n**What happened** – A new wireless eye implant, smaller than a thumbnail, was tested in a big clinical trial across Europe. It helped 81% of patients regain important central vision, and 84% could read numbers or words at home within a year.\n\n**Impact** – This implant is the first treatment to restore lost vision in people with advanced macular degeneration, offering hope to millions who had no way to reverse their blindness before.\n\n**What's next** – The company behind the implant is asking health authorities in Europe and the U.S. to approve it. If approved, it could soon help many more people regain their sight.\n\n**One-sentence takeaway** – A tiny wireless implant is turning the impossible into reality by helping people with severe vision loss read again.",
+      "presentation_fr": "**Contexte** – La dégénérescence maculaire est une maladie des yeux qui empêche de voir clairement le centre du champ de vision, rendant la lecture et la reconnaissance des visages très difficiles. Pour des millions de personnes atteintes de sa forme la plus grave, cette perte de vue était permanente.\n\n**Ce qui s'est passé** – Une nouvelle puce oculaire sans fil, plus petite qu'un ongle, a été testée lors d'un grand essai clinique en Europe. Elle a aidé 81 % des patients à retrouver une vision centrale importante, et 84 % ont pu lire des chiffres ou des mots chez eux en un an.\n\n**Impact** – Cette puce est le premier traitement à restaurer la vue perdue chez les personnes atteintes de dégénérescence maculaire avancée, offrant de l'espoir à des millions de personnes sans solution auparavant.\n\n**Ce qui suit** – L'entreprise qui a créé la puce demande son approbation aux autorités sanitaires en Europe et aux États-Unis. Si elle est approuvée, elle pourrait bientôt aider beaucoup plus de personnes à retrouver la vue.\n\n**Résumé en une phrase** – Une petite puce sans fil rend possible l'impossible en aidant les personnes très malvoyantes à lire de nouveau.",
+      "presentation_es": "**Contexto** – La degeneración macular es una enfermedad del ojo que dificulta ver el centro de la visión, haciendo que leer y reconocer caras sea muy difícil. Para millones con su forma más grave, esta pérdida de visión era permanente.\n\n**Qué pasó** – Un nuevo implante ocular inalámbrico, más pequeño que una uña, fue probado en un gran ensayo clínico en Europa. Ayudó al 81 % de los pacientes a recuperar visión central importante, y el 84 % pudo leer números o palabras en casa dentro de un año.\n\n**Impacto** – Este implante es el primer tratamiento que restaura la visión perdida en personas con degeneración macular avanzada, ofreciendo esperanza a millones que antes no tenían solución.\n\n**Qué sigue** – La compañía que desarrolló el implante está solicitando aprobación en Europa y Estados Unidos. Si se aprueba, pronto podría ayudar a muchas más personas a recuperar la vista.\n\n**Resumen en una frase** – Un pequeño implante inalámbrico está haciendo posible lo imposible al ayudar a personas con pérdida severa de visión a leer de nuevo.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.95,
+      "reasoning": "This article reports a significant medical breakthrough with a wireless retinal implant restoring meaningful vision to people with advanced macular degeneration, a condition previously considered permanently blinding. The clinical trial involved multiple countries and demonstrated substantial vision improvement and reading ability restoration for a large majority of participants. The innovation offers a tangible, scalable benefit to millions worldwide, representing a major advancement in treatment for geographic atrophy.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_A-wireless-eye-implant-is-helping-people-with-macu.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_environment_688cc3ecf127",
+      "date": "2026-12-29",
+      "category": "environment",
+      "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+      "title_fr": "D’anciens braconniers aux pêcheurs, les communautés locales ont mené les succès de la conservation en Asie du Sud-Est en 2026",
+      "title_es": "De excazadores a pescadores, las comunidades locales lideraron los éxitos de conservación en el Sudeste Asiático en 2026",
+      "hook": "In 2026, Southeast Asia’s local communities turned from hunters to protectors, bringing hope to endangered animals and nature.",
+      "hook_fr": "En 2026, les communautés locales d’Asie du Sud-Est sont passées de chasseurs à protecteurs, redonnant espoir aux animaux et à la nature menacés.",
+      "hook_es": "En 2026, las comunidades locales del Sudeste Asiático pasaron de cazadores a protectores, dando esperanza a animales y naturaleza en peligro.",
+      "presentation": "**Context** – In 2026, Southeast Asia faced big challenges like growing cities, shrinking forests, and less money for protecting nature.\n\n**What happened** – Local people, including former poachers and fishers, worked together to save animals like dugongs, turtles, and rare birds. They used smart ideas like gentle fishing, watching wildlife, and eco-tourism to help nature recover.\n\n**Impact** – These community efforts helped endangered animals increase in number, stopped forest fires, and created jobs that support protecting the environment.\n\n**What's next** – Communities will keep protecting land and oceans, while governments and groups try to support these local actions more.\n\n**One-sentence takeaway** – When local people lead, nature and wildlife in Southeast Asia can thrive despite big challenges.\n",
+      "presentation_fr": "**Contexte** – En 2026, l’Asie du Sud-Est a affronté de grands défis comme la croissance des villes, la diminution des forêts et la baisse des financements pour la protection de la nature.\n\n**Ce qui s’est passé** – Les habitants, dont d’anciens braconniers et pêcheurs, ont uni leurs forces pour sauver des animaux comme les dugongs, tortues et oiseaux rares. Ils ont utilisé des idées intelligentes comme la pêche douce, la surveillance de la faune et l’écotourisme pour aider la nature à se rétablir.\n\n**Impact** – Ces actions communautaires ont aidé les animaux en danger à augmenter, arrêté des incendies de forêt et créé des emplois soutenant la protection de l’environnement.\n\n**À venir** – Les communautés continueront à protéger les terres et océans, tandis que gouvernements et groupes chercheront à mieux soutenir ces actions locales.\n\n**Message clé** – Quand les habitants prennent les rênes, la nature et la faune d’Asie du Sud-Est peuvent prospérer malgré de grands défis.\n",
+      "presentation_es": "**Contexto** – En 2026, el Sudeste Asiático enfrentó grandes desafíos como el crecimiento de ciudades, la reducción de bosques y menos fondos para proteger la naturaleza.\n\n**Qué pasó** – La gente local, incluidos excazadores y pescadores, trabajó unida para salvar animales como dugongos, tortugas y aves raras. Usaron ideas inteligentes como pesca amable, vigilancia de la vida silvestre y ecoturismo para ayudar a que la naturaleza se recupere.\n\n**Impacto** – Estos esfuerzos comunitarios ayudaron a que aumentaran los animales en peligro, detuvieron incendios forestales y crearon empleos que apoyan la protección ambiental.\n\n**Qué sigue** – Las comunidades seguirán protegiendo tierras y océanos, mientras gobiernos y grupos buscan apoyar más estas acciones locales.\n\n**Conclusión en una frase** – Cuando la gente local lidera, la naturaleza y la vida silvestre en el Sudeste Asiático pueden prosperar pese a grandes retos.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.95,
+      "reasoning": "The article details multiple recent, concrete grassroots conservation successes across Southeast Asia in 2026, showing positive environmental impact with broad significance. It highlights community-led efforts protecting endangered species, restoring habitats, and innovating sustainable livelihoods, demonstrating enduring, culturally rooted environmental stewardship despite funding and development pressures.",
+      "read_time_sec": 39,
+      "photo": {
+        "url": "public/images/news_image_From-ex-poachers-to-fishers-local-communities-led-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_technology_8102056534ab",
+      "date": "2026-12-29",
+      "category": "technology",
+      "title": "New blend of storm motion and AI boosts short-term rain forecasts to help prevent floods",
+      "title_fr": "Nouvelle combinaison de mouvement des tempêtes et IA améliore les prévisions de pluie à court terme pour prévenir les inondations",
+      "title_es": "Nueva combinación de movimiento de tormentas e IA mejora pronósticos de lluvia a corto plazo para prevenir inundaciones",
+      "hook": "Scientists combine storm tracking and deep learning to improve quick rain forecasts, aiming to reduce deadly floods in South Korea’s mountains.",
+      "hook_fr": "Des scientifiques allient suivi des tempêtes et apprentissage profond pour mieux prévoir la pluie rapide et réduire les inondations meurtrières en Corée du Sud.",
+      "hook_es": "Científicos unen seguimiento de tormentas y aprendizaje profundo para mejorar pronósticos rápidos de lluvia y reducir inundaciones mortales en Corea del Sur.",
+      "presentation": "**Context** – In South Korea, heavy rain on steep mountains causes water to rush quickly into rivers, making flood warnings tricky. The 2020 monsoon lasted 54 days, and floods in 2023 caused 47 deaths.\n\n**What happened** – Researchers mixed two deep learning models with a storm-motion method to better predict rain up to three hours ahead. Using data from South Korea’s Soyang River Basin, their new combined method was more accurate than older ones in most tests.\n\n**Impact** – This improved rain forecast helps predict river flows faster and more accurately, which is important for flood warnings. But the river flow predictions still sometimes overestimated flood peaks and timing, showing more work is needed.\n\n**What’s next** – Scientists plan to fix forecast errors, test more storms and river basins, and include uncertainty in predictions. This will help emergency teams prepare better with a range of possible flood scenarios.\n\n**One-sentence takeaway** – Blending old storm tracking with new AI gives better short-term rain forecasts, a promising step toward safer flood warnings in mountain regions.\n",
+      "presentation_fr": "**Contexte** – En Corée du Sud, les fortes pluies sur les montagnes abruptes font arriver l'eau rapidement dans les rivières, rendant les alertes aux inondations difficiles. La mousson de 2020 a duré 54 jours, et les inondations de 2023 ont causé 47 morts.\n\n**Ce qui s’est passé** – Des chercheurs ont combiné deux modèles d’apprentissage profond avec une méthode de mouvement des tempêtes pour mieux prévoir la pluie jusqu’à trois heures à l’avance. Avec des données du bassin de la rivière Soyang, leur méthode mixte était plus précise que les anciennes dans la plupart des cas.\n\n**Impact** – Ces prévisions améliorées aident à mieux prévoir le débit des rivières, essentiel pour les alertes aux inondations. Mais les prévisions du débit surestiment parfois les crues et leur timing, montrant qu’il faut encore progresser.\n\n**Prochaines étapes** – Les scientifiques veulent corriger les erreurs, tester plus d’événements et de bassins, et inclure l’incertitude dans les prévisions. Cela aidera les équipes d’urgence à mieux se préparer avec plusieurs scénarios possibles.\n\n**Conclusion en une phrase** – Mélanger le suivi classique des tempêtes avec l’IA moderne améliore les prévisions de pluie à court terme, un pas prometteur vers des alertes aux inondations plus sûres en montagne.\n",
+      "presentation_es": "**Contexto** – En Corea del Sur, la lluvia intensa en montañas empinadas hace que el agua llegue rápido a los ríos, dificultando las alertas de inundaciones. El monzón de 2020 duró 54 días y las inundaciones de 2023 causaron 47 muertes.\n\n**Qué pasó** – Investigadores combinaron dos modelos de aprendizaje profundo con un método de movimiento de tormentas para predecir la lluvia hasta tres horas antes. Usando datos de la cuenca del río Soyang, su método combinado fue más preciso que los anteriores en la mayoría de pruebas.\n\n**Impacto** – Esta mejora ayuda a predecir mejor los flujos de los ríos, clave para alertas de inundaciones. Pero las predicciones del flujo a veces sobreestimaron picos y tiempos, mostrando que se necesita más trabajo.\n\n**Qué sigue** – Los científicos planean corregir errores, probar más tormentas y cuencas, e incluir incertidumbre en las predicciones. Esto ayudará a los equipos de emergencia a prepararse mejor con varios escenarios posibles.\n\n**Resumen en una frase** – Mezclar el seguimiento clásico de tormentas con IA moderna mejora los pronósticos de lluvia a corto plazo, un avance prometedor para alertas de inundación más seguras en zonas montañosas.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+      "published": "2026-12-28",
+      "sentiment_score": 0.85,
+      "reasoning": "The article reports a concrete recent scientific advancement blending storm-motion physics and deep learning to improve short-term rain forecasts, which has significant potential to enhance flood prediction and management in flood-prone basins like South Korea's Soyang River Basin. This innovation has tangible benefits for public safety and disaster preparedness, addressing a critical environmental and societal challenge with a novel, data-driven approach.",
+      "read_time_sec": 58,
+      "photo": {
+        "url": "public/images/news_image_Blending-storm-motion-and-deep-learning-to-improve.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_human_rights_1197e95be39f",
+      "date": "2026-12-29",
+      "category": "human_rights",
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "title_fr": "L’envoyée de l’ONU appelle à une meilleure protection des enfants pris dans les conflits armés",
+      "title_es": "Enviada de la ONU pide mayor protección para niños afectados por conflictos armados",
+      "hook": "UN calls on world leaders to protect children from war and invest in peace for a safer future.",
+      "hook_fr": "L’ONU demande aux dirigeants mondiaux de protéger les enfants de la guerre et d’investir dans la paix pour un avenir plus sûr.",
+      "hook_es": "La ONU insta a líderes mundiales a proteger a los niños de la guerra e invertir en la paz para un futuro más seguro.",
+      "presentation": "**Context** – Millions of children worldwide suffer because of wars. Many have been hurt, taken from their homes, or lost the chance to go to school.\n\n**What happened** – Vanessa Frazier, a UN envoy, spoke on Monday asking leaders to make 2027 a year focused on protecting children in war zones and investing in peace.\n\n**Impact** – Protecting children helps them heal, go back to school, and build safer communities. It stops the cycle of violence and helps future generations live better lives.\n\n**What's next** – The UN wants all countries and groups involved in conflicts to follow laws that protect children and to support recovery programs that help kids rebuild their lives.\n\n**One-sentence takeaway** – Protecting children from war is key to building a peaceful and hopeful future for everyone.",
+      "presentation_fr": "**Contexte** – Des millions d’enfants dans le monde souffrent à cause des guerres. Beaucoup ont été blessés, enlevés ou privés d’école.\n\n**Ce qui s’est passé** – Vanessa Frazier, envoyée de l’ONU, a demandé lundi aux dirigeants de faire de 2027 une année dédiée à la protection des enfants dans les zones de conflit et à l’investissement dans la paix.\n\n**Impact** – Protéger les enfants les aide à guérir, retourner à l’école et construire des communautés plus sûres. Cela met fin au cycle de la violence et aide les générations futures à mieux vivre.\n\n**Ce qui suit** – L’ONU demande à tous les pays et groupes en conflit de respecter les lois protégeant les enfants et de soutenir les programmes pour les aider à reconstruire leur vie.\n\n**Message clé** – Protéger les enfants de la guerre est essentiel pour bâtir un avenir paisible et plein d’espoir pour tous.",
+      "presentation_es": "**Contexto** – Millones de niños en el mundo sufren por las guerras. Muchos han sido heridos, secuestrados o privados de ir a la escuela.\n\n**Qué pasó** – Vanessa Frazier, enviada de la ONU, pidió el lunes a los líderes que hagan de 2027 un año para proteger a los niños en zonas de conflicto e invertir en la paz.\n\n**Impacto** – Proteger a los niños les ayuda a sanar, volver a la escuela y construir comunidades más seguras. Rompe el ciclo de violencia y ayuda a las futuras generaciones a vivir mejor.\n\n**Qué sigue** – La ONU quiere que todos los países y grupos en conflicto respeten las leyes para proteger a los niños y apoyen programas para ayudarlos a reconstruir sus vidas.\n\n**Mensaje clave** – Proteger a los niños de la guerra es clave para construir un futuro pacífico y esperanzador para todos.",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "published": "2026-12-28",
+      "sentiment_score": 0.8,
+      "reasoning": "The UN envoy's call to protect children in armed conflict highlights a significant global human rights issue with a focus on tangible protection, recovery, and peacebuilding efforts. It emphasizes moral and legal obligations, the importance of investing in children for future peace, and ongoing international advocacy, all of which have meaningful real-world impact beyond rhetoric.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_UN-envoy-urges-stronger-protection-for-children-ca.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_space_dbe83f100f35",
+      "date": "2026-12-29",
+      "category": "space",
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+      "title_fr": "La Lune et le Soleil s’unissent pour une année spectaculaire dans l’espace en 2027",
+      "title_es": "La Luna y el Sol se unen para un año espectacular de maravillas espaciales en 2027",
+      "hook": "Get ready for an amazing 2027 with a rare solar eclipse, exciting moon missions, and a close asteroid flyby!",
+      "hook_fr": "Préparez-vous à une année 2027 incroyable avec une éclipse solaire rare, des missions lunaires passionnantes et un passage d’astéroïde proche !",
+      "hook_es": "¡Prepárate para un increíble 2027 con un eclipse solar raro, emocionantes misiones lunares y el paso cercano de un asteroide!",
+      "presentation": "**Context** – In 2027, the moon and sun will create some spectacular space events, including NASA's Artemis III mission and a rare solar eclipse.\n\n**What happened** – NASA plans to test two lunar landers in Earth orbit during the Artemis III mission. On August 2, a total solar eclipse will travel from Spain to Somalia, lasting over six minutes. Five days later, a large asteroid will pass safely near Earth at about the same distance as the moon.\n\n**Impact** – These events mark big steps in space exploration, showing progress toward returning humans to the moon and inspiring people worldwide with a stunning solar eclipse. The asteroid flyby reminds us how close space objects can come safely.\n\n**What's next** – In 2027, SpaceX and Blue Origin will launch rockets to support Artemis III. Robotic missions will explore the moon, and private companies will continue pushing space mining and building lunar bases.\n\n**One-sentence takeaway** – 2027 promises thrilling space adventures as the moon and sun come together for rare cosmic events and historic missions back to the lunar surface.\n",
+      "presentation_fr": "**Contexte** – En 2027, la Lune et le Soleil offriront des événements spatiaux spectaculaires, notamment la mission Artemis III de la NASA et une éclipse solaire rare.\n\n**Ce qui s’est passé** – La NASA prévoit de tester deux modules lunaires en orbite terrestre lors de la mission Artemis III. Le 2 août, une éclipse solaire totale traversera de l’Espagne à la Somalie, durant plus de six minutes. Cinq jours plus tard, un gros astéroïde passera près de la Terre à la distance de la Lune.\n\n**Impact** – Ces événements marquent des avancées majeures dans l’exploration spatiale, avec un retour humain sur la Lune et une éclipse solaire spectaculaire qui inspirera le monde entier. Le passage de l’astéroïde rappelle la proximité sûre des objets spatiaux.\n\n**À venir** – En 2027, SpaceX et Blue Origin lanceront des fusées pour soutenir Artemis III. Des missions robotiques exploreront la Lune et des entreprises privées continueront à développer l’exploitation minière spatiale et les bases lunaires.\n\n**En une phrase** – 2027 promet des aventures spatiales passionnantes alors que la Lune et le Soleil s’unissent pour des événements cosmiques rares et des missions historiques vers la surface lunaire.\n",
+      "presentation_es": "**Contexto** – En 2027, la Luna y el Sol crearán eventos espaciales espectaculares, incluyendo la misión Artemis III de la NASA y un raro eclipse solar.\n\n**Qué pasó** – La NASA planea probar dos módulos lunares en órbita terrestre durante la misión Artemis III. El 2 de agosto, un eclipse solar total recorrerá desde España hasta Somalia, durando más de seis minutos. Cinco días después, un gran asteroide pasará cerca de la Tierra a la distancia de la Luna.\n\n**Impacto** – Estos eventos representan grandes avances en la exploración espacial, mostrando progreso para regresar humanos a la Luna e inspirando a personas en todo el mundo con un eclipse solar impresionante. El paso del asteroide recuerda lo cerca que pueden venir objetos espaciales de forma segura.\n\n**Qué sigue** – En 2027, SpaceX y Blue Origin lanzarán cohetes para apoyar Artemis III. Misiones robóticas explorarán la Luna y empresas privadas seguirán impulsando la minería espacial y la construcción de bases lunares.\n\n**Resumen en una frase** – 2027 promete emocionantes aventuras espaciales mientras la Luna y el Sol se unen para eventos cósmicos raros y misiones históricas a la superficie lunar.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+      "published": "2026-12-28",
+      "sentiment_score": 0.85,
+      "reasoning": "The article reports on significant upcoming space exploration events in 2027, including NASA's Artemis III mission testing lunar landers, a rare and long total solar eclipse, and close but safe asteroid flyby. These events represent major advances in space exploration, international and commercial lunar efforts, and public engagement with astronomy, offering tangible scientific and inspirational benefits beyond private or entertainment news.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_The-moon-and-sun-team-up-for-another-banner-year-o.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_culture_9729c35022ff",
+      "date": "2026-12-29",
+      "category": "culture",
+      "title": "A beloved Chinatown noodle house becomes a lively mahjong club before its 100-year anniversary",
+      "title_fr": "Un restaurant de nouilles bien-aimé de Chinatown devient un club de mahjong animé avant son 100e anniversaire",
+      "title_es": "Una querida casa de fideos de Chinatown se transforma en un animado club de mahjong antes de su centenario",
+      "hook": "A nearly century-old Chinatown noodle house in California closes but reopens as a vibrant mahjong club to keep community traditions alive.",
+      "hook_fr": "Un restaurant de nouilles presque centenaire de Chinatown en Californie ferme mais rouvre en club de mahjong pour préserver les traditions locales.",
+      "hook_es": "Una casa de fideos de casi cien años en Chinatown, California, cierra pero reabre como un club de mahjong para mantener vivas las tradiciones comunitarias.",
+      "presentation": "**Context** – Mee Heng Low was a noodle house in San Luis Obispo’s Chinatown, California, loved by many for 99 years. It was run by the Gin family for generations, serving classic dishes like dumplings and twice-cooked pork.\n\n**What happened** – In August 2026, the Gin family closed Mee Heng Low permanently. Twins Amber Karson and Emily Butler, who live nearby and run the historic Ah Louis Store, bought the building. They reopened it on November 21, 2026, as the Mee Heng Low Social Club, a mahjong club where locals gather to play, enjoy wine, and taste dishes from guest chefs.\n\n**Impact** – This change keeps the spirit of Mee Heng Low alive while creating a new space for community connection. Mahjong, a game important to both the new owners and the Gin family, helps bring people together, honoring the past and building a future for Chinatown’s culture.\n\n**What's next** – The club will celebrate Mee Heng Low’s 100-year anniversary in 2027 by bringing back family recipes and continuing to share stories from Chinatown’s history. The owners want to keep the place lively and meaningful for many more years.\n\n**One-sentence takeaway** – A cherished noodle house’s new life as a mahjong club keeps Chinatown’s heart beating strong and stories unfolding.\n",
+      "presentation_fr": "**Contexte** – Mee Heng Low était un restaurant de nouilles à Chinatown, San Luis Obispo, Californie, apprécié pendant 99 ans. Il appartenait à la famille Gin depuis plusieurs générations, servant des plats classiques comme les boulettes et le porc sauté.\n\n**Ce qui s’est passé** – En août 2026, la famille Gin a fermé Mee Heng Low définitivement. Les jumelles Amber Karson et Emily Butler, qui vivent à proximité et dirigent le magasin historique Ah Louis, ont acheté le bâtiment. Elles l’ont rouvert le 21 novembre 2026 comme Mee Heng Low Social Club, un club de mahjong où les habitants se retrouvent pour jouer, boire du vin et déguster des plats de chefs invités.\n\n**Impact** – Cette transformation garde l’esprit de Mee Heng Low vivant tout en créant un nouvel espace pour la communauté. Le mahjong, un jeu important pour les nouvelles propriétaires et la famille Gin, rassemble les gens, honorant le passé et construisant l’avenir de la culture de Chinatown.\n\n**Ce qui vient ensuite** – Le club fêtera le 100e anniversaire de Mee Heng Low en 2027 en ramenant des recettes familiales et en partageant des histoires de l’histoire de Chinatown. Les propriétaires veulent garder ce lieu vivant et important pour de nombreuses années.\n\n**Résumé en une phrase** – Un restaurant de nouilles chéri renaît en club de mahjong pour faire battre le cœur de Chinatown et continuer ses histoires.\n",
+      "presentation_es": "**Contexto** – Mee Heng Low fue una casa de fideos en el Chinatown de San Luis Obispo, California, querida por casi 99 años. La familia Gin la dirigió por generaciones, sirviendo platos clásicos como dumplings y cerdo cocido dos veces.\n\n**Qué pasó** – En agosto de 2026, la familia Gin cerró Mee Heng Low de forma permanente. Las gemelas Amber Karson y Emily Butler, que viven cerca y manejan la histórica tienda Ah Louis, compraron el edificio. Lo reabrieron el 21 de noviembre de 2026 como Mee Heng Low Social Club, un club de mahjong donde los locales se reúnen para jugar, tomar vino y probar menús de chefs invitados.\n\n**Impacto** – Este cambio mantiene vivo el espíritu de Mee Heng Low mientras crea un nuevo espacio para la comunidad. El mahjong, juego importante para las nuevas dueñas y la familia Gin, une a las personas, honrando el pasado y construyendo el futuro de la cultura de Chinatown.\n\n**Qué sigue** – El club celebrará el centenario de Mee Heng Low en 2027 trayendo de vuelta recetas familiares y compartiendo historias de la historia de Chinatown. Las dueñas quieren mantener el lugar vibrante y significativo por muchos años más.\n\n**Conclusión en una frase** – Una querida casa de fideos renace como club de mahjong para mantener vivo el corazón y las historias de Chinatown.\n",
+      "source": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/chinese-noodle-house-mahjong-club",
+      "published": "2026-12-28",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights the preservation and revitalization of a historic Chinatown cultural landmark by transforming a beloved noodle house into a community-centered mahjong club, maintaining cultural heritage and fostering local community engagement with authentic traditions and stories.",
+      "read_time_sec": 70,
+      "photo": {
+        "url": "public/images/news_image_A-beloved-Chinatown-noodle-house-closed-its-doors-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_everyday_heroes_ed42bf0a9803",
+      "date": "2026-12-29",
+      "category": "everyday_heroes",
+      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+      "title_fr": "Le bénévolat aux États-Unis atteint un taux record selon une étude de deux ans",
+      "title_es": "El voluntariado en Estados Unidos alcanza la tasa más alta registrada según un estudio de dos años",
+      "hook": "In 2025, nearly 1 in 3 Americans volunteered, making it the most generous year in U.S. history!",
+      "hook_fr": "En 2025, près d’un Américain sur trois a fait du bénévolat, une année de générosité sans précédent aux États-Unis !",
+      "hook_es": "En 2025, casi 1 de cada 3 estadounidenses fue voluntario, ¡el año más generoso en la historia de EE.UU.!",
+      "presentation": "**Context** – A two-year study by the US Census Bureau and AmeriCorps looked at how many Americans volunteered in 2025.\n\n**What happened** – The study found that 83.8 million people volunteered through organizations, the highest number ever recorded. People helped at places like food banks, schools, hospitals, and shelters.\n\n**Impact** – Together, volunteers gave 5.5 billion hours of service, worth about $198 billion. More than half of Americans also helped neighbors informally by running errands or watching kids.\n\n**What's next** – States like Rhode Island and cities like Washington DC are growing their volunteer numbers even more. This shows community kindness will keep growing.\n\n**One-sentence takeaway** – In 2025, America’s spirit of helping others reached a record high, proving small acts make a huge difference.",
+      "presentation_fr": "**Contexte** – Une étude de deux ans menée par le US Census Bureau et AmeriCorps a examiné le bénévolat aux États-Unis en 2025.\n\n**Ce qui s’est passé** – L’étude révèle que 83,8 millions de personnes ont fait du bénévolat via des organisations, un nombre jamais atteint auparavant. Ils ont aidé dans des banques alimentaires, écoles, hôpitaux et refuges.\n\n**Impact** – Ensemble, les bénévoles ont donné 5,5 milliards d’heures de service, d’une valeur estimée à 198 milliards de dollars. Plus de la moitié des Américains ont aussi aidé leurs voisins de façon informelle.\n\n**Ce qui suit** – Des états comme Rhode Island et des villes comme Washington DC augmentent encore leurs chiffres de bénévolat, montrant que la solidarité continue de grandir.\n\n**Conclusion en une phrase** – En 2025, l’esprit d’entraide américain a atteint un sommet historique, prouvant que les petits gestes comptent énormément.",
+      "presentation_es": "**Contexto** – Un estudio de dos años realizado por la Oficina del Censo y AmeriCorps analizó el voluntariado en EE.UU. durante 2025.\n\n**Qué pasó** – El estudio encontró que 83.8 millones de personas hicieron voluntariado a través de organizaciones, el número más alto registrado. Ayudaron en bancos de alimentos, escuelas, hospitales y refugios.\n\n**Impacto** – Juntos, los voluntarios aportaron 5.5 mil millones de horas de servicio, valoradas en unos 198 mil millones de dólares. Más de la mitad de los estadounidenses también ayudaron informalmente a sus vecinos.\n\n**Qué sigue** – Estados como Rhode Island y ciudades como Washington DC están aumentando aún más sus números de voluntarios, mostrando que la solidaridad seguirá creciendo.\n\n**Resumen en una frase** – En 2025, el espíritu de ayuda en EE.UU. alcanzó un récord histórico, demostrando que los pequeños actos hacen una gran diferencia.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports a significant and recent increase in formal and informal volunteering across the U.S., highlighting a broad positive impact on communities nationwide. The data from a credible national study shows a tangible benefit to society through millions of hours of service and widespread neighborly help, reflecting a meaningful and uplifting civic trend.",
+      "read_time_sec": 42,
+      "photo": {
+        "url": "public/images/news_image_Volunteering-in-America-Surges-to-Highest-Rate-on-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_health_383d40eb0c97",
+      "date": "2026-12-29",
+      "category": "health",
+      "title": "Cancer-fighting bacteria: how engineered microbes could “eat” tumors from the inside out",
+      "title_fr": "Des bactéries qui combattent le cancer : comment des microbes modifiés pourraient « manger » les tumeurs de l’intérieur",
+      "title_es": "Bacterias que combaten el cáncer: cómo microbios diseñados podrían “comer” tumores desde dentro",
+      "hook": "Scientists are teaching bacteria to gobble up cancer tumors from the inside, offering hope for new cancer treatments.",
+      "hook_fr": "Des scientifiques apprennent aux bactéries à dévorer les tumeurs cancéreuses de l’intérieur, offrant un nouvel espoir contre le cancer.",
+      "hook_es": "Científicos están enseñando a bacterias a devorar tumores cancerosos desde dentro, ofreciendo esperanza para nuevos tratamientos contra el cáncer.",
+      "presentation": "**Context** – Scientists are exploring new ways to fight cancer, turning to tiny bacteria that can live inside tumors where oxygen is very low.\n\n**What happened** – A team at the University of Waterloo is engineering a special soil bacterium called Clostridium sporogenes to grow inside solid tumors and eat them from the inside out. They added a gene to help the bacteria survive near the edges of tumors where oxygen is higher, but only turn this gene on when the bacteria have gathered enough inside the tumor.\n\n**Impact** – This method could help destroy tumors more effectively by using bacteria that naturally thrive in low-oxygen areas, potentially improving cancer treatment with fewer side effects.\n\n**What's next** – Researchers will combine their genetic tools into a single bacterium and test it in preclinical trials to see if it can safely and successfully fight tumors.\n\n**One-sentence takeaway** – Engineered bacteria could become a new weapon against cancer by living inside and eating tumors where other treatments struggle to reach.",
+      "presentation_fr": "**Contexte** – Les scientifiques cherchent de nouvelles façons de lutter contre le cancer en utilisant de minuscules bactéries qui vivent dans les tumeurs où l’oxygène est très faible.\n\n**Ce qui s’est passé** – Une équipe de l’Université de Waterloo modifie une bactérie du sol appelée Clostridium sporogenes pour qu’elle pousse à l’intérieur des tumeurs solides et les dévore de l’intérieur. Ils ont ajouté un gène pour aider la bactérie à survivre près des bords des tumeurs où l’oxygène est plus présent, mais ce gène ne s’active que lorsque suffisamment de bactéries se sont rassemblées dans la tumeur.\n\n**Impact** – Cette méthode pourrait détruire les tumeurs plus efficacement en utilisant des bactéries adaptées aux zones pauvres en oxygène, améliorant potentiellement le traitement du cancer avec moins d’effets secondaires.\n\n**Et ensuite** – Les chercheurs vont combiner leurs outils génétiques dans une seule bactérie et la tester lors d’essais précliniques pour vérifier si elle peut combattre les tumeurs de façon sûre et efficace.\n\n**Résumé en une phrase** – Des bactéries modifiées pourraient devenir une nouvelle arme contre le cancer en vivant à l’intérieur des tumeurs et en les dévorant là où les autres traitements ont du mal à agir.",
+      "presentation_es": "**Contexto** – Los científicos buscan nuevas formas de combatir el cáncer usando pequeñas bacterias que pueden vivir dentro de tumores donde hay muy poco oxígeno.\n\n**Qué pasó** – Un equipo de la Universidad de Waterloo está modificando una bacteria del suelo llamada Clostridium sporogenes para que crezca dentro de tumores sólidos y los consuma desde adentro. Añadieron un gen para ayudar a las bacterias a sobrevivir cerca de los bordes del tumor donde hay más oxígeno, pero este gen solo se activa cuando hay suficientes bacterias reunidas dentro del tumor.\n\n**Impacto** – Este método podría ayudar a destruir tumores más eficazmente usando bacterias que naturalmente prosperan en áreas con poco oxígeno, mejorando potencialmente los tratamientos contra el cáncer con menos efectos secundarios.\n\n**Qué sigue** – Los investigadores combinarán sus herramientas genéticas en una sola bacteria y la probarán en ensayos preclínicos para ver si puede combatir tumores de manera segura y exitosa.\n\n**Resumen en una frase** – Las bacterias diseñadas podrían ser una nueva arma contra el cáncer al vivir dentro y devorar tumores donde otros tratamientos tienen dificultades para llegar.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
+      "published": "2026-12-29",
+      "sentiment_score": 0.9,
+      "reasoning": "This article reports on a novel and promising cancer treatment approach using engineered bacteria to selectively target and consume solid tumors from the inside out. The research addresses a significant medical challenge with a synthetic biology innovation that could improve cancer therapy outcomes. The story has clear positive real-world impact, meaningful scientific advancement, and focuses on a concrete recent research development with potential broad human health benefits.",
+      "read_time_sec": 56,
+      "photo": {
+        "url": "public/images/news_image_Cancer-fighting-bacteria-how-engineered-microbes-c.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_environment_fcbd703f159c",
+      "date": "2026-12-29",
+      "category": "environment",
+      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+      "title_fr": "La Grande Muraille Verte de Chine transforme le désert du Taklamakan en puits de carbone en expansion",
+      "title_es": "La Gran Muralla Verde de China convierte el desierto de Taklamakan en un sumidero de carbono en crecimiento",
+      "hook": "China’s huge tree-planting project is turning the edges of a vast desert green and trapping carbon from the air.",
+      "hook_fr": "Le gigantesque projet de plantation d’arbres en Chine verdit les bords du désert et capture le carbone dans l’air.",
+      "hook_es": "El enorme proyecto de reforestación de China está volviendo verdes los bordes de un vasto desierto y atrapando carbono del aire.",
+      "presentation": "**Context** – The Taklamakan Desert in China is one of the largest and driest deserts on Earth, known for its shifting sands and harsh conditions. For decades, it seemed impossible for plants to grow there.\n\n**What happened** – Since 1978, China has been planting billions of trees around the Taklamakan as part of the Great Green Wall project. By 2024, trees now circle the desert’s edges, creating new green areas. Scientists recently found that these plants are absorbing more carbon dioxide than the desert releases, turning the desert’s rim into a carbon sink.\n\n**Impact** – This means the project is helping fight climate change by capturing carbon from the air, something very few deserts have done before. It shows that even tough places like deserts can help slow global warming if people work carefully with nature.\n\n**What's next** – Researchers want to keep studying the project to see if it can reduce sandstorms and desert growth over time. They also hope this approach can be used in other dry regions around the world to help protect the planet.\n\n**One-sentence takeaway** – China’s Great Green Wall is proving that planting trees around a desert can turn dry sand into a powerful tool against climate change.",
+      "presentation_fr": "**Contexte** – Le désert du Taklamakan en Chine est l’un des plus grands et secs au monde, connu pour ses sables mouvants et conditions difficiles. Pendant des décennies, il semblait impossible d’y faire pousser des plantes.\n\n**Ce qui s’est passé** – Depuis 1978, la Chine plante des milliards d’arbres autour du Taklamakan dans le cadre du projet Grande Muraille Verte. En 2024, les arbres encerclent le désert, créant de nouvelles zones vertes. Des scientifiques ont découvert que ces plantes absorbent plus de dioxyde de carbone que le désert n’en libère, transformant le pourtour en puits de carbone.\n\n**Impact** – Cela signifie que le projet aide à lutter contre le changement climatique en capturant le carbone dans l’air, ce que peu de déserts faisaient avant. Cela montre que même des endroits difficiles comme les déserts peuvent aider à ralentir le réchauffement climatique si l’on travaille avec la nature.\n\n**Prochaines étapes** – Les chercheurs veulent continuer d’étudier le projet pour voir s’il peut réduire les tempêtes de sable et l’expansion du désert. Ils espèrent aussi que cette méthode pourra être utilisée dans d’autres régions sèches du monde pour protéger la planète.\n\n**Résumé en une phrase** – La Grande Muraille Verte de Chine montre qu’en plantant des arbres autour d’un désert, on peut transformer le sable sec en un puissant allié contre le changement climatique.",
+      "presentation_es": "**Contexto** – El desierto de Taklamakan en China es uno de los más grandes y secos del mundo, conocido por sus arenas movedizas y condiciones duras. Durante décadas, parecía imposible que crecieran plantas allí.\n\n**Qué pasó** – Desde 1978, China ha plantado miles de millones de árboles alrededor del Taklamakan como parte del proyecto Gran Muralla Verde. Para 2024, los árboles ya rodean los bordes del desierto, creando nuevas áreas verdes. Científicos encontraron que estas plantas absorben más dióxido de carbono del que el desierto emite, convirtiendo el borde del desierto en un sumidero de carbono.\n\n**Impacto** – Esto significa que el proyecto ayuda a combatir el cambio climático al capturar carbono del aire, algo que pocos desiertos habían logrado antes. Muestra que incluso lugares difíciles como los desiertos pueden ayudar a frenar el calentamiento global si trabajamos con la naturaleza.\n\n**Qué sigue** – Los investigadores quieren seguir estudiando el proyecto para ver si puede reducir tormentas de arena y la expansión del desierto con el tiempo. También esperan que este método pueda usarse en otras regiones secas para proteger el planeta.\n\n**Conclusión en una frase** – La Gran Muralla Verde de China demuestra que plantar árboles alrededor de un desierto puede convertir arena seca en una herramienta poderosa contra el cambio climático.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports a significant environmental success where a large-scale human-led afforestation project around the Taklamakan Desert has transformed its perimeter into a growing carbon sink, demonstrating tangible climate mitigation impact and offering a scalable model for other arid regions. This has broad ecological and climate significance beyond a local or private context, grounded in recent scientific research.",
+      "read_time_sec": 68,
+      "photo": {
+        "url": "public/images/news_image_Chinas-Great-Green-Wall-turns-Taklamakan-desert-in.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_technology_11e444ec6ab5",
+      "date": "2026-12-29",
+      "category": "technology",
+      "title": "Scientists create a nickel-based Prussian blue analog once thought impossible",
+      "title_fr": "Des scientifiques créent un analogue de bleu de Prusse au nickel autrefois jugé impossible",
+      "title_es": "Científicos crean un análogo de azul de Prusia a base de níquel antes considerado imposible",
+      "hook": "Scientists made a new nickel crystal that helps hydrogen ions move faster, boosting clean energy tech like fuel cells.",
+      "hook_fr": "Des scientifiques ont fabriqué un nouveau cristal au nickel qui fait passer les ions hydrogène plus vite, améliorant les technologies d’énergie propre.",
+      "hook_es": "Científicos fabricaron un nuevo cristal de níquel que facilita el paso de iones de hidrógeno, mejorando tecnologías de energía limpia.",
+      "presentation": "**Context** – Prussian blue is a famous blue pigment and crystal structure often made with iron. Scientists can swap iron for other metals to create similar materials called Prussian blue analogs (PBAs). These materials are useful in batteries and energy devices.\n\n**What happened** – Researchers at Kyushu University made the first 3D Prussian blue analog using only nickel metal, something scientists thought couldn’t be done. Using high heat, they created a crystal that lets hydrogen ions (protons) move through it better than any previous PBA.\n\n**Impact** – This new nickel-based crystal has the highest proton conductivity recorded in its class. That means it can help improve solid electrolytes, which are key parts of fuel cells and other clean energy technologies. This could lead to better, greener energy solutions.\n\n**What's next** – Scientists will explore how to use this nickel PBA in real devices like fuel cells. They also plan to study similar materials to find even more powerful conductors for energy tech.\n\n**One-sentence takeaway** – A new nickel crystal breaks old limits and speeds up hydrogen ions, opening doors for cleaner, better energy devices.",
+      "presentation_fr": "**Contexte** – Le bleu de Prusse est un pigment bleu célèbre et une structure cristalline souvent faite de fer. Les scientifiques peuvent remplacer le fer par d’autres métaux pour créer des matériaux similaires appelés analogues du bleu de Prusse (ABP). Ces matériaux sont utiles dans les batteries et les dispositifs énergétiques.\n\n**Ce qui s’est passé** – Une équipe de l’Université de Kyushu a fabriqué le premier ABP tridimensionnel utilisant uniquement du nickel, ce que les scientifiques pensaient impossible. En utilisant une haute température, ils ont créé un cristal qui laisse passer les ions hydrogène (protons) mieux que tout autre ABP précédent.\n\n**Impact** – Ce nouveau cristal au nickel a la conductivité protonique la plus élevée enregistrée dans sa catégorie. Cela peut améliorer les électrolytes solides, parties essentielles des piles à combustible et autres technologies d’énergie propre. Cela pourrait conduire à des solutions énergétiques meilleures et plus écologiques.\n\n**Prochaines étapes** – Les scientifiques vont tester ce nickel ABP dans des dispositifs réels comme les piles à combustible et étudier des matériaux similaires pour trouver des conducteurs encore plus puissants.\n\n**Résumé en une phrase** – Un nouveau cristal au nickel dépasse les limites, accélère les ions hydrogène et ouvre la voie à des dispositifs énergétiques plus propres et performants.",
+      "presentation_es": "**Contexto** – El azul de Prusia es un pigmento azul famoso y una estructura cristalina que suele contener hierro. Los científicos pueden reemplazar el hierro con otros metales para crear materiales similares llamados análogos de azul de Prusia (PBA). Estos materiales son útiles en baterías y dispositivos energéticos.\n\n**Qué pasó** – Un equipo de la Universidad de Kyushu creó el primer PBA tridimensional usando solo níquel, algo que se pensaba imposible. Con alta temperatura, formaron un cristal que permite que los iones de hidrógeno (protones) lo atraviesen mejor que cualquier otro PBA.\n\n**Impacto** – Este nuevo cristal de níquel tiene la mayor conductividad protónica registrada en su clase. Esto puede ayudar a mejorar electrolitos sólidos, partes clave de pilas de combustible y otras tecnologías de energía limpia. Podría llevar a mejores soluciones energéticas más verdes.\n\n**Qué sigue** – Los científicos explorarán cómo usar este PBA de níquel en dispositivos reales como pilas de combustible y estudiarán materiales similares para descubrir conductores aún más potentes.\n\n**Conclusión en una frase** – Un nuevo cristal de níquel rompe límites y acelera iones de hidrógeno, abriendo puertas a dispositivos energéticos más limpios y eficientes.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+      "published": "2026-12-28",
+      "sentiment_score": 0.85,
+      "reasoning": "The synthesis of a nickel-based Prussian blue analog with record proton conductivity represents a significant breakthrough in materials science with clear potential to advance fuel cell and energy technology development, offering tangible benefits for clean energy solutions.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_Scientists-build-a-nickel-based-Prussian-blue-anal.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_space_dadfba79fca2",
+      "date": "2026-12-29",
+      "category": "space",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "title_fr": "D’étranges distorsions dans la lumière cosmique pourraient révéler la matière noire",
+      "title_es": "Extrañas distorsiones en la luz cósmica podrían revelar la materia oscura",
+      "hook": "Scientists use cosmic light distortions to uncover secrets of invisible dark matter waves in space.",
+      "hook_fr": "Des scientifiques utilisent les distorsions de la lumière cosmique pour découvrir les secrets des ondes invisibles de la matière noire dans l’espace.",
+      "hook_es": "Científicos usan distorsiones en la luz cósmica para descubrir secretos de las ondas invisibles de la materia oscura en el espacio.",
+      "presentation": "**Context** – Dark matter is a mysterious invisible substance that makes up most of the universe’s matter, but no one knows exactly what it is because it doesn’t give off or reflect light.\n\n**What happened** – Scientists from Hong Kong and Beijing used new computer simulations to study how “fuzzy” dark matter, which acts like waves, might bend light from faraway stars and galaxies in strange ways.\n\n**Impact** – Their study shows that watching how light bends around massive objects, called gravitational lensing, can reveal hidden patterns caused by dark matter waves. This could help us finally understand what dark matter really is.\n\n**What’s next** – Researchers will keep looking for other signs of fuzzy dark matter, like changes in the brightness of lensed images, to test their ideas further.\n\n**One-sentence takeaway** – New simulations show how light’s strange twists in space could reveal the secret wave nature of dark matter.\n",
+      "presentation_fr": "**Contexte** – La matière noire est une substance invisible mystérieuse qui compose la plupart de la matière de l’univers, mais personne ne sait exactement ce que c’est car elle n’émet ni ne réfléchit la lumière.\n\n**Ce qui s’est passé** – Des scientifiques de Hong Kong et Pékin ont utilisé de nouvelles simulations informatiques pour étudier comment la matière noire « floue », qui agit comme des ondes, pourrait courber la lumière venant d’étoiles et galaxies lointaines de façon étrange.\n\n**Impact** – Leur étude montre qu’observer comment la lumière se plie autour d’objets massifs, appelé lentille gravitationnelle, peut révéler des motifs cachés causés par les ondes de matière noire. Cela pourrait enfin nous aider à comprendre ce qu’est vraiment la matière noire.\n\n**À venir** – Les chercheurs continueront à chercher d’autres signes de la matière noire floue, comme des variations de la luminosité des images lenticulaires, pour tester leurs idées plus en profondeur.\n\n**Conclusion en une phrase** – De nouvelles simulations montrent comment les étranges déformations de la lumière dans l’espace pourraient révéler la nature ondulatoire secrète de la matière noire.\n",
+      "presentation_es": "**Contexto** – La materia oscura es una sustancia invisible y misteriosa que forma la mayor parte de la materia en el universo, pero nadie sabe exactamente qué es porque no emite ni refleja luz.\n\n**Qué pasó** – Científicos de Hong Kong y Pekín usaron nuevas simulaciones por computadora para estudiar cómo la materia oscura “borrosa”, que se comporta como ondas, podría doblar la luz de estrellas y galaxias lejanas de formas extrañas.\n\n**Impacto** – Su estudio muestra que observar cómo la luz se curva alrededor de objetos muy grandes, llamado lente gravitacional, puede revelar patrones ocultos causados por las ondas de materia oscura. Esto podría ayudarnos a entender finalmente qué es la materia oscura.\n\n**Qué sigue** – Los investigadores seguirán buscando otras señales de la materia oscura borrosa, como cambios en el brillo de las imágenes con lentes, para probar sus ideas más a fondo.\n\n**Resumen en una frase** – Nuevas simulaciones muestran cómo las extrañas distorsiones de la luz en el espacio podrían revelar la naturaleza ondulatoria secreta de la materia oscura.\n",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "published": "2026-12-28",
+      "sentiment_score": 0.85,
+      "reasoning": "This research presents a significant scientific breakthrough by providing a novel method to investigate the nature of dark matter, a fundamental and mysterious component of the universe. The use of realistic 3D simulations to predict gravitational lensing effects offers a tangible step forward in astrophysics with broad implications for understanding the cosmos. The collaboration and new research avenues further enhance its positive real-world impact beyond academia.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Strange-distortions-in-cosmic-light-could-unmask-d.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_everyday_heroes_91650932a175",
+      "date": "2026-12-29",
+      "category": "everyday_heroes",
+      "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+      "title_fr": "Un vétéran de la Seconde Guerre mondiale de 99 ans devient le plus vieux diplômé de l’UCF",
+      "title_es": "Veterano de la Segunda Guerra Mundial de 99 años se convierte en el graduado más viejo de UCF",
+      "hook": "At 99, WWII veteran Ed Cerni proves it’s never too late to finish your dream and graduate college.",
+      "hook_fr": "À 99 ans, le vétéran Ed Cerni prouve qu’il n’est jamais trop tard pour terminer ses études universitaires.",
+      "hook_es": "A los 99 años, el veterano Ed Cerni demuestra que nunca es tarde para terminar la universidad y cumplir un sueño.",
+      "presentation": "**Context** – Ed Cerni, a 99-year-old World War II Navy veteran, always wanted to finish his college degree but life made it hard.\n\n**What happened** – After leaving school at 13 to help his family, serving in the Navy, and working for decades, Ed returned to the University of Central Florida (UCF) to complete his degree. With help from his granddaughter, he finished his last two classes and graduated in 2024, becoming UCF’s oldest graduate.\n\n**Impact** – Ed’s story shows that no matter how old you are or what challenges you face, it’s never too late to follow your dreams and learn something new.\n\n**What’s next** – Ed hopes his achievement inspires others to keep going after their goals, even if they seem far away or difficult.\n\n**One-sentence takeaway** – At 99, Ed Cerni’s graduation proves that age can’t stop you from reaching your dreams.\n",
+      "presentation_fr": "**Contexte** – Ed Cerni, vétéran de la Seconde Guerre mondiale âgé de 99 ans, a toujours voulu finir ses études, mais la vie en a décidé autrement.\n\n**Ce qui s’est passé** – Après avoir quitté l’école à 13 ans pour aider sa famille, servi dans la Marine et travaillé des décennies, Ed est retourné à l’Université de Floride Centrale (UCF) pour terminer son diplôme. Avec l’aide de sa petite-fille, il a fini ses deux derniers cours et a obtenu son diplôme en 2024, devenant le plus vieux diplômé de l’UCF.\n\n**Impact** – L’histoire d’Ed montre que peu importe votre âge ou les difficultés, il n’est jamais trop tard pour suivre ses rêves et apprendre quelque chose de nouveau.\n\n**Ce qui suit** – Ed espère que son exploit inspirera d’autres personnes à poursuivre leurs objectifs, même s’ils paraissent lointains ou difficiles.\n\n**Résumé en une phrase** – À 99 ans, la remise de diplôme d’Ed Cerni prouve que l’âge ne peut pas vous empêcher d’atteindre vos rêves.\n",
+      "presentation_es": "**Contexto** – Ed Cerni, un veterano de la Segunda Guerra Mundial de 99 años, siempre quiso terminar su carrera universitaria, pero la vida fue difícil.\n\n**Qué pasó** – Después de dejar la escuela a los 13 años para ayudar a su familia, servir en la Marina y trabajar durante décadas, Ed regresó a la Universidad de Florida Central (UCF) para completar su título. Con la ayuda de su nieta, terminó sus dos últimas clases y se graduó en 2024, convirtiéndose en el graduado más viejo de UCF.\n\n**Impacto** – La historia de Ed muestra que sin importar la edad o los desafíos, nunca es tarde para perseguir tus sueños y aprender algo nuevo.\n\n**Qué sigue** – Ed espera que su logro inspire a otros a seguir sus metas, incluso si parecen difíciles o lejanas.\n\n**Conclusión en una frase** – A los 99 años, la graduación de Ed Cerni demuestra que la edad no puede detenerte para alcanzar tus sueños.\n",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.9,
+      "reasoning": "The story highlights a 99-year-old WWII veteran overcoming lifelong obstacles to achieve a long-held educational goal, inspiring others that it's never too late to pursue dreams. It has broad emotional resonance and positive real-world impact by encouraging lifelong learning and perseverance.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_99-Year-Old-WWII-Navy-Veteran-Becomes-UCFs-Oldest-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_health_ccf7b9f9c05d",
+      "date": "2026-12-29",
+      "category": "health",
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "title_fr": "Un minéral commun pourrait détenir la clé pour arrêter l'inflammation intestinale",
+      "title_es": "Un mineral común podría ser la clave para detener la inflamación intestinal",
+      "hook": "Scientists find that selenium helps the body stop gut inflammation and heal faster, offering hope for millions with bowel diseases.",
+      "hook_fr": "Des scientifiques découvrent que le sélénium aide le corps à stopper l'inflammation intestinale et à guérir plus vite, offrant de l'espoir à des millions de malades.",
+      "hook_es": "Científicos descubren que el selenio ayuda al cuerpo a detener la inflamación intestinal y sanar más rápido, dando esperanza a millones con enfermedades intestinales.",
+      "presentation": "**Context** – Gut inflammation, like in inflammatory bowel disease, affects millions and can be hard to treat. Selenium is a mineral found in foods like Brazil nuts, seafood, and eggs.\n\n**What happened** – Researchers at Penn State discovered that selenium activates a protein called selenoprotein W. This protein helps immune cells clean up the mess left by inflammation and produce molecules needed to heal tissues. Their study was published in Science Advances on December 11.\n\n**Impact** – This discovery shows how selenium helps the body resolve inflammation, not just reduce it. It could lead to better treatments for diseases like inflammatory bowel disease, helping patients heal more fully and faster.\n\n**What's next** – Scientists will study this selenium pathway more closely to develop targeted therapies that fix the root causes of inflammation rather than just easing symptoms.\n\n**One-sentence takeaway** – Selenium acts like a switch inside immune cells that helps the body stop gut inflammation and start healing.\n",
+      "presentation_fr": "**Contexte** – L'inflammation intestinale, comme dans la maladie inflammatoire de l'intestin, touche des millions de personnes et peut être difficile à traiter. Le sélénium est un minéral présent dans des aliments comme les noix du Brésil, les fruits de mer et les œufs.\n\n**Ce qui s'est passé** – Des chercheurs de Penn State ont découvert que le sélénium active une protéine appelée sélénoprotéine W. Cette protéine aide les cellules immunitaires à nettoyer les débris laissés par l'inflammation et à produire des molécules nécessaires à la guérison des tissus. Leur étude a été publiée dans Science Advances le 11 décembre.\n\n**Impact** – Cette découverte montre comment le sélénium aide le corps à résoudre l'inflammation, pas seulement à la réduire. Cela pourrait conduire à de meilleurs traitements pour des maladies comme la maladie inflammatoire de l'intestin, aidant les patients à guérir plus complètement et plus rapidement.\n\n**Et ensuite** – Les scientifiques vont étudier plus en détail cette voie du sélénium pour développer des thérapies ciblées qui s'attaquent aux causes profondes de l'inflammation plutôt qu'à ses symptômes.\n\n**Conclusion en une phrase** – Le sélénium agit comme un interrupteur dans les cellules immunitaires qui aide le corps à arrêter l'inflammation intestinale et à commencer la guérison.\n",
+      "presentation_es": "**Contexto** – La inflamación intestinal, como la enfermedad inflamatoria intestinal, afecta a millones y puede ser difícil de tratar. El selenio es un mineral que se encuentra en alimentos como las nueces de Brasil, mariscos y huevos.\n\n**Qué pasó** – Investigadores de Penn State descubrieron que el selenio activa una proteína llamada selenoproteína W. Esta proteína ayuda a las células inmunitarias a limpiar los restos dejados por la inflamación y a producir moléculas necesarias para sanar los tejidos. Su estudio fue publicado en Science Advances el 11 de diciembre.\n\n**Impacto** – Este descubrimiento muestra cómo el selenio ayuda al cuerpo a resolver la inflamación, no solo a reducirla. Podría conducir a mejores tratamientos para enfermedades como la inflamatoria intestinal, ayudando a los pacientes a sanar más completa y rápidamente.\n\n**Qué sigue** – Los científicos estudiarán más esta vía del selenio para desarrollar terapias específicas que ataquen las causas profundas de la inflamación en lugar de solo aliviar los síntomas.\n\n**Frase clave en una oración** – El selenio actúa como un interruptor dentro de las células inmunitarias que ayuda al cuerpo a detener la inflamación intestinal y comenzar la curación.\n",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "published": "2026-12-28",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery that selenium activates a biological switch to resolve gut inflammation offers a significant breakthrough with potential to improve treatments for inflammatory bowel disease and other chronic inflammatory conditions. This research has broad implications for inflammation-related diseases, representing a meaningful advance in medical science with tangible benefits for millions affected.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_A-common-mineral-may-hold-the-key-to-shutting-down.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_environment_f83408af5be0",
+      "date": "2026-12-29",
+      "category": "environment",
+      "title": "Lost rivers buried beneath London are being brought into the sunlight once again",
+      "title_fr": "Les rivières perdues sous Londres sont de nouveau mises à la lumière",
+      "title_es": "Ríos perdidos bajo Londres vuelven a ver la luz una vez más",
+      "hook": "London is uncovering hidden rivers to create new green spaces and protect homes from floods.",
+      "hook_fr": "Londres découvre des rivières cachées pour créer de nouveaux espaces verts et protéger les maisons des inondations.",
+      "hook_es": "Londres está descubriendo ríos ocultos para crear espacios verdes y proteger hogares de las inundaciones.",
+      "presentation": "**Context** – Many rivers in London were buried underground during the 1800s because they became dirty and polluted.\n\n**What happened** – In 2016, a lost stream in north London was uncovered and turned into the Firs Farm Wetlands, a new home for wildlife and a natural way to stop flooding. Now, City Hall plans to find and restore more hidden rivers across London.\n\n**Impact** – Bringing these rivers back to the surface creates new parks, helps birds and animals return, and protects neighborhoods from heavy rains and floods.\n\n**What's next** – City Hall will study 10 places where buried rivers might be uncovered, aiming to make London a leader in restoring lost waterways by 2026.\n\n**One-sentence takeaway** – London is turning hidden rivers into lively green spaces that help nature and keep the city safe from floods.",
+      "presentation_fr": "**Contexte** – Beaucoup de rivières à Londres ont été enterrées au 19e siècle car elles étaient sales et polluées.\n\n**Ce qui s'est passé** – En 2016, un ruisseau perdu dans le nord de Londres a été remis à ciel ouvert et transformé en zones humides de Firs Farm, un nouveau refuge pour la faune et un moyen naturel de prévenir les inondations. Maintenant, la mairie veut restaurer d'autres rivières cachées à travers Londres.\n\n**Impact** – Remettre ces rivières à la surface crée de nouveaux parcs, aide le retour des oiseaux et des animaux, et protège les quartiers des fortes pluies et des inondations.\n\n**Prochaines étapes** – La mairie étudiera 10 endroits où des rivières enterrées pourraient être découvertes, pour faire de Londres un leader dans la restauration des cours d'eau d'ici 2026.\n\n**Résumé en une phrase** – Londres transforme des rivières cachées en espaces verts vivants qui aident la nature et protègent la ville des inondations.",
+      "presentation_es": "**Contexto** – Muchos ríos en Londres fueron enterrados en el siglo XIX porque estaban sucios y contaminados.\n\n**Qué pasó** – En 2016, un arroyo perdido en el norte de Londres fue descubierto y convertido en los humedales de Firs Farm, un nuevo hogar para la vida silvestre y una forma natural de evitar inundaciones. Ahora, el Ayuntamiento planea restaurar más ríos ocultos en toda la ciudad.\n\n**Impacto** – Al sacar estos ríos a la superficie se crean nuevos parques, regresan aves y animales, y se protege a los vecindarios de lluvias fuertes e inundaciones.\n\n**Qué sigue** – El Ayuntamiento estudiará 10 lugares donde se podrían descubrir ríos enterrados, con la meta de hacer de Londres un líder en restaurar ríos perdidos para 2026.\n\n**Conclusión en una frase** – Londres convierte ríos ocultos en espacios verdes que ayudan a la naturaleza y mantienen la ciudad segura contra las inundaciones.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights a concrete urban environmental restoration project with tangible benefits including increased wildlife habitat, natural flood defense, and expanded green space in London. It has significant scope as it involves multiple waterways and a city-wide plan, with clear positive real-world impact on ecology and urban resilience.",
+      "read_time_sec": 46,
+      "photo": {
+        "url": "public/images/news_image_Lost-Rivers-Buried-Beneath-London-Are-Being-Brough.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_technology_4eb50adc22a9",
+      "date": "2026-12-29",
+      "category": "technology",
+      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "title_fr": "Des scientifiques découvrent une étrange forme d’aimantation qui n’existe que dans une seule dimension",
+      "title_es": "Científicos descubren una extraña forma de magnetismo que existe solo en una dimensión",
+      "hook": "Scientists found a strange type of magnetism that acts like a single chain inside a special material at super cold temperatures.",
+      "hook_fr": "Des scientifiques ont trouvé un type étrange d’aimantation qui agit comme une chaîne unique dans un matériau spécial à des températures très froides.",
+      "hook_es": "Científicos hallaron un tipo extraño de magnetismo que actúa como una sola cadena dentro de un material especial a temperaturas muy frías.",
+      "presentation": "**Context** – Scientists study magnetism, which usually spreads in many directions, but sometimes it behaves in surprising, tiny ways inside special materials.\n\n**What happened** – Researchers in Japan discovered that in sodium superoxide, magnetism acts mostly along one chain of oxygen atoms. When cooled to nearly -239°C, the material’s tiny magnetic parts pair up and stop acting like magnets.\n\n**Impact** – This strange one-dimensional magnetism helps scientists understand new quantum states and could lead to better quantum computers and new ways to use tiny magnetic spins in technology.\n\n**What's next** – Scientists want to learn how to control and use these special magnetic states, exploring how they can help develop future quantum devices.\n\n**One-sentence takeaway** – Sodium superoxide reveals a unique one-dimensional magnetism that could unlock new quantum technologies.\n",
+      "presentation_fr": "**Contexte** – Les scientifiques étudient l’aimantation, qui se propage normalement dans plusieurs directions, mais qui peut parfois se comporter de façon surprenante dans des matériaux spéciaux.\n\n**Ce qui s’est passé** – Des chercheurs au Japon ont découvert que dans le superoxyde de sodium, l’aimantation agit surtout le long d’une chaîne d’atomes d’oxygène. Quand le matériau est refroidi à près de -239°C, ses petites parties magnétiques s’associent et cessent de se comporter comme des aimants.\n\n**Impact** – Cette étrange aimantation unidimensionnelle aide les scientifiques à comprendre de nouveaux états quantiques et pourrait améliorer les ordinateurs quantiques et l’usage des spins magnétiques en technologie.\n\n**Prochaines étapes** – Les chercheurs veulent apprendre à contrôler et utiliser ces états magnétiques spéciaux pour développer des appareils quantiques du futur.\n\n**Résumé en une phrase** – Le superoxyde de sodium révèle une aimantation unique à une dimension qui pourrait ouvrir la voie à de nouvelles technologies quantiques.\n",
+      "presentation_es": "**Contexto** – Los científicos estudian el magnetismo, que normalmente se extiende en muchas direcciones, pero a veces se comporta de manera sorprendente dentro de materiales especiales.\n\n**Qué pasó** – Investigadores en Japón descubrieron que en el superóxido de sodio, el magnetismo actúa principalmente a lo largo de una cadena de átomos de oxígeno. Cuando el material se enfría a casi -239°C, las pequeñas partes magnéticas se emparejan y dejan de comportarse como imanes.\n\n**Impacto** – Este extraño magnetismo unidimensional ayuda a los científicos a entender nuevos estados cuánticos y podría mejorar las computadoras cuánticas y el uso de espines magnéticos en tecnología.\n\n**Qué sigue** – Los científicos quieren aprender a controlar y usar estos estados magnéticos especiales para desarrollar dispositivos cuánticos futuros.\n\n**Resumen en una frase** – El superóxido de sodio revela un magnetismo único en una dimensión que podría abrir nuevas tecnologías cuánticas.\n",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "published": "2026-12-28",
+      "sentiment_score": 0.8,
+      "reasoning": "This discovery reveals a novel quantum magnetic state in sodium superoxide with microscopic evidence, advancing fundamental physics and potentially enabling future quantum computing and molecular spintronics technologies. It has tangible scientific significance beyond anecdote or routine research, focusing on a concrete recent breakthrough with broad implications for emerging quantum technologies.",
+      "read_time_sec": 43,
+      "photo": {
+        "url": "public/images/news_image_Scientists-discover-a-strange-form-of-magnetism-th.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_space_82ae8d6fecc0",
+      "date": "2026-12-29",
+      "category": "space",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "title_fr": "Le télescope Webb dévoile des étoiles cachées",
+      "title_es": "El telescopio Webb trae a la luz estrellas ocultas",
+      "hook": "The James Webb Telescope reveals newborn stars in a distant cluster, shining light on how stars are born far away.",
+      "hook_fr": "Le télescope James Webb révèle des étoiles nouvelles dans un amas lointain, éclairant la naissance des étoiles dans l’espace.",
+      "hook_es": "El telescopio James Webb revela estrellas recién nacidas en un grupo lejano, iluminando cómo nacen las estrellas en el espacio.",
+      "presentation": "**Context** – NGC 602 is a group of stars in a small nearby galaxy called the Small Magellanic Cloud. Stars there started forming millions of years ago.\n\n**What happened** – On December 18, NASA’s James Webb Space Telescope took a stunning picture of NGC 602. It showed how star formation began when two big clouds of hydrogen gas crashed into each other about 8 million years ago.\n\n**Impact** – This image helps scientists understand how new stars are born and grow. Seeing stars forming at different times in this cluster teaches us about the life cycle of stars and the history of our universe.\n\n**What’s next** – Astronomers will study this and other images from Webb to learn even more about star birth and how galaxies develop over time.\n\n**One-sentence takeaway** – The Webb Telescope’s new image unlocks the story of how stars light up the universe, starting from gas clouds crashing together millions of years ago.",
+      "presentation_fr": "**Contexte** – NGC 602 est un groupe d’étoiles dans une petite galaxie proche appelée le Petit Nuage de Magellan. Les étoiles ont commencé à se former il y a des millions d’années.\n\n**Ce qui s’est passé** – Le 18 décembre, le télescope spatial James Webb de la NASA a pris une image impressionnante de NGC 602. Elle montre que la formation des étoiles a commencé quand deux grands nuages d’hydrogène sont entrés en collision il y a environ 8 millions d’années.\n\n**Impact** – Cette image aide les scientifiques à comprendre comment naissent et grandissent les nouvelles étoiles. Voir des étoiles formées à différents moments dans cet amas nous apprend sur le cycle de vie des étoiles et l’histoire de l’univers.\n\n**Prochaines étapes** – Les astronomes étudieront cette image et d’autres prises par Webb pour en savoir plus sur la naissance des étoiles et l’évolution des galaxies.\n\n**Conclusion en une phrase** – La nouvelle image du télescope Webb raconte comment les étoiles illuminent l’univers, à partir de nuages de gaz qui se sont percutés il y a des millions d’années.",
+      "presentation_es": "**Contexto** – NGC 602 es un grupo de estrellas en una galaxia pequeña cercana llamada la Pequeña Nube de Magallanes. Las estrellas comenzaron a formarse hace millones de años.\n\n**Qué pasó** – El 18 de diciembre, el telescopio espacial James Webb de la NASA tomó una imagen impresionante de NGC 602. Mostró que la formación de estrellas comenzó cuando dos grandes nubes de gas hidrógeno chocaron hace unos 8 millones de años.\n\n**Impacto** – Esta imagen ayuda a los científicos a entender cómo nacen y crecen las nuevas estrellas. Ver estrellas formadas en diferentes momentos en este grupo nos enseña sobre el ciclo de vida de las estrellas y la historia del universo.\n\n**Qué sigue** – Los astrónomos estudiarán esta y otras imágenes de Webb para aprender aún más sobre el nacimiento de estrellas y cómo evolucionan las galaxias.\n\n**Conclusión en una frase** – La nueva imagen del telescopio Webb revela la historia de cómo las estrellas iluminan el universo, comenzando con nubes de gas que chocaron hace millones de años.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.8,
+      "reasoning": "The James Webb Space Telescope's new image of star cluster NGC 602 reveals significant insights into star formation processes, representing a meaningful advancement in space exploration and astronomy with broad scientific impact.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_Webb-Telescope-Brings-Hidden-Stars-to-Light.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-29_everyday_heroes_d304b4a4c695",
+      "date": "2026-12-29",
+      "category": "everyday_heroes",
+      "title": "Neighbor bravely rescues woman and dog surrounded by coyotes",
+      "title_fr": "Une voisine sauve courageusement une femme et son chien entourés par des coyotes",
+      "title_es": "Vecina rescata valientemente a mujer y perro rodeados por coyotes",
+      "hook": "A quick-thinking neighbor saved a woman and her dog from a scary coyote swarm in a Washington suburb.",
+      "hook_fr": "Une voisine réactive a sauvé une femme et son chien d’une attaque effrayante de coyotes dans une banlieue de Washington.",
+      "hook_es": "Una vecina rápida de reflejos salvó a una mujer y su perro de un aterrador ataque de coyotes en un suburbio de Washington.",
+      "presentation": "**Context** – In a quiet suburb of Kirkland, Washington, wild coyotes sometimes come close to homes, which can be dangerous for people and pets.\n\n**What happened** – One evening, Rose Adams heard a woman screaming while coyotes surrounded her and her small dog. Adams quickly drove to the scene and bravely stood between the woman and the coyotes, urging her to get into the car for safety.\n\n**Impact** – Thanks to Adams’ courage, the woman and her dog escaped without harm. The story reminds everyone to be careful walking pets at dusk and shows how neighbors can help each other in emergencies.\n\n**What's next** – Wildlife experts advise people to make themselves look big and loud if they face coyotes and never run away. Communities may also work on ways to keep wild animals away from homes.\n\n**One-sentence takeaway** – A neighbor’s quick courage turned a frightening coyote attack into a safe rescue for a woman and her dog.\n",
+      "presentation_fr": "**Contexte** – Dans une banlieue calme de Kirkland, Washington, des coyotes sauvages s’approchent parfois des maisons, ce qui peut être dangereux pour les personnes et les animaux.\n\n**Ce qui s’est passé** – Un soir, Rose Adams a entendu une femme crier alors que des coyotes entouraient cette femme et son petit chien. Adams a rapidement conduit sur place et s’est courageusement placée entre la femme et les coyotes, lui demandant de monter dans sa voiture pour sa sécurité.\n\n**Impact** – Grâce au courage d’Adams, la femme et son chien ont pu s’échapper sans blessure. Cette histoire rappelle à tous d’être prudents en promenant leurs animaux au crépuscule et montre comment les voisins peuvent s’entraider en cas d’urgence.\n\n**À venir** – Les experts en faune recommandent de paraître grand et bruyant face aux coyotes et de ne jamais fuir. Les communautés pourraient aussi chercher des moyens d’éloigner les animaux sauvages des maisons.\n\n**Résumé en une phrase** – Le courage rapide d’une voisine a transformé une attaque effrayante de coyotes en un sauvetage en toute sécurité pour une femme et son chien.\n",
+      "presentation_es": "**Contexto** – En un suburbio tranquilo de Kirkland, Washington, los coyotes salvajes a veces se acercan a las casas, lo que puede ser peligroso para las personas y las mascotas.\n\n**Qué pasó** – Una tarde, Rose Adams escuchó a una mujer gritar mientras los coyotes rodeaban a ella y su pequeño perro. Adams condujo rápidamente al lugar y valientemente se puso entre la mujer y los coyotes, pidiéndole que entrara en el auto para estar a salvo.\n\n**Impacto** – Gracias al valor de Adams, la mujer y su perro escaparon sin daño. La historia recuerda a todos tener cuidado al pasear mascotas al atardecer y muestra cómo los vecinos pueden ayudarse en emergencias.\n\n**Qué sigue** – Los expertos en vida silvestre aconsejan parecer grandes y ruidosos si se enfrentan a coyotes y nunca correr. Las comunidades también podrían buscar formas de mantener alejados a los animales salvajes de las casas.\n\n**Resumen en una frase** – El rápido coraje de una vecina convirtió un aterrador ataque de coyotes en un rescate seguro para una mujer y su perro.\n",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.7,
+      "reasoning": "The story highlights a neighbor's quick and brave action to rescue a woman and her dog from a dangerous coyote encounter, demonstrating community solidarity and everyday heroism with a positive real-world impact beyond a private anecdote.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Woman-and-Her-Dog-Rescued-by-Neighbor-After-Gettin.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

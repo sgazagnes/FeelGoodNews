@@ -1,0 +1,538 @@
+{
+  "version": 2,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:34:28Z",
+  "category_summaries": {
+    "health": {
+      "en": "Today's health news highlights inspiring stories of young people embracing supportive roles, groundbreaking efforts to relieve medical debt, and scientific discoveries unlocking nature's secrets to better health.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Communities across Africa are coming together to nurture nature through voluntary land conservation, inspiring youth-led environmental hope, and empowering farmers to restore forests.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Innovative advancements in AI, sustainable bioengineering, and creative materials science are opening exciting new possibilities for energy, manufacturing, and safety.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Pakistan's removal of the period tax marks a significant step forward in advancing women's rights and promoting gender equality.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Exciting advancements reveal new insights into solar neutrinos, innovative techniques to search for habitable worlds, and surprising star formation in a distant galaxy, highlighting the inspiring progress in understanding our universe.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "A remarkable discovery of a 200-year-old crucifix painting hidden behind a historic portrait brings new depth to cultural heritage and artistic history.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Everyday Heroes today celebrates heartfelt kindness, community resilience, and the inspiring power of compassion restoring hope and connection.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-ae4800551d",
+      "kind": "today_news",
+      "question": {
+        "en": "How many residents in North Carolina had their old medical bills erased in 2026?",
+        "fr": "Combien de résidents en Caroline du Nord ont vu leurs anciennes factures médicales effacées en 2026 ?",
+        "es": "¿Cuántos residentes en Carolina del Norte tuvieron sus antiguas facturas médicas eliminadas en 2026?"
+      },
+      "options": {
+        "en": [
+          "2.5 million",
+          "1 million",
+          "5 million"
+        ],
+        "fr": [
+          "2,5 millions",
+          "1 million",
+          "5 millions"
+        ],
+        "es": [
+          "2,5 millones",
+          "1 millón",
+          "5 millones"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that about 2.5 million residents had their old medical bills wiped away as part of North Carolina's 2026 medical debt reset.",
+        "fr": "L'article indique qu'environ 2,5 millions de résidents ont vu leurs anciennes factures médicales effacées dans le cadre de la remise de dettes médicales de Caroline du Nord en 2026.",
+        "es": "El artículo indica que aproximadamente 2,5 millones de residentes tuvieron sus antiguas facturas médicas eliminadas como parte del reinicio de deuda médica de Carolina del Norte en 2026."
+      },
+      "source": "The Optimist Daily: Making Solutions the News",
+      "source_story_url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/"
+    },
+    {
+      "id": "fact-leaded-fuel",
+      "kind": "factfulness",
+      "question": {
+        "en": "How many countries in the world still sell leaded gasoline for road vehicles today?",
+        "fr": "Combien de pays dans le monde vendent encore de l'essence au plomb pour les voitures aujourd'hui ?",
+        "es": "¿Cuántos países del mundo siguen vendiendo gasolina con plomo para vehículos de carretera hoy?"
+      },
+      "options": {
+        "en": [
+          "Around 40 countries",
+          "Around 12 countries",
+          "Zero — phased out globally"
+        ],
+        "fr": [
+          "Environ 40 pays",
+          "Environ 12 pays",
+          "Zéro — éliminée dans le monde entier"
+        ],
+        "es": [
+          "Unos 40 países",
+          "Unos 12 países",
+          "Cero — eliminada a nivel mundial"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "In 2021, the UN announced the complete global phase-out of leaded petrol — estimated to prevent over 1.2 million premature deaths every year.",
+        "fr": "En 2021, l'ONU a annoncé la fin totale de l'essence au plomb dans le monde, évitant plus d'1,2 million de décès prématurés chaque année.",
+        "es": "En 2021 la ONU anunció el fin mundial de la gasolina con plomo, evitando más de 1,2 millones de muertes prematuras al año."
+      },
+      "source": "UNEP"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2027-01-01_health_ae9c789beb02",
+      "date": "2027-01-01",
+      "category": "health",
+      "title": "Why Teens in Arkansas Are Becoming Doulas to Help Moms",
+      "title_fr": "Pourquoi les adolescents de l'Arkansas deviennent doulas pour aider les mamans",
+      "title_es": "Por qué los adolescentes de Arkansas se están convirtiendo en doulas para ayudar a las mamás",
+      "hook": "High school students in Arkansas are training as doulas to support moms and improve birth outcomes in their communities.",
+      "hook_fr": "Des lycéens de l'Arkansas sont formés comme doulas pour soutenir les mamans et améliorer les naissances dans leurs communautés.",
+      "hook_es": "Estudiantes de secundaria en Arkansas se forman como doulas para apoyar a las mamás y mejorar los nacimientos en sus comunidades.",
+      "presentation": "**Context** – Arkansas has one of the highest rates of moms dying during childbirth in the U.S. Many counties don’t have hospitals where babies can be born, making it hard for moms to get care.\n\n**What happened** – A school program called Ignite started teaching high school seniors how to be doulas. Doulas are people who give emotional and physical support to moms during and after birth. Addie Johnston, a student, says it was the best part of her school year.\n\n**Impact** – This program helps moms get better care and helps students learn important skills. Studies show moms with doulas have fewer early births and more checkups after birth. The program also gives students real hospital experience and teaches them about respecting patients.\n\n**What's next** – Students finish training in their last year of high school and try to get certified after turning 18. Many want to work in healthcare jobs that help moms and babies. The program hopes to improve health care in Arkansas and inspire students to make a difference.\n\n**One-sentence takeaway** – Arkansas teens are becoming doulas to support moms and change the future of childbirth care in their state.",
+      "presentation_fr": "**Contexte** – L'Arkansas a l'un des taux les plus élevés de décès maternels aux États-Unis. Beaucoup de comtés n'ont pas d'hôpitaux pour accoucher, ce qui complique l'accès aux soins.\n\n**Ce qui s'est passé** – Un programme scolaire appelé Ignite a commencé à former des élèves de terminale pour devenir doulas. Une doula soutient les mamans pendant et après l'accouchement. Addie Johnston, une élève, dit que c'était la meilleure partie de son année scolaire.\n\n**Impact** – Ce programme aide les mamans à recevoir de meilleurs soins et donne aux élèves des compétences importantes. Les études montrent que les mamans avec une doula ont moins d'accouchements prématurés et plus de visites post-natales. Le programme offre aussi une expérience hospitalière et enseigne le respect des patientes.\n\n**La suite** – Les élèves terminent leur formation en terminale et essaient d'obtenir leur certification après 18 ans. Beaucoup veulent travailler dans la santé pour aider mamans et bébés. Le programme espère améliorer les soins en Arkansas et inspirer les élèves.\n\n**Conclusion en une phrase** – Des adolescents de l'Arkansas deviennent doulas pour soutenir les mamans et changer l'avenir des soins à la naissance dans leur état.",
+      "presentation_es": "**Contexto** – Arkansas tiene una de las tasas más altas de muertes maternas en Estados Unidos. Muchos condados no tienen hospitales para dar a luz, lo que dificulta el acceso a la atención.\n\n**Qué pasó** – Un programa escolar llamado Ignite comenzó a enseñar a estudiantes de último año a ser doulas. Una doula apoya a las mamás durante y después del parto. Addie Johnston, una estudiante, dice que fue la mejor parte de su año escolar.\n\n**Impacto** – Este programa ayuda a las mamás a recibir mejor atención y brinda a los estudiantes habilidades importantes. Los estudios muestran que las mamás con doulas tienen menos partos prematuros y más chequeos postparto. El programa también ofrece experiencia en hospitales y enseña respeto a los pacientes.\n\n**Qué sigue** – Los estudiantes terminan la formación en su último año y buscan certificarse después de cumplir 18 años. Muchos quieren trabajar en salud para ayudar a mamás y bebés. El programa espera mejorar la atención en Arkansas e inspirar a los jóvenes.\n\n**Conclusión en una frase** – Los adolescentes en Arkansas se convierten en doulas para apoyar a las mamás y cambiar el futuro del cuidado del parto en su estado.",
+      "source": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "The article describes a concrete, recent program training high school students as doulas to address critical maternal health disparities in Arkansas, a state with high maternal mortality and maternity care deserts. This initiative has tangible positive impact by improving birth outcomes and expanding support for birthing people, while also empowering youth with valuable healthcare experience and awareness. The story highlights meaningful community health innovation with broad significance beyond a local or individual level.",
+      "read_time_sec": 65,
+      "photo": {
+        "url": "public/images/news_image_Why-Teens-Are-Becoming-Doulas.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_environment_ad0c7bb765ac",
+      "date": "2027-01-01",
+      "category": "environment",
+      "title": "South Africa’s Flower Kingdom Grows Thanks to Private Landowners’ Gift to Nature",
+      "title_fr": "Le Royaume des Fleurs d'Afrique du Sud s'agrandit grâce au don des propriétaires privés à la nature",
+      "title_es": "El Reino de las Flores de Sudáfrica crece gracias al regalo de los propietarios privados a la naturaleza",
+      "hook": "Private landowners in South Africa are protecting thousands of acres to save a magical world of wildflowers and rare plants.",
+      "hook_fr": "Des propriétaires privés en Afrique du Sud protègent des milliers d'acres pour sauver un monde magique de fleurs sauvages et de plantes rares.",
+      "hook_es": "Propietarios privados en Sudáfrica protegen miles de acres para salvar un mundo mágico de flores silvestres y plantas raras.",
+      "presentation": "**Context** – South Africa’s Western Cape is home to the smallest but most diverse Floral Kingdom on Earth, where 70% of its 9,500 plant species exist nowhere else.\n\n**What happened** – In 2026, private landowners voluntarily pledged over 22,000 acres of their land to create new protected nature reserves, working with CapeNature and the Western Cape Government.\n\n**Impact** – This protects threatened habitats, rare plants, and animals, extends important conservation corridors, and helps preserve the region’s natural beauty and biodiversity for the future.\n\n**What's next** – Conservation groups will continue partnering with landowners to expand these protected areas and safeguard South Africa’s unique plant life and ecosystems.\n\n**One-sentence takeaway** – When landowners open their gates to nature, entire landscapes bloom with life and hope for generations to come.",
+      "presentation_fr": "**Contexte** – Le Cap occidental en Afrique du Sud abrite le plus petit mais le plus divers Royaume Floral sur Terre, où 70 % des 9 500 espèces végétales sont uniques.\n\n**Ce qui s'est passé** – En 2026, des propriétaires privés ont volontairement offert plus de 22 000 acres de leurs terres pour créer de nouvelles réserves naturelles protégées, en collaboration avec CapeNature et le gouvernement local.\n\n**Impact** – Cela protège des habitats menacés, des plantes et animaux rares, étend des corridors de conservation importants et préserve la beauté naturelle et la biodiversité de la région.\n\n**Et ensuite** – Les groupes de conservation continueront à travailler avec les propriétaires pour agrandir ces zones protégées et protéger la vie végétale unique d'Afrique du Sud.\n\n**À retenir en une phrase** – Quand les propriétaires ouvrent leurs portes à la nature, des paysages entiers s’épanouissent avec la vie et l’espoir pour les générations futures.",
+      "presentation_es": "**Contexto** – La región del Cabo Occidental en Sudáfrica alberga el Reino Floral más pequeño pero más diverso del mundo, donde el 70 % de sus 9,500 especies de plantas son únicas.\n\n**Qué pasó** – En 2026, propietarios privados donaron voluntariamente más de 22,000 acres de tierra para crear nuevas reservas naturales protegidas, trabajando con CapeNature y el Gobierno del Cabo Occidental.\n\n**Impacto** – Esto protege hábitats amenazados, plantas y animales raros, extiende corredores de conservación y ayuda a preservar la belleza natural y la biodiversidad de la región.\n\n**Qué sigue** – Los grupos conservacionistas seguirán colaborando con propietarios para ampliar estas áreas protegidas y salvaguardar la vida vegetal única de Sudáfrica.\n\n**Conclusión en una frase** – Cuando los propietarios abren sus tierras a la naturaleza, los paisajes florecen con vida y esperanza para las futuras generaciones.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.9,
+      "reasoning": "Private landowners in South Africa voluntarily committed over 22,000 acres of land to create new protected nature reserves in a globally significant biodiversity hotspot. This effort expands conservation areas, protects threatened habitats and endemic species, and supports long-term environmental sustainability with broad ecological and community benefits.",
+      "read_time_sec": 43,
+      "photo": {
+        "url": "public/images/news_image_Private-Landowners-in-South-Africas-Flower-Kingdom.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_technology_350c7b4d2cca",
+      "date": "2027-01-01",
+      "category": "technology",
+      "title": "AI helps design stronger magnets to speed up fusion energy progress",
+      "title_fr": "L’IA aide à concevoir des aimants plus puissants pour accélérer l’énergie de fusion",
+      "title_es": "La IA ayuda a diseñar imanes más fuertes para acelerar la energía de fusión",
+      "hook": "MIT’s AI-driven method could create powerful magnets that shrink fusion reactors and bring clean energy closer.",
+      "hook_fr": "La méthode pilotée par l’IA du MIT pourrait créer des aimants puissants qui réduisent la taille des réacteurs de fusion et rapprochent l’énergie propre.",
+      "hook_es": "El método impulsado por IA del MIT podría crear imanes potentes que reduzcan el tamaño de los reactores de fusión y acerquen la energía limpia.",
+      "presentation": "**Context** – Fusion energy promises clean, almost limitless power but needs very strong magnets to control its hot plasma. Until now, magnets had limits that made fusion reactors huge and costly.\n\n**What happened** – MIT researchers used artificial intelligence to study tiny defects inside superconducting magnets. By simulating many defect arrangements quickly, their AI found ways to boost the magnets’ current-carrying ability by 15 times.\n\n**Impact** – This breakthrough means fusion reactors can become smaller, cheaper, and more efficient. It also helps improve devices like particle accelerators and medical imaging machines that rely on strong magnets.\n\n**What's next** – The team plans to test their AI-designed magnets in real experiments and hopes their method will speed up better materials for energy and technology.\n\n**One-sentence takeaway** – AI is unlocking new ways to build super-strong magnets that could make clean fusion energy a reality sooner.\n",
+      "presentation_fr": "**Contexte** – L’énergie de fusion promet une puissance propre et presque illimitée, mais nécessite des aimants très puissants pour contrôler son plasma chaud. Jusqu’à présent, les aimants limitaient la taille et le coût des réacteurs.\n\n**Ce qui s’est passé** – Des chercheurs du MIT ont utilisé l’intelligence artificielle pour étudier de minuscules défauts dans des aimants supraconducteurs. En simulant rapidement de nombreuses configurations, leur IA a trouvé des façons d’augmenter la capacité de courant des aimants par 15 fois.\n\n**Impact** – Cette avancée signifie que les réacteurs de fusion peuvent devenir plus petits, moins chers et plus efficaces. Elle aide aussi à améliorer des appareils comme les accélérateurs de particules et les machines d’imagerie médicale.\n\n**Prochaines étapes** – L’équipe prévoit de tester leurs aimants conçus par IA dans des expériences réelles et espère que leur méthode accélérera le développement de meilleurs matériaux pour l’énergie et la technologie.\n\n**Résumé en une phrase** – L’IA ouvre de nouvelles voies pour fabriquer des aimants ultra-puissants qui pourraient rendre l’énergie de fusion propre plus proche.\n",
+      "presentation_es": "**Contexto** – La energía de fusión promete energía limpia y casi ilimitada, pero necesita imanes muy fuertes para controlar su plasma caliente. Hasta ahora, los imanes limitaban el tamaño y costo de los reactores.\n\n**Qué pasó** – Investigadores del MIT usaron inteligencia artificial para estudiar pequeños defectos dentro de imanes superconductores. Simulando muchas configuraciones rápidamente, su IA encontró formas de aumentar la capacidad de corriente de los imanes 15 veces.\n\n**Impacto** – Este avance significa que los reactores de fusión pueden ser más pequeños, baratos y eficientes. También ayuda a mejorar dispositivos como aceleradores de partículas y máquinas de imagen médica.\n\n**Qué sigue** – El equipo planea probar sus imanes diseñados con IA en experimentos reales y espera que su método acelere el desarrollo de mejores materiales para energía y tecnología.\n\n**Resumen en una frase** – La IA está desbloqueando nuevas formas de construir imanes súper fuertes que podrían hacer realidad la energía limpia de fusión más pronto.\n",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "published": "2026-12-31",
+      "sentiment_score": 0.85,
+      "reasoning": "The article describes a concrete recent breakthrough by MIT researchers using AI to optimize superconducting magnets, which can significantly advance fusion energy technology. This has broad positive implications for clean energy, medical imaging, and quantum devices, representing a meaningful scientific and technological innovation with tangible real-world benefits.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_AI-powered-approach-could-unlock-more-powerful-mag.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_human_rights_3ed39742c162",
+      "date": "2027-01-01",
+      "category": "human_rights",
+      "title": "Pakistan ends period tax: a big win for women’s health and dignity",
+      "title_fr": "Le Pakistan supprime la taxe sur les protections périodiques : une grande victoire pour la santé et la dignité des femmes",
+      "title_es": "Pakistán elimina el impuesto a los productos de menstruación: una gran victoria para la salud y dignidad de las mujeres",
+      "hook": "Pakistan has removed the sales tax on period products, making them more affordable and breaking the stigma around menstruation.",
+      "hook_fr": "Le Pakistan a supprimé la taxe sur les protections périodiques, les rendant plus abordables et brisant le tabou autour des règles.",
+      "hook_es": "Pakistán eliminó el impuesto a los productos para la menstruación, haciéndolos más accesibles y rompiendo el estigma sobre el tema.",
+      "presentation": "**Context** – In Pakistan, women had to pay an 18% sales tax on period products, making them expensive and hard to get.\n\n**What happened** – In 2026, after a court case and thousands signing a petition, Pakistan’s government scrapped the sales tax on sanitary items, calling them essential for women’s health and dignity.\n\n**Impact** – This change helps make period products cheaper and shows that menstruation is a health issue, not something to be ashamed of. It can help girls stay in school and women stay employed.\n\n**What's next** – Activists will keep working to remove other taxes, like customs duties on imported products, to make menstrual care even more accessible.\n\n**One-sentence takeaway** – Pakistan’s decision to end the period tax marks a hopeful step toward fairness, health, and respect for women everywhere.",
+      "presentation_fr": "**Contexte** – Au Pakistan, les femmes devaient payer une taxe de 18 % sur les protections périodiques, rendant ces produits chers et difficiles à obtenir.\n\n**Ce qui s’est passé** – En 2026, après une action en justice et des milliers de signatures, le gouvernement pakistanais a supprimé cette taxe, qualifiant ces produits d’essentiels pour la santé et la dignité des femmes.\n\n**Impact** – Ce changement aide à rendre les protections moins chères et montre que la menstruation est un problème de santé, pas une honte. Cela peut aider les filles à rester à l’école et les femmes à garder leur emploi.\n\n**À venir** – Les activistes continueront à travailler pour supprimer d’autres taxes, comme les droits de douane, afin de rendre les soins menstruels encore plus accessibles.\n\n**Résumé en une phrase** – La décision du Pakistan de supprimer la taxe sur les règles est un pas d’espoir vers l’égalité, la santé et le respect des femmes partout.",
+      "presentation_es": "**Contexto** – En Pakistán, las mujeres tenían que pagar un impuesto del 18 % sobre los productos para la menstruación, lo que los hacía caros y difíciles de conseguir.\n\n**Qué pasó** – En 2026, tras un caso judicial y miles de firmas, el gobierno de Pakistán eliminó este impuesto, llamando a estos productos esenciales para la salud y dignidad de las mujeres.\n\n**Impacto** – Este cambio ayuda a que los productos sean más baratos y muestra que la menstruación es un tema de salud, no una vergüenza. Puede ayudar a que las niñas sigan en la escuela y las mujeres mantengan sus empleos.\n\n**Qué sigue** – Los activistas seguirán trabajando para eliminar otros impuestos, como los aranceles de importación, para que el cuidado menstrual sea aún más accesible.\n\n**Resumen en una frase** – La decisión de Pakistán de eliminar el impuesto a los productos menstruales es un paso esperanzador hacia la igualdad, la salud y el respeto para las mujeres en todas partes.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.9,
+      "reasoning": "The removal of the sales tax on period products in Pakistan represents a significant legal and social victory promoting menstrual equity, health, dignity, and gender equality. It addresses a discriminatory financial barrier affecting many women and signals a cultural shift toward recognizing menstruation as a public health issue rather than a stigma. The ruling has tangible benefits for women's participation in society and education, with ongoing efforts to expand access further.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_Period-tax-scrapped-in-Pakistan-what-the-ruling-me.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_space_8325f105c7af",
+      "date": "2027-01-01",
+      "category": "space",
+      "title": "First evidence of solar neutrinos absorbed by argon discovered",
+      "title_fr": "Premières preuves de l'absorption des neutrinos solaires par l'argon découvertes",
+      "title_es": "Primeras evidencias de absorción de neutrinos solares por argón descubiertas",
+      "hook": "Scientists have found the first signs of tiny solar particles called neutrinos being caught by argon atoms deep underground.",
+      "hook_fr": "Des scientifiques ont détecté pour la première fois des neutrinos solaires capturés par des atomes d'argon profondément sous terre.",
+      "hook_es": "Científicos encontraron por primera vez señales de neutrinos solares atrapados por átomos de argón en lo profundo bajo tierra.",
+      "presentation": "**Context** – Neutrinos are tiny particles from the sun that hardly ever touch anything, making them very hard to detect.\n\n**What happened** – Using the DEAP-3600 detector deep underground, scientists found six special signals showing solar neutrinos being absorbed by argon atoms for the first time.\n\n**Impact** – This discovery proves a new way to study neutrinos, helping us learn more about the sun and exploding stars called supernovae.\n\n**What's next** – Researchers will improve detectors to find more neutrinos, including those with lower energy, and prepare for even better experiments like DarkSide-20k.\n\n**One-sentence takeaway** – For the first time, scientists caught solar neutrinos interacting with argon, opening new doors to explore the universe’s smallest particles.",
+      "presentation_fr": "**Contexte** – Les neutrinos sont de minuscules particules venant du soleil qui interagissent très rarement avec la matière, ce qui rend leur détection difficile.\n\n**Ce qui s'est passé** – Grâce au détecteur DEAP-3600 en profondeur sous terre, des scientifiques ont observé six signaux montrant l'absorption de neutrinos solaires par des atomes d'argon pour la première fois.\n\n**Impact** – Cette découverte prouve une nouvelle méthode pour étudier les neutrinos, nous aidant à mieux comprendre le soleil et les étoiles en explosion appelées supernovas.\n\n**Prochaines étapes** – Les chercheurs vont améliorer les détecteurs pour trouver plus de neutrinos, y compris ceux à plus basse énergie, et préparer des expériences encore plus avancées comme DarkSide-20k.\n\n**Conclusion en une phrase** – Pour la première fois, des scientifiques ont détecté des neutrinos solaires interagissant avec l'argon, ouvrant de nouvelles voies pour explorer les plus petites particules de l'univers.",
+      "presentation_es": "**Contexto** – Los neutrinos son partículas diminutas del sol que casi nunca interactúan con la materia, por lo que son muy difíciles de detectar.\n\n**Qué pasó** – Usando el detector DEAP-3600 en lo profundo bajo tierra, científicos encontraron seis señales especiales que muestran por primera vez neutrinos solares siendo absorbidos por átomos de argón.\n\n**Impacto** – Este descubrimiento demuestra una nueva forma de estudiar neutrinos, ayudándonos a aprender más sobre el sol y las estrellas que explotan llamadas supernovas.\n\n**Qué sigue** – Los investigadores mejorarán los detectores para encontrar más neutrinos, incluyendo los de menor energía, y prepararán experimentos aún mejores como DarkSide-20k.\n\n**Conclusión en una frase** – Por primera vez, científicos atraparon neutrinos solares interactuando con argón, abriendo nuevas puertas para explorar las partículas más pequeñas del universo.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "published": "2026-12-31",
+      "sentiment_score": 0.85,
+      "reasoning": "This article reports the first experimental evidence of solar neutrino absorption on argon, a significant breakthrough in neutrino physics and particle astrophysics. It has broad scientific impact by opening new methods to study solar and supernova neutrinos, advancing fundamental understanding of the universe. The research is based on a concrete recent experiment with clear context and potential for future discoveries.",
+      "read_time_sec": 39,
+      "photo": {
+        "url": "public/images/news_image_Experiment-finds-first-evidence-of-solar-neutrino-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_culture_27b7c056d1ae",
+      "date": "2027-01-01",
+      "category": "culture",
+      "title": "Hidden 200-Year-Old Crucifix Painting Found Behind Hernán Cortés Portrait",
+      "title_fr": "Une peinture crucifix cachée vieille de 200 ans découverte derrière un portrait d’Hernán Cortés",
+      "title_es": "Encuentran pintura de crucifijo oculta de 200 años detrás de retrato de Hernán Cortés",
+      "hook": "A secret 200-year-old painting of Jesus was found hidden behind a famous conquistador’s portrait in an Oklahoma museum.",
+      "hook_fr": "Une peinture secrète de Jésus vieille de 200 ans a été trouvée cachée derrière le portrait d’un célèbre conquistador dans un musée de l’Oklahoma.",
+      "hook_es": "Una pintura secreta de Jesús de 200 años fue hallada oculta detrás del retrato de un famoso conquistador en un museo de Oklahoma.",
+      "presentation": "**Context** – The Gilcrease Museum in Tulsa, Oklahoma, is reopening after a big rebuild and is checking its art carefully.\n\n**What happened** – While getting ready for the reopening, conservators discovered a hidden painting of Jesus on the cross behind a portrait of Hernán Cortés, a Spanish explorer from the 1500s. The hidden painting is about 200 years old and was stuck to the back of the Cortés portrait.\n\n**Impact** – This surprise find shows how art can hold secret stories. It helps us learn more about history and religious traditions in Mexico and Spain. The museum will clean and fix both paintings so visitors can enjoy and study them.\n\n**What's next** – Experts are restoring both paintings, giving the crucifix a new frame, and planning to display them when the museum opens in spring 2027.\n\n**One-sentence takeaway** – A hidden 200-year-old painting of Jesus was uncovered behind a conquistador’s portrait, revealing new stories from the past.",
+      "presentation_fr": "**Contexte** – Le musée Gilcrease à Tulsa, Oklahoma, rouvre après une grande reconstruction et examine attentivement ses œuvres d’art.\n\n**Ce qui s’est passé** – Lors des préparatifs, les restaurateurs ont découvert une peinture cachée de Jésus sur la croix derrière un portrait d’Hernán Cortés, un explorateur espagnol du 1500. La peinture cachée a environ 200 ans et était collée au dos du portrait.\n\n**Impact** – Cette découverte surprenante montre que l’art peut garder des histoires secrètes. Elle nous aide à mieux comprendre l’histoire et les traditions religieuses du Mexique et d’Espagne. Le musée va nettoyer et restaurer les deux tableaux pour que les visiteurs puissent les admirer et les étudier.\n\n**Et ensuite** – Les experts restaurent les deux œuvres, encadrent la peinture du crucifix et prévoient de les exposer à la réouverture du musée au printemps 2027.\n\n**Résumé en une phrase** – Une peinture cachée vieille de 200 ans de Jésus a été découverte derrière un portrait d’un conquistador, révélant de nouvelles histoires du passé.",
+      "presentation_es": "**Contexto** – El Museo Gilcrease en Tulsa, Oklahoma, está reabriendo tras una gran renovación y está revisando sus obras de arte cuidadosamente.\n\n**Qué pasó** – Durante los preparativos, los conservadores encontraron una pintura oculta de Jesús en la cruz detrás de un retrato de Hernán Cortés, un explorador español del siglo XVI. La pintura oculta tiene unos 200 años y estaba pegada en la parte trasera del retrato.\n\n**Impacto** – Este descubrimiento inesperado muestra cómo el arte puede guardar historias secretas. Ayuda a aprender más sobre la historia y las tradiciones religiosas de México y España. El museo limpiará y restaurará ambas pinturas para que los visitantes las puedan disfrutar y estudiar.\n\n**Qué sigue** – Los expertos están restaurando las dos pinturas, preparando un marco nuevo para el crucifijo y planean exhibirlas cuando el museo abra en primavera de 2027.\n\n**Resumen en una frase** – Se descubrió una pintura oculta de Jesús de 200 años detrás del retrato de un conquistador, revelando nuevas historias del pasado.",
+      "source": "Latest articles | smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.8,
+      "reasoning": "The discovery of a 200-year-old hidden crucifix painting during conservation work at the Gilcrease Museum reveals new historical and cultural insights, highlights the importance of art preservation, and enriches the museum's collection for public education and appreciation. This event has meaningful cultural significance beyond a private or routine announcement.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_A-200-Year-Old-Crucifix-Painting-Was-Found-Hidden-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_everyday_heroes_c5d4ecf16428",
+      "date": "2027-01-01",
+      "category": "everyday_heroes",
+      "title": "The Year People Showed Up: 10 Stories of Kindness From 2026",
+      "title_fr": "L'année où les gens ont répondu présents : 10 histoires de gentillesse en 2026",
+      "title_es": "El año en que la gente se presentó: 10 historias de bondad de 2026",
+      "hook": "In 2026, thousands of people came together to help others with kindness and big hearts across America.",
+      "hook_fr": "En 2026, des milliers de personnes se sont unies pour aider les autres avec bonté et grands cœurs à travers l’Amérique.",
+      "hook_es": "En 2026, miles de personas se unieron para ayudar a otros con bondad y grandes corazones en toda América.",
+      "presentation": "**Context** – In 2026, many people showed kindness in big and small ways to help others in need.\n\n**What happened** – From building beds for children without one, to students collecting food in New Jersey, to a plow driver guiding an ambulance in a snowstorm, these 10 stories show how ordinary people and famous helpers made life better for many.\n\n**Impact** – These acts helped thousands of children get beds, fed hundreds of families, saved newborn lives, supported ranchers after wildfires, and welcomed people leaving prison, showing real care and hope.\n\n**What's next** – The kindness seen in 2026 inspires more people to volunteer and support each other, continuing to spread hope and help across communities.\n\n**One-sentence takeaway** – In 2026, people everywhere showed up with kindness, proving that together we can make the world a better place.",
+      "presentation_fr": "**Contexte** – En 2026, beaucoup de gens ont montré de la gentillesse de petites et grandes façons pour aider les autres dans le besoin.\n\n**Ce qui s’est passé** – De la construction de lits pour les enfants sans lit, aux élèves qui ont collecté de la nourriture dans le New Jersey, en passant par un conducteur de chasse-neige guidant une ambulance dans une tempête de neige, ces 10 histoires montrent comment des personnes ordinaires et des célébrités ont amélioré la vie de nombreux autres.\n\n**Impact** – Ces actions ont aidé des milliers d’enfants à avoir un lit, nourri des centaines de familles, sauvé des nouveau-nés, soutenu des éleveurs après des incendies, et accueilli des personnes sortant de prison, montrant un vrai soin et de l’espoir.\n\n**Et ensuite** – La gentillesse vue en 2026 inspire plus de personnes à faire du bénévolat et à s’entraider, continuant à répandre l’espoir et l’aide dans les communautés.\n\n**Une phrase clé** – En 2026, les gens ont répondu présents avec gentillesse, prouvant qu’ensemble nous pouvons rendre le monde meilleur.",
+      "presentation_es": "**Contexto** – En 2026, muchas personas mostraron bondad de maneras grandes y pequeñas para ayudar a quienes lo necesitaban.\n\n**Qué pasó** – Desde construir camas para niños sin una, hasta estudiantes recogiendo comida en Nueva Jersey, y un conductor de quitanieves guiando una ambulancia en una tormenta de nieve, estas 10 historias muestran cómo personas comunes y famosos hicieron la vida mejor para muchos.\n\n**Impacto** – Estos actos ayudaron a miles de niños a tener camas, alimentaron a cientos de familias, salvaron vidas de recién nacidos, apoyaron a rancheros tras incendios y recibieron a personas que salían de prisión, mostrando verdadero cuidado y esperanza.\n\n**Qué sigue** – La bondad vista en 2026 inspira a más personas a ser voluntarios y apoyarse unos a otros, continuando la difusión de esperanza y ayuda en las comunidades.\n\n**Una frase clave** – En 2026, la gente se presentó con bondad, demostrando que juntos podemos hacer del mundo un lugar mejor.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.95,
+      "reasoning": "The article highlights multiple recent, concrete stories of large-scale volunteerism and kindness with tangible positive impacts on vulnerable populations across the U.S., demonstrating community solidarity and hope.",
+      "read_time_sec": 46,
+      "photo": {
+        "url": "public/images/news_image_The-Year-People-Showed-Up-10-Stories-of-Kindness-F.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_health_8e8a4f33e85d",
+      "date": "2027-01-01",
+      "category": "health",
+      "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+      "title_fr": "De dettes impayées à effacées : à l’intérieur de la grande remise de dettes médicales en Caroline du Nord",
+      "title_es": "De atrasos a perdonados: dentro de la gran eliminación de deudas médicas en Carolina del Norte",
+      "hook": "North Carolina wiped out millions in medical debt, turning stress into relief for 2.5 million people across the state.",
+      "hook_fr": "La Caroline du Nord a effacé des millions de dettes médicales, apportant soulagement à 2,5 millions de personnes dans l’État.",
+      "hook_es": "Carolina del Norte canceló millones en deudas médicas, aliviando a 2.5 millones de personas en todo el estado.",
+      "presentation": "**Context** – In 2026, North Carolina took a big step to fix medical debt problems that hurt many families.\n\n**What happened** – The state made a deal with all 99 hospitals to erase unpaid medical bills going back to 2014 and to help people avoid future debt by giving automatic financial discounts.\n\n**Impact** – About 2.5 million residents, like Dawn Daly-Mack, had their old medical bills wiped away, easing financial stress and making health care fairer.\n\n**What's next** – Hospitals will keep working to help patients avoid debt, but challenges remain as Medicaid funding and health coverage may change.\n\n**One-sentence takeaway** – North Carolina’s bold plan erased old medical bills and stopped new ones, giving millions a fresh start with their health and money.\n",
+      "presentation_fr": "**Contexte** – En 2026, la Caroline du Nord a pris une grande mesure pour résoudre les problèmes de dettes médicales qui affectaient de nombreuses familles.\n\n**Ce qui s’est passé** – L’État a conclu un accord avec les 99 hôpitaux pour effacer les factures médicales impayées depuis 2014 et aider les patients à éviter de nouvelles dettes grâce à des réductions automatiques.\n\n**Impact** – Environ 2,5 millions de résidents, comme Dawn Daly-Mack, ont vu leurs anciennes dettes médicales effacées, allégeant leur stress financier et rendant les soins de santé plus justes.\n\n**Ce qui vient ensuite** – Les hôpitaux continueront d’aider les patients à éviter les dettes, mais des défis subsistent avec les changements possibles du financement Medicaid et de la couverture santé.\n\n**Résumé en une phrase** – Le plan audacieux de la Caroline du Nord a effacé les anciennes dettes médicales et stoppé les nouvelles, offrant à des millions une nouvelle chance pour leur santé et leur argent.\n",
+      "presentation_es": "**Contexto** – En 2026, Carolina del Norte dio un gran paso para resolver problemas de deudas médicas que afectaban a muchas familias.\n\n**Qué pasó** – El estado llegó a un acuerdo con los 99 hospitales para borrar facturas médicas impagas desde 2014 y ayudar a las personas a evitar nuevas deudas con descuentos automáticos.\n\n**Impacto** – Cerca de 2.5 millones de residentes, como Dawn Daly-Mack, vieron sus deudas médicas antiguas eliminadas, reduciendo su estrés financiero y haciendo la atención médica más justa.\n\n**Qué sigue** – Los hospitales seguirán ayudando a los pacientes a evitar deudas, pero hay retos por cambios posibles en el financiamiento de Medicaid y la cobertura de salud.\n\n**Resumen en una frase** – El valiente plan de Carolina del Norte borró deudas médicas antiguas y detuvo nuevas, dando a millones un nuevo comienzo con su salud y su dinero.\n",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.9,
+      "reasoning": "North Carolina's large-scale medical debt forgiveness and prevention initiative has a tangible positive impact on millions of residents by erasing past medical debts and preventing future ones through automatic financial assistance. This policy change addresses a significant public health and economic burden, has statewide scope, and sets a meaningful precedent for systemic reform in healthcare affordability.",
+      "read_time_sec": 41,
+      "photo": {
+        "url": "public/images/news_image_From-past-due-to-forgiven-inside-North-Carolinas-m.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_environment_960c91ab10c7",
+      "date": "2027-01-01",
+      "category": "environment",
+      "title": "Eight-year-old Kenyan climate champion shares big dreams for a greener future",
+      "title_fr": "Une championne du climat kenyane de huit ans partage de grands rêves pour un avenir plus vert",
+      "title_es": "Una campeona climática keniana de ocho años comparte grandes sueños para un futuro más verde",
+      "hook": "At just eight, Marren Akeyo inspires kids worldwide to protect nature with cleanups, tree planting, and hope.",
+      "hook_fr": "À seulement huit ans, Marren Akeyo inspire les enfants du monde entier à protéger la nature grâce aux nettoyages, à la plantation d’arbres et à l’espoir.",
+      "hook_es": "Con solo ocho años, Marren Akeyo inspira a niños de todo el mundo a proteger la naturaleza con limpiezas, plantación de árboles y esperanza.",
+      "presentation": "**Context** – Marren Akeyo, an eight-year-old girl from Kisumu, Kenya, cares deeply about protecting the environment. She grew up near Lake Victoria and saw how plastic pollution harms nature.\n\n**What happened** – In 2026, Marren was crowned Little Miss Environment Kenya. She spoke at the United Nations COP31 climate conference in Türkiye, asking adults to stop throwing plastics and plant more trees. She also leads community cleanups, teaches kids to farm sustainably, and started the Akeyo Foundation to help children learn and grow green skills.\n\n**Impact** – Marren’s work helps clean Lake Victoria and inspires children to take care of the planet. Her message shows that even young kids can make a big difference in fighting pollution and climate change.\n\n**What's next** – In 2027, Marren hopes to plant 100 trees around Lake Victoria, visit 50 schools, and open a children’s climate hub where kids can learn and play.\n\n**One-sentence takeaway** – Eight-year-old Marren Akeyo proves that kids can lead the way to a cleaner, greener world.",
+      "presentation_fr": "**Contexte** – Marren Akeyo, une fillette de huit ans originaire de Kisumu, au Kenya, se soucie profondément de la protection de l’environnement. Elle a grandi près du lac Victoria et a vu comment la pollution plastique nuit à la nature.\n\n**Ce qui s’est passé** – En 2026, Marren a été couronnée Little Miss Environment Kenya. Elle a pris la parole lors de la conférence climatique COP31 des Nations Unies en Turquie, demandant aux adultes d’arrêter de jeter des plastiques et de planter plus d’arbres. Elle organise également des nettoyages communautaires, enseigne l’agriculture durable aux enfants, et a créé la Fondation Akeyo pour aider les enfants à apprendre et à développer des compétences écologiques.\n\n**Impact** – Le travail de Marren aide à nettoyer le lac Victoria et inspire les enfants à prendre soin de la planète. Son message montre que même les jeunes enfants peuvent faire une grande différence dans la lutte contre la pollution et le changement climatique.\n\n**Ce qui vient ensuite** – En 2027, Marren espère planter 100 arbres autour du lac Victoria, visiter 50 écoles et ouvrir un centre climatique pour enfants où ils pourront apprendre et jouer.\n\n**En une phrase** – Marren Akeyo, huit ans, prouve que les enfants peuvent montrer la voie vers un monde plus propre et plus vert.",
+      "presentation_es": "**Contexto** – Marren Akeyo, una niña de ocho años de Kisumu, Kenia, se preocupa mucho por proteger el medio ambiente. Creció cerca del lago Victoria y vio cómo la contaminación plástica daña la naturaleza.\n\n**Qué pasó** – En 2026, Marren fue coronada Little Miss Environment Kenya. Habló en la conferencia climática COP31 de las Naciones Unidas en Turquía, pidiendo a los adultos que dejen de tirar plásticos y planten más árboles. También organiza limpiezas comunitarias, enseña a los niños agricultura sostenible y fundó la Fundación Akeyo para ayudar a los niños a aprender y desarrollar habilidades ecológicas.\n\n**Impacto** – El trabajo de Marren ayuda a limpiar el lago Victoria e inspira a los niños a cuidar el planeta. Su mensaje muestra que incluso los niños pequeños pueden hacer una gran diferencia en la lucha contra la contaminación y el cambio climático.\n\n**Qué sigue** – En 2027, Marren espera plantar 100 árboles alrededor del lago Victoria, visitar 50 escuelas y abrir un centro climático infantil donde los niños puedan aprender y jugar.\n\n**Una frase clave** – Marren Akeyo, de ocho años, demuestra que los niños pueden liderar el camino hacia un mundo más limpio y verde.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "An eight-year-old Kenyan environmental advocate actively engages children in climate action through community cleanups, tree planting, sustainable farming, and education, with international recognition at COP31. Her efforts have tangible local impact and inspire broader youth involvement in environmental protection.",
+      "read_time_sec": 56,
+      "photo": {
+        "url": "public/images/news_image_Eight-year-old-Miss-Little-Environment-Kenya-Marre.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_technology_bd805d162d28",
+      "date": "2027-01-01",
+      "category": "technology",
+      "title": "Turning plants into efficient biofactories",
+      "title_fr": "Transformer les plantes en bio-usines efficaces",
+      "title_es": "Convertir las plantas en biofábricas eficientes",
+      "hook": "Scientists have found a new way to help plants make valuable medicines and materials faster without slowing their growth.",
+      "hook_fr": "Des scientifiques ont trouvé un nouveau moyen d’aider les plantes à fabriquer plus vite des médicaments et matériaux précieux sans ralentir leur croissance.",
+      "hook_es": "Los científicos encontraron una forma nueva de ayudar a las plantas a producir medicinas y materiales valiosos más rápido sin que crezcan más lento.",
+      "presentation": "**Context** – Scientists want to use plants to produce important medicines and materials by changing their genes, but this process can slow plant growth.\n\n**What happened** – Researchers discovered that using special RNA tools called ribozymes inside tobacco plant cells helps plants make several new proteins at once without hurting their growth. These ribozymes cut RNA on their own, allowing better production of helpful proteins.\n\n**Impact** – This method lets plants produce about 10% of their leaf protein as valuable products, which is much higher than before. It means plants can become natural factories for medicines and materials, helping make these things more cheaply and sustainably.\n\n**What's next** – Scientists will use this ribozyme technique to create more complex plant-made products and explore growing other plants as biofactories for different useful substances.\n\n**One-sentence takeaway** – Using ribozymes, plants can now efficiently produce medicines and materials like tiny green factories without growing slower.\n",
+      "presentation_fr": "**Contexte** – Les scientifiques veulent utiliser les plantes pour produire des médicaments et matériaux importants en modifiant leurs gènes, mais cela peut ralentir leur croissance.\n\n**Ce qui s’est passé** – Des chercheurs ont découvert que l’utilisation d’outils spéciaux appelés ribozymes dans les cellules de tabac aide les plantes à fabriquer plusieurs nouvelles protéines à la fois sans nuire à leur croissance. Ces ribozymes coupent l’ARN seuls, permettant une meilleure production de protéines utiles.\n\n**Impact** – Cette méthode permet aux plantes de produire environ 10 % de leurs protéines foliaires sous forme de produits précieux, bien plus qu’avant. Cela signifie que les plantes peuvent devenir des usines naturelles pour les médicaments et matériaux, aidant à les fabriquer plus facilement et durablement.\n\n**Prochaines étapes** – Les scientifiques utiliseront cette technique de ribozymes pour créer des produits végétaux plus complexes et explorer la culture d’autres plantes comme bio-usines pour différentes substances utiles.\n\n**Résumé en une phrase** – Grâce aux ribozymes, les plantes peuvent désormais produire efficacement des médicaments et matériaux comme de petites usines vertes sans ralentir leur croissance.\n",
+      "presentation_es": "**Contexto** – Los científicos quieren usar plantas para producir medicinas y materiales importantes cambiando sus genes, pero esto puede hacer que las plantas crezcan más lento.\n\n**Qué pasó** – Investigadores descubrieron que usar herramientas especiales llamadas ribozimas dentro de las células de tabaco ayuda a las plantas a fabricar varias proteínas nuevas a la vez sin afectar su crecimiento. Estas ribozimas cortan el ARN por sí solas, permitiendo mejor producción de proteínas útiles.\n\n**Impacto** – Este método permite que las plantas produzcan cerca del 10 % de la proteína total de sus hojas como productos valiosos, mucho más que antes. Esto significa que las plantas pueden convertirse en fábricas naturales de medicinas y materiales, ayudando a producirlos de forma más barata y sostenible.\n\n**Qué sigue** – Los científicos usarán esta técnica de ribozimas para crear productos vegetales más complejos y explorar el cultivo de otras plantas como biofábricas para diferentes sustancias útiles.\n\n**Resumen en una frase** – Usando ribozimas, las plantas ahora pueden producir medicinas y materiales eficientemente como pequeñas fábricas verdes sin crecer más lento.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "published": "2026-12-31",
+      "sentiment_score": 0.85,
+      "reasoning": "This breakthrough in chloroplast genetic engineering using self-cleaving ribozymes enables plants to efficiently produce high-value proteins and pharmaceuticals without impairing growth, representing a significant advance in sustainable biotechnology with broad potential real-world impact.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_Turning-plants-into-efficient-biofactories.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_space_6c3076975f87",
+      "date": "2027-01-01",
+      "category": "space",
+      "title": "NASA’s OSIRIS-APEX used Earth to practice finding habitable planets",
+      "title_fr": "La sonde OSIRIS-APEX de la NASA a utilisé la Terre pour s’entraîner à trouver des planètes habitables",
+      "title_es": "La sonda OSIRIS-APEX de la NASA usó la Tierra para practicar cómo encontrar planetas habitables",
+      "hook": "NASA’s spacecraft looked at Earth from space to learn how to spot planets that could support life far away.",
+      "hook_fr": "La sonde de la NASA a observé la Terre depuis l’espace pour apprendre à repérer les planètes pouvant abriter la vie au loin.",
+      "hook_es": "La nave espacial de la NASA observó la Tierra desde el espacio para aprender a detectar planetas que podrían tener vida lejos.",
+      "presentation": "**Context** – NASA wants to find planets outside our solar system that could support life, called habitable planets. To do this, scientists study how light reflects off planets.\n\n**What happened** – On September 23, 2025, NASA’s OSIRIS-APEX spacecraft took pictures of Earth from about 2,100 miles above. It looked at Earth as if it were a faraway planet, focusing on sunlight shining off the oceans.\n\n**Impact** – These observations help scientists understand what signs to look for when searching for life-friendly planets beyond our solar system. The sunlight reflecting off oceans is a key clue that a planet might have water and life.\n\n**What’s next** – OSIRIS-APEX will take more pictures of Earth in 2027 and 2029 to see how changes like seasons affect the light. This will improve models used to study distant planets. NASA’s future Habitable Worlds Observatory telescope will use this knowledge to find Earth-like planets.\n\n**One-sentence takeaway** – NASA’s spacecraft used Earth as a practice target to improve how we search for planets that could support life in the universe.",
+      "presentation_fr": "**Contexte** – La NASA cherche à découvrir des planètes hors de notre système solaire qui pourraient être habitables, c’est-à-dire pouvant accueillir la vie. Pour cela, les scientifiques étudient la lumière réfléchie par ces planètes.\n\n**Ce qui s’est passé** – Le 23 septembre 2025, la sonde OSIRIS-APEX de la NASA a pris des images de la Terre à environ 3 400 km d’altitude. Elle a observé la Terre comme si c’était une planète lointaine, en se concentrant sur la lumière du soleil réfléchie par les océans.\n\n**Impact** – Ces observations aident les scientifiques à comprendre quels signes chercher pour détecter des planètes favorables à la vie au-delà de notre système solaire. La lumière réfléchie par les océans est un indice important que la planète pourrait avoir de l’eau et de la vie.\n\n**À venir** – OSIRIS-APEX prendra d’autres photos de la Terre en 2027 et 2029 pour voir comment les saisons changent la lumière réfléchie. Cela améliorera les modèles utilisés pour étudier les planètes lointaines. Le futur télescope Habitable Worlds Observatory de la NASA utilisera ces connaissances pour trouver des planètes semblables à la Terre.\n\n**Résumé en une phrase** – La sonde de la NASA a utilisé la Terre comme cible d’entraînement pour améliorer la recherche de planètes pouvant abriter la vie dans l’univers.",
+      "presentation_es": "**Contexto** – La NASA busca planetas fuera de nuestro sistema solar que puedan ser habitables, es decir, que puedan tener vida. Para eso, los científicos estudian cómo la luz se refleja en los planetas.\n\n**Qué pasó** – El 23 de septiembre de 2025, la sonda OSIRIS-APEX de la NASA tomó imágenes de la Tierra desde unos 3,400 kilómetros de altura. Observó la Tierra como si fuera un planeta lejano, enfocándose en la luz del sol que brilla sobre los océanos.\n\n**Impacto** – Estas observaciones ayudan a los científicos a entender qué señales buscar para encontrar planetas con condiciones para la vida más allá de nuestro sistema solar. La luz reflejada por los océanos es una pista clave de que un planeta podría tener agua y vida.\n\n**Qué sigue** – OSIRIS-APEX tomará más fotos de la Tierra en 2027 y 2029 para ver cómo cambian la luz según las estaciones. Esto mejorará los modelos usados para estudiar planetas lejanos. El futuro telescopio Habitable Worlds Observatory de la NASA usará esta información para encontrar planetas similares a la Tierra.\n\n**Resumen en una frase** – La nave espacial de la NASA usó la Tierra como práctica para mejorar la forma en que buscamos planetas que podrían tener vida en el universo.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+      "published": "2026-12-31",
+      "sentiment_score": 0.85,
+      "reasoning": "NASA's OSIRIS-APEX spacecraft used Earth observations to improve techniques for identifying habitable exoplanets, advancing the search for life beyond our solar system with significant scientific impact and future implications.",
+      "read_time_sec": 58,
+      "photo": {
+        "url": "public/images/news_image_NASAs-OSIRIS-APEX-probe-used-Earth-as-a-stand-in-t.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_everyday_heroes_dd28995f18c0",
+      "date": "2027-01-01",
+      "category": "everyday_heroes",
+      "title": "Lost dog’s hotdog trail leads to happy reunion in Adirondacks",
+      "title_fr": "Une piste de hot-dogs ramène un chien perdu sain et sauf dans les Adirondacks",
+      "title_es": "Una pista de perritos calientes lleva a un perro perdido a casa sano y salvo en los Adirondacks",
+      "hook": "A clever trail of hotdogs helped bring a lost dog safely home after three weeks in the wild woods.",
+      "hook_fr": "Une astucieuse piste de hot-dogs a aidé à ramener un chien perdu sain et sauf après trois semaines dans la forêt sauvage.",
+      "hook_es": "Una astuta pista de perritos calientes ayudó a traer a un perro perdido sano y salvo después de tres semanas en el bosque salvaje.",
+      "presentation": "**Context** – Tucker, a friendly border collie-black Lab mix, went missing during a hike with his owner in the Adirondack Mountains of New York.\n\n**What happened** – After Tucker ran off on October 11th, his owner Sam Talbot searched and shared flyers. Weeks later, neighbors spotted Tucker near Newcomb, sometimes seen with a family of coyotes. To catch him, neighbors laid a trail of hotdogs leading to a trap. Tucker was gently caught and safely returned.\n\n**Impact** – The rescue showed how kindness and teamwork in a community can help bring lost pets home, giving hope to other pet owners and celebrating the bond between people and their dogs.\n\n**What's next** – Sam hopes to continue hiking with Tucker, aiming to climb all 46 Adirondack peaks together, stronger after their adventure.\n\n**One-sentence takeaway** – A trail of hotdogs turned a wild chase into a joyful reunion for a lost dog and his loving owner.\n",
+      "presentation_fr": "**Contexte** – Tucker, un mélange amical de border collie et labrador noir, s’est perdu lors d’une randonnée dans les montagnes Adirondack à New York.\n\n**Ce qui s’est passé** – Après que Tucker se soit enfui le 11 octobre, sa propriétaire Sam Talbot a cherché partout et distribué des affiches. Des voisins l’ont repéré près de Newcomb, parfois avec une famille de coyotes. Pour le capturer, ils ont posé une piste de hot-dogs menant à un piège. Tucker a été attrapé en douceur et ramené sain et sauf.\n\n**Impact** – Ce sauvetage a montré comment la gentillesse et le travail d’équipe dans une communauté peuvent aider à retrouver les animaux perdus, donnant de l’espoir à d’autres propriétaires et célébrant le lien entre humains et chiens.\n\n**La suite** – Sam espère continuer à randonner avec Tucker, visant à gravir les 46 sommets des Adirondacks ensemble, renforcés par cette aventure.\n\n**Résumé en une phrase** – Une piste de hot-dogs a transformé une poursuite sauvage en une joyeuse réunion entre un chien perdu et sa propriétaire aimante.\n",
+      "presentation_es": "**Contexto** – Tucker, un amigable cruce de border collie y labrador negro, se perdió durante una caminata en las montañas Adirondack de Nueva York.\n\n**Qué pasó** – Tras salir corriendo el 11 de octubre, su dueña Sam Talbot buscó por todas partes y repartió carteles. Vecinos lo vieron cerca de Newcomb, a veces con una familia de coyotes. Para atraparlo, pusieron una pista de perritos calientes que conducía a una trampa. Tucker fue capturado con cuidado y regresado sano y salvo.\n\n**Impacto** – El rescate mostró cómo la bondad y el trabajo en equipo comunitario pueden ayudar a traer mascotas perdidas a casa, dando esperanza a otros dueños y celebrando el vínculo entre personas y perros.\n\n**Qué sigue** – Sam espera seguir caminando con Tucker, con la meta de escalar las 46 cumbres de Adirondacks juntos, más fuertes después de su aventura.\n\n**Resumen en una frase** – Una pista de perritos calientes convirtió una persecución salvaje en una alegre reunión para un perro perdido y su dueña amorosa.\n",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "published": "2026-12-31",
+      "sentiment_score": 0.8,
+      "reasoning": "The story highlights community kindness and grassroots efforts where neighbors collaborated with creativity and compassion to rescue a lost dog, generating hope and emotional uplift beyond a private anecdote.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_Lost-in-the-Woods-A-Hansel-and-Gretel-Trail-of-Hot.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_health_9e9463b9476e",
+      "date": "2027-01-01",
+      "category": "health",
+      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+      "title_fr": "Une carte moléculaire révèle comment une plante d’Afrique de l’Ouest détourne la biologie du goût sucré",
+      "title_es": "Un mapa molecular revela cómo una planta de África Occidental secuestra la biología del sabor dulce",
+      "hook": "A West African fruit’s sweet protein tricks human taste buds in a surprising new way, unlocking secrets to sweeter treats without sugar.",
+      "hook_fr": "Une protéine sucrée d’un fruit d’Afrique de l’Ouest trompe nos papilles en fermant le récepteur du goût sucré d’une façon surprenante.",
+      "hook_es": "Una proteína dulce de una fruta de África Occidental engaña a nuestras papilas cerrando el receptor dulce de una manera sorprendente.",
+      "presentation": "**Context** – Scientists have known for years that sweetness comes not just from sugar but also from special proteins like thaumatin, which is made by a West African fruit and tastes over 100,000 times sweeter than sugar.\n\n**What happened** – Using a powerful microscope called cryo-electron microscopy, researchers at Columbia University discovered how thaumatin attaches to the human sweet taste receptor. Unlike sugars that fit inside a tiny pocket on the receptor, thaumatin is too big and instead sticks outside, closing the receptor like a Venus flytrap and turning on the sweet signal.\n\n**Impact** – This discovery explains how a natural protein can create sweetness in a totally different way. It could help scientists design new, healthier sweeteners that taste great but don’t have the health problems linked to sugar and artificial sweeteners.\n\n**What’s next** – Researchers hope to use this new understanding to develop protein-based sweeteners that could be used in foods and drinks, offering better options for people who want sweetness without the downsides.\n\n**One-sentence takeaway** – A sweet protein from a West African fruit tricks our taste buds by closing the sweet receptor from the outside, paving the way for healthier sweeteners.",
+      "presentation_fr": "**Contexte** – Les scientifiques savent depuis des années que la douceur ne vient pas seulement du sucre, mais aussi de protéines spéciales comme la thaumatine, fabriquée par un fruit d’Afrique de l’Ouest et plus de 100 000 fois plus sucrée que le sucre.\n\n**Ce qui s’est passé** – Grâce à un puissant microscope appelé cryo-microscopie électronique, des chercheurs de l’Université de Columbia ont découvert comment la thaumatine se fixe au récepteur humain du goût sucré. Contrairement aux sucres qui entrent dans une petite poche du récepteur, la thaumatine est trop grosse et se colle à l’extérieur, fermant le récepteur comme une plante carnivore et activant le signal de douceur.\n\n**Impact** – Cette découverte explique comment une protéine naturelle peut créer la douceur d’une manière complètement différente. Elle pourrait aider les scientifiques à concevoir de nouveaux édulcorants sains au goût agréable, sans les problèmes liés au sucre et aux édulcorants artificiels.\n\n**Prochaines étapes** – Les chercheurs espèrent utiliser ces connaissances pour développer des édulcorants à base de protéines à utiliser dans les aliments et boissons, offrant de meilleures options pour ceux qui veulent du sucré sans les inconvénients.\n\n**Une phrase clé** – Une protéine sucrée d’un fruit d’Afrique de l’Ouest ferme de l’extérieur le récepteur du goût sucré, ouvrant la voie à des édulcorants plus sains.",
+      "presentation_es": "**Contexto** – Los científicos saben desde hace años que la dulzura no solo proviene del azúcar, sino también de proteínas especiales como la taumatina, hecha por una fruta de África Occidental y más de 100,000 veces más dulce que el azúcar.\n\n**Qué pasó** – Usando un potente microscopio llamado criomicroscopía electrónica, investigadores de la Universidad de Columbia descubrieron cómo la taumatina se une al receptor humano del sabor dulce. A diferencia de los azúcares que caben dentro de un pequeño bolsillo del receptor, la taumatina es demasiado grande y se adhiere por fuera, cerrando el receptor como una planta atrapamoscas y activando la señal dulce.\n\n**Impacto** – Este descubrimiento explica cómo una proteína natural puede crear dulzura de una manera totalmente diferente. Podría ayudar a los científicos a diseñar nuevos edulcorantes más saludables que sepan bien y no tengan los problemas del azúcar o edulcorantes artificiales.\n\n**Qué sigue** – Los investigadores esperan usar este conocimiento para desarrollar edulcorantes basados en proteínas para alimentos y bebidas, ofreciendo mejores opciones para quienes quieren dulzura sin desventajas.\n\n**Una frase clave** – Una proteína dulce de una fruta de África Occidental cierra desde afuera el receptor dulce, abriendo camino a edulcorantes más saludables.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+      "published": "2026-12-31",
+      "sentiment_score": 0.8,
+      "reasoning": "This study reveals how a natural sweet protein from a West African fruit activates the human sweet taste receptor, providing molecular insights that could lead to the development of new protein-based sweeteners. These sweeteners could offer healthier alternatives to sugar and artificial sweeteners, potentially benefiting public health by reducing sugar-related diseases. The research is a concrete recent scientific breakthrough with broad implications for nutrition and health.",
+      "read_time_sec": 65,
+      "photo": {
+        "url": "public/images/news_image_Molecular-map-reveals-how-a-West-African-plant-hij.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_environment_1f9e820fc08f",
+      "date": "2027-01-01",
+      "category": "environment",
+      "title": "In the Comoros, farmers plant trees to save their land and help nature",
+      "title_fr": "Aux Comores, les agriculteurs plantent des arbres pour sauver leurs terres et la nature",
+      "title_es": "En Comoras, los agricultores plantan árboles para salvar su tierra y la naturaleza",
+      "hook": "Farmers in the Comoros are planting hundreds of thousands of trees to stop soil loss and protect their island’s future.",
+      "hook_fr": "Aux Comores, des agriculteurs plantent des centaines de milliers d’arbres pour stopper l’érosion des sols et protéger l’avenir de leur île.",
+      "hook_es": "Agricultores en Comoras están plantando cientos de miles de árboles para detener la pérdida de suelo y proteger el futuro de su isla.",
+      "presentation": "**Context** – The Comoros islands have lost much of their forest over the years, causing soil to wash away and rivers to dry up. Many past tree-planting projects failed because farmers did not own the trees.\n\n**What happened** – Since 2017, over 6,000 farmers on the island of Anjouan have planted nearly 390,000 trees through a group called Dahari. Farmers pick from 112 tree types that help with soil, water, or food. The trees have an 80% survival rate after six months.\n\n**Impact** – The trees hold the soil in place, helping farmers like Ahmed Attoumane gain more land to grow food. The project also helps protect the endangered Livingstone’s fruit bat by paying farmers to let some forests regrow. This work improves water supply, supports families, and helps wildlife.\n\n**What's next** – The Comoros government wants to plant trees on 10,000 hectares by 2030 using Dahari’s model. Dahari plans to expand its forest conservation program to protect more bat habitats. Funding and long-term care remain challenges.\n\n**One-sentence takeaway** – By choosing and caring for their own trees, Comorian farmers are growing hope for their land, their families, and nature.\n",
+      "presentation_fr": "**Contexte** – Les îles Comores ont perdu beaucoup de forêt, ce qui a entraîné l’érosion des sols et l’assèchement des rivières. De nombreux projets de reboisement ont échoué car les agriculteurs ne possédaient pas les arbres.\n\n**Ce qui s’est passé** – Depuis 2017, plus de 6 000 agriculteurs sur l’île d’Anjouan ont planté près de 390 000 arbres grâce à l’association Dahari. Les agriculteurs choisissent parmi 112 espèces qui aident le sol, l’eau ou la nourriture. 80 % des arbres survivent après six mois.\n\n**Impact** – Les arbres retiennent le sol, aidant des agriculteurs comme Ahmed Attoumane à gagner plus de terres pour cultiver. Le projet aide aussi à protéger la chauve-souris de Livingstone en payant les agriculteurs pour laisser la forêt repousser. Ce travail améliore l’eau, soutient les familles et la faune.\n\n**Et ensuite** – Le gouvernement des Comores veut planter des arbres sur 10 000 hectares d’ici 2030 en suivant le modèle de Dahari. Dahari prévoit d’étendre son programme de conservation pour protéger plus d’habitats de chauves-souris. Le financement et l’entretien restent des défis.\n\n**Résumé en une phrase** – En choisissant et en soignant leurs arbres, les agriculteurs comoriens font pousser l’espoir pour leurs terres, leurs familles et la nature.\n",
+      "presentation_es": "**Contexto** – Las islas Comoras han perdido gran parte de sus bosques, lo que ha causado la erosión del suelo y la desaparición de ríos. Muchos proyectos de reforestación fallaron porque los agricultores no tenían propiedad sobre los árboles.\n\n**Qué pasó** – Desde 2017, más de 6,000 agricultores en la isla de Anjouan han plantado casi 390,000 árboles con la organización Dahari. Los agricultores eligen entre 112 especies que ayudan al suelo, el agua o la alimentación. El 80 % de los árboles sobreviven después de seis meses.\n\n**Impacto** – Los árboles sostienen el suelo, ayudando a agricultores como Ahmed Attoumane a ganar más tierra para cultivar. El proyecto también protege al murciélago frugívoro de Livingstone pagando a agricultores para dejar que los bosques vuelvan a crecer. Esto mejora el agua, apoya a las familias y a la vida silvestre.\n\n**Qué sigue** – El gobierno de Comoras quiere plantar árboles en 10,000 hectáreas para 2030 usando el modelo de Dahari. Dahari planea expandir su programa de conservación para proteger más hábitats de murciélagos. El financiamiento y el cuidado a largo plazo son retos.\n\n**Resumen en una frase** – Al elegir y cuidar sus propios árboles, los agricultores comorenses están sembrando esperanza para sus tierras, sus familias y la naturaleza.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "This story describes a successful community-led reforestation initiative in the Comoros that has restored soil, improved farmers' livelihoods, and contributed to biodiversity conservation including protection of an endangered species. It has significant positive environmental and social impact with a scalable model supported by government plans.",
+      "read_time_sec": 63,
+      "photo": {
+        "url": "public/images/news_image_In-the-Comoros-reforestation-takes-root-when-farme.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_technology_6e9adc29d475",
+      "date": "2027-01-01",
+      "category": "technology",
+      "title": "New gel-soaked sponge protects eggs from four-story fall",
+      "title_fr": "Une éponge imbibée de gel protège les œufs d’une chute de quatre étages",
+      "title_es": "Nueva esponja con gel protege huevos de caída desde cuatro pisos",
+      "hook": "A special gel inside a thin sponge stopped eggs from breaking when dropped from 13 meters high!",
+      "hook_fr": "Un gel spécial dans une fine éponge a empêché des œufs de se casser après une chute de 13 mètres !",
+      "hook_es": "¡Un gel especial dentro de una esponja delgada evitó que huevos se rompieran tras caer 13 metros!",
+      "presentation": "**Context** – Protecting fragile things from hard hits is important for packaging, sports gear, and work clothes. Current materials help but still let some damage happen in big impacts.\n\n**What happened** – Researchers in China created a new hydrogel that gets hard instantly when hit. They soaked it into a thin sponge lining and dropped eggs from a four-story building (about 13 meters). Five out of six eggs stayed safe, while eggs fell and broke with other materials.\n\n**Impact** – This new gel-sponge combo absorbs strong impacts better than regular sponges or foam. It costs only $4–$5 per kilogram and is easy to make, which means it could protect many fragile items cheaply and widely.\n\n**What’s next** – Scientists want to fix some problems like water evaporation and bacteria growth in the gel. They also plan to make versions that work in very hot or cold places. Better sealing and antibacterial coatings could help.\n\n**One-sentence takeaway** – A smart gel inside a simple sponge can stop eggs from breaking even after a drop from four stories, promising safer, cheaper protection for fragile goods.",
+      "presentation_fr": "**Contexte** – Protéger les objets fragiles des chocs violents est important pour l’emballage, les équipements sportifs et les vêtements de travail. Les matériaux actuels aident, mais certains impacts forts causent encore des dégâts.\n\n**Ce qui s’est passé** – Des chercheurs chinois ont créé un nouvel hydrogel qui durcit instantanément sous un choc. Ils l’ont imbibé dans une fine éponge et ont laissé tomber des œufs d’un bâtiment de quatre étages (environ 13 mètres). Cinq œufs sur six sont restés intacts, alors que les œufs avec d’autres matériaux se sont cassés.\n\n**Impact** – Ce nouveau gel-éponge absorbe mieux les chocs puissants que les éponges ou mousses classiques. Il coûte seulement 4 à 5 dollars le kilogramme et est facile à fabriquer, ce qui pourrait permettre de protéger beaucoup d’objets fragiles à moindre coût.\n\n**À venir** – Les scientifiques veulent résoudre des problèmes comme l’évaporation de l’eau et la croissance de bactéries dans le gel. Ils prévoient aussi des versions adaptées aux températures très hautes ou basses. De meilleurs emballages et des traitements antibactériens pourraient aider.\n\n**Conclusion en une phrase** – Un gel intelligent dans une éponge simple peut empêcher les œufs de se casser même après une chute de quatre étages, promettant une protection plus sûre et moins chère pour les objets fragiles.",
+      "presentation_es": "**Contexto** – Proteger objetos frágiles de impactos fuertes es importante para empaques, equipo deportivo y ropa de trabajo. Los materiales actuales ayudan, pero algunos golpes fuertes aún causan daño.\n\n**Qué pasó** – Investigadores en China crearon un hidrogel que se endurece al instante cuando recibe un golpe. Lo empaparon en una esponja delgada y dejaron caer huevos desde un edificio de cuatro pisos (unos 13 metros). Cinco de seis huevos quedaron intactos, mientras que con otros materiales se rompieron.\n\n**Impacto** – Esta nueva combinación de gel y esponja absorbe mejor los impactos fuertes que esponjas o espumas comunes. Cuesta solo $4–$5 por kilo y es fácil de fabricar, lo que podría proteger muchos objetos frágiles a bajo costo.\n\n**Qué sigue** – Los científicos quieren resolver problemas como la evaporación del agua y el crecimiento de bacterias en el gel. También planean versiones que funcionen en temperaturas muy altas o bajas. Mejor sellado y tratamientos antibacterianos podrían ayudar.\n\n**Conclusión en una frase** – Un gel inteligente dentro de una esponja simple puede evitar que los huevos se rompan incluso tras caer desde cuatro pisos, prometiendo protección más segura y barata para objetos frágiles.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+      "published": "2026-12-31",
+      "sentiment_score": 0.85,
+      "reasoning": "The development of a low-cost, scalable hydrogel composite that significantly improves impact protection has broad real-world applications in packaging, sports equipment, and industrial safety. The study demonstrates clear, concrete experimental results, including protecting eggs from a four-story fall, highlighting a meaningful innovation with tangible benefits beyond niche or private contexts.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_Eggs-survive-a-4-story-drop-with-less-than-half-an.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_space_27b6338a5d02",
+      "date": "2027-01-01",
+      "category": "space",
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "title_fr": "Une galaxie géante à l’aube cosmique fabrique des étoiles dans un anneau inattendu",
+      "title_es": "Una galaxia gigante en el amanecer cósmico está formando estrellas en un anillo inesperado",
+      "hook": "Astronomers spot a giant galaxy from long ago making new stars in a surprising ring shape far from its center.",
+      "hook_fr": "Des astronomes découvrent une galaxie géante d’autrefois créant des étoiles dans un anneau surprenant loin de son centre.",
+      "hook_es": "Astrónomos descubren una galaxia gigante de hace mucho tiempo formando estrellas en un sorprendente anillo lejos de su centro.",
+      "presentation": "**Context** – Long ago, about 1.5 billion years after the universe began, galaxies were forming stars rapidly. One special galaxy, RUBIES-166691, caught astronomers’ attention because it is very dusty and far away.\n\n**What happened** – Using the James Webb Space Telescope, scientists found that this galaxy isn’t just making stars in its center. Instead, nearly half of its star formation happens in a big ring far from the center. This ring is about 15,000 light-years wide and has two parts where stars are forming.\n\n**Impact** – This discovery is exciting because it shows that star formation in early galaxies can happen in surprising ways, not just in the middle. It helps scientists understand how giant galaxies grow and change over time.\n\n**What's next** – Researchers want to learn if the ring was made by a crash with another galaxy or by other processes inside the galaxy. They will keep studying how the gas moves to find out. They also want to see how this galaxy will change in the future, possibly turning into a quiet, starless galaxy.\n\n**One-sentence takeaway** – A giant galaxy from the early universe is making new stars in a huge, surprising ring, changing what we know about galaxy growth.\n",
+      "presentation_fr": "**Contexte** – Il y a longtemps, environ 1,5 milliard d’années après le début de l’univers, les galaxies formaient rapidement des étoiles. Une galaxie spéciale, RUBIES-166691, a attiré l’attention des astronomes car elle est très poussiéreuse et lointaine.\n\n**Ce qui s’est passé** – Grâce au télescope spatial James Webb, les scientifiques ont découvert que cette galaxie ne fabrique pas seulement des étoiles en son centre. En fait, presque la moitié des étoiles naissent dans un grand anneau éloigné du centre. Cet anneau mesure environ 15 000 années-lumière de large et comporte deux zones où les étoiles se forment.\n\n**Impact** – Cette découverte est passionnante car elle montre que la formation d’étoiles dans les galaxies anciennes peut se produire de façon surprenante, pas seulement au centre. Cela aide les scientifiques à mieux comprendre comment les grandes galaxies grandissent et évoluent.\n\n**Et ensuite** – Les chercheurs veulent savoir si l’anneau s’est formé à cause d’une collision avec une autre galaxie ou par d’autres processus internes. Ils vont continuer à étudier les mouvements du gaz pour le découvrir. Ils veulent aussi voir comment cette galaxie changera dans le futur, peut-être en devenant une galaxie calme sans nouvelles étoiles.\n\n**Résumé en une phrase** – Une galaxie géante de l’univers ancien fabrique des étoiles dans un immense anneau surprenant, changeant notre vision de la croissance des galaxies.\n",
+      "presentation_es": "**Contexto** – Hace mucho tiempo, aproximadamente 1.5 mil millones de años tras el inicio del universo, las galaxias formaban estrellas rápidamente. Una galaxia especial llamada RUBIES-166691 llamó la atención porque es muy polvorienta y está muy lejos.\n\n**Qué pasó** – Usando el telescopio espacial James Webb, los científicos encontraron que esta galaxia no solo crea estrellas en su centro. Casi la mitad de la formación de estrellas ocurre en un gran anillo lejos del centro. Este anillo mide unos 15,000 años luz y tiene dos partes donde nacen estrellas.\n\n**Impacto** – Este descubrimiento es emocionante porque muestra que la formación de estrellas en galaxias tempranas puede suceder de formas inesperadas, no solo en el centro. Esto ayuda a entender cómo las galaxias gigantes crecen y cambian con el tiempo.\n\n**Qué sigue** – Los investigadores quieren saber si el anillo se formó por una colisión con otra galaxia o por otros procesos internos. Continuarán estudiando cómo se mueve el gas para descubrirlo. También quieren ver cómo cambiará esta galaxia en el futuro, posiblemente convirtiéndose en una galaxia tranquila sin formación de estrellas.\n\n**Conclusión en una frase** – Una galaxia gigante del universo temprano está formando nuevas estrellas en un enorme y sorprendente anillo, cambiando lo que sabemos sobre el crecimiento de galaxias.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "published": "2026-12-31",
+      "sentiment_score": 0.8,
+      "reasoning": "The discovery of a massive, star-forming ring galaxy at high redshift by the James Webb Space Telescope provides new insights into galaxy formation and evolution in the early universe, representing a significant scientific breakthrough with broad implications for astrophysics.",
+      "read_time_sec": 68,
+      "photo": {
+        "url": "public/images/news_image_Giant-galaxy-at-cosmic-dawn-is-building-stars-in-a.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-01_everyday_heroes_fa8ab7088728",
+      "date": "2027-01-01",
+      "category": "everyday_heroes",
+      "title": "Gaza farmers slowly bring damaged fields back to life",
+      "title_fr": "Les agriculteurs de Gaza redonnent lentement vie aux champs endommagés",
+      "title_es": "Los agricultores de Gaza devuelven poco a poco la vida a los campos dañados",
+      "hook": "Despite war damage and limits, Gaza farmers are courageously restoring their fields bit by bit.",
+      "hook_fr": "Malgré les dégâts de la guerre et les restrictions, les agriculteurs de Gaza restaurent courageusement leurs champs petit à petit.",
+      "hook_es": "A pesar de los daños de la guerra y las restricciones, los agricultores de Gaza restauran valientemente sus campos poco a poco.",
+      "presentation": "**Context** – The Gaza Strip’s farms were badly hurt during the recent Israel-Hamas war, with many fields and farming tools damaged or blocked off.\n\n**What happened** – According to a new report from the UN’s Food and Agriculture Organization and Satellite Centre, farmers have started to care for 221 hectares of land again, including 158 hectares that were damaged but fixed. However, only a small part of all farmland is currently open and easy to reach.\n\n**Impact** – These small steps are very important because farming supports many families’ incomes and helps provide food. Fixing damaged greenhouses and wells is still a big challenge, but even small progress helps communities survive and recover.\n\n**What’s next** – Farmers need more help with tools, safe land access, and repairs to farms and water sources. The FAO is helping by giving money and advice, but more support is needed to keep the recovery going.\n\n**One-sentence takeaway** – Even after war damage, Gaza’s farmers are bravely working to grow food again, showing hope and strength.\n",
+      "presentation_fr": "**Contexte** – Les fermes de la bande de Gaza ont été gravement touchées lors de la récente guerre entre Israël et le Hamas, avec de nombreux champs et outils agricoles endommagés ou bloqués.\n\n**Ce qui s’est passé** – Selon un nouveau rapport de l’Organisation des Nations Unies pour l’alimentation et l’agriculture et du Centre satellite de l’ONU, les agriculteurs ont commencé à cultiver à nouveau 221 hectares, dont 158 hectares réparés. Cependant, seule une petite partie des terres agricoles est actuellement accessible facilement.\n\n**Impact** – Ces petits progrès sont très importants car l’agriculture soutient les revenus de nombreuses familles et aide à fournir de la nourriture. La réparation des serres et des puits reste un grand défi, mais même un petit progrès aide les communautés à survivre et à se reconstruire.\n\n**Ce qui suit** – Les agriculteurs ont besoin de plus d’aide pour les outils, l’accès sécurisé aux terres, et la réparation des fermes et des sources d’eau. La FAO aide en fournissant des fonds et des conseils, mais un soutien plus important est nécessaire pour poursuivre la reprise.\n\n**Résumé en une phrase** – Malgré les dégâts de la guerre, les agriculteurs de Gaza travaillent courageusement pour faire pousser à nouveau des aliments, montrant espoir et force.\n",
+      "presentation_es": "**Contexto** – Las granjas de la Franja de Gaza fueron gravemente dañadas durante la reciente guerra entre Israel y Hamás, con muchos campos y herramientas agrícolas destruidos o bloqueados.\n\n**Qué pasó** – Según un nuevo informe de la Organización de las Naciones Unidas para la Alimentación y la Agricultura y el Centro Satelital de la ONU, los agricultores han comenzado a cultivar nuevamente 221 hectáreas, incluyendo 158 hectáreas reparadas. Sin embargo, solo una pequeña parte de las tierras agrícolas está actualmente abierta y accesible.\n\n**Impacto** – Estos pequeños avances son muy importantes porque la agricultura sostiene los ingresos de muchas familias y ayuda a proveer alimentos. La reparación de invernaderos y pozos sigue siendo un gran desafío, pero incluso un pequeño progreso ayuda a las comunidades a sobrevivir y recuperarse.\n\n**Qué sigue** – Los agricultores necesitan más ayuda con herramientas, acceso seguro a la tierra y reparación de granjas y fuentes de agua. La FAO está ayudando con dinero y asesoría, pero se necesita más apoyo para continuar la recuperación.\n\n**Una frase clave** – A pesar de los daños de la guerra, los agricultores de Gaza trabajan con valentía para volver a cultivar alimentos, mostrando esperanza y fortaleza.\n",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "published": "2026-12-31",
+      "sentiment_score": 0.8,
+      "reasoning": "The story highlights the tangible positive impact of Gaza farmers gradually restoring damaged cropland despite severe destruction and access restrictions, demonstrating resilience and community recovery efforts with support from FAO. This has meaningful real-world benefits for livelihoods and food security in a conflict-affected region, beyond private or anecdotal scope.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Gaza-farmers-slowly-return-to-damaged-fields.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

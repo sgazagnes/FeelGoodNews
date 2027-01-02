@@ -1,0 +1,533 @@
+{
+  "version": 2,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:53:21Z",
+  "category_summaries": {
+    "health": {
+      "en": "Today’s health news brings hope with the UK advancing smoke-free living, innovative strides in cancer vaccine timing, and new insights into how bacteria influence our biological clocks.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Today’s uplifting environmental news celebrates successful wildlife protection and remarkable species recoveries, highlighting renewed hope for biodiversity and natural habitats thriving once again.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Today’s technology highlights showcase exciting advances in sustainable innovation, with breakthroughs in solar-powered electric aircraft, cutting-edge eco-friendly vehicles, and AI-driven scientific discovery empowering everyone to explore new frontiers.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Exciting space exploration milestones and celestial events are on the horizon for 2027, promising new discoveries and awe-inspiring moments that inspire wonder and curiosity.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "Discoveries in archaeology and history warmly illuminate early human craftsmanship and adventurous spirit through ancient stone tools in Spain and a century-old penguin bone linked to Antarctic exploration.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "Inspired by passion and community spirit, determined individuals of all ages are restoring heritage, supporting those in need, and achieving remarkable journeys that unite and uplift their communities.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-54e45a3b3c",
+      "kind": "today_news",
+      "question": {
+        "en": "How large is the protected area called the Rioni Managed Reserve in Georgia, established to protect Black Sea sturgeon spawning grounds?",
+        "fr": "Quelle est la superficie de la réserve gérée de Rioni en Géorgie, créée pour protéger les zones de frai de l'esturgeon de la mer Noire ?",
+        "es": "¿Cuál es el tamaño del área protegida llamada Reserva Gestionada de Rioni en Georgia, establecida para proteger las zonas de desove del esturión del Mar Negro?"
+      },
+      "options": {
+        "en": [
+          "554 hectares",
+          "1,000 hectares",
+          "250 hectares"
+        ],
+        "fr": [
+          "554 hectares",
+          "1 000 hectares",
+          "250 hectares"
+        ],
+        "es": [
+          "554 hectáreas",
+          "1,000 hectáreas",
+          "250 hectáreas"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The Rioni Managed Reserve in Georgia protects a 554-hectare area to help endangered Black Sea sturgeon spawn safely.",
+        "fr": "La réserve gérée de Rioni en Géorgie protège une zone de 554 hectares pour aider les esturgeons de la mer Noire en danger à frayer en toute sécurité.",
+        "es": "La Reserva Gestionada de Rioni en Georgia protege un área de 554 hectáreas para ayudar a que el esturión del Mar Negro en peligro desove de forma segura."
+      },
+      "source": "Conservation news",
+      "source_story_url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/"
+    },
+    {
+      "id": "fact-hiv-deaths",
+      "kind": "factfulness",
+      "question": {
+        "en": "Since peaking in 2004, annual global deaths from AIDS-related illnesses have dropped by roughly how much?",
+        "fr": "Depuis le pic de 2004, de combien les décès annuels liés au sida ont-ils reculé dans le monde ?",
+        "es": "Desde su pico en 2004, ¿cuánto han caído aproximadamente las muertes anuales relacionadas con el sida?"
+      },
+      "options": {
+        "en": [
+          "About 20%",
+          "About 40%",
+          "Nearly 70%"
+        ],
+        "fr": [
+          "Environ 20 %",
+          "Environ 40 %",
+          "Près de 70 %"
+        ],
+        "es": [
+          "Un 20 %",
+          "Un 40 %",
+          "Casi un 70 %"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Widespread access to antiretroviral therapy cut annual AIDS-related deaths by nearly 70% since 2004, saving tens of millions of lives.",
+        "fr": "L'accès mondial aux trithérapies a réduit de près de 70 % les décès annuels liés au sida depuis 2004, sauvant des dizaines de millions de vies.",
+        "es": "El acceso a terapias antirretrovirales redujo casi un 70 % las muertes anuales desde 2004, salvando decenas de millones de vidas."
+      },
+      "source": "UNAIDS / WHO"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2027-01-02_health_d26d7d5bea89",
+      "date": "2027-01-02",
+      "category": "health",
+      "title": "UK law creates 'smoke-free generation' to stop young people buying cigarettes",
+      "title_fr": "Une loi au Royaume-Uni crée une « génération sans tabac » pour empêcher les jeunes d’acheter des cigarettes",
+      "title_es": "Ley en Reino Unido crea una 'generación libre de humo' para impedir que los jóvenes compren cigarrillos",
+      "hook": "The UK starts a new law to stop anyone born after 2009 from ever buying cigarettes, aiming for a healthier future.",
+      "hook_fr": "Le Royaume-Uni lance une nouvelle loi interdisant à toute personne née après 2009 d’acheter des cigarettes, pour un avenir plus sain.",
+      "hook_es": "El Reino Unido inicia una ley para prohibir la venta de cigarrillos a quienes nazcan después de 2009, buscando un futuro más saludable.",
+      "presentation": "**Context** – Smoking causes many health problems and about 75,000 deaths in the UK every year. Most smokers start as teenagers.\n\n**What happened** – On Friday, a new UK law began that bans selling cigarettes and tobacco products to anyone born on or after January 1, 2009. This means young people in this group will never be allowed to buy tobacco legally. Shops that break this rule will get fined.\n\n**Impact** – This law aims to stop young people from starting smoking, which could prevent thousands of future cancers and save many lives. It also makes the UK the first European country to create a 'smoke-free generation.'\n\n**What's next** – The UK government plans to ban vape advertising and sponsorship soon, continuing efforts to protect young people from tobacco and vape harms.\n\n**One-sentence takeaway** – The UK’s new law stops young people born after 2009 from buying cigarettes, creating a healthier smoke-free generation.",
+      "presentation_fr": "**Contexte** – Le tabac cause de nombreux problèmes de santé et environ 75 000 décès chaque année au Royaume-Uni. La plupart des fumeurs commencent à l’adolescence.\n\n**Ce qui s’est passé** – Vendredi, une nouvelle loi britannique est entrée en vigueur, interdisant la vente de cigarettes et de produits du tabac à toute personne née à partir du 1er janvier 2009. Ces jeunes ne pourront donc jamais acheter légalement du tabac. Les magasins qui enfreignent cette règle seront sanctionnés.\n\n**Impact** – Cette loi vise à empêcher les jeunes de commencer à fumer, ce qui pourrait prévenir des milliers de cancers futurs et sauver de nombreuses vies. Le Royaume-Uni devient ainsi le premier pays européen à créer une « génération sans tabac ».\n\n**Prochaines étapes** – Le gouvernement britannique prévoit d’interdire bientôt la publicité et le parrainage liés aux cigarettes électroniques, poursuivant ses efforts pour protéger les jeunes.\n\n**Message clé** – La nouvelle loi du Royaume-Uni empêche les jeunes nés après 2009 d’acheter des cigarettes, pour créer une génération plus saine et sans tabac.",
+      "presentation_es": "**Contexto** – Fumar causa muchos problemas de salud y alrededor de 75,000 muertes al año en el Reino Unido. La mayoría de los fumadores comienzan en la adolescencia.\n\n**Qué pasó** – El viernes entró en vigor una nueva ley en el Reino Unido que prohíbe vender cigarrillos y productos de tabaco a quienes hayan nacido a partir del 1 de enero de 2009. Estos jóvenes nunca podrán comprar tabaco legalmente. Las tiendas que incumplan serán multadas.\n\n**Impacto** – Esta ley busca evitar que los jóvenes comiencen a fumar, lo que podría prevenir miles de futuros cánceres y salvar muchas vidas. El Reino Unido es el primer país europeo en crear una 'generación libre de humo'.\n\n**Qué sigue** – El gobierno planea prohibir pronto la publicidad y patrocinio de vapeo y tabaco, continuando con los esfuerzos para proteger a los jóvenes.\n\n**Conclusión** – La nueva ley del Reino Unido impide que los jóvenes nacidos después de 2009 compren cigarrillos, creando una generación más sana y libre de humo.",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "The UK law creating a 'smoke-free generation' represents a significant public health milestone with broad societal impact by preventing tobacco use initiation among future generations, aiming to reduce smoking-related illnesses and deaths substantially.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_Law-creating-smoke-free-generation-enters-into-for.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_environment_daf757bf0384",
+      "date": "2027-01-02",
+      "category": "environment",
+      "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+      "title_fr": "Les esturgeons de la mer Noire protégés dans la rivière Rioni en Géorgie",
+      "title_es": "Esturiones del Mar Negro obtienen protección para áreas de desove en río de Georgia",
+      "hook": "Georgia creates a new nature reserve to save rare sturgeon babies in the Rioni River.",
+      "hook_fr": "La Géorgie crée une nouvelle réserve naturelle pour sauver les bébés esturgeons rares dans la rivière Rioni.",
+      "hook_es": "Georgia crea una nueva reserva natural para salvar a los raros esturiones bebés en el río Rioni.",
+      "presentation": "**Context** – Georgia’s Rioni River is one of the last places where critically endangered sturgeon fish naturally lay their eggs and raise their young.\n\n**What happened** – Starting January 1, 2027, Georgia officially protected a 554-hectare area called the Rioni Managed Reserve to keep these special fish safe. The reserve was approved by parliament in May 2026.\n\n**Impact** – This protection helps at least five types of rare sturgeon, like the ship sturgeon and beluga, to survive and grow. Sturgeons are very old fish that take many years to grow up and need clean rivers to lay eggs.\n\n**What’s next** – The government will manage the reserve carefully, stopping harmful activities like gravel mining and illegal fishing. A detailed plan will be made to keep the river safe for sturgeons.\n\n**One-sentence takeaway** – Georgia’s new river reserve gives endangered sturgeon a safe place to spawn, helping protect these ancient fish for the future.",
+      "presentation_fr": "**Contexte** – La rivière Rioni en Géorgie est l’un des derniers endroits où les esturgeons en danger critique d’extinction pondent naturellement leurs œufs et élèvent leurs petits.\n\n**Ce qui s’est passé** – Depuis le 1er janvier 2027, la Géorgie protège officiellement une zone de 554 hectares appelée la réserve gérée de Rioni pour préserver ces poissons spéciaux. La réserve a été approuvée par le parlement en mai 2026.\n\n**Impact** – Cette protection aide au moins cinq espèces rares d’esturgeons, comme l’esturgeon navire et le béluga, à survivre et à se développer. Les esturgeons sont des poissons très anciens qui mettent de nombreuses années à grandir et ont besoin de rivières propres pour pondre.\n\n**Prochaines étapes** – Le gouvernement gérera la réserve avec soin, en arrêtant les activités nuisibles comme l’extraction de gravier et la pêche illégale. Un plan détaillé sera créé pour garder la rivière sûre pour les esturgeons.\n\n**Conclusion** – La nouvelle réserve fluviale de Géorgie offre un lieu sûr aux esturgeons en danger pour pondre, aidant à protéger ces poissons anciens pour l’avenir.",
+      "presentation_es": "**Contexto** – El río Rioni en Georgia es uno de los últimos lugares donde esturiones en peligro crítico desovan y crían a sus crías de forma natural.\n\n**Qué pasó** – Desde el 1 de enero de 2027, Georgia protegió oficialmente un área de 554 hectáreas llamada Reserva Gestionada de Rioni para proteger a estos peces especiales. El parlamento aprobó la reserva en mayo de 2026.\n\n**Impacto** – Esta protección ayuda a al menos cinco tipos de esturiones raros, como el esturión barco y el beluga, a sobrevivir y crecer. Los esturiones son peces muy antiguos que tardan muchos años en madurar y necesitan ríos limpios para desovar.\n\n**Qué sigue** – El gobierno gestionará la reserva cuidadosamente, deteniendo actividades dañinas como la extracción de grava y la pesca ilegal. Se hará un plan detallado para mantener el río seguro para los esturiones.\n\n**Conclusión** – La nueva reserva en el río de Georgia ofrece un lugar seguro para que los esturiones en peligro desoven, ayudando a proteger a estos peces antiguos para el futuro.",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "The establishment of the Rioni Managed Reserve in Georgia to protect critically endangered sturgeon spawning grounds represents a significant conservation achievement with tangible benefits for biodiversity and ecosystem health. This action addresses a critical environmental threat, involves government and scientific collaboration, and impacts multiple endangered species with broader ecological importance.",
+      "read_time_sec": 51,
+      "photo": {
+        "url": "public/images/news_image_Black-Sea-sturgeon-win-protection-for-spawning-gro.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_technology_d0707639d6eb",
+      "date": "2027-01-02",
+      "category": "technology",
+      "title": "US Military Embraces Solar-Powered Uncrewed Electric Aircraft",
+      "title_fr": "L’armée américaine adopte des avions électriques solaires sans pilote",
+      "title_es": "El ejército de EE.UU. adopta aviones eléctricos solares no tripulados",
+      "hook": "The US Army, Navy, Air Force, and Marines are flying solar-powered drones that run on clean energy and stay in the sky for days.",
+      "hook_fr": "L’armée américaine, la marine, l’armée de l’air et les marines volent avec des drones solaires qui fonctionnent à l’énergie propre et restent dans le ciel pendant des jours.",
+      "hook_es": "El ejército, la marina, la fuerza aérea y los marines de EE.UU. vuelan drones solares que funcionan con energía limpia y permanecen en el aire durante días.",
+      "presentation": "**Context** – The US military is moving toward cleaner, quieter, and smarter aircraft that don’t need pilots and run fully on solar power.\n\n**What happened** – The US Army, along with the Navy, Air Force, and Marine Corps, started using a new solar-powered electric drone called the K1000ULE, made by a company named Kraus Hamdani Aerospace. This drone can take off vertically, fly for a long time without refueling, and help with missions like scouting and gathering information.\n\n**Impact** – These solar-powered drones save fuel, reduce risks to pilots, and cut down on noisy, polluting aircraft. They also need less equipment on the ground because they can take off and land anywhere. This helps the military watch over large areas more safely and cheaply.\n\n**What's next** – The military will keep buying and using more of these solar drones for missions around the world, especially in places like the Middle East. Meanwhile, other solar-powered aircraft projects are also being tested to improve how long and how well these drones can fly.\n\n**One-sentence takeaway** – The US military is soaring into the future with solar-powered drones that fly longer, cleaner, and safer than ever before.",
+      "presentation_fr": "**Contexte** – L’armée américaine se dirige vers des avions plus propres, plus silencieux et plus intelligents qui n’ont pas besoin de pilote et fonctionnent entièrement à l’énergie solaire.\n\n**Ce qui s’est passé** – L’armée américaine, avec la marine, l’armée de l’air et les marines, a commencé à utiliser un nouveau drone électrique solaire appelé K1000ULE, fabriqué par une société nommée Kraus Hamdani Aerospace. Ce drone peut décoller verticalement, voler longtemps sans ravitaillement et aider pour des missions de reconnaissance et de collecte d’informations.\n\n**Impact** – Ces drones solaires économisent du carburant, réduisent les risques pour les pilotes et diminuent la pollution et le bruit. Ils demandent aussi moins d’équipement au sol car ils peuvent décoller et atterrir partout. Cela aide l’armée à surveiller de grandes zones plus sûrement et à moindre coût.\n\n**Prochaines étapes** – L’armée continuera d’acheter et d’utiliser plus de ces drones solaires pour des missions dans le monde entier, surtout au Moyen-Orient. En même temps, d’autres projets d’avions solaires sont testés pour améliorer la durée et la qualité de vol.\n\n**Conclusion en une phrase** – L’armée américaine s’envole vers l’avenir avec des drones solaires qui volent plus longtemps, plus proprement et plus sûrement que jamais.",
+      "presentation_es": "**Contexto** – El ejército de EE.UU. avanza hacia aviones más limpios, silenciosos e inteligentes que no necesitan piloto y funcionan completamente con energía solar.\n\n**Qué pasó** – El ejército, junto con la marina, la fuerza aérea y los marines, comenzó a usar un nuevo dron eléctrico solar llamado K1000ULE, fabricado por Kraus Hamdani Aerospace. Este dron puede despegar verticalmente, volar mucho tiempo sin reabastecerse y ayudar en misiones de reconocimiento y recopilación de información.\n\n**Impacto** – Estos drones solares ahorran combustible, reducen riesgos para los pilotos y disminuyen la contaminación y el ruido. También requieren menos equipo en tierra porque pueden despegar y aterrizar en cualquier lugar. Esto ayuda al ejército a vigilar grandes áreas de manera segura y económica.\n\n**Qué sigue** – El ejército seguirá comprando y usando más drones solares para misiones alrededor del mundo, especialmente en Medio Oriente. Mientras tanto, otros proyectos de aviones solares están siendo probados para mejorar la duración y el rendimiento del vuelo.\n\n**Resumen en una frase** – El ejército de EE.UU. vuela hacia el futuro con drones solares que vuelan más tiempo, más limpios y más seguros que nunca.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.85,
+      "reasoning": "The article reports a significant recent advancement in fully electric, solar-powered un-crewed aircraft adopted by multiple branches of the US military, highlighting a shift toward renewable energy and zero-emission technology in defense. This development has broad implications for reducing environmental impact, operational costs, and risks to human life, representing a meaningful technological breakthrough with tangible real-world benefits beyond a niche audience.",
+      "read_time_sec": 65,
+      "photo": {
+        "url": "public/images/news_image_US-DoD-Banks-On-Un-Crewed-Fully-Solar-Powered-Elec.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_space_e02ccec575f7",
+      "date": "2027-01-02",
+      "category": "space",
+      "title": "12 Exciting Space Missions to Watch in 2027",
+      "title_fr": "12 missions spatiales passionnantes à suivre en 2027",
+      "title_es": "12 emocionantes misiones espaciales para seguir en 2027",
+      "hook": "Get ready for a thrilling year in space with moon landings, Mars explorers, and asteroid hunters all set for 2027!",
+      "hook_fr": "Préparez-vous pour une année passionnante dans l’espace avec des atterrissages lunaires, des explorateurs martiens et des chasseurs d’astéroïdes en 2027 !",
+      "hook_es": "¡Prepárate para un año emocionante en el espacio con aterrizajes lunares, exploradores de Marte y cazadores de asteroides en 2027!",
+      "presentation": "**Context** – In 2027, many big space missions are planned by NASA, SpaceX, China, India, and others to explore the moon, Mars, and beyond.\n\n**What happened** – NASA’s Artemis III will send astronauts to orbit Earth and test moon landers. Blue Origin will send its Blue Moon lander to the lunar south pole. SpaceX plans an important refueling test in orbit with its Starship. India will launch an uncrewed test flight for its first human space mission. China will launch a new space telescope and test a spacecraft for future moon missions. ESA will send a telescope to find new planets. NASA will also launch asteroid hunters and Mars explorers. Sierra Space will fly its Dream Chaser space plane for the first time.\n\n**Impact** – These missions will help us learn more about the moon, Mars, dangerous asteroids, and planets around other stars. They also prepare the way for astronauts to live and work in space for longer times, protect Earth from asteroid impacts, and find new places that might support life.\n\n**What's next** – Over the year, these missions will launch, test new space technologies, and send back exciting data. Scientists and engineers will study the results to plan future space adventures, including landing astronauts on the moon again and exploring Mars.\n\n**One-sentence takeaway** – In 2027, humanity takes giant leaps with daring missions that bring us closer to living and exploring beyond Earth.\n",
+      "presentation_fr": "**Contexte** – En 2027, de nombreuses grandes missions spatiales sont prévues par la NASA, SpaceX, la Chine, l’Inde et d’autres pour explorer la Lune, Mars et au-delà.\n\n**Ce qui s’est passé** – Artemis III de la NASA enverra des astronautes en orbite terrestre pour tester des atterrisseurs lunaires. Blue Origin enverra son atterrisseur Blue Moon au pôle sud lunaire. SpaceX prévoit un test important de ravitaillement en orbite avec son Starship. L’Inde lancera un vol d’essai sans équipage pour sa première mission spatiale habitée. La Chine lancera un nouveau télescope spatial et testera un vaisseau pour de futures missions lunaires. L’ESA enverra un télescope pour chercher de nouvelles planètes. La NASA lancera aussi des chasseurs d’astéroïdes et des explorateurs martiens. Sierra Space fera voler son avion spatial Dream Chaser pour la première fois.\n\n**Impact** – Ces missions nous aideront à mieux comprendre la Lune, Mars, les astéroïdes dangereux et les planètes autour d’autres étoiles. Elles préparent aussi le terrain pour que les astronautes vivent et travaillent plus longtemps dans l’espace, protègent la Terre des impacts d’astéroïdes et trouvent de nouveaux lieux pouvant accueillir la vie.\n\n**Et après** – Au cours de l’année, ces missions seront lancées, testeront de nouvelles technologies spatiales et enverront des données passionnantes. Les scientifiques et ingénieurs étudieront les résultats pour planifier de futures aventures spatiales, y compris poser des astronautes sur la Lune à nouveau et explorer Mars.\n\n**Résumé en une phrase** – En 2027, l’humanité fait de grands pas avec des missions audacieuses qui nous rapprochent de la vie et de l’exploration au-delà de la Terre.\n",
+      "presentation_es": "**Contexto** – En 2027, muchas grandes misiones espaciales están planeadas por NASA, SpaceX, China, India y otros para explorar la luna, Marte y más allá.\n\n**Qué pasó** – Artemis III de NASA enviará astronautas a orbitar la Tierra y probar aterrizadores lunares. Blue Origin enviará su aterrizador Blue Moon al polo sur lunar. SpaceX planea una prueba importante de reabastecimiento en órbita con su Starship. India lanzará un vuelo de prueba sin tripulación para su primera misión humana espacial. China lanzará un nuevo telescopio espacial y probará una nave para futuras misiones lunares. La ESA enviará un telescopio para buscar nuevos planetas. NASA también lanzará cazadores de asteroides y exploradores de Marte. Sierra Space volará por primera vez su avión espacial Dream Chaser.\n\n**Impacto** – Estas misiones nos ayudarán a aprender más sobre la luna, Marte, asteroides peligrosos y planetas alrededor de otras estrellas. También preparan el camino para que los astronautas vivan y trabajen más tiempo en el espacio, protejan la Tierra de impactos de asteroides y encuentren nuevos lugares que podrían tener vida.\n\n**Qué sigue** – Durante el año, estas misiones serán lanzadas, probarán nuevas tecnologías espaciales y enviarán datos emocionantes. Científicos e ingenieros estudiarán los resultados para planear futuras aventuras espaciales, incluyendo volver a aterrizar astronautas en la luna y explorar Marte.\n\n**Conclusión en una frase** – En 2027, la humanidad da grandes pasos con misiones audaces que nos acercan a vivir y explorar más allá de la Tierra.\n",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "The article details a series of significant upcoming space missions in 2027 with broad scientific and exploratory impact, including lunar landings, Mars studies, asteroid detection, and new space telescopes. These missions represent concrete advancements in human space exploration, planetary science, and planetary defense with global significance and tangible benefits for humanity's understanding of the universe and safety.",
+      "read_time_sec": 78,
+      "photo": {
+        "url": "public/images/news_image_Artemis-III-Starship-Blue-Moon-and-more-12-space-m.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_culture_097c44db3554",
+      "date": "2027-01-02",
+      "category": "culture",
+      "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+      "title_fr": "Les premiers fermiers en Espagne chauffaient la pierre pour fabriquer des lames il y a 7 400 ans",
+      "title_es": "Los primeros agricultores en España calentaban piedra para hacer cuchillas hace 7.400 años",
+      "hook": "7,400 years ago, farmers in Spain baked stone to craft sharper blades with skill and care.",
+      "hook_fr": "Il y a 7 400 ans, des fermiers en Espagne chauffaient la pierre pour créer des lames plus tranchantes avec soin.",
+      "hook_es": "Hace 7.400 años, agricultores en España calentaban piedra para crear cuchillas más afiladas con habilidad y cuidado.",
+      "presentation": "**Context** – About 7,400 years ago, early farmers lived in northeastern Spain. They used stones called chert to make blades for tools and hunting.\n\n**What happened** – These farmers discovered they could heat the stone to about 200–250°C to make it break more cleanly and easily. They first shaped the stone, then baked it carefully, and finally chipped off sharp blades.\n\n**Impact** – This shows they had smart ways to control heat and improve their tools long ago. It also means they passed this skill down for about 1,000 years, showing early teamwork and learning.\n\n**What's next** – Scientists want to find exactly how these farmers heated the stones, maybe by finding special fire pits or other evidence at the sites.\n\n**One-sentence takeaway** – Early Spanish farmers used fire and clever heat control to turn tough stone into sharp blades thousands of years ago.\n",
+      "presentation_fr": "**Contexte** – Il y a environ 7 400 ans, des premiers fermiers vivaient dans le nord-est de l’Espagne. Ils utilisaient une pierre appelée silex pour fabriquer des lames pour leurs outils et la chasse.\n\n**Ce qui s’est passé** – Ces fermiers ont découvert qu’en chauffant la pierre à environ 200–250°C, elle se cassait plus facilement et proprement. Ils façonnaient d’abord la pierre, puis la chauffaient avec précaution avant de tailler des lames tranchantes.\n\n**Impact** – Cela montre qu’ils maîtrisaient bien le feu et la chaleur pour améliorer leurs outils. Cette technique a été transmise pendant environ 1 000 ans, prouvant un apprentissage et un travail collectif anciens.\n\n**Prochaines étapes** – Les scientifiques veulent découvrir comment ces fermiers chauffaient précisément la pierre, en cherchant peut-être des foyers ou d’autres preuves sur les sites.\n\n**Résumé en une phrase** – Les premiers fermiers espagnols utilisaient le feu pour transformer une pierre dure en lames tranchantes il y a des milliers d’années.\n",
+      "presentation_es": "**Contexto** – Hace unos 7.400 años, agricultores vivían en el noreste de España. Usaban una piedra llamada sílex para fabricar cuchillas para herramientas y caza.\n\n**Qué pasó** – Estos agricultores descubrieron que podían calentar la piedra a unos 200–250°C para que se rompiera más limpia y fácilmente. Primero daban forma a la piedra, luego la calentaban con cuidado y finalmente rompían cuchillas afiladas.\n\n**Impacto** – Esto muestra que tenían formas inteligentes de controlar el calor y mejorar sus herramientas hace mucho tiempo. También significa que transmitieron esta habilidad durante unos 1.000 años, mostrando trabajo en equipo y aprendizaje temprano.\n\n**Qué sigue** – Los científicos quieren descubrir cómo exactamente estos agricultores calentaban las piedras, tal vez encontrando fogatas especiales u otras evidencias en los sitios.\n\n**Resumen en una frase** – Los primeros agricultores españoles usaron fuego y control del calor para convertir piedra dura en cuchillas afiladas hace miles de años.\n",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+      "published": "2027-01-01",
+      "sentiment_score": 0.8,
+      "reasoning": "This discovery reveals a sophisticated early Neolithic technique for toolmaking in Spain, showing advanced knowledge and cultural transmission over 1,000 years. It has significant archaeological and anthropological value, enriching our understanding of human innovation and heritage.",
+      "read_time_sec": 48,
+      "photo": {
+        "url": "public/images/news_image_Early-farmers-in-Spain-baked-stone-to-make-blades-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_everyday_heroes_7416e6e18327",
+      "date": "2027-01-02",
+      "category": "everyday_heroes",
+      "title": "Passionate Teen Revives 136-Year-Old Church Organ, Bringing Music Back to Tennessee Town",
+      "title_fr": "Un adolescent passionné restaure un orgue d’église vieux de 136 ans, ramenant la musique dans une ville du Tennessee",
+      "title_es": "Adolescente apasionado repara un órgano de iglesia de 136 años, devolviendo la música a un pueblo de Tennessee",
+      "hook": "A 16-year-old self-taught musician restores a 136-year-old church organ, filling his Tennessee town with music and joy once again.",
+      "hook_fr": "Un musicien autodidacte de 16 ans redonne vie à un orgue d’église vieux de 136 ans, remplissant sa ville du Tennessee de musique et de joie.",
+      "hook_es": "Un músico autodidacta de 16 años restaura un órgano de iglesia de 136 años, llenando su pueblo de Tennessee con música y alegría otra vez.",
+      "presentation": "**Context** – Bell Buckle United Methodist Church in Tennessee had a 136-year-old organ that hadn’t played since 2019 because it was broken and expensive to fix.\n\n**What happened** – Dominic Botea, a 16-year-old student, taught himself to play the organ after seeing one in Romania. Curious and passionate, he started fixing the church’s old organ with help from a local expert. Together, they found the problem was broken strings, which they replaced, making the organ work again.\n\n**Impact** – When Dominic played the organ for the first time during a Sunday service, the music touched the hearts of many church members, some even moved to tears. The organ’s return brought back a beloved tradition and brightened the community.\n\n**What's next** – Dominic is teaming up with a fellow student to bring organ music back regularly to church services and hopes to inspire others to learn the instrument.\n\n**One-sentence takeaway** – A determined teen’s love for music brought a 136-year-old church organ back to life, filling his town with beautiful sound once more.",
+      "presentation_fr": "**Contexte** – L’église méthodiste unie de Bell Buckle, Tennessee, possédait un orgue vieux de 136 ans qui n’avait pas joué depuis 2019 car il était cassé et coûteux à réparer.\n\n**Ce qui s’est passé** – Dominic Botea, un étudiant de 16 ans, s’est enseigné à jouer de l’orgue après en avoir vu un en Roumanie. Curieux et passionné, il a commencé à réparer l’ancien orgue de l’église avec l’aide d’un expert local. Ensemble, ils ont découvert que le problème venait des cordes cassées, qu’ils ont remplacées, rendant l’orgue à nouveau fonctionnel.\n\n**Impact** – Lorsque Dominic a joué de l’orgue pour la première fois lors d’un service dominical, la musique a touché le cœur de nombreux membres de l’église, certains en larmes. Le retour de l’orgue a ramené une tradition adorée et illuminé la communauté.\n\n**Prochaines étapes** – Dominic s’associe à un autre étudiant pour faire revenir la musique d’orgue régulièrement aux services de l’église et espère inspirer d’autres à apprendre cet instrument.\n\n**Résumé en une phrase** – La passion d’un adolescent a redonné vie à un orgue d’église vieux de 136 ans, remplissant sa ville d’un son magnifique à nouveau.",
+      "presentation_es": "**Contexto** – La iglesia metodista unida de Bell Buckle, Tennessee, tenía un órgano de 136 años que no se había tocado desde 2019 porque estaba roto y costaba mucho repararlo.\n\n**Qué pasó** – Dominic Botea, un estudiante de 16 años, aprendió a tocar el órgano por sí mismo después de ver uno en Rumania. Curioso y apasionado, comenzó a reparar el órgano antiguo de la iglesia con ayuda de un experto local. Juntos descubrieron que el problema eran unas cuerdas rotas, que reemplazaron para que el órgano funcionara otra vez.\n\n**Impacto** – Cuando Dominic tocó el órgano por primera vez durante un servicio dominical, la música conmovió a muchos miembros de la congregación, algunos hasta lloraron. El regreso del órgano trajo de vuelta una tradición querida y alegró a la comunidad.\n\n**Qué sigue** – Dominic está trabajando con otro estudiante para que la música de órgano vuelva regularmente a los servicios de la iglesia y espera inspirar a otros a aprender el instrumento.\n\n**Frase clave** – La pasión de un adolescente devolvió la vida a un órgano de iglesia de 136 años, llenando su pueblo con hermosos sonidos otra vez.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.85,
+      "reasoning": "A passionate teenager self-taught himself and collaborated with a craftsman to restore a historic 136-year-old church organ, reviving a cherished cultural and community tradition and emotionally uplifting the congregation. This story highlights grassroots initiative, youth enthusiasm, and positive community impact beyond a private anecdote.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Teaching-Himself-Passionate-Teen-Leads-Effort-to-R.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_health_439e4ddf93d1",
+      "date": "2027-01-02",
+      "category": "health",
+      "title": "Timing is everything in new cancer vaccine design",
+      "title_fr": "Le timing est essentiel dans la conception d’un nouveau vaccin contre le cancer",
+      "title_es": "El momento lo es todo en el diseño de una nueva vacuna contra el cáncer",
+      "hook": "Scientists found that slowing how a cancer vaccine works inside immune cells makes it stronger at fighting tumors.",
+      "hook_fr": "Des scientifiques ont découvert qu’un vaccin contre le cancer agissant plus lentement dans les cellules immunitaires est plus efficace contre les tumeurs.",
+      "hook_es": "Científicos descubrieron que un vacuna contra el cáncer que actúa más lentamente dentro de las células inmunes es más fuerte contra los tumores.",
+      "presentation": "**Context** – Scientists want to train the immune system to fight cancer better using vaccines. Traditional vaccines release their ingredients quickly inside cells, but this new study tested a slower way.\n\n**What happened** – Researchers at Northwestern University created a tiny nanoparticle vaccine that releases cancer-fighting parts slowly inside immune cells. They tested it on mice with lymphoma, colon cancer, and melanoma. The slow-release vaccine worked better than the fast one, slowing tumor growth and helping mice live longer.\n\n**Impact** – This vaccine made stronger, longer-lasting immune cells that can fight cancer on their own, without needing extra treatments that can cause side effects. It worked well even on tough tumors that usually avoid the immune system.\n\n**What’s next** – Scientists plan to test this vaccine approach with human tissues and think it might also help with long-lasting viral infections where immune cells get tired.\n\n**One-sentence takeaway** – A slower, gentler cancer vaccine inside cells creates stronger immune defenders that can better control tumors.\n",
+      "presentation_fr": "**Contexte** – Les scientifiques cherchent à mieux entraîner le système immunitaire à combattre le cancer grâce aux vaccins. Les vaccins traditionnels libèrent rapidement leurs ingrédients dans les cellules, mais cette nouvelle étude a testé une libération plus lente.\n\n**Ce qui s’est passé** – Des chercheurs de l’Université Northwestern ont créé un vaccin nanoparticulaire qui libère lentement les composants anti-cancer dans les cellules immunitaires. Testé sur des souris atteintes de lymphome, cancer du côlon et mélanome, ce vaccin à libération lente a mieux ralenti la croissance des tumeurs et prolongé la vie.\n\n**Impact** – Ce vaccin produit des cellules immunitaires plus fortes et durables, capables de combattre le cancer seules, sans traitements supplémentaires qui peuvent avoir des effets secondaires. Il a fonctionné même sur des tumeurs difficiles à attaquer.\n\n**Prochaines étapes** – Les scientifiques prévoient de tester ce vaccin sur des tissus humains et pensent qu’il pourrait aussi aider contre des infections virales chroniques où les cellules immunitaires s’épuisent.\n\n**Phrase clé** – Un vaccin contre le cancer plus lent et doux dans les cellules crée des défenseurs immunitaires plus puissants pour mieux contrôler les tumeurs.\n",
+      "presentation_es": "**Contexto** – Los científicos quieren entrenar mejor al sistema inmunológico para combatir el cáncer usando vacunas. Las vacunas tradicionales liberan rápido sus ingredientes dentro de las células, pero este estudio probó una liberación más lenta.\n\n**Qué pasó** – Investigadores de la Universidad Northwestern crearon una vacuna con nanopartículas que libera lentamente las partes que combaten el cáncer dentro de las células inmunes. La probaron en ratones con linfoma, cáncer de colon y melanoma. La vacuna de liberación lenta funcionó mejor, frenando el crecimiento de tumores y ayudando a los ratones a vivir más.\n\n**Impacto** – Esta vacuna generó células inmunes más fuertes y duraderas que pueden combatir el cáncer solas, sin tratamientos extras que pueden causar efectos secundarios. Funcionó bien incluso en tumores difíciles de atacar.\n\n**Qué sigue** – Los científicos planean probar esta vacuna en tejidos humanos y creen que también podría ayudar con infecciones virales crónicas donde las células inmunes se cansan.\n\n**Frase clave** – Una vacuna contra el cáncer más lenta y suave dentro de las células crea defensores inmunes más fuertes para controlar mejor los tumores.\n",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "This article reports a significant scientific breakthrough in cancer vaccine design that improves immune response and tumor control in multiple cancer types in preclinical models. The discovery of a new vaccine formulation that slows antigen release to generate stronger, longer-lasting T cells offers a promising standalone cancer treatment without the need for checkpoint inhibitors, potentially reducing side effects. The research has broad implications for cancer immunotherapy and chronic viral infections, demonstrating tangible positive impact and meaningful scope beyond anecdotal or routine updates.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_Timing-is-everything-in-new-cancer-vaccine-design.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_environment_e9795060197f",
+      "date": "2027-01-02",
+      "category": "environment",
+      "title": "Snapshots of hope: 5 rare wildlife sightings that brought joy in 2026",
+      "title_fr": "Instantanés d’espoir : 5 observations rares d’animaux sauvages célébrées en 2026",
+      "title_es": "Instantáneas de esperanza: 5 avistamientos raros de vida silvestre celebrados en 2026",
+      "hook": "In 2026, rare animal sightings around the world gave researchers fresh hope for endangered wildlife.",
+      "hook_fr": "En 2026, des observations d’animaux rares dans le monde ont redonné espoir aux chercheurs pour la faune en danger.",
+      "hook_es": "En 2026, avistamientos raros de animales en todo el mundo dieron nueva esperanza a los investigadores por la vida silvestre en peligro.",
+      "presentation": "**Context** – Every year, wildlife experts share exciting news about animals spotted after many years or in new places. These sightings help us understand and protect endangered species.\n\n**What happened** – In 2026, five special animal sightings made headlines: a rare blue-fronted lorikeet parrot was photographed on Indonesia’s Buru Island for only the second time in over 100 years; four African wild dogs were seen in Malawi’s Kasungu National Park after a decade; a jaguar was spotted high in Honduras’ mountains, far above its usual habitat; six female southern patas monkeys with babies appeared in Tanzania’s Serengeti, a sign they are surviving; and a mysterious gray-necked picathartes bird was recorded for the first time in the Democratic Republic of Congo.\n\n**Impact** – These sightings show that endangered and hard-to-find animals are still around and sometimes returning to places they hadn’t been seen for years. This brings hope that conservation efforts are working and that these animals might survive and grow.\n\n**What's next** – Scientists and conservationists will keep watching these animals closely, protect their homes, and work with local communities to help these species thrive.\n\n**One-sentence takeaway** – Rare wildlife sightings in 2026 remind us there is still hope for endangered animals when we protect their homes and keep watching.\n",
+      "presentation_fr": "**Contexte** – Chaque année, les experts en faune partagent des nouvelles passionnantes sur des animaux aperçus après de nombreuses années ou dans de nouveaux endroits. Ces observations aident à comprendre et protéger les espèces menacées.\n\n**Ce qui s’est passé** – En 2026, cinq observations d’animaux remarquables ont fait la une : un lorikeet à front bleu rare photographié sur l’île de Buru en Indonésie pour seulement la deuxième fois en plus de 100 ans ; quatre chiens sauvages africains vus dans le parc national de Kasungu au Malawi après une décennie ; un jaguar aperçu en haute altitude dans les montagnes du Honduras, bien au-dessus de son habitat habituel ; six femelles de patas du sud avec leurs bébés dans le Serengeti en Tanzanie, signe qu’ils survivent ; et un oiseau mystérieux, le picatharte à cou gris, filmé pour la première fois en République démocratique du Congo.\n\n**Impact** – Ces observations montrent que les animaux en danger et difficiles à trouver sont toujours là et parfois reviennent dans des endroits où on ne les avait pas vus depuis des années. Cela donne de l’espoir que les efforts de conservation fonctionnent et que ces animaux peuvent survivre et se développer.\n\n**Prochaines étapes** – Les scientifiques et les conservateurs continueront à surveiller ces animaux, protéger leurs habitats et collaborer avec les communautés locales pour aider ces espèces à prospérer.\n\n**Conclusion en une phrase** – Les observations rares d’animaux sauvages en 2026 nous rappellent qu’il y a encore de l’espoir pour les espèces menacées quand on protège leur habitat et qu’on continue à les observer.\n",
+      "presentation_es": "**Contexto** – Cada año, los expertos en vida silvestre comparten noticias emocionantes sobre animales vistos después de muchos años o en lugares nuevos. Estos avistamientos ayudan a entender y proteger especies en peligro.\n\n**Qué pasó** – En 2026, cinco avistamientos especiales de animales fueron noticia: un raro lorikeet de frente azul fue fotografiado en la isla Buru de Indonesia por segunda vez en más de 100 años; cuatro perros salvajes africanos vistos en el Parque Nacional Kasungu de Malawi después de una década; un jaguar avistado en las montañas altas de Honduras, mucho más arriba de su hábitat habitual; seis hembras de monos patas del sur con bebés en el Serengeti de Tanzania, señal de que están sobreviviendo; y un misterioso pájaro picathartes de cuello gris grabado por primera vez en la República Democrática del Congo.\n\n**Impacto** – Estos avistamientos muestran que los animales en peligro y difíciles de encontrar aún existen y a veces regresan a lugares donde no se les había visto por años. Esto da esperanza de que los esfuerzos de conservación están funcionando y que estas especies pueden sobrevivir y crecer.\n\n**Qué sigue** – Científicos y conservacionistas seguirán observando a estos animales, protegiendo sus hogares y trabajando con comunidades locales para ayudar a que estas especies prosperen.\n\n**Mensaje en una frase** – Los avistamientos raros de vida silvestre en 2026 nos recuerdan que aún hay esperanza para los animales en peligro cuando protegemos sus hogares y los seguimos observando.\n",
+      "source": "Conservation news",
+      "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports multiple rare wildlife sightings in 2026 that indicate positive developments in conservation efforts and species recovery across diverse regions. These sightings have tangible environmental significance, showing hope for endangered and elusive species, and are meaningful beyond isolated anecdotes.",
+      "read_time_sec": 70,
+      "photo": {
+        "url": "public/images/news_image_Snapshots-of-hope-5-wildlife-sightings-that-resear.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_technology_dc0491994be9",
+      "date": "2027-01-02",
+      "category": "technology",
+      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "title_fr": "« Tout le monde pourrait devenir chercheur principal » : le chef de la recherche chez Google sur la façon dont l’IA transforme la science",
+      "title_es": "« Todos podrían convertirse en investigadores principales »: jefe de investigación de Google sobre cómo la IA está cambiando la ciencia",
+      "hook": "AI is speeding up science so much that soon anyone could lead their own research lab, says Google’s research chief.",
+      "hook_fr": "L’IA accélère tellement la science que bientôt, tout le monde pourrait diriger son propre laboratoire, selon le chef de la recherche de Google.",
+      "hook_es": "La IA está acelerando tanto la ciencia que pronto cualquiera podría dirigir su propio laboratorio, dice el jefe de investigación de Google.",
+      "presentation": "**Context** – Artificial intelligence (AI) is changing how scientists work by helping them discover new things faster than ever before.\n\n**What happened** – In late 2026, Google’s research chief, Yossi Matias, explained how AI tools like those from OpenAI and Anthropic are producing thousands of ideas and discoveries in fields like math and biology. Google studied over 1,600 researchers and found scientists use AI more than people in other jobs.\n\n**Impact** – AI is saving scientists time and helping solve problems that used to be too hard. It is speeding up every step of science, from searching information to testing ideas. But it also creates challenges, like too many unchecked studies and the need for new ways to review and verify findings.\n\n**What’s next** – Google and partners are working on AI tools to help review scientific papers and train new researchers. This could let many more people become leaders in science, each with their own “virtual lab” powered by AI.\n\n**One-sentence takeaway** – AI is turning science into a faster, more open adventure where anyone could become a lead researcher.\n",
+      "presentation_fr": "**Contexte** – L’intelligence artificielle (IA) change la façon dont les scientifiques travaillent en les aidant à faire des découvertes plus rapidement que jamais.\n\n**Ce qui s’est passé** – Fin 2026, Yossi Matias, chef de la recherche chez Google, a expliqué comment des outils d’IA comme ceux d’OpenAI et d’Anthropic produisent des milliers d’idées et de découvertes en mathématiques et en biologie. Google a étudié plus de 1 600 chercheurs et a constaté que les scientifiques utilisent plus l’IA que les personnes dans d’autres métiers.\n\n**Impact** – L’IA fait gagner du temps aux scientifiques et aide à résoudre des problèmes auparavant trop difficiles. Elle accélère toutes les étapes de la science, de la recherche d’informations à la vérification des idées. Mais elle pose aussi des défis, comme trop d’études non vérifiées et le besoin de nouvelles façons de revoir et valider les résultats.\n\n**À venir** – Google et ses partenaires développent des outils d’IA pour aider à la revue des articles scientifiques et à la formation des nouveaux chercheurs. Cela pourrait permettre à beaucoup plus de personnes de devenir leaders en science, chacun avec son « laboratoire virtuel » propulsé par l’IA.\n\n**Résumé en une phrase** – L’IA transforme la science en une aventure plus rapide et ouverte où tout le monde pourrait devenir chercheur principal.\n",
+      "presentation_es": "**Contexto** – La inteligencia artificial (IA) está cambiando la forma en que los científicos trabajan al ayudarles a descubrir cosas nuevas más rápido que nunca.\n\n**Qué pasó** – A finales de 2026, Yossi Matias, jefe de investigación de Google, explicó cómo herramientas de IA como las de OpenAI y Anthropic están produciendo miles de ideas y descubrimientos en matemáticas y biología. Google estudió a más de 1,600 investigadores y encontró que los científicos usan la IA más que personas en otros trabajos.\n\n**Impacto** – La IA está ahorrando tiempo a los científicos y ayudando a resolver problemas que antes eran demasiado difíciles. Está acelerando cada paso de la ciencia, desde buscar información hasta probar ideas. Pero también crea desafíos, como demasiados estudios sin revisar y la necesidad de nuevas formas de revisar y verificar hallazgos.\n\n**Qué sigue** – Google y sus socios están desarrollando herramientas de IA para ayudar a revisar artículos científicos y formar a nuevos investigadores. Esto podría permitir que muchas más personas se conviertan en líderes en ciencia, cada uno con su propio “laboratorio virtual” impulsado por IA.\n\n**Conclusión en una frase** – La IA está convirtiendo la ciencia en una aventura más rápida y abierta donde cualquiera podría ser un investigador principal.\n",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "published": "2027-01-02",
+      "sentiment_score": 0.85,
+      "reasoning": "The article describes a significant recent development in AI accelerating scientific discovery across disciplines, enabling researchers to tackle previously unsolvable problems, and proposes AI-assisted peer review and training, which has broad positive implications for the scientific community and society.",
+      "read_time_sec": 60,
+      "photo": {
+        "url": "public/images/news_image_Everybody-could-become-a-PI-Google-research-chief-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_space_3de05d510c31",
+      "date": "2027-01-02",
+      "category": "space",
+      "title": "Ancient teeth found in southern China reveal unknown human ancestor",
+      "title_fr": "Des dents anciennes découvertes dans le sud de la Chine révèlent un ancêtre humain inconnu",
+      "title_es": "Dientes antiguos encontrados en el sur de China revelan un ancestro humano desconocido",
+      "hook": "Scientists discover ancient teeth in China that hint at a mysterious human relative from over 100,000 years ago.",
+      "hook_fr": "Des scientifiques découvrent en Chine des dents anciennes qui suggèrent un parent humain mystérieux datant de plus de 100 000 ans.",
+      "hook_es": "Científicos descubren dientes antiguos en China que sugieren un pariente humano misterioso de hace más de 100,000 años.",
+      "presentation": "**Context** – Scientists study ancient human ancestors called hominins to understand how humans evolved. Teeth are important fossils because they last a long time and tell us about these early relatives.\n\n**What happened** – Researchers found fossil teeth in southern China. Some belong to Denisovans, a known ancient human group, dating back between 104,500 and 42,600 years ago. But two other teeth might come from a completely unknown kind of ancient human that lived more than 100,800 years ago.\n\n**Impact** – This discovery shows that many different groups of early humans lived in East Asia long ago. It helps scientists learn more about how humans evolved and spread across the world, especially in places we knew less about before.\n\n**What's next** – Scientists will keep searching for more fossils and study these teeth closely to learn more about this mysterious ancient human group and how they relate to modern humans.\n\n**One-sentence takeaway** – Ancient teeth in China reveal a surprising new branch of our human family tree from over 100,000 years ago.",
+      "presentation_fr": "**Contexte** – Les scientifiques étudient les ancêtres humains appelés hominidés pour comprendre comment l'homme a évolué. Les dents sont des fossiles importants car elles durent longtemps et donnent des informations sur ces anciens parents.\n\n**Ce qui s'est passé** – Des chercheurs ont trouvé des dents fossiles dans le sud de la Chine. Certaines appartiennent aux Denisoviens, un groupe humain ancien connu, datant de 104 500 à 42 600 ans. Mais deux autres dents pourraient venir d'un type complètement inconnu d'humain ancien qui vivait il y a plus de 100 800 ans.\n\n**Impact** – Cette découverte montre que plusieurs groupes d'humains anciens vivaient en Asie de l'Est il y a très longtemps. Cela aide les scientifiques à mieux comprendre comment les humains ont évolué et se sont répandus dans le monde, surtout dans des régions moins connues.\n\n**Prochaines étapes** – Les scientifiques continueront à chercher d'autres fossiles et étudieront ces dents de près pour en apprendre plus sur ce groupe humain ancien mystérieux et sa relation avec les humains modernes.\n\n**Résumé en une phrase** – Des dents anciennes en Chine révèlent une nouvelle branche surprenante de notre arbre généalogique humain datant de plus de 100 000 ans.",
+      "presentation_es": "**Contexto** – Los científicos estudian a los antiguos ancestros humanos llamados homínidos para entender cómo evolucionaron los humanos. Los dientes son fósiles importantes porque duran mucho tiempo y cuentan sobre estos antiguos parientes.\n\n**Qué pasó** – Investigadores encontraron dientes fósiles en el sur de China. Algunos pertenecen a los denisovanos, un grupo humano antiguo conocido, con una antigüedad entre 104,500 y 42,600 años. Pero dos dientes más podrían venir de un tipo completamente desconocido de humano antiguo que vivió hace más de 100,800 años.\n\n**Impacto** – Este descubrimiento muestra que muchos grupos diferentes de humanos antiguos vivieron en Asia Oriental hace mucho tiempo. Ayuda a los científicos a aprender más sobre cómo evolucionaron y se expandieron los humanos en el mundo, especialmente en lugares que antes conocíamos menos.\n\n**Qué sigue** – Los científicos seguirán buscando más fósiles y estudiarán estos dientes para saber más sobre este misterioso grupo humano antiguo y su relación con los humanos modernos.\n\n**Resumen en una frase** – Dientes antiguos en China revelan una sorprendente nueva rama de nuestra familia humana de hace más de 100,000 años.",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03609-8",
+      "published": "2027-01-02",
+      "sentiment_score": 0.75,
+      "reasoning": "The discovery of ancient hominin teeth from an unresolved lineage in southern China provides significant new insight into human evolutionary history, expanding our understanding of archaic human populations in East Asia during the Pleistocene. This scientific breakthrough has broad implications for anthropology and human origins research.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_Ancient-teeth-in-southern-China-are-from-an-unreso.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_culture_88b851984edf",
+      "date": "2027-01-02",
+      "category": "culture",
+      "title": "Emperor penguin bone found in Antwerp dock may come from 1890s Antarctic expedition",
+      "title_fr": "Une vertèbre de manchot empereur trouvée dans un port d’Anvers pourrait venir d’une expédition antarctique des années 1890",
+      "title_es": "Hueso de pingüino emperador hallado en puerto de Amberes podría venir de expedición antártica de 1890",
+      "hook": "A surprising penguin bone found in Belgium may be a rare clue from a heroic Antarctic journey over 120 years ago.",
+      "hook_fr": "Un os de manchot découvert en Belgique pourrait être un indice rare d’un voyage héroïque en Antarctique il y a plus de 120 ans.",
+      "hook_es": "Un hueso de pingüino encontrado en Bélgica podría ser una pista única de un valiente viaje a la Antártida hace más de 120 años.",
+      "presentation": "**Context** – In 2008, a fossil collector found a strange bird bone in the sediments of Antwerp’s Churchill Dock, Belgium. At first, it was thought to be a very old fossil.\n\n**What happened** – The bone turned out to be a neck vertebra from an emperor penguin, a bird that lives only in Antarctica. Scientists believe it likely came from the 1897–1899 Belgian Antarctic Expedition, which brought emperor penguins back to Antwerp.\n\n**Impact** – This discovery links a piece of Antarctica’s wildlife to Belgium’s history, showing how explorers long ago brought back real penguins. It also reminds scientists to look beyond local animals when identifying finds.\n\n**What's next** – Researchers hope sharing this find will spark new clues about how the bone got there. It may help solve the mystery of the penguin’s journey and inspire more careful fossil studies.\n\n**One-sentence takeaway** – A single emperor penguin bone found in a Belgian dock opens a window to daring Antarctic exploration from over a century ago.",
+      "presentation_fr": "**Contexte** – En 2008, un collectionneur de fossiles a trouvé un os étrange dans les sédiments du port Churchill à Anvers, en Belgique. On pensait d’abord qu’il s’agissait d’un fossile très ancien.\n\n**Ce qui s’est passé** – L’os s’est révélé être une vertèbre cervicale d’un manchot empereur, un oiseau vivant uniquement en Antarctique. Les scientifiques pensent qu’il provient probablement de l’expédition belge en Antarctique de 1897–1899, qui avait ramené des manchots à Anvers.\n\n**Impact** – Cette découverte relie la faune antarctique à l’histoire belge, montrant comment les explorateurs ont autrefois ramené de vrais manchots. Cela rappelle aussi aux scientifiques de ne pas se limiter aux animaux locaux pour identifier leurs trouvailles.\n\n**Prochaines étapes** – Les chercheurs espèrent que cette découverte donnera de nouveaux indices sur l’origine de l’os. Cela pourrait aider à résoudre le mystère du voyage du manchot et encourager des études de fossiles plus précises.\n\n**Résumé en une phrase** – Une seule vertèbre de manchot empereur trouvée dans un port belge ouvre une fenêtre sur une exploration antarctique audacieuse d’il y a plus d’un siècle.",
+      "presentation_es": "**Contexto** – En 2008, un coleccionista de fósiles encontró un hueso extraño en los sedimentos del puerto Churchill en Amberes, Bélgica. Al principio, se pensó que era un fósil muy antiguo.\n\n**Qué pasó** – El hueso resultó ser una vértebra del cuello de un pingüino emperador, un ave que vive solo en la Antártida. Los científicos creen que probablemente proviene de la Expedición Belga a la Antártida de 1897–1899, que llevó pingüinos a Amberes.\n\n**Impacto** – Este hallazgo conecta la vida salvaje antártica con la historia de Bélgica, mostrando cómo los exploradores trajeron pingüinos reales hace mucho tiempo. También recuerda a los científicos no limitarse a animales locales al identificar hallazgos.\n\n**Qué sigue** – Los investigadores esperan que compartir este hallazgo genere nuevas pistas sobre cómo llegó el hueso. Podría ayudar a resolver el misterio del viaje del pingüino e inspirar estudios fósiles más cuidadosos.\n\n**Resumen en una frase** – Un solo hueso de pingüino emperador encontrado en un puerto belga abre una ventana a la audaz exploración antártica de hace más de un siglo.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+      "published": "2027-01-01",
+      "sentiment_score": 0.7,
+      "reasoning": "The discovery of an emperor penguin bone in Antwerp linked to a historic Antarctic expedition provides a tangible connection to pioneering human exploration and natural history, enriching cultural heritage and scientific curiosity beyond routine fossil finds.",
+      "read_time_sec": 55,
+      "photo": {
+        "url": "public/images/news_image_Emperor-penguin-bone-found-in-Antwerp-dock-may-tra.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_everyday_heroes_d84c9c962b00",
+      "date": "2027-01-02",
+      "category": "everyday_heroes",
+      "title": "Kashmir locals open homes to tourists stranded by heavy snowfall",
+      "title_fr": "Les habitants du Cachemire ouvrent leurs maisons aux touristes coincés par de fortes chutes de neige",
+      "title_es": "Los habitantes de Cachemira abren sus hogares a turistas atrapados por fuertes nevadas",
+      "hook": "When heavy snow trapped tourists in Kashmir, local families became their warm, caring lifeline.",
+      "hook_fr": "Lorsque la neige a piégé les touristes au Cachemire, les familles locales sont devenues leur bouée de sauvetage chaleureuse et bienveillante.",
+      "hook_es": "Cuando la nieve atrapó a turistas en Cachemira, las familias locales se convirtieron en su cálido y solidario salvavidas.",
+      "presentation": "**Context** – Kashmir is a beautiful region in northern India known for its snowy winters and popular holiday spots like Sonamarg.\n\n**What happened** – On Christmas Day, heavy snow fell in Kashmir, trapping many tourists in deep snow. Roads and hotels were covered, making it impossible for visitors to leave. Imtiyaz Ahmad Mir, a travel agent in Sonamarg, invited 36 stranded tourists into his family home to keep them safe and warm.\n\n**Impact** – Local people like Mir helped save tourists from the cold and fear during the dangerous snowfall. Their kindness made a big difference, giving visitors food, shelter, and comfort without asking for money.\n\n**What's next** – Authorities evacuated about 1,000 tourists from Sonamarg, while rescue efforts continue across Kashmir and nearby Ladakh after avalanches and snowstorms caused damage and loss of life.\n\n**One-sentence takeaway** – In the heart of a winter crisis, Kashmir’s locals showed how kindness can shine brightest in the coldest moments.",
+      "presentation_fr": "**Contexte** – Le Cachemire est une belle région du nord de l’Inde connue pour ses hivers enneigés et ses stations de vacances populaires comme Sonamarg.\n\n**Ce qui s’est passé** – Le jour de Noël, de fortes chutes de neige ont bloqué de nombreux touristes dans le Cachemire. Les routes et hôtels étaient recouverts, empêchant les visiteurs de partir. Imtiyaz Ahmad Mir, agent de voyage à Sonamarg, a accueilli 36 touristes bloqués chez lui pour les garder en sécurité et au chaud.\n\n**Impact** – Des habitants comme Mir ont aidé à sauver les touristes du froid et de la peur pendant cette neige dangereuse. Leur gentillesse a fait une grande différence, offrant nourriture, abri et réconfort sans demander d’argent.\n\n**Prochaines étapes** – Les autorités ont évacué environ 1 000 touristes à Sonamarg, tandis que les secours continuent au Cachemire et au Ladakh après des avalanches et tempêtes de neige causant dégâts et pertes humaines.\n\n**Résumé en une phrase** – Au cœur d’une crise hivernale, les habitants du Cachemire ont montré que la gentillesse brille le plus fort dans les moments les plus froids.",
+      "presentation_es": "**Contexto** – Cachemira es una hermosa región en el norte de la India, conocida por sus inviernos nevados y destinos turísticos populares como Sonamarg.\n\n**Qué pasó** – En Navidad, fuertes nevadas atraparon a muchos turistas en Cachemira. Las carreteras y hoteles quedaron cubiertos, impidiendo que los visitantes se fueran. Imtiyaz Ahmad Mir, un agente de viajes en Sonamarg, acogió a 36 turistas varados en su casa para mantenerlos seguros y cálidos.\n\n**Impacto** – Personas locales como Mir ayudaron a salvar a los turistas del frío y el miedo durante la nieve peligrosa. Su amabilidad hizo una gran diferencia, ofreciendo comida, refugio y consuelo sin cobrar dinero.\n\n**Qué sigue** – Las autoridades evacuaron a unos 1,000 turistas de Sonamarg, mientras continúan los esfuerzos de rescate en Cachemira y Ladakh tras avalanchas y tormentas que causaron daños y pérdidas de vidas.\n\n**Resumen en una frase** – En medio de una crisis invernal, los habitantes de Cachemira demostraron que la bondad brilla más fuerte en los momentos más fríos.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01",
+      "sentiment_score": 0.85,
+      "reasoning": "Local residents in Kashmir provided crucial shelter and support to stranded tourists during extreme snowfall, demonstrating community solidarity and kindness with tangible positive impact on many people in a crisis.",
+      "read_time_sec": 52,
+      "photo": {
+        "url": "public/images/news_image_Kashmirs-locals-become-lifeline-for-tourists-stran.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_health_525aa815c385",
+      "date": "2027-01-02",
+      "category": "health",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "title_fr": "Des bactéries communes peuvent perturber l’horloge biologique, révèle une nouvelle étude",
+      "title_es": "Bacterias comunes pueden alterar el reloj biológico, revela nuevo estudio",
+      "hook": "Scientists discover that everyday bacteria can change our body clocks by hours, revealing a surprising link between microbes and our daily rhythms.",
+      "hook_fr": "Des scientifiques découvrent que des bactéries ordinaires peuvent décaler notre horloge interne de plusieurs heures, révélant un lien surprenant entre microbes et rythmes quotidiens.",
+      "hook_es": "Científicos descubren que bacterias comunes pueden cambiar nuestro reloj interno por horas, mostrando un vínculo inesperado entre microbios y nuestros ritmos diarios.",
+      "presentation": "**Context** – Our bodies have internal clocks called circadian rhythms that tell us when to sleep, eat, and stay awake. These clocks usually follow light and darkness to keep us in sync with the day.\n\n**What happened** – Researchers at the University of California, Santa Cruz, found that common bacteria can also change these body clocks. They tested cells from mice and found that parts of bacteria, even when the bacteria were dead, could shift the timing of these clocks by several hours.\n\n**Impact** – This discovery shows that bacteria, which live all around and inside us, might help keep our body clocks on time. It could change how scientists understand health problems caused by messed-up clocks, like sleep troubles or infections.\n\n**What's next** – Scientists want to learn more about how bacteria and body clocks work together. This might lead to new ways to treat illnesses linked to our body’s timing, like better medicines or therapies.\n\n**One-sentence takeaway** – Everyday bacteria can reset our internal clocks, revealing a hidden partner in keeping our bodies on time.",
+      "presentation_fr": "**Contexte** – Nos corps ont des horloges internes appelées rythmes circadiens qui nous indiquent quand dormir, manger et rester éveillés. Ces horloges suivent normalement la lumière et l’obscurité pour nous synchroniser avec le jour.\n\n**Ce qui s’est passé** – Des chercheurs de l’Université de Californie à Santa Cruz ont découvert que des bactéries communes peuvent aussi modifier ces horloges corporelles. Ils ont testé des cellules de souris et ont trouvé que des parties de bactéries, même mortes, pouvaient décaler le rythme de plusieurs heures.\n\n**Impact** – Cette découverte montre que les bactéries, qui vivent tout autour et à l’intérieur de nous, pourraient aider à garder nos horloges internes en ordre. Cela pourrait changer la compréhension des problèmes de santé liés aux horloges perturbées, comme les troubles du sommeil ou les infections.\n\n**Prochaines étapes** – Les scientifiques veulent en savoir plus sur la collaboration entre bactéries et horloges corporelles. Cela pourrait mener à de nouveaux traitements pour les maladies liées au rythme biologique, comme de meilleurs médicaments ou thérapies.\n\n**Phrase clé** – Des bactéries ordinaires peuvent réinitialiser nos horloges internes, révélant un partenaire caché pour garder notre corps en rythme.",
+      "presentation_es": "**Contexto** – Nuestros cuerpos tienen relojes internos llamados ritmos circadianos que nos indican cuándo dormir, comer y estar despiertos. Estos relojes normalmente siguen la luz y la oscuridad para sincronizarnos con el día.\n\n**Qué pasó** – Investigadores de la Universidad de California en Santa Cruz encontraron que bacterias comunes también pueden cambiar estos relojes corporales. Probaron células de ratones y descubrieron que partes de bacterias, incluso muertas, podían cambiar el tiempo del reloj por varias horas.\n\n**Impacto** – Este descubrimiento muestra que las bacterias, que viven dentro y alrededor de nosotros, podrían ayudar a mantener nuestros relojes internos en tiempo. Esto puede cambiar cómo se entienden problemas de salud relacionados con relojes desajustados, como problemas de sueño o infecciones.\n\n**Qué sigue** – Los científicos quieren aprender más sobre cómo trabajan juntos las bacterias y los relojes del cuerpo. Esto podría llevar a nuevas formas de tratar enfermedades relacionadas con el tiempo biológico, como mejores medicamentos o terapias.\n\n**Frase clave** – Las bacterias comunes pueden reiniciar nuestros relojes internos, revelando un socio oculto para mantener nuestro cuerpo en tiempo.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "published": "2027-01-01",
+      "sentiment_score": 0.85,
+      "reasoning": "The study reveals a fundamental new understanding of how common bacteria influence mammalian circadian rhythms, with broad implications for human health including potential new approaches to treating circadian disruption, immune dysfunction, and infectious diseases. This discovery has significant real-world impact beyond academia, is based on recent concrete research, and opens promising avenues for medical and biological science.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_Common-bacteria-can-mess-with-the-timing-of-biolog.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_environment_876b7a448733",
+      "date": "2027-01-02",
+      "category": "environment",
+      "title": "European wildcats breed in England for the first time in over 100 years",
+      "title_fr": "Les chats sauvages européens se reproduisent en Angleterre pour la première fois depuis plus de 100 ans",
+      "title_es": "Los gatos monteses europeos se reproducen en Inglaterra por primera vez en más de 100 años",
+      "hook": "After a century, wildcats have kittens again in England’s woods, bringing nature back to life!",
+      "hook_fr": "Après un siècle, les chats sauvages ont de nouveau des chatons dans les bois d’Angleterre, ramenant la nature à la vie !",
+      "hook_es": "¡Después de un siglo, los gatos monteses tienen crías en los bosques de Inglaterra, devolviendo la vida a la naturaleza!",
+      "presentation": "**Context** – European wildcats disappeared from the English countryside over 100 years ago. Conservation groups have worked hard to bring them back.\n\n**What happened** – In 2026, wildcats successfully had kittens in Somerset after 36 were released into local forests last year. Cameras caught the young cats in the Forest of Selwood, showing they are thriving and spreading.\n\n**Impact** – This is great news for nature because wildcats help keep the balance by hunting rabbits and small animals. Farmers are adjusting to their return, and the area’s wildlife, including birds and insects, is increasing.\n\n**What's next** – Conservationists will keep watching the wildcats to protect their health and keep their genes pure. They hope the cats will live naturally in England’s woods for many years.\n\n**One-sentence takeaway** – After more than a century, England’s wildcats are back and breeding, bringing a piece of wild nature home again.",
+      "presentation_fr": "**Contexte** – Les chats sauvages européens ont disparu de la campagne anglaise il y a plus de 100 ans. Des groupes de conservation ont travaillé dur pour les faire revenir.\n\n**Ce qui s’est passé** – En 2026, des chats sauvages ont eu des chatons dans le Somerset après que 36 d’entre eux ont été relâchés dans les forêts locales l’année dernière. Des caméras ont capturé les jeunes chats dans la forêt de Selwood, montrant qu’ils prospèrent et se répandent.\n\n**Impact** – C’est une excellente nouvelle pour la nature car les chats sauvages aident à maintenir l’équilibre en chassant les lapins et les petits animaux. Les agriculteurs s’adaptent à leur retour, et la faune locale, y compris les oiseaux et les insectes, augmente.\n\n**Et ensuite** – Les écologistes continueront de surveiller les chats sauvages pour protéger leur santé et préserver leur diversité génétique. Ils espèrent que les chats vivront naturellement dans les bois d’Angleterre pendant de nombreuses années.\n\n**Résumé en une phrase** – Après plus d’un siècle, les chats sauvages d’Angleterre sont de retour et se reproduisent, ramenant un morceau de nature sauvage chez eux.",
+      "presentation_es": "**Contexto** – Los gatos monteses europeos desaparecieron del campo inglés hace más de 100 años. Grupos de conservación han trabajado para traerlos de vuelta.\n\n**Qué pasó** – En 2026, los gatos monteses tuvieron crías en Somerset después de que 36 fueran liberados en los bosques locales el año pasado. Cámaras captaron a los jóvenes gatos en el Bosque de Selwood, mostrando que están prosperando y extendiéndose.\n\n**Impacto** – Esta es una gran noticia para la naturaleza porque los gatos monteses ayudan a mantener el equilibrio cazando conejos y animales pequeños. Los agricultores están adaptándose a su regreso, y la vida silvestre local, incluyendo aves e insectos, está aumentando.\n\n**Qué sigue** – Los conservacionistas seguirán vigilando a los gatos monteses para proteger su salud y mantener su diversidad genética. Esperan que los gatos vivan naturalmente en los bosques de Inglaterra por muchos años.\n\n**Resumen en una frase** – Después de más de un siglo, los gatos monteses de Inglaterra están de vuelta y se reproducen, trayendo un pedazo de naturaleza salvaje a casa.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.85,
+      "reasoning": "The story reports the successful reintroduction and natural breeding of European wildcats in England for the first time in over a century, demonstrating tangible positive impact on wildlife conservation and biodiversity. The project involves local communities and landowners, has government monitoring, and addresses ecological balance, making it significant beyond a local anecdote.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": "public/images/news_image_These-Little-Balls-of-Fur-and-Fury-Are-Breeding-in.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_technology_164a50b1b317",
+      "date": "2027-01-02",
+      "category": "technology",
+      "title": "Toyota unveils tiny KEI truck and teases future solid-state EV battery for sports cars",
+      "title_fr": "Toyota dévoile le mini camion KEI et annonce une batterie solide pour voitures de sport",
+      "title_es": "Toyota lanza mini camión KEI y anuncia batería sólida para autos deportivos",
+      "hook": "Toyota’s new tiny truck arrives in 2027, while its powerful solid-state battery aims to supercharge sports cars and drones soon.",
+      "hook_fr": "Le nouveau mini camion de Toyota arrive en 2027, tandis que sa batterie solide promet de booster voitures de sport et drones bientôt.",
+      "hook_es": "El nuevo mini camión de Toyota llega en 2027, mientras su batería sólida promete impulsar autos deportivos y drones pronto.",
+      "presentation": "**Context** – Toyota is known for making cars and trucks and is now focusing on new, smaller vehicles and better electric car batteries.\n\n**What happened** – Toyota announced it will launch a tiny utility truck called the KEI-01 in the US in 2027 under its new “Scion by Toyota” brand. This truck is small and not electric yet, but it might be in the future. At the same time, Toyota revealed plans to build a new kind of powerful solid-state battery for sports cars and drones.\n\n**Impact** – The KEI-01 is perfect for small business owners, farmers, and campuses needing a compact, slow-speed work vehicle. The solid-state battery promises to make electric sports cars faster and drones fly longer, helping the environment by improving electric vehicle technology.\n\n**What's next** – Toyota will start a small test program for the KEI-01 and continue working on the solid-state battery, aiming to use it in high-performance vehicles and commercial drones soon.\n\n**One-sentence takeaway** – Toyota’s tiny KEI truck and breakthrough battery show exciting steps toward a cleaner, smarter future on the road and in the sky.",
+      "presentation_fr": "**Contexte** – Toyota est connu pour fabriquer des voitures et camions et se concentre maintenant sur des véhicules plus petits et de meilleures batteries électriques.\n\n**Ce qui s’est passé** – Toyota a annoncé le lancement aux États-Unis en 2027 d’un petit camion utilitaire appelé KEI-01 sous sa nouvelle marque « Scion by Toyota ». Ce camion est petit et pas encore électrique, mais pourrait le devenir. En même temps, Toyota a présenté une nouvelle batterie solide et puissante pour voitures de sport et drones.\n\n**Impact** – Le KEI-01 est parfait pour les petites entreprises, agriculteurs et campus qui ont besoin d’un véhicule compact et lent pour travailler. La batterie solide promet de rendre les voitures électriques de sport plus rapides et les drones plus autonomes, aidant ainsi l’environnement.\n\n**À venir** – Toyota commencera un programme test limité pour le KEI-01 et continuera à développer la batterie solide, visant une utilisation rapide dans les véhicules sportifs et drones commerciaux.\n\n**Résumé en une phrase** – Le mini camion KEI et la batterie innovante de Toyota montrent des avancées passionnantes vers un futur plus propre et intelligent sur la route et dans les airs.",
+      "presentation_es": "**Contexto** – Toyota es conocido por fabricar autos y camiones y ahora se enfoca en vehículos más pequeños y mejores baterías eléctricas.\n\n**Qué pasó** – Toyota anunció que lanzará en EE.UU. en 2027 un pequeño camión utilitario llamado KEI-01 bajo su nueva marca “Scion by Toyota”. Este camión es pequeño y aún no es eléctrico, pero podría serlo en el futuro. Al mismo tiempo, Toyota reveló planes para fabricar una nueva batería sólida y potente para autos deportivos y drones.\n\n**Impacto** – El KEI-01 es ideal para pequeños negocios, agricultores y campus que necesitan un vehículo compacto y lento para trabajar. La batería sólida promete hacer que los autos eléctricos deportivos sean más rápidos y que los drones vuelen más tiempo, ayudando al medio ambiente.\n\n**Qué sigue** – Toyota iniciará un programa piloto pequeño para el KEI-01 y seguirá trabajando en la batería sólida, con la idea de usarla pronto en vehículos deportivos de alto rendimiento y drones comerciales.\n\n**Resumen en una frase** – El mini camión KEI y la batería innovadora de Toyota muestran pasos emocionantes hacia un futuro más limpio e inteligente en la carretera y en el aire.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+      "published": "2027-01-02",
+      "sentiment_score": 0.8,
+      "reasoning": "Toyota's launch of the KEI-01 ultra-compact utility truck and development of solid-state EV batteries represent significant innovation in automotive technology with potential broad environmental and commercial benefits. The KEI-01 targets niche markets needing efficient, small-scale vehicles, while solid-state batteries promise breakthroughs in EV performance and sustainability, impacting sports cars, commercial vehicles, and aerial mobility.",
+      "read_time_sec": 61,
+      "photo": {
+        "url": "public/images/news_image_Toyota-Launches-Kei-Truck-Teases-Solid-State-EV-Ba.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_space_e2bdc6557f8f",
+      "date": "2027-01-02",
+      "category": "space",
+      "title": "Five amazing sky events to watch for in 2027, including a total solar eclipse",
+      "title_fr": "Cinq événements célestes incroyables à observer en 2027, y compris une éclipse solaire totale",
+      "title_es": "Cinco increíbles eventos celestes para observar en 2027, incluida una eclipse solar total",
+      "hook": "Get ready to look up in 2027 with a total solar eclipse and other magical sky shows!",
+      "hook_fr": "Préparez-vous à lever les yeux en 2027 avec une éclipse solaire totale et d’autres spectacles magiques dans le ciel !",
+      "hook_es": "¡Prepárate para mirar al cielo en 2027 con un eclipse solar total y otros espectáculos mágicos del cielo!",
+      "presentation": "**Context** – In 2027, the sky will put on some spectacular shows that people all over the world can enjoy.\n\n**What happened** – In August, a total solar eclipse will darken parts of southern Europe and northern Africa, while the UK will see a partial eclipse. Other exciting events include a full Moon that looks very low in the sky and a lunar occultation, where the Moon covers a famous star cluster.\n\n**Impact** – These events are great chances for people to learn about space and enjoy nature’s wonders. Watching a solar eclipse or shooting stars can inspire curiosity and bring families and friends together.\n\n**What's next** – To see these events clearly, it’s important to check the weather forecasts, especially on the BBC, and find a safe spot with a clear view of the sky.\n\n**One-sentence takeaway** – 2027 promises unforgettable moments in the sky, from a total solar eclipse to dazzling star shows that everyone can enjoy.",
+      "presentation_fr": "**Contexte** – En 2027, le ciel offrira des spectacles spectaculaires que les gens du monde entier pourront admirer.\n\n**Ce qui s’est passé** – En août, une éclipse solaire totale plongera l’Europe du Sud et l’Afrique du Nord dans l’obscurité, tandis que le Royaume-Uni verra une éclipse partielle. D’autres événements passionnants incluent une pleine Lune très basse dans le ciel et une occultation lunaire, lorsque la Lune cache un célèbre amas d’étoiles.\n\n**Impact** – Ces événements sont de belles occasions d’apprendre sur l’espace et de profiter des merveilles de la nature. Observer une éclipse solaire ou des étoiles filantes peut éveiller la curiosité et rassembler familles et amis.\n\n**Et après** – Pour bien voir ces événements, il est important de vérifier les prévisions météo, surtout sur la BBC, et de trouver un endroit sûr avec une vue dégagée sur le ciel.\n\n**Conclusion en une phrase** – 2027 promet des moments inoubliables dans le ciel, d’une éclipse solaire totale à des spectacles d’étoiles éblouissants que tous peuvent apprécier.",
+      "presentation_es": "**Contexto** – En 2027, el cielo ofrecerá espectáculos espectaculares que personas de todo el mundo podrán disfrutar.\n\n**Qué pasó** – En agosto, un eclipse solar total oscurecerá partes del sur de Europa y el norte de África, mientras que el Reino Unido verá un eclipse parcial. Otros eventos emocionantes incluyen una Luna llena que se verá muy baja en el cielo y una ocultación lunar, cuando la Luna cubre un famoso cúmulo de estrellas.\n\n**Impacto** – Estos eventos son grandes oportunidades para aprender sobre el espacio y disfrutar de las maravillas de la naturaleza. Observar un eclipse solar o estrellas fugaces puede inspirar curiosidad y reunir a familias y amigos.\n\n**Qué sigue** – Para ver estos eventos claramente, es importante revisar el pronóstico del tiempo, especialmente en la BBC, y encontrar un lugar seguro con una vista despejada del cielo.\n\n**Resumen en una frase** – 2027 promete momentos inolvidables en el cielo, desde un eclipse solar total hasta deslumbrantes espectáculos de estrellas para que todos disfruten.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02",
+      "sentiment_score": 0.7,
+      "reasoning": "The article highlights significant upcoming astronomical events in 2027, including a total solar eclipse visible across multiple continents and other celestial phenomena. These events have broad public interest and inspire curiosity about space and science, offering a positive cultural and educational impact beyond private or entertainment news.",
+      "read_time_sec": 53,
+      "photo": {
+        "url": "public/images/news_image_Another-solar-eclipse-Five-celestial-highlights-to.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2027-01-02_everyday_heroes_66cc9b7edb8e",
+      "date": "2027-01-02",
+      "category": "everyday_heroes",
+      "title": "Middle School’s Mini Sailboat ‘Mr. Boat-Jangles’ Completes 197-Day Ocean Journey to England",
+      "title_fr": "Le mini voilier ‘Mr. Boat-Jangles’ d’une école secondaire termine un voyage de 197 jours jusqu’en Angleterre",
+      "title_es": "El mini velero ‘Mr. Boat-Jangles’ de una escuela secundaria completa un viaje de 197 días hasta Inglaterra",
+      "hook": "A tiny sailboat built by middle schoolers sails 197 days across the ocean and lands on an English beach, sparking new friendships.",
+      "hook_fr": "Un petit voilier construit par des collégiens navigue 197 jours à travers l’océan et arrive sur une plage anglaise, créant de nouvelles amitiés.",
+      "hook_es": "Un pequeño velero construido por estudiantes navega 197 días por el océano y llega a una playa inglesa, creando nuevas amistades.",
+      "presentation": "**Context** – Students at Newport Middle School in North Carolina built a small sailboat named Mr. Boat-Jangles as part of a global learning project.\n\n**What happened** – After launching the boat off the coast of North Carolina, it drifted across the ocean for 197 days before washing up on a beach in Cornwall, England, where a family found it.\n\n**Impact** – The discovery connected kids from two countries, encouraging friendship and learning through shared experiences and communication.\n\n**What's next** – The family who found the boat plans to contact the students, sharing photos and stories about the boat’s long journey.\n\n**One-sentence takeaway** – A tiny boat built by kids sailed thousands of miles to bring new friends together across the sea.",
+      "presentation_fr": "**Contexte** – Des élèves du collège Newport en Caroline du Nord ont construit un petit voilier appelé Mr. Boat-Jangles dans le cadre d’un projet scolaire mondial.\n\n**Ce qui s’est passé** – Après avoir été lancé au large de la Caroline du Nord, le bateau a dérivé pendant 197 jours avant d’atteindre une plage en Cornouailles, en Angleterre, où une famille l’a trouvé.\n\n**Impact** – Cette découverte a relié des enfants de deux pays, encourageant l’amitié et l’apprentissage par le partage d’expériences.\n\n**Prochaines étapes** – La famille qui a trouvé le bateau prévoit de contacter les élèves pour partager photos et histoires sur ce long voyage.\n\n**À retenir** – Un petit voilier construit par des enfants a parcouru des milliers de kilomètres pour créer de nouvelles amitiés à travers la mer.",
+      "presentation_es": "**Contexto** – Estudiantes de la escuela secundaria Newport en Carolina del Norte construyeron un pequeño velero llamado Mr. Boat-Jangles como parte de un proyecto educativo global.\n\n**Qué pasó** – Después de lanzar el bote frente a la costa de Carolina del Norte, viajó 197 días hasta llegar a una playa en Cornwall, Inglaterra, donde una familia lo encontró.\n\n**Impacto** – El hallazgo conectó a niños de dos países, fomentando la amistad y el aprendizaje a través de experiencias compartidas.\n\n**Qué sigue** – La familia que encontró el bote planea contactar a los estudiantes para compartir fotos e historias sobre el largo viaje.\n\n**Mensaje clave** – Un pequeño bote construido por niños navegó miles de kilómetros para unir nuevas amistades a través del mar.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+      "published": "2027-01-01",
+      "sentiment_score": 0.85,
+      "reasoning": "The story highlights a middle school educational project that fostered global connection and curiosity among students by sending a mini sailboat across the ocean, culminating in an inspiring real-world interaction between children from different countries.",
+      "read_time_sec": 40,
+      "photo": {
+        "url": "public/images/news_image_Middle-Schools-Mini-Sailboat-Project-Mr-Boat-Jangl.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}

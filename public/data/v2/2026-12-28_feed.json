@@ -1,0 +1,463 @@
+{
+  "version": 2,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:18:41Z",
+  "category_summaries": {
+    "health": {
+      "en": "Exciting breakthroughs show that boosting the immune system against cancer and enjoying regular exercise can significantly enhance mental and physical well-being.",
+      "fr": "",
+      "es": ""
+    },
+    "environment": {
+      "en": "Innovative efforts are making remarkable strides in protecting our planet, from cutting-edge bubble barriers capturing most river plastics and vast land restoration in Niger without planting trees, to record-breaking ocean cleanups removing millions of kilos of plastic.",
+      "fr": "",
+      "es": ""
+    },
+    "technology": {
+      "en": "Today's technology news celebrates innovative breakthroughs inspired by nature, joyful discoveries in animal communication, and hopeful advancements in AI aimed at easing judicial challenges.",
+      "fr": "",
+      "es": ""
+    },
+    "human_rights": {
+      "en": "Today brings inspiring progress as trailblazing achievements and empowered youth movements advance equality and democratic participation.",
+      "fr": "",
+      "es": ""
+    },
+    "space": {
+      "en": "Astronauts successfully completed a challenging spacewalk to replace a crucial coolant pump on the ISS, ensuring continued safety and smooth operations aboard the station.",
+      "fr": "",
+      "es": ""
+    },
+    "culture": {
+      "en": "Discoveries in culture and nature joyfully reveal ancient artistic treasures and deepen our understanding of ancestral connections through nature’s influence.",
+      "fr": "",
+      "es": ""
+    },
+    "everyday_heroes": {
+      "en": "A compassionate couple's spontaneous detour turned into a heroic rescue, saving stranded motorists from a frozen lake.",
+      "fr": "",
+      "es": ""
+    }
+  },
+  "daily_quizzes": [
+    {
+      "id": "story-quiz-5aca8d1c1b",
+      "kind": "today_news",
+      "question": {
+        "en": "What percentage of plastic floating on rivers does The Great Bubble Barrier catch?",
+        "fr": "Quel pourcentage de plastique flottant sur les rivières la Grande Barrière de Bulles capture-t-elle ?",
+        "es": "¿Qué porcentaje de plástico flotante en los ríos captura la Gran Barrera de Burbujas?"
+      },
+      "options": {
+        "en": [
+          "86%",
+          "72%",
+          "95%"
+        ],
+        "fr": [
+          "86%",
+          "72%",
+          "95%"
+        ],
+        "es": [
+          "86%",
+          "72%",
+          "95%"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The article states that the bubble barrier catches about 86% of plastic floating on the river’s surface.",
+        "fr": "L'article indique que la barrière de bulles capture environ 86 % du plastique flottant à la surface des rivières.",
+        "es": "El artículo indica que la barrera de burbujas captura aproximadamente el 86 % del plástico que flota en la superficie de los ríos."
+      },
+      "source": "The Optimist Daily: Making Solutions the News",
+      "source_story_url": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/"
+    },
+    {
+      "id": "fact-guinea-worm",
+      "kind": "factfulness",
+      "question": {
+        "en": "In 1986 there were 3.5 million annual cases of Guinea worm disease. Roughly how many human cases occur per year now?",
+        "fr": "En 1986, on comptait 3,5 millions de cas par an de ver de Guinée. Combien de cas humains recense-t-on environ par an aujourd'hui ?",
+        "es": "En 1986 había 3,5 millones de casos anuales de dracunculosis. ¿Cuántos casos humanos se registran hoy al año?"
+      },
+      "options": {
+        "en": [
+          "Around 500,000",
+          "Around 50,000",
+          "Fewer than 20"
+        ],
+        "fr": [
+          "Environ 500 000",
+          "Environ 50 000",
+          "Moins de 20"
+        ],
+        "es": [
+          "Unos 500.000",
+          "Unos 50.000",
+          "Menos de 20"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Without even a vaccine — purely through water filters and community health workers — Guinea worm is down 99.99% to fewer than 20 cases a year.",
+        "fr": "Sans même de vaccin — uniquement grâce aux filtres à eau et aux soignants locaux — la maladie a chuté de 99,99 % à moins de 20 cas par an.",
+        "es": "Sin vacuna, solo con filtros de agua y agentes comunitarios, los casos bajaron un 99,99 % a menos de 20 al año."
+      },
+      "source": "WHO / Carter Center"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2026-12-28_health_b3fc77a203de",
+      "date": "2026-12-28",
+      "category": "health",
+      "title": "Blocking one protein supercharges immune cells to fight cancer",
+      "title_fr": "Bloquer une protéine booste les cellules immunitaires contre le cancer",
+      "title_es": "Bloquear una proteína potencia las células inmunitarias contra el cáncer",
+      "hook": "Scientists found that stopping a single protein makes immune cells much stronger at killing cancer.",
+      "hook_fr": "Les scientifiques ont découvert qu’arrêter une seule protéine rend les cellules immunitaires beaucoup plus fortes contre le cancer.",
+      "hook_es": "Científicos descubrieron que detener una sola proteína hace que las células inmunitarias sean mucho más fuertes contra el cáncer.",
+      "presentation": "**Context** – Our immune system uses special cells called T cells to find and destroy threats like cancer. These cells need energy to work well.\n\n**What happened** – Researchers discovered that blocking a protein named Ant2 changes how T cells get energy. This makes them stronger and better at attacking cancer cells.\n\n**Impact** – This discovery could lead to new cancer treatments that boost the body’s natural defenses without changing genes, using drugs to make immune cells more powerful.\n\n**What's next** – Scientists will continue testing these findings in more studies and clinical trials to develop safe and effective medicines for cancer patients.\n\n**One-sentence takeaway** – Blocking one protein can supercharge immune cells, opening a new path to better cancer treatments.",
+      "presentation_fr": "**Contexte** – Notre système immunitaire utilise des cellules spéciales appelées cellules T pour détecter et détruire des menaces comme le cancer. Ces cellules ont besoin d’énergie pour bien fonctionner.\n\n**Ce qui s’est passé** – Des chercheurs ont découvert qu’en bloquant une protéine nommée Ant2, les cellules T changent leur manière de produire de l’énergie. Cela les rend plus fortes et meilleures pour attaquer les cellules cancéreuses.\n\n**Impact** – Cette découverte pourrait mener à de nouveaux traitements contre le cancer qui renforcent les défenses naturelles du corps sans modifier les gènes, grâce à des médicaments.\n\n**Prochaines étapes** – Les scientifiques vont poursuivre les tests et les essais cliniques pour créer des médicaments sûrs et efficaces pour les patients.\n\n**Résumé en une phrase** – Bloquer une protéine peut booster les cellules immunitaires, ouvrant une nouvelle voie pour mieux traiter le cancer.",
+      "presentation_es": "**Contexto** – Nuestro sistema inmunitario usa células especiales llamadas células T para encontrar y destruir amenazas como el cáncer. Estas células necesitan energía para funcionar bien.\n\n**Qué pasó** – Investigadores descubrieron que bloquear una proteína llamada Ant2 cambia cómo las células T obtienen energía. Esto las hace más fuertes y mejores para atacar las células cancerosas.\n\n**Impacto** – Este descubrimiento podría llevar a nuevos tratamientos contra el cáncer que fortalecen las defensas naturales del cuerpo sin modificar genes, usando medicamentos.\n\n**Qué sigue** – Los científicos continuarán probando estos hallazgos en más estudios y ensayos clínicos para crear medicinas seguras y efectivas para pacientes con cáncer.\n\n**Frase clave** – Bloquear una proteína puede potenciar las células inmunitarias, abriendo un nuevo camino para mejores tratamientos contra el cáncer.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+      "published": "2026-12-27",
+      "sentiment_score": 0.9,
+      "reasoning": "The article reports a significant scientific breakthrough in cancer immunotherapy with potential to improve treatment outcomes by enhancing immune cell function through metabolic reprogramming. This discovery has broad implications for cancer patients worldwide and represents a concrete recent advancement with clear real-world impact.",
+      "read_time_sec": 40,
+      "photo": {
+        "url": "public/images/news_image_Blocking-just-one-protein-supercharges-the-immune-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_environment_e0d1eca48d39",
+      "date": "2026-12-28",
+      "category": "environment",
+      "title": "The Great Bubble Barrier: stopping 86% of river plastic with bubbles",
+      "title_fr": "La Grande Barrière de Bulles : arrêter 86 % du plastique des rivières avec des bulles",
+      "title_es": "La Gran Barrera de Burbujas: deteniendo el 86% del plástico en los ríos con burbujas",
+      "hook": "A curtain of bubbles is catching most of the plastic flowing down rivers before it reaches the ocean.",
+      "hook_fr": "Un rideau de bulles attrape la plupart des plastiques qui flottent dans les rivières avant qu’ils n’atteignent l’océan.",
+      "hook_es": "Un cortina de burbujas atrapa la mayoría del plástico que fluye por los ríos antes de que llegue al océano.",
+      "presentation": "**Context** – Plastic pollution in rivers is a big problem because it travels to oceans, harming wildlife and ecosystems. Most plastic is not recycled and ends up in waterways.\n\n**What happened** – In 2026, a Dutch company called The Great Bubble Barrier developed a special tube that blows bubbles across rivers. These bubbles push floating plastic to the riverbank where it can be collected. This system is already working in several places in the Netherlands and Portugal.\n\n**Impact** – The bubble barrier catches about 86% of plastic floating on the river’s surface without blocking fish or boats. This helps stop plastic pollution early before it reaches the ocean, protecting animals and nature.\n\n**What's next** – The company wants to bring this technology to places with very polluted rivers, like Southeast Asia. They work with local communities and governments to make sure the plastic is collected and the system works well.\n\n**One-sentence takeaway** – Bubble curtains in rivers are a smart, gentle way to catch most plastic waste before it harms our oceans.",
+      "presentation_fr": "**Contexte** – La pollution plastique dans les rivières est un grand problème car elle se déplace vers les océans, en blessant les animaux et les écosystèmes. La plupart des plastiques ne sont pas recyclés et finissent dans les cours d’eau.\n\n**Ce qui s’est passé** – En 2026, une entreprise néerlandaise appelée La Grande Barrière de Bulles a créé un tube spécial qui fait des bulles à travers les rivières. Ces bulles poussent le plastique flottant vers la berge où il peut être ramassé. Ce système fonctionne déjà aux Pays-Bas et au Portugal.\n\n**Impact** – La barrière de bulles attrape environ 86 % du plastique à la surface de la rivière sans bloquer les poissons ni les bateaux. Cela aide à arrêter la pollution plastique avant qu’elle n’atteigne l’océan, protégeant ainsi la nature.\n\n**Ce qui va suivre** – L’entreprise veut installer cette technologie dans des endroits avec des rivières très polluées, comme l’Asie du Sud-Est. Ils travaillent avec les communautés locales et les gouvernements pour que le plastique soit bien collecté.\n\n**Résumé en une phrase** – Des rideaux de bulles dans les rivières sont une façon intelligente et douce de capturer la plupart des déchets plastiques avant qu’ils ne polluent les océans.",
+      "presentation_es": "**Contexto** – La contaminación plástica en los ríos es un gran problema porque el plástico viaja hacia los océanos, dañando a los animales y ecosistemas. La mayoría del plástico no se recicla y termina en los ríos.\n\n**Qué pasó** – En 2026, una empresa holandesa llamada La Gran Barrera de Burbujas creó un tubo especial que lanza burbujas a través de los ríos. Estas burbujas empujan el plástico flotante hacia la orilla para recogerlo. Este sistema ya funciona en varios lugares de los Países Bajos y Portugal.\n\n**Impacto** – La barrera de burbujas atrapa alrededor del 86 % del plástico en la superficie del río sin bloquear peces ni barcos. Esto ayuda a detener la contaminación plástica antes de que llegue al océano, protegiendo la naturaleza.\n\n**Qué sigue** – La empresa quiere llevar esta tecnología a lugares con ríos muy contaminados, como el sudeste asiático. Trabajan con comunidades y gobiernos locales para asegurar que el plástico se recoja bien.\n\n**Resumen en una frase** – Cortinas de burbujas en los ríos son una forma inteligente y suave de capturar la mayoría de los desechos plásticos antes de que dañen los océanos.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.9,
+      "reasoning": "The Great Bubble Barrier is a validated, scalable environmental technology intercepting 86% of river plastic, preventing ocean pollution and aiding ecosystem recovery. It has tangible positive impact on global plastic pollution, involves community and government collaboration, and generates data to inform upstream policy, representing a significant and substantive recent environmental innovation.",
+      "read_time_sec": 57,
+      "photo": {
+        "url": "public/images/news_image_The-Great-Bubble-Barrier-bubble-curtains-are-inter.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_technology_fe9c06440c25",
+      "date": "2026-12-28",
+      "category": "technology",
+      "title": "New skin-inspired coating fights fire and repels water like magic",
+      "title_fr": "Un nouveau revêtement inspiré de la peau humaine lutte contre le feu et repousse l'eau",
+      "title_es": "Nuevo recubrimiento inspirado en la piel humana combate el fuego y repele el agua",
+      "hook": "Scientists created a spray-on coating that keeps things dry and safe from fire by copying how human skin works.",
+      "hook_fr": "Des scientifiques ont créé un revêtement pulvérisable qui garde les objets secs et protégés du feu en imitant la peau humaine.",
+      "hook_es": "Científicos crearon un recubrimiento en spray que mantiene las cosas secas y protegidas del fuego copiando la piel humana.",
+      "presentation": "**Context** – Scientists wanted to make materials safer by protecting them from water and fire, but many flame-proof coatings lose their power when wet.\n\n**What happened** – A team in China designed a new spray-on coating inspired by human skin’s two layers. The outer layer keeps water out, while the inner layer fights fire by swelling and forming a protective shield. This coating sticks well even after bending and can be sprayed on fabrics, cardboard, and more.\n\n**Impact** – This new material helps stop fires from growing and keeps things dry at the same time. It could make everyday items much safer and last longer, especially in places where fire safety is important.\n\n**What's next** – Researchers plan to produce this coating on a bigger scale and test it in real-world settings to protect more materials from fire and water damage.\n\n**One-sentence takeaway** – Inspired by skin, this clever coating keeps things dry and safe from fire, promising smarter protection for everyday materials.",
+      "presentation_fr": "**Contexte** – Les scientifiques cherchaient à rendre les matériaux plus sûrs en les protégeant de l'eau et du feu, mais beaucoup de revêtements ignifuges perdent leur efficacité au contact de l'eau.\n\n**Ce qui s’est passé** – Une équipe en Chine a conçu un nouveau revêtement à deux couches inspiré de la peau humaine. La couche extérieure repousse l'eau, tandis que la couche intérieure lutte contre le feu en gonflant pour former une barrière protectrice. Ce revêtement reste efficace même après des pliages répétés et peut être pulvérisé sur des tissus, du carton, et plus.\n\n**Impact** – Ce nouveau matériau aide à arrêter la propagation du feu tout en gardant les objets secs. Il pourrait rendre les objets du quotidien beaucoup plus sûrs et résistants, surtout dans les endroits où la sécurité incendie est essentielle.\n\n**Prochaines étapes** – Les chercheurs prévoient de produire ce revêtement à plus grande échelle et de le tester en conditions réelles pour protéger davantage de matériaux contre le feu et l'eau.\n\n**Résumé en une phrase** – Inspiré de la peau, ce revêtement intelligent garde les objets secs et protégés du feu, promettant une meilleure protection pour les matériaux du quotidien.",
+      "presentation_es": "**Contexto** – Los científicos querían hacer los materiales más seguros protegiéndolos del agua y el fuego, pero muchos recubrimientos ignífugos pierden su poder cuando están mojados.\n\n**Qué pasó** – Un equipo en China diseñó un nuevo recubrimiento en spray inspirado en las dos capas de la piel humana. La capa exterior repele el agua, mientras que la capa interior combate el fuego al expandirse y formar un escudo protector. Este recubrimiento se mantiene fuerte incluso después de doblarse y puede aplicarse en telas, cartón y más.\n\n**Impacto** – Este nuevo material ayuda a detener el crecimiento del fuego y mantiene las cosas secas al mismo tiempo. Podría hacer que los objetos cotidianos sean mucho más seguros y duraderos, especialmente donde la seguridad contra incendios es importante.\n\n**Qué sigue** – Los investigadores planean producir este recubrimiento a gran escala y probarlo en situaciones reales para proteger más materiales del fuego y el agua.\n\n**Una frase clave** – Inspirado en la piel, este ingenioso recubrimiento mantiene las cosas secas y protegidas del fuego, prometiendo una protección más inteligente para materiales cotidianos.",
+      "source": "Latest Science News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "published": "2026-12-27",
+      "sentiment_score": 0.9,
+      "reasoning": "The article describes a recent scientific breakthrough where researchers developed a durable, waterproof, and flame-retardant coating inspired by human skin. This innovation has clear positive real-world impact by enhancing fire safety across various materials, with potential for large-scale application. The story is focused on a specific recent research event with significant scope and substance.",
+      "read_time_sec": 54,
+      "photo": {
+        "url": "public/images/news_image_Human-skin-inspires-an-ingenious-new-coating-that-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_human_rights_8ed870027b29",
+      "date": "2026-12-28",
+      "category": "human_rights",
+      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+      "title_fr": "Beau Greaves entre dans l'histoire en devenant la première femme à atteindre les 16es de finale du Championnat du monde de fléchettes",
+      "title_es": "Beau Greaves hace historia como la primera mujer en llegar a los últimos 16 del Campeonato Mundial de Dardos",
+      "hook": "Beau Greaves becomes the first woman ever to reach the last 16 in the World Darts Championship with a stunning win!",
+      "hook_fr": "Beau Greaves devient la première femme à atteindre les 16es de finale du Championnat du monde de fléchettes avec une victoire impressionnante !",
+      "hook_es": "¡Beau Greaves se convierte en la primera mujer en llegar a los últimos 16 del Campeonato Mundial de Dardos con una victoria impresionante!",
+      "presentation": "**Context** – The World Darts Championship is a big competition where the best players from around the world try to be the champion. Usually, men have dominated this sport.\n\n**What happened** – Beau Greaves, a 22-year-old darts player from Doncaster, made history by becoming the first woman to reach the last 16 players in the PDC World Championship. She won an exciting match 4-2 against Jack Drayton on Sunday, after winning two matches before that.\n\n**Impact** – This is a huge moment for women in sports because it shows that women can compete and win at the highest levels in darts. Beau has earned £60,000 in prize money and will move up to 54th in the world rankings. She has already won many women's events and will now compete with top men players.\n\n**What's next** – Beau will play against Rob Cross, a former champion, in the next round. If she keeps winning, she might face the world number one, Luke Littler, in the quarter-finals.\n\n**One-sentence takeaway** – Beau Greaves broke barriers and inspired millions by becoming the first woman to reach the last 16 of the World Darts Championship.",
+      "presentation_fr": "**Contexte** – Le Championnat du monde de fléchettes est une grande compétition où les meilleurs joueurs du monde s'affrontent. Habituellement, ce sont surtout des hommes qui dominent ce sport.\n\n**Ce qui s'est passé** – Beau Greaves, une joueuse de 22 ans originaire de Doncaster, a fait l'histoire en devenant la première femme à atteindre les 16es de finale du Championnat du monde PDC. Elle a gagné un match passionnant 4-2 contre Jack Drayton dimanche, après avoir remporté deux matchs auparavant.\n\n**Impact** – C'est un moment important pour les femmes dans le sport car cela montre qu'elles peuvent jouer et gagner au plus haut niveau en fléchettes. Beau a gagné 60 000 £ en prix et va passer à la 54e place mondiale. Elle a déjà gagné beaucoup de tournois féminins et va maintenant jouer contre les meilleurs hommes.\n\n**Ce qui suit** – Beau affrontera Rob Cross, un ancien champion, au prochain tour. Si elle continue à gagner, elle pourrait rencontrer Luke Littler, numéro un mondial, en quarts de finale.\n\n**Résumé en une phrase** – Beau Greaves a brisé les barrières et inspiré des millions de personnes en devenant la première femme à atteindre les 16es de finale du Championnat du monde de fléchettes.",
+      "presentation_es": "**Contexto** – El Campeonato Mundial de Dardos es una gran competencia donde los mejores jugadores del mundo compiten para ser campeones. Normalmente, los hombres dominan este deporte.\n\n**Qué pasó** – Beau Greaves, una jugadora de 22 años de Doncaster, hizo historia al convertirse en la primera mujer en llegar a los últimos 16 del Campeonato Mundial PDC. Ganó un emocionante partido 4-2 contra Jack Drayton el domingo, después de ganar dos partidos antes.\n\n**Impacto** – Este es un momento muy importante para las mujeres en el deporte porque muestra que pueden competir y ganar al más alto nivel en dardos. Beau ha ganado 60,000 libras en premios y subirá al puesto 54 del mundo. Ya ha ganado muchos torneos femeninos y ahora competirá con los mejores jugadores masculinos.\n\n**Qué sigue** – Beau jugará contra Rob Cross, un campeón anterior, en la siguiente ronda. Si sigue ganando, podría enfrentarse al número uno del mundo, Luke Littler, en los cuartos de final.\n\n**Resumen en una frase** – Beau Greaves rompió barreras e inspiró a millones al convertirse en la primera mujer en llegar a los últimos 16 del Campeonato Mundial de Dardos.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27",
+      "sentiment_score": 0.85,
+      "reasoning": "Beau Greaves' historic achievement as the first woman to reach the last 16 of the PDC World Darts Championship represents a significant breakthrough for gender equality and women's representation in a traditionally male-dominated sport. This milestone has broad cultural significance and inspires progress toward inclusivity in sports.",
+      "read_time_sec": 63,
+      "photo": {
+        "url": "public/images/news_image_Beau-Greaves-makes-history-as-first-woman-to-reach.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_space_41de908955b8",
+      "date": "2026-12-28",
+      "category": "space",
+      "title": "Astronauts replace broken coolant pump on spacewalk at ISS",
+      "title_fr": "Des astronautes remplacent une pompe de refroidissement défaillante lors d’une sortie dans l’espace à l’ISS",
+      "title_es": "Astronautas reemplazan bomba de refrigerante dañada en caminata espacial en la ISS",
+      "hook": "Two astronauts bravely fixed a crucial cooling pump outside the International Space Station during a six-hour spacewalk.",
+      "hook_fr": "Deux astronautes ont courageusement réparé une pompe de refroidissement cruciale à l’extérieur de la Station spatiale internationale pendant une sortie de six heures.",
+      "hook_es": "Dos astronautas valientes repararon una bomba de refrigerante vital fuera de la Estación Espacial Internacional durante una caminata espacial de seis horas.",
+      "presentation": "**Context** – The International Space Station (ISS) needs a special cooling system to keep its equipment working safely in space.\n\n**What happened** – On Sunday, December 27, 2026, NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk performed a spacewalk to remove and replace a broken coolant pump. They carefully disconnected stuck parts and used the Canadarm2 robotic arm to move the heavy pump outside the station.\n\n**Impact** – Fixing the pump helps keep the ISS’s cooling system running smoothly, which protects the astronauts and important science experiments inside the station.\n\n**What's next** – The astronauts will do one more spacewalk soon to reconnect fluid lines, test the new pump, and safely store the old broken pump.\n\n**One-sentence takeaway** – Two astronauts took on a tricky spacewalk mission to fix the ISS’s cooling system and keep space research going strong.",
+      "presentation_fr": "**Contexte** – La Station spatiale internationale (ISS) a besoin d’un système de refroidissement spécial pour protéger ses équipements dans l’espace.\n\n**Ce qui s’est passé** – Le dimanche 27 décembre 2026, l’astronaute de la NASA Anil Menon et l’astronaute canadien Joshua Kutryk ont effectué une sortie dans l’espace pour retirer et remplacer une pompe de refroidissement cassée. Ils ont soigneusement déconnecté des pièces coincées et utilisé le bras robotique Canadarm2 pour déplacer la pompe lourde à l’extérieur de la station.\n\n**Impact** – Réparer la pompe aide à maintenir le système de refroidissement de l’ISS, protégeant ainsi les astronautes et les expériences scientifiques importantes à bord.\n\n**Prochaines étapes** – Les astronautes effectueront bientôt une autre sortie pour reconnecter les conduites, tester la nouvelle pompe et ranger en toute sécurité l’ancienne pompe cassée.\n\n**Phrase clé** – Deux astronautes ont relevé une mission difficile dans l’espace pour réparer le système de refroidissement de l’ISS et faire avancer la recherche spatiale.",
+      "presentation_es": "**Contexto** – La Estación Espacial Internacional (ISS) necesita un sistema especial de refrigeración para mantener sus equipos seguros en el espacio.\n\n**Qué pasó** – El domingo 27 de diciembre de 2026, el astronauta de la NASA Anil Menon y el astronauta canadiense Joshua Kutryk realizaron una caminata espacial para quitar y reemplazar una bomba de refrigerante dañada. Desconectaron cuidadosamente piezas atascadas y usaron el brazo robótico Canadarm2 para mover la pesada bomba fuera de la estación.\n\n**Impacto** – Reparar la bomba ayuda a mantener el sistema de refrigeración de la ISS, protegiendo a los astronautas y los importantes experimentos científicos a bordo.\n\n**Qué sigue** – Los astronautas harán otra caminata espacial pronto para reconectar las líneas de fluido, probar la nueva bomba y guardar de forma segura la bomba vieja dañada.\n\n**Resumen en una frase** – Dos astronautas enfrentaron una misión difícil en el espacio para arreglar el sistema de refrigeración de la ISS y mantener la investigación espacial en marcha.",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "published": "2026-12-27",
+      "sentiment_score": 0.85,
+      "reasoning": "The successful replacement of a failed coolant pump on the ISS during a complex spacewalk demonstrates significant progress in maintaining and extending the operational life of the International Space Station, ensuring the safety of astronauts and the continuation of vital scientific research in space. This event has broad significance for space exploration and international cooperation in space operations.",
+      "read_time_sec": 47,
+      "photo": {
+        "url": "public/images/news_image_Astronauts-remove-and-replace-failed-coolant-pump-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_culture_f3100988d140",
+      "date": "2026-12-28",
+      "category": "culture",
+      "title": "Greeks uncover ancient pebble mosaic floor in Aristotle’s classroom where Alexander the Great studied",
+      "title_fr": "Les Grecs découvrent un sol en mosaïque de galets anciens dans la salle où enseignait Aristote à Alexandre le Grand",
+      "title_es": "Los griegos descubren un suelo antiguo de mosaico de guijarros en la sala donde Aristóteles enseñó a Alejandro Magno",
+      "hook": "Archaeologists reveal a stunning 2,500-year-old pebble mosaic floor in the very hall where Aristotle taught young Alexander the Great.",
+      "hook_fr": "Des archéologues révèlent un magnifique sol en mosaïque de galets vieux de 2 500 ans dans la salle où Aristote enseignait au jeune Alexandre le Grand.",
+      "hook_es": "Arqueólogos revelan un impresionante suelo de mosaico de guijarros de 2.500 años en la sala donde Aristóteles enseñó al joven Alejandro Magno.",
+      "presentation": "**Context** – In Northern Greece, near Mieza, a royal school was built 2,500 years ago for Alexander the Great, where the famous philosopher Aristotle taught him.\n\n**What happened** – Archaeologists recently uncovered a huge mosaic floor made of thousands of tiny pebbles in that school’s hall. The floor covers 150 square meters and shows beautiful flowers and golden nymphs.\n\n**Impact** – This discovery helps us understand how important education was in ancient times and shows the luxury and care put into the school. It also gives us a rare, well-preserved example of classical art.\n\n**What’s next** – So far, only half of the mosaic floor has been uncovered. Archaeologists will continue cleaning and revealing the rest by the end of next year.\n\n**One-sentence takeaway** – A magnificent ancient pebble mosaic floor has been uncovered in Aristotle’s classroom, connecting us directly to the roots of education and art from 2,500 years ago.",
+      "presentation_fr": "**Contexte** – Dans le nord de la Grèce, près de Mieza, une école royale a été construite il y a 2 500 ans pour Alexandre le Grand, où le célèbre philosophe Aristote lui enseignait.\n\n**Ce qui s’est passé** – Des archéologues ont récemment découvert un immense sol en mosaïque composé de milliers de petits galets dans la salle de cette école. Le sol couvre 150 mètres carrés et montre de belles fleurs et des nymphes dorées.\n\n**Impact** – Cette découverte nous aide à comprendre l’importance de l’éducation dans l’Antiquité et montre le luxe et le soin apportés à l’école. Elle nous offre aussi un exemple rare d’art classique bien conservé.\n\n**Ce qui suit** – Jusqu’à présent, seule la moitié du sol en mosaïque a été dévoilée. Les archéologues continueront à nettoyer et révéler le reste d’ici la fin de l’année prochaine.\n\n**Phrase clé** – Un magnifique sol en mosaïque de galets anciens a été découvert dans la salle d’Aristote, nous reliant directement aux origines de l’éducation et de l’art il y a 2 500 ans.",
+      "presentation_es": "**Contexto** – En el norte de Grecia, cerca de Mieza, se construyó una escuela real hace 2.500 años para Alejandro Magno, donde el famoso filósofo Aristóteles le enseñaba.\n\n**Qué pasó** – Recientemente, arqueólogos descubrieron un gran suelo de mosaico hecho de miles de pequeños guijarros en el salón de esa escuela. El suelo cubre 150 metros cuadrados y muestra flores hermosas y ninfas doradas.\n\n**Impacto** – Este hallazgo nos ayuda a entender la importancia de la educación en la antigüedad y muestra el lujo y cuidado que se puso en la escuela. También nos ofrece un raro ejemplo bien conservado de arte clásico.\n\n**Qué sigue** – Hasta ahora, solo se ha descubierto la mitad del suelo mosaico. Los arqueólogos continuarán limpiando y revelando el resto para finales del próximo año.\n\n**Frase clave** – Un magnífico suelo de mosaico antiguo hecho de guijarros ha sido descubierto en la sala de Aristóteles, conectándonos directamente con las raíces de la educación y el arte de hace 2.500 años.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+      "published": "2026-12-27",
+      "sentiment_score": 0.85,
+      "reasoning": "The discovery of a large, well-preserved ancient mosaic floor in the historic hall where Aristotle taught Alexander the Great offers significant cultural and historical insight. It enriches our understanding of ancient education, art, and heritage, with tangible benefits for archaeology, history, and cultural preservation on a broad scale.",
+      "read_time_sec": 50,
+      "photo": {
+        "url": "public/images/news_image_Greeks-Uncover-Ancient-Mosaic-Floor-in-Hall-Where-.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_everyday_heroes_f2dd4c7b8162",
+      "date": "2026-12-28",
+      "category": "everyday_heroes",
+      "title": "Couple’s Back-Road Choice Saves Motorists Trapped on Frozen Lake",
+      "title_fr": "Un couple sauve des automobilistes piégés sur un lac gelé grâce à un détour imprévu",
+      "title_es": "Una pareja salva a automovilistas atrapados en un lago congelado tras un desvío inesperado",
+      "hook": "A simple back-road detour turned into a heroic rescue of two people trapped on a frozen lake just before Christmas.",
+      "hook_fr": "Un simple détour par des routes secondaires a permis de sauver deux personnes piégées sur un lac gelé juste avant Noël.",
+      "hook_es": "Un simple desvío por caminos secundarios se convirtió en un heroico rescate de dos personas atrapadas en un lago congelado antes de Navidad.",
+      "presentation": "**Context** – The day before Christmas Eve, a couple from Minnesota went out shopping for their holiday party. When it was time to go home, they chose to drive on the back roads.\n\n**What happened** – While driving along Pelican Lake, Gabby and Andrew Ryski saw a car that had slid off the road and crashed through the ice. Two people were stuck on top of the partially submerged car. Andrew used a ladder from their truck to help the trapped motorists climb safely to shore.\n\n**Impact** – Their quick thinking and simple act of kindness saved the lives of the two people caught on the frozen lake. This rescue shows how small decisions can make a big difference, especially during the holiday season.\n\n**What's next** – The couple’s story encourages others to stay aware and ready to help in emergencies. It also reminds us all to be careful when driving in winter conditions.\n\n**One-sentence takeaway** – A spontaneous choice to take the back roads led to a Christmas miracle on a frozen lake, saving two lives.",
+      "presentation_fr": "**Contexte** – La veille de la veille de Noël, un couple du Minnesota est sorti faire des courses pour leur fête de fin d’année. En rentrant, ils ont choisi de prendre les routes secondaires.\n\n**Ce qui s’est passé** – En longeant le lac Pelican, Gabby et Andrew Ryski ont vu une voiture qui avait dérapé et traversé la glace. Deux personnes étaient bloquées sur le toit de la voiture partiellement submergée. Andrew a utilisé une échelle de leur camion pour aider les victimes à rejoindre la rive en toute sécurité.\n\n**Impact** – Leur rapidité et leur gentillesse ont sauvé la vie des deux personnes coincées sur le lac gelé. Ce sauvetage montre que de petits gestes peuvent avoir un grand impact, surtout pendant les fêtes.\n\n**Ce qui va suivre** – Cette histoire encourage chacun à rester vigilant et prêt à aider en cas d’urgence. Elle rappelle aussi l’importance de la prudence en hiver.\n\n**Résumé en une phrase** – Un choix spontané de prendre les routes secondaires a permis un miracle de Noël sur un lac gelé, sauvant deux vies.",
+      "presentation_es": "**Contexto** – La víspera de la Nochebuena, una pareja de Minnesota salió de compras para su fiesta navideña. Al regresar, decidieron tomar caminos secundarios.\n\n**Qué pasó** – Mientras conducían junto al lago Pelican, Gabby y Andrew Ryski vieron un auto que había resbalado y caído sobre el hielo. Dos personas estaban atrapadas sobre el auto parcialmente sumergido. Andrew usó una escalera de su camioneta para ayudar a las personas a llegar a la orilla con seguridad.\n\n**Impacto** – Su rápida acción y bondad salvaron la vida de las dos personas atrapadas en el lago congelado. Esta historia muestra cómo pequeñas decisiones pueden tener un gran impacto, especialmente en época navideña.\n\n**Qué sigue** – La historia de la pareja anima a otros a estar atentos y listos para ayudar en emergencias. También recuerda la importancia de conducir con cuidado en invierno.\n\n**Resumen en una frase** – Una decisión espontánea de tomar caminos secundarios llevó a un milagro navideño en un lago congelado, salvando dos vidas.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+      "published": "2026-12-27",
+      "sentiment_score": 0.85,
+      "reasoning": "A couple's spontaneous decision to take back roads led to a timely rescue of motorists trapped in a frozen lake, demonstrating impactful grassroots heroism with tangible life-saving results and emotional uplift.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_Couples-Back-Road-Whim-Leads-Them-to-Save-Motorist.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_health_68c6983e75ae",
+      "date": "2026-12-28",
+      "category": "health",
+      "title": "Leisure exercise linked to lower risk of depression, anxiety and PTSD",
+      "title_fr": "L'exercice de loisirs lié à un risque réduit de dépression, anxiété et PTSD",
+      "title_es": "Ejercicio recreativo vinculado a menor riesgo de depresión, ansiedad y PTSD",
+      "hook": "Fun activities like walking or biking can help protect your mind from depression, anxiety, and stress.",
+      "hook_fr": "Des activités amusantes comme la marche ou le vélo peuvent protéger votre esprit contre la dépression, l'anxiété et le stress.",
+      "hook_es": "Actividades divertidas como caminar o andar en bicicleta pueden proteger tu mente contra la depresión, ansiedad y estrés.",
+      "presentation": "**Context** – Exercise is known to help the body stay healthy. Scientists also think it can improve mood and mental health.\n\n**What happened** – Researchers studied the genes and habits of over half a million people. They found that doing physical activities for fun, like sports or walking, is connected to a lower chance of depression, anxiety, PTSD, and some drug problems.\n\n**Impact** – This means that exercising during free time might protect people’s minds from mental illnesses. The study helps doctors understand why exercise is good for mental health.\n\n**What's next** – Scientists want to test exercise programs in clinics to see if they really help reduce mental health problems. They also plan to study different groups of people and look at other diseases.\n\n**One-sentence takeaway** – Moving your body for fun can help keep your mind healthy and lower the risk of mental illness.\n",
+      "presentation_fr": "**Contexte** – On sait que l'exercice aide le corps à rester en bonne santé. Les scientifiques pensent aussi qu'il améliore l'humeur et la santé mentale.\n\n**Ce qui s'est passé** – Des chercheurs ont étudié les gènes et les habitudes de plus d'un demi-million de personnes. Ils ont découvert que faire du sport ou marcher pour le plaisir est lié à un risque plus faible de dépression, anxiété, PTSD et certains problèmes liés aux drogues.\n\n**Impact** – Cela signifie que faire de l'exercice pendant son temps libre pourrait protéger la santé mentale. L'étude aide les médecins à comprendre pourquoi l'exercice est bon pour la santé mentale.\n\n**Prochaines étapes** – Les scientifiques veulent tester des programmes d'exercice en clinique pour voir s'ils réduisent les troubles mentaux. Ils prévoient aussi d'étudier différents groupes de personnes et d'autres maladies.\n\n**Résumé en une phrase** – Bouger pour le plaisir peut aider à garder son esprit sain et réduire le risque de maladie mentale.\n",
+      "presentation_es": "**Contexto** – Se sabe que el ejercicio ayuda a mantener el cuerpo saludable. Los científicos también creen que mejora el ánimo y la salud mental.\n\n**Qué pasó** – Investigadores estudiaron genes y hábitos de más de medio millón de personas. Encontraron que hacer actividad física por placer, como deportes o caminar, está relacionado con un menor riesgo de depresión, ansiedad, PTSD y algunos problemas con drogas.\n\n**Impacto** – Esto significa que ejercitarse en el tiempo libre podría proteger la mente de enfermedades mentales. El estudio ayuda a los médicos a entender por qué el ejercicio es bueno para la salud mental.\n\n**Qué sigue** – Los científicos quieren probar programas de ejercicio en clínicas para ver si realmente ayudan a reducir problemas de salud mental. También planean estudiar diferentes grupos y otras enfermedades.\n\n**Conclusión en una frase** – Mover tu cuerpo por diversión puede ayudar a mantener tu mente sana y reducir el riesgo de enfermedad mental.\n",
+      "source": "Medical Xpress - latest medical and health news stories",
+      "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+      "published": "2026-12-27",
+      "sentiment_score": 0.85,
+      "reasoning": "This study provides robust genetic evidence linking leisure-time physical activity to a lower risk of multiple psychiatric disorders and substance use disorders, suggesting a protective effect of exercise on mental health. The research is based on large-scale genetic and observational data, indicating significant real-world impact on public mental health and guiding future clinical interventions.",
+      "read_time_sec": 49,
+      "photo": {
+        "url": "public/images/news_image_Leisure-time-exercise-linked-to-lower-risk-of-depr.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_environment_73a159a063ca",
+      "date": "2026-12-28",
+      "category": "environment",
+      "title": "How Niger restored 5 million hectares without planting a single tree",
+      "title_fr": "Comment le Niger a restauré 5 millions d’hectares sans planter un seul arbre",
+      "title_es": "Cómo Níger restauró 5 millones de hectáreas sin plantar un solo árbol",
+      "hook": "Niger brought back 5 million hectares of land by protecting hidden tree roots, not planting new trees.",
+      "hook_fr": "Le Niger a fait renaître 5 millions d’hectares en protégeant des racines d’arbres cachées, sans planter de nouveaux arbres.",
+      "hook_es": "Níger recuperó 5 millones de hectáreas protegiendo raíces de árboles ocultas, sin plantar nuevos árboles.",
+      "presentation": "**Context** – Niger’s land in the Sahel region looked empty and barren for years. But in 1983, an expert named Tony Rinaudo saw that trees were still growing underground, waiting to come back.\n\n**What happened** – Using a method called Farmer Managed Natural Regeneration (FMNR), farmers protected and pruned shoots from existing tree roots instead of planting new trees. This careful work helped restore 5 million hectares of land—about 12.4 million acres—without planting a single seedling.\n\n**Impact** – This approach brought back millions of trees, helped 2.5 million people, and gave farmers benefits like shade, firewood, and food for animals. Unlike planting new trees that might not survive, these trees were already strong underground, so they grew well.\n\n**What's next** – FMNR is now being tried in over 20 countries in Africa. It could help restore even more land if there is enough money and peace in the region. The method proves that working with nature and local people can bring big changes.\n\n**One-sentence takeaway** – Niger’s secret to restoring millions of hectares was protecting trees already growing underground, showing nature’s power when people care for it.",
+      "presentation_fr": "**Contexte** – Les terres du Niger dans la région du Sahel semblaient vides et stériles pendant des années. Mais en 1983, un expert nommé Tony Rinaudo a découvert que des arbres poussaient encore sous terre, prêts à revenir.\n\n**Ce qui s’est passé** – Grâce à une méthode appelée Régénération Naturelle Gérée par les Agriculteurs (FMNR), les fermiers ont protégé et taillé les pousses venant des racines existantes au lieu de planter de nouveaux arbres. Ce travail minutieux a permis de restaurer 5 millions d’hectares, soit environ 12,4 millions d’acres, sans planter un seul plant.\n\n**Impact** – Cette approche a permis de faire repousser des millions d’arbres, a aidé 2,5 millions de personnes, et a donné aux fermiers des avantages comme de l’ombre, du bois de chauffage et de la nourriture pour les animaux. Contrairement à la plantation de nouveaux arbres qui peuvent ne pas survivre, ces arbres étaient déjà solides sous terre, donc ils ont bien grandi.\n\n**Et après** – La FMNR est maintenant testée dans plus de 20 pays en Afrique. Elle pourrait aider à restaurer encore plus de terres si l’argent et la paix sont au rendez-vous. Cette méthode montre que travailler avec la nature et les habitants peut faire de grandes différences.\n\n**Conclusion en une phrase** – Le secret du Niger pour restaurer des millions d’hectares était de protéger les arbres déjà en croissance sous terre, montrant la puissance de la nature quand on en prend soin.",
+      "presentation_es": "**Contexto** – Las tierras de Níger en la región del Sahel parecían vacías y áridas durante años. Pero en 1983, un experto llamado Tony Rinaudo vio que los árboles seguían creciendo bajo tierra, esperando para regresar.\n\n**Qué pasó** – Usando un método llamado Regeneración Natural Gestionada por Agricultores (FMNR), los agricultores protegieron y podaron los brotes de raíces de árboles existentes en lugar de plantar nuevos árboles. Este trabajo cuidadoso ayudó a restaurar 5 millones de hectáreas, unas 12.4 millones de acres, sin plantar una sola semilla.\n\n**Impacto** – Este enfoque devolvió millones de árboles, ayudó a 2.5 millones de personas y dio a los agricultores beneficios como sombra, leña y alimento para animales. A diferencia de plantar árboles nuevos que podrían no sobrevivir, estos árboles ya eran fuertes bajo tierra, así que crecieron bien.\n\n**Qué sigue** – FMNR ahora se está probando en más de 20 países en África. Podría ayudar a restaurar aún más tierras si hay suficiente dinero y paz en la región. El método demuestra que trabajar con la naturaleza y la gente local puede lograr grandes cambios.\n\n**Resumen en una frase** – El secreto de Níger para restaurar millones de hectáreas fue proteger árboles que ya crecen bajo tierra, mostrando el poder de la naturaleza cuando la cuidamos.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.9,
+      "reasoning": "The article describes a large-scale, community-driven environmental restoration effort in Niger that successfully restored 5 million hectares of degraded land using Farmer Managed Natural Regeneration (FMNR). This method leverages existing root systems and local farmer stewardship, resulting in tangible ecosystem recovery, economic benefits for millions, and a scalable model being adopted in multiple countries. It represents a significant positive environmental impact with broad scope and substance.",
+      "read_time_sec": 62,
+      "photo": {
+        "url": "public/images/news_image_How-Niger-restored-5-million-hectares-without-plan.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_technology_448a9f924ec7",
+      "date": "2026-12-28",
+      "category": "technology",
+      "title": "Kea parrots and dolphins use play calls to show joy beyond play",
+      "title_fr": "Les perroquets kea et les dauphins utilisent des appels de jeu pour exprimer la joie au-delà du jeu",
+      "title_es": "Los loros kea y los delfines usan llamadas de juego para expresar alegría más allá del juego",
+      "hook": "Kea parrots and dolphins don’t just play—they use special calls to share their happiness even when not playing.",
+      "hook_fr": "Les perroquets kea et les dauphins utilisent des appels spéciaux pour partager leur bonheur même en dehors du jeu.",
+      "hook_es": "Los loros kea y los delfines usan llamadas especiales para compartir su felicidad incluso cuando no están jugando.",
+      "presentation": "**Context** – Scientists studied three smart animals—kea parrots, bottlenose dolphins, and chimpanzees—to understand how they show joy through sounds.\n\n**What happened** – Researchers found that kea parrots and dolphins use their play calls not only during play but also in other happy moments. Kea parrots warble more in sunny weather, and dolphins make burst pulse sounds in different positive situations. Chimpanzees, however, laugh only when they play.\n\n**Impact** – This discovery helps us understand animal feelings better and can improve how we care for animals by recognizing their happiness in daily life.\n\n**What's next** – Scientists will keep exploring how animals express emotions to learn more about their thoughts and feelings and how these sounds evolved.\n\n**One-sentence takeaway** – Some animals use play calls to share joy beyond play, revealing new ways animals express happiness.",
+      "presentation_fr": "**Contexte** – Des scientifiques ont étudié trois animaux intelligents – les perroquets kea, les dauphins à gros nez et les chimpanzés – pour comprendre comment ils montrent la joie avec des sons.\n\n**Ce qui s’est passé** – Les chercheurs ont découvert que les perroquets kea et les dauphins utilisent leurs appels de jeu non seulement pendant le jeu, mais aussi dans d’autres moments heureux. Les perroquets kea chantent plus quand il fait beau, et les dauphins émettent des sons à impulsions rapides dans différentes situations positives. Les chimpanzés, eux, rient seulement lorsqu’ils jouent.\n\n**Impact** – Cette découverte nous aide à mieux comprendre les émotions des animaux et peut améliorer leur bien-être en reconnaissant leur bonheur au quotidien.\n\n**La suite** – Les scientifiques vont continuer à étudier comment les animaux expriment leurs émotions pour mieux connaître leurs pensées et sentiments et comment ces sons ont évolué.\n\n**Conclusion en une phrase** – Certains animaux utilisent des appels de jeu pour partager la joie au-delà du jeu, révélant de nouvelles façons dont les animaux expriment leur bonheur.",
+      "presentation_es": "**Contexto** – Científicos estudiaron tres animales inteligentes—loros kea, delfines nariz de botella y chimpancés—para entender cómo muestran alegría con sonidos.\n\n**Qué pasó** – Los investigadores encontraron que los loros kea y los delfines usan sus llamadas de juego no solo durante el juego, sino también en otros momentos felices. Los loros kea cantan más cuando hace sol, y los delfines emiten pulsos rápidos en diferentes situaciones positivas. Los chimpancés, en cambio, solo ríen mientras juegan.\n\n**Impacto** – Este descubrimiento nos ayuda a entender mejor los sentimientos de los animales y puede mejorar cómo cuidamos a los animales al reconocer su felicidad diaria.\n\n**Qué sigue** – Los científicos seguirán explorando cómo los animales expresan emociones para aprender más sobre sus pensamientos y sentimientos y cómo evolucionaron estos sonidos.\n\n**Conclusión en una frase** – Algunos animales usan llamadas de juego para compartir alegría más allá del juego, mostrando nuevas formas en que expresan felicidad.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+      "published": "2026-12-27",
+      "sentiment_score": 0.85,
+      "reasoning": "This study provides a significant scientific breakthrough in understanding animal emotions, revealing how play-associated vocalizations reflect positive emotional states beyond play in some species. It has broad implications for animal welfare, evolutionary biology, and cognitive science, offering a tangible benefit to how humans interpret and improve animal wellbeing.",
+      "read_time_sec": 45,
+      "photo": {
+        "url": "public/images/news_image_Kea-parrots-and-dolphins-may-use-play-calls-to-exp.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_human_rights_4efa704fdcee",
+      "date": "2026-12-28",
+      "category": "human_rights",
+      "title": "Serbia's student-led movement wins big in presidential election",
+      "title_fr": "Le mouvement étudiant de Serbie remporte une grande victoire à l'élection présidentielle",
+      "title_es": "El movimiento estudiantil de Serbia gana con fuerza las elecciones presidenciales",
+      "hook": "Students claim a stunning win in Serbia’s presidential vote, signaling hope for democratic change.",
+      "hook_fr": "Les étudiants remportent une victoire éclatante à l'élection présidentielle en Serbie, signe d'espoir pour un changement démocratique.",
+      "hook_es": "Los estudiantes logran una victoria sorprendente en las elecciones presidenciales de Serbia, señalando esperanza de cambio democrático.",
+      "presentation": "**Context** – Serbia held a presidential election to replace longtime leader Aleksandar Vučić, who stepped down to run in parliamentary elections.\n\n**What happened** – On Sunday, student movement candidate Radomir Saičić won the presidency with over 80% of the vote, according to early results.\n\n**Impact** – This win marks a big change for Serbia, promising stronger democracy, free media, and a fight against corruption.\n\n**What's next** – Saičić will serve a five-year term and help shape Serbia’s future, including nominating the prime minister.\n\n**One-sentence takeaway** – Serbia’s students have taken the lead, winning the presidency and inspiring hope for a better future.\n",
+      "presentation_fr": "**Contexte** – La Serbie a organisé une élection présidentielle pour remplacer le dirigeant de longue date Aleksandar Vučić, qui s'est retiré pour se présenter aux élections parlementaires.\n\n**Ce qui s'est passé** – Dimanche, le candidat du mouvement étudiant Radomir Saičić a remporté la présidence avec plus de 80 % des voix, selon les résultats préliminaires.\n\n**Impact** – Cette victoire marque un grand changement pour la Serbie, promettant une démocratie plus forte, des médias libres et une lutte contre la corruption.\n\n**Ce qui va suivre** – Saičić servira un mandat de cinq ans et participera à façonner l'avenir de la Serbie, notamment en nommant le Premier ministre.\n\n**Résumé en une phrase** – Les étudiants de Serbie prennent la tête, remportant la présidence et inspirant l'espoir d'un avenir meilleur.\n",
+      "presentation_es": "**Contexto** – Serbia celebró una elección presidencial para reemplazar al líder de larga data Aleksandar Vučić, quien renunció para postularse en las elecciones parlamentarias.\n\n**Qué pasó** – El domingo, el candidato del movimiento estudiantil Radomir Saičić ganó la presidencia con más del 80% de los votos, según resultados preliminares.\n\n**Impacto** – Esta victoria representa un gran cambio para Serbia, prometiendo una democracia más fuerte, medios libres y lucha contra la corrupción.\n\n**Qué sigue** – Saičić cumplirá un mandato de cinco años y ayudará a moldear el futuro de Serbia, incluyendo la nominación del primer ministro.\n\n**Resumen en una frase** – Los estudiantes de Serbia toman la delantera, ganando la presidencia e inspirando esperanza para un futuro mejor.\n",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28",
+      "sentiment_score": 0.8,
+      "reasoning": "The student-led movement's decisive electoral victory represents a significant democratic milestone in Serbia, signaling a shift towards stronger democratic institutions, free media, anti-corruption efforts, and rule of law. This political change has broad societal impact beyond a private or isolated event, inspiring hope for democratic progress and reform in the region.",
+      "read_time_sec": 34,
+      "photo": {
+        "url": "public/images/news_image_Serbias-student-led-movement-declares-victory-in-p.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_culture_37d3d304c843",
+      "date": "2026-12-28",
+      "category": "culture",
+      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+      "title_fr": "La disparition des castors pourrait avoir aidé à diffuser la langue ancestrale du finnois et du hongrois",
+      "title_es": "La desaparición de los castores pudo ayudar a difundir la lengua ancestral del finlandés y el húngaro",
+      "hook": "A climate event 4,200 years ago and disappearing beavers might explain how Finnish and Hungarian languages began to spread.",
+      "hook_fr": "Un événement climatique il y a 4 200 ans et la disparition des castors pourraient expliquer la diffusion des langues finnoise et hongroise.",
+      "hook_es": "Un evento climático hace 4,200 años y la desaparición de castores podrían explicar cómo comenzaron a expandirse el finlandés y el húngaro.",
+      "presentation": "**Context** – Around 4,200 years ago, a big climate change called the 4.2 ka event made some parts of Eurasia colder and drier. This event changed the land and how people lived.\n\n**What happened** – Scientists found that as the climate changed, beaver habitats near the Irtysh River shrank. Beavers build dams that create homes for many animals. When beavers left, those animals left too, and the people who depended on them moved west. These people spoke the ancestor of the Uralic languages, which later became Finnish, Hungarian, and others. They also met herders and farmers, trading bronze and sharing words about animals and farming.\n\n**Impact** – This study helps us understand how languages and cultures spread long ago. It shows how animals, climate, and human trade worked together to shape the way people lived and talked.\n\n**What's next** – Researchers will keep studying ancient climate, languages, and archaeology to learn more about how early humans adapted and moved across lands.\n\n**One-sentence takeaway** – Climate change and disappearing beavers may have pushed ancient people to move west, spreading the roots of Finnish and Hungarian languages.",
+      "presentation_fr": "**Contexte** – Il y a environ 4 200 ans, un grand changement climatique appelé l'événement 4.2 ka a rendu certaines régions d'Eurasie plus froides et plus sèches. Ce changement a modifié les paysages et les modes de vie.\n\n**Ce qui s’est passé** – Les scientifiques ont découvert qu’avec ce changement, les habitats des castors près de la rivière Irtysh ont diminué. Les castors construisent des barrages qui créent des habitats pour beaucoup d’animaux. Quand les castors sont partis, ces animaux aussi, et les personnes qui en dépendaient ont migré vers l’ouest. Ces personnes parlaient l’ancêtre des langues ouraliennes, qui sont devenues plus tard le finnois, le hongrois et d’autres. Ils ont aussi rencontré des éleveurs et des agriculteurs, échangeant du bronze et des mots sur les animaux et l’agriculture.\n\n**Impact** – Cette étude aide à comprendre comment les langues et les cultures se sont répandues dans le passé. Elle montre comment les animaux, le climat et le commerce humain ont façonné la vie et la langue.\n\n**Prochaines étapes** – Les chercheurs continueront à étudier le climat ancien, les langues et l’archéologie pour mieux comprendre comment les premiers humains ont vécu et migré.\n\n**Résumé en une phrase** – Le changement climatique et la disparition des castors ont peut-être poussé les anciens peuples à migrer vers l’ouest, diffusant les racines du finnois et du hongrois.",
+      "presentation_es": "**Contexto** – Hace unos 4,200 años, un gran cambio climático llamado evento 4.2 ka hizo que partes de Eurasia se volvieran más frías y secas. Este cambio modificó los paisajes y las formas de vida.\n\n**Qué pasó** – Los científicos descubrieron que con este cambio, los hábitats de castores cerca del río Irtysh disminuyeron. Los castores construyen presas que crean hogares para muchos animales. Cuando los castores se fueron, esos animales también, y las personas que dependían de ellos se movieron hacia el oeste. Estas personas hablaban el antepasado de las lenguas urálicas, que luego se convirtieron en finlandés, húngaro y otras. También encontraron pastores y agricultores, intercambiando bronce y palabras sobre animales y agricultura.\n\n**Impacto** – Este estudio ayuda a entender cómo las lenguas y culturas se difundieron en el pasado. Muestra cómo los animales, el clima y el comercio humano trabajaron juntos para formar la vida y el lenguaje.\n\n**Qué sigue** – Los investigadores seguirán estudiando el clima antiguo, las lenguas y la arqueología para aprender más sobre cómo los primeros humanos se adaptaron y se movieron.\n\n**Resumen en una frase** – El cambio climático y la desaparición de castores pudieron empujar a antiguos pueblos a migrar al oeste, difundiendo las raíces del finlandés y el húngaro.",
+      "source": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+      "published": "2026-12-27",
+      "sentiment_score": 0.8,
+      "reasoning": "The study reveals a meaningful scientific breakthrough connecting climate events, ecology, and the early spread of Uralic languages, enriching understanding of human cultural history and linguistic evolution with broad cultural significance.",
+      "read_time_sec": 62,
+      "photo": {
+        "url": "public/images/news_image_Vanishing-beavers-may-have-helped-spread-the-ances.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_environment_ccf435f764b5",
+      "date": "2026-12-28",
+      "category": "environment",
+      "title": "The Ocean Cleanup removes record 25 million kilos of plastic from oceans in 2025",
+      "title_fr": "The Ocean Cleanup retire un record de 25 millions de kilos de plastique des océans en 2025",
+      "title_es": "The Ocean Cleanup elimina un récord de 25 millones de kilos de plástico del océano en 2025",
+      "hook": "In 2025, The Ocean Cleanup hauled away enough ocean plastic to fill 2,000 garbage trucks—and they’re just getting started!",
+      "hook_fr": "En 2025, The Ocean Cleanup a retiré assez de plastique des océans pour remplir 2 000 camions poubelles – et ce n’est que le début !",
+      "hook_es": "En 2025, The Ocean Cleanup retiró tanto plástico del océano como para llenar 2,000 camiones de basura, ¡y apenas están comenzando!",
+      "presentation": "**Context** – Plastic pollution is a huge problem, with millions of tons flowing into oceans every year. The Ocean Cleanup is a nonprofit working to remove plastic from the seas.\n\n**What happened** – In 2025, The Ocean Cleanup removed a record 25 million kilograms (about 55 million pounds) of plastic from the world’s oceans. This is like taking 2,000 garbage trucks full of trash out of the water.\n\n**Impact** – This big cleanup helps protect marine life and keeps oceans healthier. But plastic pollution is still very large, with 11 million tons entering oceans yearly. The Ocean Cleanup is also working to stop plastic pollution by catching trash in rivers before it reaches the sea.\n\n**What’s next** – The group plans to keep improving technology and work with local communities to prevent plastic from entering waterways. Their goal is to remove 90% of floating ocean plastic by 2040 by cleaning rivers and oceans.\n\n**One-sentence takeaway** – The Ocean Cleanup’s record haul shows how teamwork and smart technology can fight ocean plastic pollution and protect our planet’s future.",
+      "presentation_fr": "**Contexte** – La pollution plastique est un énorme problème, avec des millions de tonnes qui se déversent chaque année dans les océans. The Ocean Cleanup est une association qui nettoie les mers.\n\n**Ce qui s’est passé** – En 2025, The Ocean Cleanup a retiré un record de 25 millions de kilos (environ 55 millions de livres) de plastique des océans du monde. C’est comme enlever 2 000 camions poubelles pleins de déchets.\n\n**Impact** – Ce grand nettoyage aide à protéger la vie marine et à garder les océans en meilleure santé. Mais la pollution plastique reste très importante, avec 11 millions de tonnes qui entrent chaque année. The Ocean Cleanup travaille aussi à arrêter la pollution en capturant les déchets dans les rivières avant qu’ils n’atteignent la mer.\n\n**Ce qui vient** – Le groupe prévoit d’améliorer la technologie et de collaborer avec les communautés locales pour empêcher le plastique d’entrer dans les cours d’eau. Leur but est d’éliminer 90 % du plastique flottant dans l’océan d’ici 2040 en nettoyant rivières et océans.\n\n**Une phrase clé** – Le record de The Ocean Cleanup montre que le travail d’équipe et la technologie intelligente peuvent combattre la pollution plastique et protéger notre planète.",
+      "presentation_es": "**Contexto** – La contaminación plástica es un gran problema, con millones de toneladas que llegan a los océanos cada año. The Ocean Cleanup es una organización que trabaja para limpiar los mares.\n\n**Qué pasó** – En 2025, The Ocean Cleanup removió un récord de 25 millones de kilos (unos 55 millones de libras) de plástico de los océanos del mundo. Eso es como sacar 2,000 camiones de basura llenos de desechos del agua.\n\n**Impacto** – Esta gran limpieza ayuda a proteger la vida marina y a mantener los océanos más saludables. Pero la contaminación sigue siendo enorme, con 11 millones de toneladas que entran cada año. The Ocean Cleanup también trabaja para detener la contaminación recogiendo basura en los ríos antes de que llegue al mar.\n\n**Qué sigue** – El grupo planea mejorar la tecnología y colaborar con comunidades locales para evitar que el plástico entre en los ríos. Su meta es eliminar el 90% del plástico flotante en el océano para 2040 limpiando ríos y océanos.\n\n**Una frase clave** – El récord de The Ocean Cleanup muestra cómo el trabajo en equipo y la tecnología inteligente pueden combatir la contaminación plástica y proteger el futuro de nuestro planeta.",
+      "source": "The Optimist Daily: Making Solutions the News",
+      "url": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/",
+      "published": "2026-12-28",
+      "sentiment_score": 0.9,
+      "reasoning": "The Ocean Cleanup's removal of a record 25 million kilos of ocean plastic in 2025 represents a significant positive environmental impact with global scope. The story highlights a concrete recent milestone and evolving strategy that combines technology and community partnerships to address plastic pollution at its source, demonstrating tangible progress and hope for ocean health.",
+      "read_time_sec": 59,
+      "photo": {
+        "url": "public/images/news_image_The-Ocean-Cleanup-removed-a-record-25-million-kilo.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    },
+    {
+      "id": "2026-12-28_technology_14629e04fc66",
+      "date": "2026-12-28",
+      "category": "technology",
+      "title": "Can AI clear India's massive court backlog and speed up justice?",
+      "title_fr": "L’IA peut-elle désengorger les tribunaux indiens et accélérer la justice ?",
+      "title_es": "¿Puede la IA despejar el enorme retraso judicial en India y acelerar la justicia?",
+      "hook": "New AI tools are helping India’s courts work faster and smarter to deliver justice to millions.",
+      "hook_fr": "De nouveaux outils d’IA aident les tribunaux indiens à travailler plus vite et plus efficacement pour rendre justice à des millions de personnes.",
+      "hook_es": "Nuevas herramientas de IA están ayudando a los tribunales de India a trabajar más rápido y mejor para entregar justicia a millones.",
+      "presentation": "**Context** – India’s courts have over 50 million cases waiting, causing huge delays in justice.\n\n**What happened** – Two AI tools, Adalat AI and Nyaay AI, are being used to help courts work faster by digitizing documents, transcribing speech, and managing cases through chatbots and electronic filing.\n\n**Impact** – Courts using these AI tools can write more witness statements daily and hear 33% more cases. Judges say they save a lot of time and can focus better on their work.\n\n**What’s next** – India’s courts still need better digital systems and clearer rules about data privacy. More work is planned to improve AI use and keep court information safe.\n\n**One-sentence takeaway** – AI is beginning to fix India’s slow courts by helping judges and lawyers work faster and deliver justice to millions sooner.",
+      "presentation_fr": "**Contexte** – Les tribunaux en Inde ont plus de 50 millions d’affaires en attente, ce qui cause de longs retards dans la justice.\n\n**Ce qui s’est passé** – Deux outils d’IA, Adalat AI et Nyaay AI, sont utilisés pour aider les tribunaux à être plus rapides en numérisant les documents, en transcrivant la parole et en gérant les dossiers via des chatbots et des dépôts électroniques.\n\n**Impact** – Les tribunaux utilisant ces outils d’IA peuvent rédiger plus de déclarations de témoins chaque jour et traiter 33 % d’affaires en plus. Les juges disent qu’ils gagnent beaucoup de temps et peuvent mieux se concentrer.\n\n**Prochaines étapes** – Les tribunaux indiens ont encore besoin de meilleurs systèmes numériques et de règles plus claires sur la confidentialité des données. Plus de travail est prévu pour améliorer l’IA et protéger les informations judiciaires.\n\n**Phrase clé** – L’IA commence à réparer la lenteur des tribunaux indiens en aidant juges et avocats à travailler plus vite et à rendre justice plus rapidement à des millions de personnes.",
+      "presentation_es": "**Contexto** – Los tribunales en India tienen más de 50 millones de casos pendientes, lo que causa grandes demoras en la justicia.\n\n**Qué pasó** – Dos herramientas de IA, Adalat AI y Nyaay AI, se están usando para ayudar a los tribunales a ser más rápidos digitalizando documentos, transcribiendo voz y gestionando casos con chatbots y presentaciones electrónicas.\n\n**Impacto** – Los tribunales que usan estas herramientas pueden redactar más declaraciones de testigos al día y atender un 33 % más de casos. Los jueces dicen que ahorran mucho tiempo y pueden enfocarse mejor.\n\n**Qué sigue** – Los tribunales de India aún necesitan mejores sistemas digitales y reglas claras sobre privacidad de datos. Se planea seguir mejorando el uso de IA y proteger la información judicial.\n\n**Frase clave** – La IA está empezando a arreglar la lentitud de los tribunales en India ayudando a jueces y abogados a trabajar más rápido y entregar justicia antes a millones.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28",
+      "sentiment_score": 0.8,
+      "reasoning": "The article describes concrete recent AI innovations designed to significantly improve the efficiency and accessibility of India's overloaded court system, with early measurable positive impacts on case processing and judicial time use. This represents a meaningful technological advancement with broad societal benefit in delivering justice faster and more equitably, addressing a major systemic challenge affecting millions.",
+      "read_time_sec": 44,
+      "photo": {
+        "url": "public/images/news_image_Indian-courts-have-more-than-50-million-pending-ca.png",
+        "source": "ai",
+        "mode": "ai"
+      }
+    }
+  ]
+}
